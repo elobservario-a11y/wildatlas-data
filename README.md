@@ -1,6 +1,6 @@
 # Datos abiertos del Atlas de la Europa Salvaje
 
-Los datos y textos de [wildatlas.eu](https://wildatlas.eu): **568 lugares** de naturaleza bien conservada en 41 países y territorios, **225 especies**, 15 hábitats, sus fuentes, las referencias a sus fotos y las capas de contornos, en seis idiomas (es, en, fr, de, it, pt). El atlas es un proyecto independiente y de afición: sin cuentas, sin cookies, sin analítica.
+Los datos y textos de [wildatlas.eu](https://wildatlas.eu): **568 lugares** de naturaleza bien conservada en 41 países y territorios, **225 especies**, 15 hábitats, sus fuentes, las referencias a sus fotos y las capas de contornos, en seis idiomas (es, en, fr, de, it, pt). El atlas es un proyecto independiente y de afición: sin cuentas, sin cookies y sin publicidad; las visitas se miden con Cloudflare Web Analytics, que no usa cookies ni sigue a nadie entre webs.
 
 *English: the open data and texts behind wildatlas.eu — 568 well-conserved natural places in 41 countries, 225 species, sources, photo references (never copies) and boundary layers, in six languages. Contributions welcome; see CONTRIBUTING.md.*
 
