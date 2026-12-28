@@ -1,0 +1,416 @@
+id: ru-oka
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Reserva de Oka
+  en: Oksky Nature Reserve
+  fr: Réserve naturelle de l'Oka
+  de: Oka-Naturreservat
+  it: Riserva naturale dell'Oka
+  pt: Reserva Natural do Oka
+nombre_original: Окский заповедник
+alias:
+  - Okskiy
+  - Oka
+  - Oksky
+paises:
+  - RU
+region:
+  es: Meshchera, Riazán, Rusia
+  en: Meshchera, Ryazan, Russia
+  fr: Mechtchera, Riazan, Russie
+  de: Meschtschera, Rjasan, Russland
+  it: Meščera, Rjazan', Russia
+  pt: Meshchera, Riazan, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: way/111667217
+  nombre_en_la_fuente: Окский государственный природный заповедник
+  capa: capas/osm/ru-oka.geojson
+habitats:
+  - wetland
+  - lake
+designaciones:
+  - biosphere_reserve
+especies:
+  - castor_fiber
+  - alces_alces
+  - canis_lupus
+  - ursus_arctos
+  - haliaeetus_albicilla
+  - pandion_haliaetus
+enlaces_referencia:
+  - titulo: UNESCO MAB
+    url: https://www.unesco.org/en/mab/okskiy
+  - titulo: Ramsar RU671
+    url: https://rsis.ramsar.org/RISapp/files/RISrep/RU671RIS.pdf#page=3
+  - titulo: Окский государственный природный заповедник
+    url: https://oksky-reserve.ru/index/territory/
+resumen:
+  es: Bosques, turberas y meandros abandonados en la llanura de Meshchera.
+  en: Forests, mires and abandoned meanders in the Meshchera lowland.
+  fr: Forêts, tourbières et méandres abandonnés dans la plaine de Mechtchera.
+  de: Wälder, Moore und Altarme in der Meschtschera-Niederung.
+  it: Boschi, torbiere e meandri abbandonati nella pianura della Meščera.
+  pt: Florestas, turfeiras e meandros abandonados na planície de Meshchera.
+unico:
+  es: Aquí se encuentran la taiga, el bosque caducifolio y la estepa arbolada.
+  en: Taiga, deciduous forest and wooded steppe meet here.
+  fr: La taïga, la forêt feuillue et la steppe boisée se rencontrent ici.
+  de: Hier treffen Taiga, Laubwald und Waldsteppe aufeinander.
+  it: Qui si incontrano taiga, bosco deciduo e steppa boscosa.
+  pt: Aqui encontram-se a taiga, a floresta caducifólia e a estepe arborizada.
+texto:
+  es:
+    intro: >-
+      Cada primavera, buena parte de la reserva de Oka desaparece bajo el agua. El río Pra sube entre 2,5 y 5
+      metros, el Oka entre 5 y 8 o más, y más de la mitad del territorio queda inundado durante semanas. Así
+      funciona este rincón de la llanura de Meshchera, donde se encuentran la taiga, el bosque caducifolio y
+      la estepa arbolada.
+    landscape: >-
+      Meshchera es una gran llanura pantanosa, de poca pendiente, donde el agua tarda en marcharse. De ahí sus
+      lagos, sus turberas y sus suelos arenosos. La reserva ocupa unas 56.000 hectáreas, sobre todo en la
+      orilla izquierda del Pra, y es casi toda bosque.
+
+
+      El pino es el árbol principal, en pinares con líquenes, con musgos, con hierbas o con lirios del valle.
+      El abedul ha ocupado antiguas talas y zonas quemadas. En las depresiones encharcadas crece el aliso
+      negro, y junto a ríos y lagos aparecen los robledales.
+
+
+      Los antiguos meandros conservan la huella de un río que dibuja también el paisaje fuera de su cauce. En
+      algunos manantiales el hierro tiñe el agua de color herrumbre, y en las orillas del Oka y del Pra asoman
+      areniscas ferruginosas.
+
+
+      Entre sus lagos los hay de origen glaciar y otros formados sobre terrenos kársticos, por lo general
+      hondos y poco invadidos por la vegetación. Los viejos meandros del Pra, en cambio, se llenan de plantas
+      acuáticas y de troncos caídos. Entre las plantas raras de la reserva figuran además el helecho flotante
+      Salvinia natans y la castaña de agua.
+    wildlife: >-
+      La reserva nació para proteger al desmán ruso (Desmana moschata), un mamífero acuático escaso y propio
+      de estas aguas. A veces aprovecha las madrigueras que excava la rata almizclera y les añade su propio
+      ramal.
+
+
+      El [castor](/especie/castor_fiber/) y el [alce](/especie/alces_alces/) son otros dos grandes nombres de
+      la casa. Se han registrado 61 especies de mamíferos, con el [lobo](/especie/canis_lupus/) entre los
+      residentes y visitas ocasionales del [oso pardo](/especie/ursus_arctos/).
+
+
+      También se han citado 266 especies de aves. Entre las rapaces figuran el [pigargo
+      europeo](/especie/haliaeetus_albicilla/) y el [águila pescadora](/especie/pandion_haliaetus/). En las
+      praderas inundables se oyen los cortejos primaverales de las aves limícolas y en los ríos hay 39
+      especies de peces.
+    history: >-
+      La reserva se creó el 10 de febrero de 1935 con el nombre de reserva del desmán, sobre unas 11.000
+      hectáreas que incluían el cauce del Pra. Después fue creciendo.
+
+
+      El castor había desaparecido de la región de Riazán a comienzos del siglo pasado. Entre 1937 y 1940 se
+      volvió a introducir, y hacia 1950 ya ocupaba todo el territorio y se extendía más allá. Los alces, muy
+      escasos en los primeros años, también se recuperaron con la protección.
+
+
+      En 1959 se abrió un centro de cría de bisonte europeo, y en 1979 otro dedicado a grullas amenazadas,
+      dentro del programa para salvar la grulla siberiana. Son instalaciones de cría, distintas de las
+      poblaciones que viven libres.
+
+
+      La reserva es también un lugar para seguir a las aves que se marchan: su estación ornitológica estudia
+      las migraciones mediante el anillamiento masivo.
+  en:
+    intro: >-
+      Every spring, much of the Oka reserve disappears under water. The Pra river rises by 2.5 to 5 metres,
+      the Oka by 5 to 8 or more, and over half the territory stays flooded for weeks. That is how this corner
+      of the Meshchera lowland works, where taiga, broadleaved forest and forest-steppe meet.
+    landscape: >-
+      Meshchera is a vast marshy plain with very gentle slopes, where water is slow to drain away. Hence its
+      lakes, peat bogs and sandy soils. The reserve covers about 56,000 hectares, mostly on the left bank of
+      the Pra, and is almost entirely forest.
+
+
+      Pine is the main tree, in pinewoods carpeted with lichens, mosses, grasses or lily of the valley. Birch
+      has taken over old clearings and burnt ground. Black alder grows in the waterlogged hollows, and
+      oakwoods appear along rivers and lakes.
+
+
+      Old meanders keep the trace of a river that shapes the landscape beyond its channel too. In some springs
+      iron stains the water a rusty colour, and ferruginous sandstone shows along the banks of the Oka and the
+      Pra.
+
+
+      Some of its lakes are of glacial origin and others formed on karst ground, generally deep and little
+      overgrown. The old channels of the Pra, by contrast, fill with water plants and fallen trunks. The
+      reserve’s rare plants also include the floating fern Salvinia natans and the water chestnut.
+    wildlife: >-
+      The reserve was born to protect the Russian desman (Desmana moschata), a scarce aquatic mammal of these
+      waters. It sometimes makes use of burrows dug by muskrats, adding a side chamber of its own.
+
+
+      The [beaver](/especie/castor_fiber/) and the [elk](/especie/alces_alces/) are two more great names here.
+      A total of 61 mammal species have been recorded, with the [wolf](/especie/canis_lupus/) among the
+      residents and occasional visits from the [brown bear](/especie/ursus_arctos/).
+
+
+      There are also 266 recorded bird species. Raptors include the [white-tailed
+      eagle](/especie/haliaeetus_albicilla/) and the [osprey](/especie/pandion_haliaetus/). The flood meadows
+      host the spring displays of wading birds, and the rivers hold 39 fish species.
+    history: >-
+      The reserve was created on 10 February 1935 as the desman reserve, on some 11,000 hectares that included
+      the course of the Pra. It grew later.
+
+
+      The beaver had vanished from the Ryazan region at the beginning of the last century. It was reintroduced
+      between 1937 and 1940, and by 1950 it already occupied the whole territory and was spreading beyond.
+      Elk, very scarce in the early years, also recovered under protection.
+
+
+      In 1959 a breeding centre for European bison opened, and in 1979 another devoted to threatened cranes,
+      as part of the programme to save the Siberian crane. These are breeding facilities, distinct from the
+      populations living free.
+
+
+      The reserve is also a place for following birds that move on: its ornithological station studies
+      migration through large-scale ringing.
+  fr:
+    intro: >-
+      Chaque printemps, une bonne partie de la réserve de l'Oka disparaît sous l'eau. La rivière Pra monte de
+      2,5 à 5 mètres, l'Oka de 5 à 8 mètres ou davantage, et plus de la moitié du territoire reste inondée
+      pendant des semaines. Ainsi vit ce coin de la plaine de la Mechtchera, où se rencontrent la taïga, la
+      forêt de feuillus et la steppe boisée.
+    landscape: >-
+      La Mechtchera est une vaste plaine marécageuse, à très faible pente, où l'eau tarde à s'écouler. D'où
+      ses lacs, ses tourbières et ses sols sableux. La réserve couvre environ 56 000 hectares, surtout sur la
+      rive gauche de la Pra, et elle est presque entièrement boisée.
+
+
+      Le pin est l'arbre principal, dans des pinèdes à lichens, à mousses, à herbes ou à muguet. Le bouleau a
+      occupé d'anciennes coupes et des zones brûlées. L'aulne glutineux pousse dans les creux détrempés, et
+      des chênaies apparaissent le long des rivières et des lacs.
+
+
+      Les anciens méandres gardent la trace d'une rivière qui dessine aussi le paysage hors de son lit. Dans
+      certaines sources, le fer teinte l'eau couleur rouille, et des grès ferrugineux affleurent sur les rives
+      de l'Oka et de la Pra.
+
+
+      Parmi ses lacs, certains sont d’origine glaciaire et d’autres formés sur des terrains karstiques,
+      généralement profonds et peu envahis par la végétation. Les anciens bras de la Pra, eux, se remplissent
+      de plantes aquatiques et de troncs tombés. Parmi les plantes rares de la réserve figurent aussi la
+      fougère flottante Salvinia natans et la châtaigne d’eau.
+    wildlife: >-
+      La réserve est née pour protéger le desman de Russie (Desmana moschata), un mammifère aquatique rare
+      propre à ces eaux. Il profite parfois des terriers creusés par le rat musqué et y ajoute sa propre
+      galerie.
+
+
+      Le [castor](/especie/castor_fiber/) et l'[élan](/especie/alces_alces/) sont deux autres grands noms des
+      lieux. On a recensé 61 espèces de mammifères, avec le [loup](/especie/canis_lupus/) parmi les résidents
+      et des visites occasionnelles de l'[ours brun](/especie/ursus_arctos/).
+
+
+      On a aussi signalé 266 espèces d'oiseaux. Parmi les rapaces figurent le [pygargue à queue
+      blanche](/especie/haliaeetus_albicilla/) et le [balbuzard pêcheur](/especie/pandion_haliaetus/). Les
+      prairies inondables accueillent les parades printanières des limicoles, et les rivières comptent 39
+      espèces de poissons.
+    history: >-
+      La réserve a été créée le 10 février 1935 sous le nom de réserve du desman, sur quelque 11 000 hectares
+      comprenant le cours de la Pra. Elle s'est ensuite agrandie.
+
+
+      Le castor avait disparu de la région de Riazan au début du siècle dernier. Il a été réintroduit entre
+      1937 et 1940 et, vers 1950, il occupait déjà tout le territoire et s'étendait au-delà. Les élans, très
+      rares les premières années, se sont aussi rétablis grâce à la protection.
+
+
+      En 1959 a ouvert un centre d'élevage de bisons d'Europe, puis en 1979 un autre consacré aux grues
+      menacées, dans le cadre du programme pour sauver la grue de Sibérie. Ce sont des installations
+      d'élevage, distinctes des populations vivant en liberté.
+
+
+      La réserve sert aussi à suivre les oiseaux qui repartent : sa station ornithologique étudie les
+      migrations grâce au baguage à grande échelle.
+  de:
+    intro: >-
+      Jedes Frühjahr verschwindet ein großer Teil des Oka-Reservats unter Wasser. Der Fluss Pra steigt um 2,5
+      bis 5 Meter, die Oka um 5 bis 8 Meter oder mehr, und mehr als die Hälfte des Gebiets bleibt wochenlang
+      überschwemmt. So lebt dieser Winkel der Meschtschora-Niederung, in dem Taiga, Laubwald und Waldsteppe
+      aufeinandertreffen.
+    landscape: >-
+      Die Meschtschora ist eine weite, sumpfige Ebene mit kaum Gefälle, aus der das Wasser nur langsam
+      abfließt. Daher ihre Seen, Moore und Sandböden. Das Reservat umfasst rund 56.000 Hektar, vor allem am
+      linken Ufer der Pra, und ist fast ganz bewaldet.
+
+
+      Die Kiefer ist die wichtigste Baumart, in Kiefernwäldern mit Flechten, Moosen, Gräsern oder
+      Maiglöckchen. Die Birke hat alte Kahlschläge und Brandflächen besiedelt. In den nassen Senken wächst die
+      Schwarzerle, und an Flüssen und Seen stehen Eichenwälder.
+
+
+      Alte Flussschlingen bewahren die Spur eines Flusses, der die Landschaft auch jenseits seines Bettes
+      formt. In manchen Quellen färbt Eisen das Wasser rostrot, und an den Ufern von Oka und Pra tritt
+      eisenhaltiger Sandstein zutage.
+
+
+      Unter den Seen gibt es solche glazialen Ursprungs und andere auf Karstgrund, meist tief und wenig
+      zugewachsen. Die Altarme der Pra hingegen füllen sich mit Wasserpflanzen und umgestürzten Stämmen. Zu
+      den seltenen Pflanzen des Reservats gehören außerdem der Schwimmfarn Salvinia natans und die Wassernuss.
+    wildlife: >-
+      Das Reservat entstand zum Schutz des Russischen Desmans (Desmana moschata), eines seltenen Wassersäugers
+      dieser Gewässer. Manchmal nutzt er die Baue der Bisamratte und legt darin seinen eigenen Seitengang an.
+
+
+      [Biber](/especie/castor_fiber/) und [Elch](/especie/alces_alces/) sind zwei weitere große Namen hier.
+      Erfasst wurden 61 Säugetierarten, mit dem [Wolf](/especie/canis_lupus/) unter den ständigen Bewohnern
+      und gelegentlichen Besuchen des [Braunbären](/especie/ursus_arctos/).
+
+
+      Außerdem sind 266 Vogelarten nachgewiesen. Zu den Greifvögeln gehören der
+      [Seeadler](/especie/haliaeetus_albicilla/) und der [Fischadler](/especie/pandion_haliaetus/). Auf den
+      Überschwemmungswiesen balzen im Frühjahr die Watvögel, und in den Flüssen leben 39 Fischarten.
+    history: >-
+      Das Reservat wurde am 10. Februar 1935 als Desman-Schutzgebiet auf rund 11.000 Hektar gegründet, die den
+      Lauf der Pra einschlossen. Später wuchs es.
+
+
+      Der Biber war zu Beginn des letzten Jahrhunderts aus dem Gebiet Rjasan verschwunden. Zwischen 1937 und
+      1940 wurde er wieder angesiedelt, und um 1950 besiedelte er bereits das ganze Gebiet und breitete sich
+      darüber hinaus aus. Auch die in den ersten Jahren sehr seltenen Elche erholten sich unter dem Schutz.
+
+
+      1959 entstand eine Zuchtstation für Wisente und 1979 eine weitere für bedrohte Kraniche, im Rahmen des
+      Programms zur Rettung des Schneekranichs. Es sind Zuchtanlagen, die von den frei lebenden Beständen zu
+      unterscheiden sind.
+
+
+      Das Reservat dient auch dazu, weiterziehende Vögel zu verfolgen: Seine ornithologische Station erforscht
+      den Vogelzug durch Massenberingung.
+  it:
+    intro: >-
+      Ogni primavera buona parte della riserva dell'Oka scompare sott'acqua. Il fiume Pra sale di 2,5-5 metri,
+      l'Oka di 5-8 metri o più, e oltre metà del territorio resta allagata per settimane. Così funziona questo
+      angolo della pianura della Meščëra, dove si incontrano la taiga, il bosco di latifoglie e la steppa
+      boscosa.
+    landscape: >-
+      La Meščëra è una grande pianura paludosa, con pendenze minime, dove l'acqua fatica ad andarsene. Da qui
+      i suoi laghi, le torbiere e i suoli sabbiosi. La riserva occupa circa 56.000 ettari, soprattutto sulla
+      riva sinistra del Pra, ed è quasi tutta bosco.
+
+
+      Il pino è l'albero principale, in pinete con licheni, muschi, erbe o mughetti. La betulla ha colonizzato
+      vecchie tagliate e aree bruciate. Nelle depressioni intrise d'acqua cresce l'ontano nero, e lungo fiumi
+      e laghi compaiono i querceti.
+
+
+      Gli antichi meandri conservano l'impronta di un fiume che disegna il paesaggio anche fuori dal suo
+      letto. In alcune sorgenti il ferro tinge l'acqua color ruggine, e sulle rive dell'Oka e del Pra
+      affiorano arenarie ferruginose.
+
+
+      Tra i suoi laghi ve ne sono di origine glaciale e altri formati su terreni carsici, in genere profondi e
+      poco invasi dalla vegetazione. Le lanche del Pra, invece, si riempiono di piante acquatiche e tronchi
+      caduti. Tra le piante rare della riserva figurano inoltre la felce galleggiante Salvinia natans e la
+      castagna d’acqua.
+    wildlife: >-
+      La riserva nacque per proteggere il desman russo (Desmana moschata), un raro mammifero acquatico di
+      queste acque. Talvolta sfrutta le tane scavate dal topo muschiato e vi aggiunge un suo cunicolo.
+
+
+      Il [castoro](/especie/castor_fiber/) e l'[alce](/especie/alces_alces/) sono altri due grandi nomi di
+      casa. Sono state registrate 61 specie di mammiferi, con il [lupo](/especie/canis_lupus/) tra i residenti
+      e visite occasionali dell'[orso bruno](/especie/ursus_arctos/).
+
+
+      Sono segnalate anche 266 specie di uccelli. Tra i rapaci figurano l'[aquila di
+      mare](/especie/haliaeetus_albicilla/) e il [falco pescatore](/especie/pandion_haliaetus/). Nelle
+      praterie allagabili si svolgono i corteggiamenti primaverili dei limicoli, e nei fiumi vivono 39 specie
+      di pesci.
+    history: >-
+      La riserva fu istituita il 10 febbraio 1935 come riserva del desman, su circa 11.000 ettari che
+      comprendevano il corso del Pra. In seguito si ampliò.
+
+
+      Il castoro era scomparso dalla regione di Rjazan' all'inizio del secolo scorso. Fu reintrodotto tra il
+      1937 e il 1940 e intorno al 1950 occupava già tutto il territorio e si spingeva oltre. Anche gli alci,
+      rarissimi nei primi anni, si ripresero grazie alla protezione.
+
+
+      Nel 1959 aprì un centro di allevamento del bisonte europeo, e nel 1979 un altro dedicato alle gru
+      minacciate, nell'ambito del programma per salvare la gru siberiana. Sono strutture di allevamento,
+      distinte dalle popolazioni che vivono libere.
+
+
+      La riserva è anche un luogo per seguire gli uccelli che ripartono: la sua stazione ornitologica studia
+      le migrazioni con l’inanellamento su larga scala.
+  pt:
+    intro: >-
+      Todas as primaveras, boa parte da reserva do Oka desaparece debaixo de água. O rio Pra sobe entre 2,5 e
+      5 metros, o Oka entre 5 e 8 ou mais, e mais de metade do território fica inundada durante semanas. Assim
+      funciona este recanto da planície da Meshchera, onde se encontram a taiga, a floresta caducifólia e a
+      estepe arborizada.
+    landscape: >-
+      A Meshchera é uma grande planície pantanosa, de declive muito suave, onde a água demora a escoar. Daí os
+      seus lagos, turfeiras e solos arenosos. A reserva ocupa cerca de 56.000 hectares, sobretudo na margem
+      esquerda do Pra, e é quase toda floresta.
+
+
+      O pinheiro é a árvore principal, em pinhais com líquenes, musgos, ervas ou lírios-do-vale. A bétula
+      ocupou antigos cortes e áreas queimadas. Nas depressões encharcadas cresce o amieiro-negro, e junto a
+      rios e lagos surgem os carvalhais.
+
+
+      Os antigos meandros guardam a marca de um rio que também desenha a paisagem fora do leito. Em algumas
+      nascentes o ferro tinge a água de cor de ferrugem, e nas margens do Oka e do Pra afloram arenitos
+      ferruginosos.
+
+
+      Entre os seus lagos há os de origem glaciar e outros formados em terrenos cársicos, em geral fundos e
+      pouco invadidos pela vegetação. Os braços mortos do Pra, pelo contrário, enchem-se de plantas aquáticas
+      e troncos caídos. Entre as plantas raras da reserva figuram ainda o feto flutuante Salvinia natans e a
+      castanha-de-água.
+    wildlife: >-
+      A reserva nasceu para proteger o desmã-russo (Desmana moschata), um mamífero aquático raro destas águas.
+      Por vezes aproveita as tocas escavadas pelo rato-almiscarado e acrescenta-lhes uma galeria própria.
+
+
+      O [castor](/especie/castor_fiber/) e o [alce](/especie/alces_alces/) são outros dois grandes nomes da
+      casa. Foram registadas 61 espécies de mamíferos, com o [lobo](/especie/canis_lupus/) entre os residentes
+      e visitas ocasionais do [urso-pardo](/especie/ursus_arctos/).
+
+
+      Também se citaram 266 espécies de aves. Entre as rapinas figuram o
+      [pigargo](/especie/haliaeetus_albicilla/) e a [águia-pesqueira](/especie/pandion_haliaetus/). Nos prados
+      inundáveis decorrem as paradas primaveris das aves limícolas, e nos rios há 39 espécies de peixes.
+    history: >-
+      A reserva foi criada a 10 de fevereiro de 1935 com o nome de reserva do desmã, em cerca de 11.000
+      hectares que incluíam o curso do Pra. Depois foi crescendo.
+
+
+      O castor tinha desaparecido da região de Riazan no início do século passado. Foi reintroduzido entre
+      1937 e 1940 e por volta de 1950 já ocupava todo o território e se estendia para além dele. Os alces,
+      muito escassos nos primeiros anos, também recuperaram com a proteção.
+
+
+      Em 1959 abriu um centro de criação de bisonte-europeu, e em 1979 outro dedicado a grous ameaçados, no
+      âmbito do programa para salvar o grou-siberiano. São instalações de criação, distintas das populações
+      que vivem em liberdade.
+
+
+      A reserva é também um lugar para acompanhar as aves que partem: a sua estação ornitológica estuda as
+      migrações através da anilhagem em larga escala.
+fuentes:
+  - url: https://www.unesco.org/en/mab/okskiy
+    titulo: Okskiy — UNESCO
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D1%81%D0%BE_%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%BA%D0%B8_%D0%B2_%D0%9E%D0%BA%D1%81%D0%BA%D0%BE%D0%BC_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B5.jpg
+    autor: Anna Kotelnikova
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

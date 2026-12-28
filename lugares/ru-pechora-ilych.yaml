@@ -1,0 +1,524 @@
+id: ru-pechora-ilych
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva Natural de Pechora-Ilych
+  en: Pechora-Ilych Nature Reserve
+  fr: Réserve naturelle de Petchora-Ilytch
+  de: Naturreservat Petschora-Ilytsch
+  it: Riserva naturale Pečora-Ilyč
+  pt: Reserva Natural Pechora-Ilych
+nombre_original: Печоро-Илычский заповедник
+alias:
+  - Pechora-Ilych
+  - Pechoro-Ilychskiy
+paises:
+  - RU
+region:
+  es: Komi, Rusia
+  en: Komi, Russia
+  fr: Komis, Russie
+  de: Komi, Russland
+  it: Komi, Russia
+  pt: Komi, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/2098096,relation/2105876
+  nombre_en_la_fuente: Печоро-Илычский заповедник
+  capa: capas/osm/ru-pechora-ilych.geojson
+habitats:
+  - river_corridor
+  - primary_forest
+designaciones:
+  - natural_reserve
+especies:
+  - martes_martes
+  - lutra_lutra
+  - pteromys_volans
+  - ursus_arctos
+  - gulo_gulo
+  - canis_lupus
+  - lynx_lynx
+  - alces_alces
+  - rangifer_tarandus
+  - castor_fiber
+  - sciurus_vulgaris
+  - vulpes_lagopus
+  - sus_scrofa
+valoracion: 4
+enlaces_referencia:
+  - titulo: Reserva Pechora-Ilych
+    url: https://www.pechora-reserve.ru/territoriya?language=ru
+  - titulo: 'Reserva Pechora-Ilych: fauna'
+    url: https://pechora-reserve.ru/node/20877
+resumen:
+  es: >-
+    Reserva natural en dos sectores separados, uno llano y otro de piedemonte y montaña, entre el alto Pechora
+    y el Ilych.
+  en: >-
+    A nature reserve in two separate sectors, one lowland and one of foothills and mountains, between the
+    upper Pechora and the Ilych.
+  fr: >-
+    Une réserve naturelle en deux secteurs séparés, l'un en plaine, l'autre de piémont et de montagne, entre
+    la haute Petchora et l'Ilytch.
+  de: >-
+    Naturreservat in zwei getrennten Teilen, einer flach, einer im Vorland und Gebirge, zwischen oberer
+    Petschora und Ilytsch.
+  it: >-
+    Riserva naturale in due settori separati, uno pianeggiante e uno tra pedemonte e montagna, tra l'alta
+    Pečora e l'Ilyč.
+  pt: >-
+    Reserva natural em dois setores separados, um plano e outro de sopé e montanha, entre o alto Pechora e o
+    Ilych.
+unico:
+  es: >-
+    Reúne dos territorios separados: una zona llana y otra que llega hasta la divisoria principal de los
+    Urales.
+  en: 'It brings together two separate areas: a lowland one and another reaching the main watershed of the Urals.'
+  fr: >-
+    Elle réunit deux territoires séparés : une zone plate et une autre qui atteint la ligne de partage
+    principale de l'Oural.
+  de: 'Es vereint zwei getrennte Gebiete: ein flaches und eines, das bis zur Hauptwasserscheide des Urals reicht.'
+  it: >-
+    Riunisce due territori separati: uno pianeggiante e un altro che arriva allo spartiacque principale degli
+    Urali.
+  pt: >-
+    Reúne dois territórios separados: uma zona plana e outra que chega à linha principal de separação das
+    águas dos Urais.
+texto:
+  es:
+    intro: >-
+      Pechora-Ilych se entiende en dos partes, separadas entre sí, en las tierras del alto Pechora y el Ilych.
+      Una es pequeña y llana. La otra, muchas veces mayor, sube del piedemonte hasta la divisoria principal de
+      los Urales.
+
+
+      Esa posición entre la gran llanura del este de Europa y la cordillera explica buena parte de su
+      variedad. De oeste a este cambian las rocas, el relieve, el clima, los suelos y la vegetación. La
+      reserva es también uno de los componentes del Patrimonio Mundial Bosques Vírgenes de Komi.
+    landscape: >-
+      El sector llano ocupa unas 15.800 hectáreas al suroeste. Pertenece a la depresión del Pechora, una
+      planicie que no pasa de 175 metros y que descansa sobre una gruesa capa de arenas dejadas por el
+      deshielo de los antiguos glaciares. El río corre aquí encajado entre terrazas cubiertas de pinar, con
+      orillas empinadas.
+
+
+      El sector de los Urales suma más de 700.000 hectáreas. Primero aparece el piedemonte, ondulado, con
+      largas lomas boscosas llamadas parmas. En los valles afloran paredes calizas, altas y vistosas junto al
+      Ilych, y en las hondonadas el agua ha excavado dolinas redondas.
+
+
+      Después llega la montaña, que se alarga casi 150 kilómetros de sur a norte. Sus cumbres son anchas,
+      suaves y sin árboles, con terrazas escalonadas. En algunas se levantan torreones de roca que la erosión
+      ha dejado aislados; los más conocidos están en Manpupuner.
+
+
+      En la parte baja, la nieve permanece unos 200 días al año. La temperatura media anual queda algo por
+      debajo de cero y enero ronda los 18 grados bajo cero.
+    wildlife: >-
+      En la taiga conviven dos martas distintas, la [marta europea](/especie/martes_martes/) y la cibelina,
+      además de la [nutria](/especie/lutra_lutra/), la ardilla y el armiño. En los bosques viven también la
+      ardilla listada siberiana y la [ardilla voladora](/especie/pteromys_volans/).
+
+
+      Se han registrado 49 especies de mamíferos en el entorno de la reserva. Las más abundantes son las
+      pequeñas: musarañas y topillos. El lemming de bosque protagoniza de vez en cuando explosiones de
+      población y desplazamientos en masa.
+
+
+      El [oso pardo](/especie/ursus_arctos/) es el gran carnívoro más numeroso. El
+      [glotón](/especie/gulo_gulo/) está presente en número reducido, y el [lobo](/especie/canis_lupus/) y el
+      [lince boreal](/especie/lynx_lynx/) son raros. El sector de montaña reúne las principales zonas de
+      invernada del [alce](/especie/alces_alces/), y el [reno](/especie/rangifer_tarandus/) mantiene una
+      población pequeña. En las pedreras del norte vive la pica septentrional.
+
+
+      El [castor](/especie/castor_fiber/) cuenta una historia de regreso: fue reintroducido en 1938 y hoy
+      ocupa con densidad muchos afluentes del alto Pechora y algunos del Ilych. También ha habido pérdidas. El
+      visón americano, llegado a comienzos de los años ochenta, casi ha desplazado al europeo.
+
+
+      A los animales se suma una vegetación menos visible, con 409 especies de líquenes y 296 de musgos
+      inventariadas.
+    history: >-
+      La reserva nació en buena medida para salvar a la marta cibelina. A comienzos del siglo XX su población
+      se había hundido por la caza y las vedas no se respetaban. El guarda forestal y revisor S. G. Nat
+      propuso proteger un territorio en el alto Pechora, y en 1929 una expedición dirigida por F. F.
+      Schillinger recorrió la zona en barca y a pie durante unos 1.500 kilómetros. La reserva se creó en 1930.
+
+
+      Al principio superaba el millón de hectáreas y abarcaba todo el espacio entre ambos ríos. En 1951 quedó
+      reducida a 93.000, menos de la décima parte. En 1959 recuperó gran parte de su extensión, hasta las
+      actuales 721.322 hectáreas. La separación entre los dos sectores está relacionada con las cortas
+      realizadas en el bosque de la llanura que quedó fuera.
+
+
+      Desde 1949 la reserva alberga además una experiencia singular: una granja experimental de alces, la
+      primera del mundo, creada para estudiar su domesticación. En 1985 la reserva recibió el reconocimiento
+      de la UNESCO como reserva de biosfera y en 1995 entró en el Patrimonio Mundial.
+  en:
+    intro: >-
+      Pechora-Ilych is best understood as two separate parts in the lands of the upper Pechora and the Ilych.
+      One is small and flat. The other, many times larger, climbs from the foothills to the main watershed of
+      the Urals.
+
+
+      That position between the great plain of eastern Europe and the mountain range explains much of its
+      variety. From west to east the rocks, relief, climate, soils and vegetation all change. The reserve is
+      also one of the components of the Virgin Komi Forests World Heritage property.
+    landscape: >-
+      The lowland sector covers about 15,800 hectares in the south-west. It belongs to the Pechora depression,
+      a plain no higher than 175 metres resting on a thick layer of sands left by the meltwater of ancient
+      glaciers. Here the river runs enclosed between pine-covered terraces, with steep banks.
+
+
+      The Ural sector adds up to more than 700,000 hectares. First come the rolling foothills, with long
+      wooded ridges called parmas. Limestone walls crop out in the valleys, tall and striking beside the
+      Ilych, and in the hollows water has carved round sinkholes.
+
+
+      Then come the mountains, stretching almost 150 kilometres from south to north. Their summits are broad,
+      gentle and treeless, with stepped terraces. On some of them rise towers of rock left isolated by
+      erosion; the best known are at Manpupuner.
+
+
+      On the low ground snow stays about 200 days a year. The mean annual temperature is slightly below zero
+      and January averages around 18 degrees below zero.
+    wildlife: >-
+      Two different martens share the taiga, the [pine marten](/especie/martes_martes/) and the sable,
+      together with the [otter](/especie/lutra_lutra/), the squirrel and the stoat. The woods are also home to
+      the Siberian chipmunk and the [flying squirrel](/especie/pteromys_volans/).
+
+
+      As many as 49 species of mammals have been recorded in the reserve area. The most abundant are the small
+      ones: shrews and voles. The wood lemming occasionally has population outbreaks and mass movements.
+
+
+      The [brown bear](/especie/ursus_arctos/) is the most numerous large carnivore. The
+      [wolverine](/especie/gulo_gulo/) is present in small numbers, and the [wolf](/especie/canis_lupus/) and
+      [Eurasian lynx](/especie/lynx_lynx/) are rare. The mountain sector holds the main wintering areas of the
+      [elk](/especie/alces_alces/), and the [reindeer](/especie/rangifer_tarandus/) keeps a small population.
+      The northern pika lives in the boulder fields of the north.
+
+
+      The [beaver](/especie/castor_fiber/) tells a story of return: it was reintroduced in 1938 and now lives
+      at high density on many tributaries of the upper Pechora and some of the Ilych. There have also been
+      losses. The American mink, which arrived in the early eighties, has almost displaced the European one.
+
+
+      Besides the animals there is a less visible plant world, with 409 species of lichens and 296 mosses
+      recorded.
+    history: >-
+      The reserve was born largely to save the sable. In the early twentieth century its population had
+      collapsed through hunting, and the closed seasons were not respected. The forester and inspector S. G.
+      Nat proposed protecting an area on the upper Pechora, and in 1929 an expedition led by F. F. Schillinger
+      travelled some 1,500 kilometres through it by boat and on foot. The reserve was created in 1930.
+
+
+      At first it exceeded one million hectares and took in the whole space between the two rivers. In 1951 it
+      was cut to 93,000, less than a tenth. In 1959 it regained much of its extent, reaching today's 721,322
+      hectares. The separation between the two sectors is linked to the felling carried out in the lowland
+      forest that was left outside.
+
+
+      Since 1949 the reserve has also hosted an unusual experiment: an experimental elk farm, the first in the
+      world, set up to study the animal's domestication. In 1985 UNESCO recognised it as a biosphere reserve
+      and in 1995 it became part of a World Heritage property.
+  fr:
+    intro: >-
+      Petchora-Ilytch se comprend en deux parties séparées, dans les terres de la haute Petchora et de
+      l'Ilytch. L'une est petite et plate. L'autre, bien plus vaste, monte du piémont jusqu'à la ligne de
+      partage principale de l'Oural.
+
+
+      Cette position entre la grande plaine de l'est de l'Europe et la chaîne de montagnes explique une bonne
+      part de sa diversité. D'ouest en est changent les roches, le relief, le climat, les sols et la
+      végétation. La réserve est aussi l'un des éléments du patrimoine mondial des Forêts vierges de Komi.
+    landscape: >-
+      Le secteur de plaine occupe environ 15 800 hectares au sud-ouest. Il appartient à la dépression de la
+      Petchora, une étendue qui ne dépasse pas 175 mètres et repose sur une épaisse couche de sables laissés
+      par la fonte d'anciens glaciers. La rivière y coule encaissée entre des terrasses couvertes de pins, aux
+      berges raides.
+
+
+      Le secteur ouralien totalise plus de 700 000 hectares. Vient d'abord le piémont ondulé, avec de longues
+      crêtes boisées appelées parmas. Des parois calcaires affleurent dans les vallées, hautes et belles le
+      long de l'Ilytch, et dans les creux l'eau a creusé des dolines rondes.
+
+
+      Puis vient la montagne, qui s'étire sur près de 150 kilomètres du sud au nord. Ses sommets sont larges,
+      doux et sans arbres, avec des terrasses étagées. Sur certains se dressent des tours rocheuses isolées
+      par l'érosion ; les plus connues sont à Manpoupouner.
+
+
+      Dans les parties basses, la neige reste environ 200 jours par an. La température moyenne annuelle est
+      légèrement négative et janvier avoisine 18 degrés sous zéro.
+    wildlife: >-
+      Deux martres différentes partagent la taïga, la [martre des pins](/especie/martes_martes/) et la
+      zibeline, aux côtés de la [loutre](/especie/lutra_lutra/), de l'écureuil et de l'hermine. Les bois
+      abritent aussi le tamia de Sibérie et l'[écureuil volant](/especie/pteromys_volans/).
+
+
+      On a recensé 49 espèces de mammifères dans le secteur de la réserve. Les plus abondantes sont les
+      petites : musaraignes et campagnols. Le lemming des forêts connaît de temps à autre des pullulations et
+      des déplacements en masse.
+
+
+      L'[ours brun](/especie/ursus_arctos/) est le grand carnivore le plus nombreux. Le
+      [glouton](/especie/gulo_gulo/) est présent en petit nombre, tandis que le [loup](/especie/canis_lupus/)
+      et le [lynx boréal](/especie/lynx_lynx/) sont rares. Le secteur de montagne réunit les principales zones
+      d'hivernage de l'[élan](/especie/alces_alces/), et le [renne](/especie/rangifer_tarandus/) conserve une
+      petite population. Le pika du Nord vit dans les éboulis septentrionaux.
+
+
+      Le [castor](/especie/castor_fiber/) raconte un retour : réintroduit en 1938, il occupe aujourd'hui en
+      forte densité de nombreux affluents de la haute Petchora et quelques-uns de l'Ilytch. Il y a eu aussi
+      des pertes. Le vison d'Amérique, arrivé au début des années quatre-vingt, a presque évincé celui
+      d'Europe.
+
+
+      À la faune s'ajoute un monde végétal plus discret, avec 409 espèces de lichens et 296 de mousses
+      inventoriées.
+    history: >-
+      La réserve est née en grande partie pour sauver la zibeline. Au début du XXe siècle, sa population
+      s'était effondrée à cause de la chasse et les interdictions n'étaient pas respectées. Le forestier et
+      inspecteur S. G. Nat proposa de protéger un territoire sur la haute Petchora, et en 1929 une expédition
+      dirigée par F. F. Schillinger parcourut environ 1 500 kilomètres en barque et à pied. La réserve fut
+      créée en 1930.
+
+
+      Au départ, elle dépassait le million d'hectares et couvrait tout l'espace entre les deux rivières. En
+      1951, elle fut réduite à 93 000 hectares, moins du dixième. En 1959, elle retrouva une grande partie de
+      son étendue, jusqu'aux 721 322 hectares actuels. La séparation entre les deux secteurs est liée aux
+      coupes réalisées dans la forêt de plaine restée en dehors.
+
+
+      Depuis 1949, la réserve accueille aussi une expérience singulière : une ferme expérimentale d'élans, la
+      première au monde, créée pour étudier leur domestication. En 1985, elle fut reconnue réserve de
+      biosphère par l'UNESCO et en 1995 elle entra au patrimoine mondial.
+  de:
+    intro: >-
+      Petschora-Ilytsch versteht man am besten als zwei getrennte Teile im Land der oberen Petschora und des
+      Ilytsch. Der eine ist klein und flach. Der andere, um ein Vielfaches größer, steigt vom Vorland bis zur
+      Hauptwasserscheide des Urals an.
+
+
+      Diese Lage zwischen der großen Ebene Osteuropas und dem Gebirge erklärt einen guten Teil der Vielfalt.
+      Von West nach Ost ändern sich Gestein, Relief, Klima, Böden und Vegetation. Das Reservat ist zugleich
+      Teil der Welterbestätte Urwälder von Komi.
+    landscape: >-
+      Der flache Teil umfasst rund 15.800 Hektar im Südwesten. Er gehört zur Petschora-Senke, einer Ebene von
+      höchstens 175 Metern auf einer mächtigen Sandschicht, die das Schmelzwasser alter Gletscher hinterlassen
+      hat. Der Fluss läuft hier zwischen kiefernbestandenen Terrassen mit steilen Ufern.
+
+
+      Der Uralteil zählt mehr als 700.000 Hektar. Zuerst kommt das wellige Vorland mit langen, bewaldeten
+      Höhenzügen, den Parmas. In den Tälern treten Kalkwände zutage, am Ilytsch hoch und markant, und in den
+      Senken hat das Wasser runde Dolinen ausgehöhlt.
+
+
+      Dann folgt das Gebirge, das sich fast 150 Kilometer von Süden nach Norden zieht. Seine Gipfel sind
+      breit, sanft und baumlos, mit gestuften Terrassen. Auf einigen stehen Felstürme, die die Erosion
+      freigelegt hat; die bekanntesten sind in Manpupuner.
+
+
+      In den tiefen Lagen liegt der Schnee etwa 200 Tage im Jahr. Die mittlere Jahrestemperatur ist leicht
+      negativ, der Januar liegt bei rund 18 Grad unter null.
+    wildlife: >-
+      In der Taiga leben zwei verschiedene Marder nebeneinander, der [Baummarder](/especie/martes_martes/) und
+      der Zobel, dazu [Fischotter](/especie/lutra_lutra/), Eichhörnchen und Hermelin. In den Wäldern leben
+      auch das Sibirische Streifenhörnchen und das [Flughörnchen](/especie/pteromys_volans/).
+
+
+      Im Gebiet des Reservats wurden 49 Säugetierarten nachgewiesen. Am häufigsten sind die kleinen:
+      Spitzmäuse und Wühlmäuse. Beim Waldlemming kommt es gelegentlich zu Massenvermehrungen und großen
+      Wanderungen.
+
+
+      Der [Braunbär](/especie/ursus_arctos/) ist der häufigste große Beutegreifer. Der
+      [Vielfraß](/especie/gulo_gulo/) kommt in geringer Zahl vor, [Wolf](/especie/canis_lupus/) und
+      [Eurasischer Luchs](/especie/lynx_lynx/) sind selten. Im Gebirgsteil liegen die wichtigsten
+      Wintergebiete des [Elchs](/especie/alces_alces/), und das [Rentier](/especie/rangifer_tarandus/) hält
+      sich in einem kleinen Bestand. In den Blockhalden des Nordens lebt der Nördliche Pfeifhase.
+
+
+      Der [Biber](/especie/castor_fiber/) erzählt von einer Rückkehr: 1938 wieder angesiedelt, besiedelt er
+      heute dicht viele Zuflüsse der oberen Petschora und einige des Ilytsch. Es gab auch Verluste. Der
+      Amerikanische Nerz, der Anfang der achtziger Jahre ankam, hat den Europäischen fast verdrängt.
+
+
+      Neben den Tieren gibt es eine unauffälligere Pflanzenwelt mit 409 erfassten Flechten- und 296 Moosarten.
+    history: >-
+      Das Reservat entstand zu einem guten Teil, um den Zobel zu retten. Anfang des zwanzigsten Jahrhunderts
+      war sein Bestand durch die Jagd eingebrochen, und die Schonzeiten wurden nicht eingehalten. Der Förster
+      und Forstrevisor S. G. Nat schlug vor, ein Gebiet an der oberen Petschora zu schützen, und 1929 legte
+      eine Expedition unter F. F. Schillinger dort rund 1.500 Kilometer im Boot und zu Fuß zurück. 1930 wurde
+      das Reservat gegründet.
+
+
+      Anfangs umfasste es mehr als eine Million Hektar und den gesamten Raum zwischen den beiden Flüssen. 1951
+      wurde es auf 93.000 Hektar verkleinert, weniger als ein Zehntel. 1959 erhielt es einen großen Teil
+      seiner Fläche zurück, bis zu den heutigen 721.322 Hektar. Die Trennung der beiden Teile hängt mit den
+      Holzeinschlägen im außen gebliebenen Wald der Ebene zusammen.
+
+
+      Seit 1949 beherbergt das Reservat außerdem ein ungewöhnliches Vorhaben: eine Versuchsfarm für Elche, die
+      erste der Welt, gegründet, um die Zähmung dieser Tiere zu erforschen. 1985 erkannte die UNESCO es als
+      Biosphärenreservat an, 1995 wurde es Teil des Welterbes.
+  it:
+    intro: >-
+      Pečora-Ilyč si capisce in due parti separate, nelle terre dell'alta Pečora e dell'Ilyč. Una è piccola e
+      pianeggiante. L'altra, molto più grande, sale dalla fascia pedemontana fino allo spartiacque principale
+      degli Urali.
+
+
+      Questa posizione tra la grande pianura dell'Europa orientale e la catena montuosa spiega buona parte
+      della sua varietà. Da ovest a est cambiano rocce, rilievo, clima, suoli e vegetazione. La riserva è
+      anche una delle componenti del Patrimonio Mondiale delle Foreste vergini di Komi.
+    landscape: >-
+      Il settore di pianura occupa circa 15.800 ettari a sud-ovest. Appartiene alla depressione della Pečora,
+      una piana che non supera i 175 metri e poggia su uno spesso strato di sabbie lasciate dallo scioglimento
+      di antichi ghiacciai. Il fiume vi scorre incassato tra terrazzi coperti di pini, con rive ripide.
+
+
+      Il settore uralico supera i 700.000 ettari. Prima si incontra la fascia pedemontana ondulata, con lunghe
+      dorsali boscose chiamate parma. Nelle valli affiorano pareti calcaree, alte e suggestive lungo l'Ilyč, e
+      nelle conche l'acqua ha scavato doline rotonde.
+
+
+      Poi arriva la montagna, che si allunga per quasi 150 chilometri da sud a nord. Le cime sono ampie, dolci
+      e senza alberi, con terrazzi a gradini. Su alcune si alzano torrioni di roccia isolati dall'erosione; i
+      più noti sono a Manpupuner.
+
+
+      Nelle zone basse la neve resta circa 200 giorni l'anno. La temperatura media annua è leggermente sotto
+      zero e gennaio si aggira sui 18 gradi sotto zero.
+    wildlife: >-
+      Nella taiga convivono due martore diverse, la [martora](/especie/martes_martes/) e lo zibellino, insieme
+      alla [lontra](/especie/lutra_lutra/), allo scoiattolo e all'ermellino. Nei boschi vivono anche il tamia
+      siberiano e lo [scoiattolo volante](/especie/pteromys_volans/).
+
+
+      Nell'area della riserva sono state registrate 49 specie di mammiferi. Le più abbondanti sono quelle
+      piccole: toporagni e arvicole. Il lemming di bosco è protagonista, di tanto in tanto, di esplosioni
+      demografiche e spostamenti in massa.
+
+
+      L'[orso bruno](/especie/ursus_arctos/) è il grande carnivoro più numeroso. Il
+      [ghiottone](/especie/gulo_gulo/) è presente in numero ridotto, mentre il [lupo](/especie/canis_lupus/) e
+      la [lince eurasiatica](/especie/lynx_lynx/) sono rari. Il settore montano riunisce le principali aree di
+      svernamento dell'[alce](/especie/alces_alces/), e la [renna](/especie/rangifer_tarandus/) mantiene una
+      piccola popolazione. Nelle pietraie del nord vive il pica settentrionale.
+
+
+      Il [castoro](/especie/castor_fiber/) racconta un ritorno: reintrodotto nel 1938, oggi occupa con alta
+      densità molti affluenti dell'alta Pečora e alcuni dell'Ilyč. Ci sono state anche perdite. Il visone
+      americano, arrivato all'inizio degli anni Ottanta, ha quasi soppiantato quello europeo.
+
+
+      Agli animali si aggiunge un mondo vegetale meno visibile, con 409 specie di licheni e 296 di muschi
+      censite.
+    history: >-
+      La riserva nacque in buona parte per salvare lo zibellino. All'inizio del Novecento la sua popolazione
+      era crollata a causa della caccia e i divieti non venivano rispettati. La guardia forestale e ispettore
+      S. G. Nat propose di proteggere un territorio sull'alta Pečora, e nel 1929 una spedizione guidata da F.
+      F. Schillinger percorse la zona in barca e a piedi per circa 1.500 chilometri. La riserva fu istituita
+      nel 1930.
+
+
+      All'inizio superava il milione di ettari e comprendeva tutto lo spazio tra i due fiumi. Nel 1951 fu
+      ridotta a 93.000, meno di un decimo. Nel 1959 recuperò gran parte della sua estensione, fino agli
+      attuali 721.322 ettari. La separazione tra i due settori è legata ai tagli eseguiti nel bosco di pianura
+      rimasto fuori.
+
+
+      Dal 1949 la riserva ospita inoltre un'esperienza singolare: un allevamento sperimentale di alci, il
+      primo al mondo, creato per studiarne la domesticazione. Nel 1985 l'UNESCO la riconobbe come riserva
+      della biosfera e nel 1995 entrò nel Patrimonio Mondiale.
+  pt:
+    intro: >-
+      Pechora-Ilych entende-se em duas partes separadas, nas terras do alto Pechora e do Ilych. Uma é pequena
+      e plana. A outra, muitas vezes maior, sobe do sopé até à principal linha divisória dos Urais.
+
+
+      Essa posição entre a grande planície do leste da Europa e a cordilheira explica boa parte da sua
+      variedade. De oeste para leste mudam as rochas, o relevo, o clima, os solos e a vegetação. A reserva é
+      também um dos componentes do Património Mundial Florestas Virgens de Komi.
+    landscape: >-
+      O setor plano ocupa cerca de 15.800 hectares a sudoeste. Pertence à depressão do Pechora, uma planura
+      que não passa dos 175 metros e assenta numa espessa camada de areias deixadas pelo degelo de antigos
+      glaciares. O rio corre aqui encaixado entre terraços cobertos de pinhal, com margens íngremes.
+
+
+      O setor dos Urais soma mais de 700.000 hectares. Primeiro surge o sopé ondulado, com longas cumeadas
+      arborizadas chamadas parmas. Nos vales afloram paredes calcárias, altas e vistosas junto ao Ilych, e nas
+      depressões a água escavou dolinas redondas.
+
+
+      Depois vem a montanha, que se estende quase 150 quilómetros de sul para norte. Os cumes são largos,
+      suaves e sem árvores, com terraços em degraus. Em alguns erguem-se torres de rocha que a erosão deixou
+      isoladas; as mais conhecidas estão em Manpupuner.
+
+
+      Na parte baixa, a neve permanece cerca de 200 dias por ano. A temperatura média anual fica um pouco
+      abaixo de zero e janeiro ronda os 18 graus negativos.
+    wildlife: >-
+      Na taiga convivem duas martas diferentes, a [marta](/especie/martes_martes/) e a zibelina, além da
+      [lontra](/especie/lutra_lutra/), do esquilo e do arminho. Nos bosques vivem também o
+      esquilo-listado-siberiano e o [esquilo-voador](/especie/pteromys_volans/).
+
+
+      Foram registadas 49 espécies de mamíferos na área da reserva. As mais abundantes são as pequenas:
+      musaranhos e ratos-do-campo. O lémingue-da-floresta protagoniza de vez em quando explosões populacionais
+      e deslocações em massa.
+
+
+      O [urso-pardo](/especie/ursus_arctos/) é o grande carnívoro mais numeroso. O
+      [glutão](/especie/gulo_gulo/) está presente em número reduzido, e o [lobo](/especie/canis_lupus/) e o
+      [lince-euro-asiático](/especie/lynx_lynx/) são raros. O setor de montanha reúne as principais zonas de
+      invernada do [alce](/especie/alces_alces/), e a [rena](/especie/rangifer_tarandus/) mantém uma pequena
+      população. Nas cascalheiras do norte vive a pika-do-norte.
+
+
+      O [castor](/especie/castor_fiber/) conta uma história de regresso: foi reintroduzido em 1938 e hoje
+      ocupa com grande densidade muitos afluentes do alto Pechora e alguns do Ilych. Também houve perdas. O
+      visão-americano, chegado no início dos anos oitenta, quase afastou o europeu.
+
+
+      Aos animais junta-se uma vegetação menos visível, com 409 espécies de líquenes e 296 de musgos
+      inventariadas.
+    history: >-
+      A reserva nasceu em boa medida para salvar a zibelina. No início do século XX a sua população tinha
+      caído a pique por causa da caça e os períodos de defeso não eram respeitados. O guarda-florestal e
+      inspetor S. G. Nat propôs proteger um território no alto Pechora, e em 1929 uma expedição dirigida por
+      F. F. Schillinger percorreu a zona de barco e a pé durante cerca de 1.500 quilómetros. A reserva foi
+      criada em 1930.
+
+
+      Ao princípio ultrapassava o milhão de hectares e abrangia todo o espaço entre os dois rios. Em 1951
+      ficou reduzida a 93.000, menos de um décimo. Em 1959 recuperou grande parte da sua extensão, até aos
+      atuais 721.322 hectares. A separação entre os dois setores está relacionada com os cortes feitos na
+      floresta da planície que ficou de fora.
+
+
+      Desde 1949 a reserva acolhe ainda uma experiência singular: uma quinta experimental de alces, a primeira
+      do mundo, criada para estudar a sua domesticação. Em 1985 a UNESCO reconheceu-a como reserva da biosfera
+      e em 1995 entrou no Património Mundial.
+fuentes:
+  - url: https://whc.unesco.org/en/list/719/
+    titulo: 'UNESCO: Virgin Komi Forests'
+    fecha_consulta: '2026-12-27'
+  - url: https://www.pechora-reserve.ru/territoriya?language=ru
+    titulo: 'Reserva Pechora-Ilych: territorio'
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D1%82%D0%BE_%D0%9C%D0%B0%D0%BD%D1%8C%D0%BF%D1%83%D0%BF%D1%83%D0%BD%D0%B5%D1%80.jpg
+    autor: Butorin
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

@@ -1,0 +1,406 @@
+id: ru-bashkirsky
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva Natural Bashkirsky
+  en: Bashkirsky Nature Reserve
+  fr: Réserve naturelle Bachkirski
+  de: Baschkirisches Naturreservat
+  it: Riserva naturale Baškirskij
+  pt: Reserva Natural Bashkirsky
+nombre_original: Башкирский
+alias:
+  - Bashkirsky
+paises:
+  - RU
+region:
+  es: Bashkortostán, Rusia
+  en: Bashkortostan, Russia
+  fr: Bachkortostan, Russie
+  de: Baschkortostan, Russland
+  it: Baschiria, Russia
+  pt: Bascortostão, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: way/505334735
+  nombre_en_la_fuente: Башкирский государственный природный заповедник
+  capa: capas/osm/ru-bashkirsky.geojson
+habitats:
+  - river_corridor
+  - steppe
+designaciones:
+  - natural_reserve
+especies:
+  - tetrao_urogallus
+  - lynx_lynx
+  - ursus_arctos
+  - strix_nebulosa
+  - alces_alces
+  - lutra_lutra
+  - martes_martes
+  - tetrao_tetrix
+  - aquila_chrysaetos
+  - aquila_heliaca
+  - bubo_bubo
+  - crex_crex
+  - salmo_trutta
+  - haliaeetus_albicilla
+  - sciurus_vulgaris
+valoracion: 3
+enlaces_referencia:
+  - titulo: 'Reserva Bashkirsky: geografía'
+    url: https://bashzapoved.ru/fiziko-geograficheskaya-harakteristika
+  - titulo: 'Reserva Bashkirsky: fauna'
+    url: https://bashzapoved.ru/fauna
+resumen:
+  es: Reserva natural de los Urales meridionales, entre el cordal de Uraltau y el macizo de Kraka meridional.
+  en: A nature reserve in the Southern Urals, between the Uraltau ridge and the Southern Kraka massif.
+  fr: >-
+    Une réserve naturelle de l'Oural méridional, entre la crête de l'Ouraltaou et le massif du Kraka
+    méridional.
+  de: Naturreservat im Südlichen Ural zwischen dem Uraltau-Rücken und dem Massiv des Südlichen Kraka.
+  it: >-
+    Riserva naturale degli Urali meridionali, tra la dorsale dell'Uraltau e il massiccio del Kraka
+    meridionale.
+  pt: Reserva natural dos Urais meridionais, entre a cumeada de Uraltau e o maciço de Kraka meridional.
+unico:
+  es: Contrasta el cordal de Uraltau con el macizo en forma de herradura de Kraka meridional.
+  en: The Uraltau ridge contrasts with the horseshoe-shaped Southern Kraka massif.
+  fr: La crête de l'Ouraltaou contraste avec le massif en fer à cheval du Kraka méridional.
+  de: Der Uraltau-Rücken steht dem hufeisenförmigen Massiv des Südlichen Kraka gegenüber.
+  it: La dorsale dell'Uraltau contrasta con il massiccio a ferro di cavallo del Kraka meridionale.
+  pt: A cumeada de Uraltau contrasta com o maciço em ferradura de Kraka meridional.
+texto:
+  es:
+    intro: >-
+      Dos montañas muy distintas se dan la espalda en Bashkirsky. De un lado, el largo Uraltau; del otro, el
+      macizo de Kraka meridional, curvado como una herradura. Entre ambas hay bosques de pino, abedul y
+      alerce, ríos encajados y retazos de estepa agarrados a la roca, en el corazón de los Urales
+      meridionales.
+    landscape: >-
+      El Uraltau está hecho de rocas muy antiguas: gneises, cuarcitas y esquistos transformados por el calor y
+      la presión. Kraka es otra cosa. Sus crestas curvas, dispuestas en paralelo, forman una herradura que
+      abomba hacia el norte y está construida con peridotitas, rocas del interior profundo de la Tierra. En lo
+      más alto, las crestas se cubren de pedregales.
+
+
+      Casi todos los cursos buscan el Bélaya. El Yuzhny Uzyan, de 127 kilómetros, ocupa con su cuenca buena
+      parte de la reserva y corre como un torrente por un valle estrecho. El Kaga marca el borde norte, y en
+      los pequeños valles laterales aparecen orillas escarpadas y paredes de hasta 60 metros. Hay pocas
+      fuentes, así que en verano los ríos menguan mucho. Algunos arroyos de la vertiente oriental se escapan
+      hacia el Bolshoi Kizil, ya en la cuenca del río Ural.
+
+
+      El clima es de montaña continental: la media anual es de 0,6 grados, la nieve permanece unos 131 días y
+      las heladas pueden alargarse hasta finales de junio para volver en agosto. Los bosques cubren más del 80
+      % del territorio. Hoy domina el pino silvestre; antes mandaba el alerce, que resiste en las partes
+      altas. Las estepas de montaña, relictas, son uno de sus rasgos propios, y entre las 810 especies de
+      plantas vasculares hay 18 orquídeas.
+    wildlife: >-
+      Muchos animales de la taiga llegan aquí a su límite meridional: el [oso pardo](/especie/ursus_arctos/),
+      el [lince boreal](/especie/lynx_lynx/), la ardilla listada, el [urogallo](/especie/tetrao_urogallus/) y
+      el [cárabo lapón](/especie/strix_nebulosa/). La reserva es además refugio para el
+      [alce](/especie/alces_alces/), y acoge un núcleo de maral, la variedad altaica del ciervo, reintroducida
+      en 1940. Completan el cuadro la [nutria](/especie/lutra_lutra/), la [marta](/especie/martes_martes/) y
+      el [gallo lira](/especie/tetrao_tetrix/).
+
+
+      El cielo tiene sus propios dueños. Aquí anidan el [águila real](/especie/aquila_chrysaetos/), el [águila
+      imperial oriental](/especie/aquila_heliaca/) y el [búho real](/especie/bubo_bubo/), junto a ratoneros,
+      azores, gavilanes y cernícalos. El [guion de codornices](/especie/crex_crex/) es otra de las aves
+      protegidas a escala mundial presentes en la reserva.
+
+
+      En los ríos nadan el tímalo, la [trucha común](/especie/salmo_trutta/) y la lota, y el taimén remonta
+      hasta ellos. Los jóvenes salmónidos pasan sus primeros años en estas aguas antes de bajar a tramos
+      vecinos.
+    history: >-
+      En 1771 el naturalista Iván Lepiojin cruzó estas tierras y admiró sus bosques y praderas intactos. La
+      población local vivía de la caza, la pesca y la miel de abejas silvestres. Después llegaron las talas de
+      los industriales de los Urales y los grandes incendios de 1910 a 1912 y de 1921 y 1922.
+
+
+      La reserva se registró el 11 de junio de 1930. Siguió trabajando durante la guerra, fue suprimida en
+      1951 y volvió a abrirse en 1958, gracias al empeño de científicos y defensores de la naturaleza. Entre
+      1958 y 1986 una sección aparte protegió a las abejas silvestres bashkirias; después se convirtió en la
+      reserva Shulgan-Tash.
+  en:
+    intro: >-
+      Two very different mountains turn their backs on each other in Bashkirsky. On one side, the long
+      Uraltau; on the other, the Southern Kraka massif, curved like a horseshoe. Between them lie forests of
+      pine, birch and larch, rivers in deep valleys and patches of steppe clinging to the rock, in the heart
+      of the Southern Urals.
+    landscape: >-
+      Uraltau is made of very old rocks: gneisses, quartzites and schists transformed by heat and pressure.
+      Kraka is something else. Its curved ridges, set parallel to one another, form a horseshoe bulging
+      northwards and built of peridotites, rocks from deep inside the Earth. At the very top the crests are
+      covered in scree.
+
+
+      Almost all the watercourses head for the Belaya. The Yuzhny Uzyan, 127 kilometres long, covers much of
+      the reserve with its basin and runs as a torrent down a narrow valley. The Kaga marks the northern edge,
+      and the small side valleys have steep banks and cliffs up to 60 metres high. Springs are few, so in
+      summer the rivers shrink a great deal. Some streams on the eastern side slip away to the Bolshoy Kizil,
+      already in the basin of the Ural river.
+
+
+      The climate is continental and mountainous: the annual mean temperature is 0.6 degrees, snow lies for
+      about 131 days and frosts may last until the end of June and return in August. Forests cover more than
+      80 % of the territory. Scots pine dominates today; larch used to rule and holds on in the upper parts.
+      The relict mountain steppes are one of its distinctive features, and the 810 species of vascular plants
+      include 18 orchids.
+    wildlife: >-
+      Many taiga animals reach their southern limit here: the [brown bear](/especie/ursus_arctos/), the
+      [Eurasian lynx](/especie/lynx_lynx/), the chipmunk, the [capercaillie](/especie/tetrao_urogallus/) and
+      the [great grey owl](/especie/strix_nebulosa/). The reserve is also a refuge for
+      [elk](/especie/alces_alces/), and it holds a nucleus of maral, the Altai form of red deer, reintroduced
+      in 1940. [Otter](/especie/lutra_lutra/), [pine marten](/especie/martes_martes/) and [black
+      grouse](/especie/tetrao_tetrix/) complete the picture.
+
+
+      The sky has its own masters. [Golden eagle](/especie/aquila_chrysaetos/), [eastern imperial
+      eagle](/especie/aquila_heliaca/) and [eagle owl](/especie/bubo_bubo/) nest here, along with buzzards,
+      goshawks, sparrowhawks and kestrels. The [corncrake](/especie/crex_crex/) is another of the globally
+      protected birds present in the reserve.
+
+
+      The rivers hold grayling, [brown trout](/especie/salmo_trutta/) and burbot, and taimen swim up into
+      them. Young salmonids spend their first years in these waters before moving down to neighbouring
+      stretches.
+    history: >-
+      In 1771 the naturalist Ivan Lepyokhin crossed these lands and admired their untouched forests and
+      meadows. Local people lived from hunting, fishing and the honey of wild bees. Later came felling by Ural
+      industrialists and the great fires of 1910 to 1912 and of 1921 and 1922.
+
+
+      The reserve was registered on 11 June 1930. It kept working during the war, was abolished in 1951 and
+      reopened in 1958, thanks to the determination of scientists and nature defenders. Between 1958 and 1986
+      a separate section protected the native wild bees of Bashkiria; it later became the Shulgan-Tash
+      reserve.
+  fr:
+    intro: >-
+      Deux montagnes très différentes se tournent le dos à Bashkirsky. D'un côté, le long Uraltau ; de
+      l'autre, le massif du Kraka méridional, courbé en fer à cheval. Entre les deux s'étendent des forêts de
+      pins, de bouleaux et de mélèzes, des rivières encaissées et des lambeaux de steppe accrochés à la roche,
+      au cœur de l'Oural méridional.
+    landscape: >-
+      L'Uraltau est fait de roches très anciennes : gneiss, quartzites et schistes transformés par la chaleur
+      et la pression. Le Kraka est tout autre. Ses crêtes courbes, disposées en parallèle, forment un fer à
+      cheval bombé vers le nord et bâti de péridotites, des roches venues des profondeurs de la Terre. Tout en
+      haut, les crêtes se couvrent de pierriers.
+
+
+      Presque tous les cours d'eau rejoignent la Belaïa. Le Ioujny Ouzian, long de 127 kilomètres, occupe avec
+      son bassin une bonne part de la réserve et court en torrent dans une vallée étroite. La Kaga marque la
+      limite nord, et les petits vallons latéraux présentent des berges raides et des parois jusqu'à 60
+      mètres. Les sources sont rares, si bien que l'été les rivières baissent beaucoup. Quelques ruisseaux du
+      versant oriental s'échappent vers le Bolchoï Kizil, déjà dans le bassin du fleuve Oural.
+
+
+      Le climat est celui d'une montagne continentale : la moyenne annuelle est de 0,6 degré, la neige tient
+      environ 131 jours et les gelées peuvent durer jusqu'à la fin juin pour revenir en août. Les forêts
+      couvrent plus de 80 % du territoire. Le pin sylvestre domine aujourd'hui ; le mélèze régnait autrefois
+      et se maintient dans les parties hautes. Les steppes de montagne relictuelles sont l'un de ses traits
+      propres, et les 810 espèces de plantes vasculaires comprennent 18 orchidées.
+    wildlife: >-
+      Beaucoup d'animaux de la taïga atteignent ici leur limite méridionale : l'[ours
+      brun](/especie/ursus_arctos/), le [lynx boréal](/especie/lynx_lynx/), le tamia, le [grand
+      tétras](/especie/tetrao_urogallus/) et la [chouette lapone](/especie/strix_nebulosa/). La réserve est
+      aussi un refuge pour l'[élan](/especie/alces_alces/) et abrite un noyau de maral, la forme de l'Altaï du
+      cerf, réintroduite en 1940. La [loutre](/especie/lutra_lutra/), la [martre](/especie/martes_martes/) et
+      le [tétras lyre](/especie/tetrao_tetrix/) complètent le tableau.
+
+
+      Le ciel a ses propres maîtres. Ici nichent l'[aigle royal](/especie/aquila_chrysaetos/), l'[aigle
+      impérial](/especie/aquila_heliaca/) et le [grand-duc](/especie/bubo_bubo/), avec des buses, des autours,
+      des éperviers et des crécerelles. Le [râle des genêts](/especie/crex_crex/) est un autre des oiseaux
+      protégés à l'échelle mondiale présents dans la réserve.
+
+
+      Les rivières abritent l'ombre, la [truite commune](/especie/salmo_trutta/) et la lote, et le taïmen y
+      remonte. Les jeunes salmonidés passent leurs premières années dans ces eaux avant de descendre vers les
+      tronçons voisins.
+    history: >-
+      En 1771, le naturaliste Ivan Lepiokhine traversa ces terres et admira leurs forêts et leurs prairies
+      intactes. La population locale vivait de la chasse, de la pêche et du miel d'abeilles sauvages. Vinrent
+      ensuite les coupes des industriels de l'Oural et les grands incendies de 1910 à 1912 puis de 1921 et
+      1922.
+
+
+      La réserve fut enregistrée le 11 juin 1930. Elle continua à fonctionner pendant la guerre, fut supprimée
+      en 1951 et rouvrit en 1958, grâce à la ténacité de scientifiques et de défenseurs de la nature. Entre
+      1958 et 1986, une section à part protégea les abeilles sauvages bachkires ; elle devint ensuite la
+      réserve Choulgan-Tach.
+  de:
+    intro: >-
+      Zwei sehr verschiedene Gebirge kehren einander in Bashkirsky den Rücken: auf der einen Seite der lang
+      gestreckte Uraltau, auf der anderen das Massiv Süd-Kraka, gebogen wie ein Hufeisen. Dazwischen liegen
+      Wälder aus Kiefern, Birken und Lärchen, tief eingeschnittene Flüsse und Steppenflecken am Fels, mitten
+      im Südural.
+    landscape: >-
+      Der Uraltau besteht aus sehr alten Gesteinen: Gneisen, Quarziten und Schiefern, die Hitze und Druck
+      umgewandelt haben. Die Kraka ist etwas anderes. Ihre gebogenen, parallel angeordneten Rücken bilden ein
+      nach Norden gewölbtes Hufeisen aus Peridotiten, Gesteinen aus dem tiefen Erdinneren. Ganz oben sind die
+      Kämme mit Schutt bedeckt.
+
+
+      Fast alle Wasserläufe streben zur Belaja. Der 127 Kilometer lange Juschny Usjan nimmt mit seinem
+      Einzugsgebiet einen großen Teil des Schutzgebiets ein und schießt durch ein enges Tal. Die Kaga bildet
+      den Nordrand, und in den kleinen Seitentälern gibt es steile Ufer und Wände bis 60 Meter Höhe. Quellen
+      sind selten, deshalb führen die Flüsse im Sommer viel weniger Wasser. Einige Bäche der Ostseite
+      entweichen zum Bolschoi Kisil, schon im Einzugsgebiet des Flusses Ural.
+
+
+      Das Klima ist kontinentales Bergklima: Das Jahresmittel liegt bei 0,6 Grad, Schnee liegt rund 131 Tage,
+      und Fröste können bis Ende Juni dauern und im August wiederkehren. Wälder bedecken mehr als 80 % der
+      Fläche. Heute herrscht die Waldkiefer vor; früher dominierte die Lärche, die sich in den höheren Lagen
+      hält. Die reliktischen Bergsteppen sind eine Eigenheit des Gebiets, und unter den 810 Gefäßpflanzenarten
+      sind 18 Orchideen.
+    wildlife: >-
+      Viele Tiere der Taiga erreichen hier ihre Südgrenze: [Braunbär](/especie/ursus_arctos/),
+      [Luchs](/especie/lynx_lynx/), Streifenhörnchen, [Auerhuhn](/especie/tetrao_urogallus/) und
+      [Bartkauz](/especie/strix_nebulosa/). Das Schutzgebiet ist außerdem ein Rückzugsraum für den
+      [Elch](/especie/alces_alces/) und beherbergt einen Bestand des Maral, der Altai-Form des Rothirschs,
+      1940 wieder angesiedelt. [Fischotter](/especie/lutra_lutra/), [Baummarder](/especie/martes_martes/) und
+      [Birkhuhn](/especie/tetrao_tetrix/) ergänzen das Bild.
+
+
+      Der Himmel hat seine eigenen Herren. Hier brüten [Steinadler](/especie/aquila_chrysaetos/), [Östlicher
+      Kaiseradler](/especie/aquila_heliaca/) und [Uhu](/especie/bubo_bubo/), dazu Bussarde, Habichte, Sperber
+      und Turmfalken. Der [Wachtelkönig](/especie/crex_crex/) ist ein weiterer weltweit geschützter Vogel des
+      Schutzgebiets.
+
+
+      In den Flüssen leben Äsche, [Bachforelle](/especie/salmo_trutta/) und Quappe, und der Taimen zieht zu
+      ihnen herauf. Junge Lachsfische verbringen ihre ersten Jahre in diesen Gewässern, bevor sie in
+      benachbarte Abschnitte abwandern.
+    history: >-
+      1771 durchquerte der Naturforscher Iwan Lepjochin dieses Land und bewunderte seine unberührten Wälder
+      und Wiesen. Die Einheimischen lebten von Jagd, Fischfang und dem Honig wilder Bienen. Später kamen die
+      Rodungen der Uraler Industriellen und die großen Brände von 1910 bis 1912 sowie 1921 und 1922.
+
+
+      Das Schutzgebiet wurde am 11. Juni 1930 eingetragen. Es arbeitete während des Krieges weiter, wurde 1951
+      aufgelöst und 1958 dank der Beharrlichkeit von Wissenschaftlern und Naturschützern wiedereröffnet. Von
+      1958 bis 1986 schützte ein eigener Teil die baschkirischen Wildbienen; daraus wurde später das
+      Schutzgebiet Schulgan-Tasch.
+  it:
+    intro: >-
+      Due montagne molto diverse si voltano le spalle a Bashkirsky. Da una parte il lungo Uraltau, dall'altra
+      il massiccio del Kraka meridionale, curvo come un ferro di cavallo. In mezzo si stendono boschi di pini,
+      betulle e larici, fiumi incassati e lembi di steppa aggrappati alla roccia, nel cuore degli Urali
+      meridionali.
+    landscape: >-
+      L'Uraltau è fatto di rocce molto antiche: gneiss, quarziti e scisti trasformati dal calore e dalla
+      pressione. Il Kraka è un'altra cosa. Le sue creste curve, disposte in parallelo, formano un ferro di
+      cavallo convesso verso nord e costruito con peridotiti, rocce delle profondità della Terra. Nella parte
+      più alta le creste sono coperte di pietraie.
+
+
+      Quasi tutti i corsi d'acqua vanno verso la Belaya. Lo Yuzhny Uzyan, lungo 127 chilometri, occupa con il
+      suo bacino buona parte della riserva e scorre come un torrente in una valle stretta. Il Kaga segna il
+      margine nord, e nelle piccole valli laterali compaiono sponde ripide e pareti fino a 60 metri. Le
+      sorgenti sono poche, così d'estate i fiumi calano molto. Alcuni ruscelli del versante orientale sfuggono
+      verso il Bolshoy Kizil, già nel bacino del fiume Ural.
+
+
+      Il clima è di montagna continentale: la media annua è di 0,6 gradi, la neve resta circa 131 giorni e le
+      gelate possono durare fino alla fine di giugno per tornare in agosto. I boschi coprono oltre l'80 % del
+      territorio. Oggi domina il pino silvestre; un tempo comandava il larice, che resiste nelle parti alte.
+      Le steppe di montagna relitte sono uno dei suoi tratti propri, e tra le 810 specie di piante vascolari
+      ci sono 18 orchidee.
+    wildlife: >-
+      Molti animali della taiga raggiungono qui il loro limite meridionale: l'[orso
+      bruno](/especie/ursus_arctos/), la [lince eurasiatica](/especie/lynx_lynx/), il tamia, il [gallo
+      cedrone](/especie/tetrao_urogallus/) e l'[allocco di Lapponia](/especie/strix_nebulosa/). La riserva è
+      inoltre un rifugio per l'[alce](/especie/alces_alces/) e ospita un nucleo di maral, la forma dell'Altaj
+      del cervo, reintrodotta nel 1940. Completano il quadro la [lontra](/especie/lutra_lutra/), la
+      [martora](/especie/martes_martes/) e il [fagiano di monte](/especie/tetrao_tetrix/).
+
+
+      Il cielo ha i suoi padroni. Qui nidificano l'[aquila reale](/especie/aquila_chrysaetos/), l'[aquila
+      imperiale orientale](/especie/aquila_heliaca/) e il [gufo reale](/especie/bubo_bubo/), insieme a poiane,
+      astori, sparvieri e gheppi. Il [re di quaglie](/especie/crex_crex/) è un altro degli uccelli protetti a
+      livello mondiale presenti nella riserva.
+
+
+      Nei fiumi nuotano il temolo, la [trota fario](/especie/salmo_trutta/) e la bottatrice, e il taimen li
+      risale. I giovani salmonidi passano i primi anni in queste acque prima di scendere nei tratti vicini.
+    history: >-
+      Nel 1771 il naturalista Ivan Lepjochin attraversò queste terre e ne ammirò i boschi e le praterie
+      intatti. La popolazione locale viveva di caccia, pesca e miele di api selvatiche. Poi arrivarono i tagli
+      degli industriali degli Urali e i grandi incendi dal 1910 al 1912 e del 1921 e 1922.
+
+
+      La riserva fu registrata l'11 giugno 1930. Continuò a lavorare durante la guerra, fu soppressa nel 1951
+      e riaprì nel 1958, grazie alla tenacia di scienziati e difensori della natura. Tra il 1958 e il 1986 una
+      sezione separata protesse le api selvatiche baschire; in seguito diventò la riserva Shulgan-Tash.
+  pt:
+    intro: >-
+      Duas montanhas muito diferentes viram as costas uma à outra em Bashkirsky. De um lado, o longo Uraltau;
+      do outro, o maciço do Kraka Meridional, curvado como uma ferradura. Entre ambas há florestas de
+      pinheiro, bétula e lariço, rios encaixados e retalhos de estepe agarrados à rocha, no coração dos Urais
+      Meridionais.
+    landscape: >-
+      O Uraltau é feito de rochas muito antigas: gnaisses, quartzitos e xistos transformados pelo calor e pela
+      pressão. O Kraka é outra coisa. As suas cristas curvas, dispostas em paralelo, formam uma ferradura
+      abaulada para norte e construída com peridotitos, rochas do interior profundo da Terra. No ponto mais
+      alto, as cristas cobrem-se de cascalheiras.
+
+
+      Quase todos os cursos de água procuram o Belaya. O Yuzhny Uzyan, com 127 quilómetros, ocupa com a sua
+      bacia boa parte da reserva e corre como uma torrente por um vale estreito. O Kaga marca o limite norte,
+      e nos pequenos vales laterais surgem margens escarpadas e paredes de até 60 metros. Há poucas nascentes,
+      por isso no verão os rios minguam muito. Alguns ribeiros da vertente oriental escapam para o Bolshoi
+      Kizil, já na bacia do rio Ural.
+
+
+      O clima é de montanha continental: a média anual é de 0,6 graus, a neve permanece cerca de 131 dias e as
+      geadas podem prolongar-se até ao fim de junho para voltar em agosto. As florestas cobrem mais de 80 % do
+      território. Hoje domina o pinheiro-silvestre; antes mandava o lariço, que resiste nas partes altas. As
+      estepes de montanha relíquias são um dos seus traços próprios, e entre as 810 espécies de plantas
+      vasculares há 18 orquídeas.
+    wildlife: >-
+      Muitos animais da taiga atingem aqui o seu limite sul: o [urso-pardo](/especie/ursus_arctos/), o
+      [lince-euroasiático](/especie/lynx_lynx/), o esquilo-listado, o
+      [tetraz-grande](/especie/tetrao_urogallus/) e a [coruja-lapónica](/especie/strix_nebulosa/). A reserva é
+      ainda refúgio para o [alce](/especie/alces_alces/) e acolhe um núcleo de maral, a forma do Altai do
+      veado, reintroduzida em 1940. Completam o quadro a [lontra](/especie/lutra_lutra/), a
+      [marta](/especie/martes_martes/) e o [galo-lira](/especie/tetrao_tetrix/).
+
+
+      O céu tem os seus donos. Aqui nidificam a [águia-real](/especie/aquila_chrysaetos/), a
+      [águia-imperial-oriental](/especie/aquila_heliaca/) e o [bufo-real](/especie/bubo_bubo/), junto de
+      búteos, açores, gaviões e peneireiros. O [codornizão](/especie/crex_crex/) é outra das aves protegidas à
+      escala mundial presentes na reserva.
+
+
+      Nos rios nadam o timalo, a [truta-comum](/especie/salmo_trutta/) e a lota, e o taimen sobe até eles. Os
+      jovens salmonídeos passam os primeiros anos nestas águas antes de descerem para troços vizinhos.
+    history: >-
+      Em 1771 o naturalista Ivan Lepyokhin atravessou estas terras e admirou as suas florestas e prados
+      intactos. A população local vivia da caça, da pesca e do mel de abelhas silvestres. Depois chegaram os
+      cortes dos industriais dos Urais e os grandes incêndios de 1910 a 1912 e de 1921 e 1922.
+
+
+      A reserva foi registada a 11 de junho de 1930. Continuou a trabalhar durante a guerra, foi extinta em
+      1951 e reabriu em 1958, graças ao empenho de cientistas e defensores da natureza. Entre 1958 e 1986 uma
+      secção à parte protegeu as abelhas silvestres basquires; depois tornou-se a reserva Shulgan-Tash.
+fuentes:
+  - url: https://bashzapoved.ru/fauna
+    titulo: 'Reserva Bashkirsky: fauna'
+    fecha_consulta: '2026-12-27'
+  - url: https://bashzapoved.ru/fiziko-geograficheskaya-harakteristika
+    titulo: Башкирский
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D0%B5%D0%B2%D1%8B_%D1%81%D0%BA%D0%B0%D0%BB%D1%8B_(%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA).jpg
+    autor: Sergey Averchenko
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

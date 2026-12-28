@@ -55,7 +55,7 @@ for (const { _archivo, ...l } of todosLugares) {
   if (/«[^»]{200,}»/.test(textos)) aviso(_archivo, "cita larga entre comillas: parafrasear");
 }
 const idsLugares = new Set(todosLugares.map((l) => l.id));
-for (const d of ["cdda", "natura2000", "osm"]) {
+for (const d of ["cdda", "natura2000", "osm", "oopt", "reis", "rsis"]) {
   const dir = path.join(RAIZ, "capas", d);
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir)) if (f.endsWith(".geojson") && f !== "puntos-osm.geojson" && !idsLugares.has(f.replace(/\.geojson$/, ""))) err(`capas/${d}/${f}`, "capa sin ficha");

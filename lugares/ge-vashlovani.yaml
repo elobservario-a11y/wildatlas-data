@@ -1,0 +1,429 @@
+id: ge-vashlovani
+estado_editorial: valoracion-revisada
+nombre:
+  es: Áreas protegidas de Vashlovani
+  en: Vashlovani Protected Areas
+  fr: Aires protégées de Vachlovani
+  de: Schutzgebiete von Waschlowani
+  it: Aree protette di Vashlovani
+  pt: Áreas protegidas de Vashlovani
+nombre_original: ვაშლოვანი
+alias:
+  - Vashlovani
+paises:
+  - GE
+region:
+  es: Vashlovani, Georgia
+  en: Vashlovani, Georgia
+  fr: Vachlovani, Géorgie
+  de: Waschlowani, Georgien
+  it: Vashlovani, Georgia
+  pt: Vashlovani, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/6135120,relation/6135198
+  nombre_en_la_fuente: ვაშლოვანის დაცული ტერიტორიები
+  capa: capas/osm/ge-vashlovani.geojson
+habitats:
+  - steppe
+  - river_corridor
+especies:
+  - lynx_lynx
+  - canis_aureus
+  - canis_lupus
+  - sus_scrofa
+  - ursus_arctos
+  - aquila_heliaca
+  - aegypius_monachus
+  - tetrax_tetrax
+  - otis_tarda
+  - pandion_haliaetus
+  - testudo_graeca
+  - emys_orbicularis
+  - falco_peregrinus
+  - aquila_chrysaetos
+  - circus_aeruginosus
+  - gyps_fulvus
+valoracion: 2
+enlaces_referencia:
+  - titulo: APA · Vashlovani
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=124
+  - titulo: aves.iliauni.edu.ge
+    url: https://aves.iliauni.edu.ge/en/spa-4-vashlovani/
+  - titulo: Matsne · 16–18
+    url: https://www.matsne.gov.ge/ka/document/download/1960/19/ge/pdf#page=65
+resumen:
+  es: Semidesierto, estepa y bosque abierto seco en el Cáucaso sur.
+  en: Semi-desert, steppe and dry open woodland in the South Caucasus.
+  fr: Semi-désert, steppe et forêt claire sèche dans le sud du Caucase.
+  de: Halbwüste, Steppe und trockener lichter Wald im Südkaukasus.
+  it: Semideserto, steppa e boscaglia arida nel Caucaso meridionale.
+  pt: Semideserto, estepe e bosque aberto seco no sul do Cáucaso.
+unico:
+  es: El paisaje seco muestra otra cara de la naturaleza caucásica.
+  en: This dry landscape reveals another side of Caucasian nature.
+  fr: Ce paysage sec montre un autre visage de la nature caucasienne.
+  de: Die trockene Landschaft zeigt eine andere Seite der Natur des Kaukasus.
+  it: Il paesaggio asciutto mostra un altro volto della natura caucasica.
+  pt: A paisagem seca mostra outra face da natureza caucasiana.
+texto:
+  es:
+    intro: >-
+      Vashlovani sorprende con sus tierras abiertas, tan distintas de los bosques húmedos del Cáucaso. En el
+      extremo oriental de Kajetia, junto a la frontera con Azerbaiyán, se suceden barrancos de arcilla,
+      estepas y arboledas secas hasta llegar al bosque de ribera del Alazani.
+
+
+      La reserva se creó en 1935. Hoy el conjunto suma unas 35.000 hectáreas entre reserva, parque nacional y
+      tres monumentos naturales: la garganta del Águila, los volcanes de lodo de Takhti-Tepa y el bosque
+      aluvial del Alazani.
+    landscape: >-
+      El nombre alude a los manzanos: los pistachos silvestres, repartidos por las laderas, recuerdan a un
+      huerto. Ese bosque claro de pistacho alterna con desierto, semidesierto, estepas de gramíneas y
+      matorrales espinosos, además de enebros, y en las zonas de piedemonte aparecen robledales y fresnedas
+      con arces y olmos.
+
+
+      La erosión ha tallado torrenteras y cárcavas que forman un terreno de tierras baldías, en una de las
+      zonas más secas de Georgia. En los volcanes de lodo aún afloran barro, petróleo y gas. Las capas de roca
+      guardan conchas marinas de cuando el mar cubría el lugar, y también se ha hallado un omóplato fósil de
+      elefante meridional.
+
+
+      Junto al Alazani el paisaje cambia por completo: robles, chopos y fresnos crecen con granados y nogales
+      silvestres. Allí sobreviven parientes silvestres de frutales cultivados, como la vid, el membrillo, el
+      cerezo y el manzano. Entre las cerca de 700 plantas conocidas hay orquídeas, el lirio de Georgia, el
+      tulipán de Eichler y peonías.
+    wildlife: >-
+      [Chacales](/especie/canis_aureus/), [linces](/especie/lynx_lynx/) y gatos de la jungla figuran entre los
+      mamíferos documentados, junto a [lobos](/especie/canis_lupus/), [jabalíes](/especie/sus_scrofa/), [osos
+      pardos](/especie/ursus_arctos/), zorros y puercoespines.
+
+
+      La gran historia reciente es la gacela persa o subgutturosa, desaparecida de Georgia. En 2013 comenzó su
+      reintroducción con animales traídos de Azerbaiyán, con la colaboración de WWF. El censo de 2026 contó
+      729 ejemplares, frente a 519 el año anterior.
+
+
+      El cielo lo recorren [águilas imperiales](/especie/aquila_heliaca/), [buitres
+      negros](/especie/aegypius_monachus/), buitres leonados, aguiluchos y ratoneros. En invierno llega el
+      [sisón](/especie/tetrax_tetrax/) y, más raramente, la [avutarda](/especie/otis_tarda/). En los cortados
+      de arcilla hay colonias de golondrinas, y en el río garzas, cormoranes, patos y [águila
+      pescadora](/especie/pandion_haliaetus/).
+
+
+      Los reptiles se sienten a gusto en este calor: viven aquí la [tortuga mora](/especie/testudo_graeca/),
+      el [galápago europeo](/especie/emys_orbicularis/), eslizones, culebras y víboras. El Alazani aloja
+      siluros, carpas y barbos, y se han citado más de un centenar de mariposas.
+    history: >-
+      Las tierras secas de Vashlovani tienen un uso muy antiguo como pasto de invierno. Sus inviernos, con muy
+      poca precipitación y rara vez nieve, permitían a los pastores bajar aquí los rebaños cuando las montañas
+      quedaban cubiertas. Los ganaderos de Tusheti han practicado esa trashumancia durante generaciones, y en
+      época soviética los pastos se asignaron a granjas colectivas. La tradición continúa hoy en muchas
+      explotaciones de Kajetia, de modo que naturaleza protegida y pastoreo conviven en el mismo territorio.
+
+
+      En 2015 el Consejo de Europa concedió a las áreas protegidas su Diploma Europeo, renovado en 2020, en
+      reconocimiento de sus valores, entre ellos una geología excepcional.
+  en:
+    intro: >-
+      Vashlovani surprises with its open country, so unlike the humid forests of the Caucasus. At the eastern
+      tip of Kakheti, beside the border with Azerbaijan, clay ravines, steppes and dry woodlands follow one
+      another down to the riverside forest of the Alazani.
+
+
+      The reserve was created in 1935. Today the complex covers about 35,000 hectares across reserve, national
+      park and three natural monuments: the Eagle Gorge, the Takhti-Tepa mud volcanoes and the Alazani
+      floodplain forest.
+    landscape: >-
+      The name alludes to apple trees: the wild pistachios scattered over the slopes look like an orchard.
+      That open pistachio woodland alternates with desert, semi-desert, grass steppe and thorny scrub, along
+      with junipers, and in the foothills there are oak and ash groves with maple and elm.
+
+
+      Erosion has carved gullies and ravines into badlands, in one of the driest parts of Georgia. Mud, oil
+      and gas still seep from the mud volcanoes. The rock layers hold seashells from the time when the sea
+      covered the area, and a fossil shoulder blade of a southern elephant has also been found.
+
+
+      Beside the Alazani the landscape changes completely: oaks, poplars and ash grow with wild pomegranates
+      and walnuts. Wild relatives of cultivated fruits survive there, such as vine, quince, cherry and apple.
+      Among the roughly 700 plants known are orchids, the Georgian iris, Eichler's tulip and peonies.
+    wildlife: >-
+      [Jackals](/especie/canis_aureus/), [lynxes](/especie/lynx_lynx/) and jungle cats are among the
+      documented mammals, along with [wolves](/especie/canis_lupus/), [wild boar](/especie/sus_scrofa/),
+      [brown bears](/especie/ursus_arctos/), foxes and porcupines.
+
+
+      The great recent story is the goitered gazelle, which had vanished from Georgia. Its reintroduction
+      began in 2013 with animals brought from Azerbaijan, with the collaboration of WWF. The 2026 count
+      recorded 729 individuals, up from 519 the year before.
+
+
+      The skies are crossed by [imperial eagles](/especie/aquila_heliaca/), [black
+      vultures](/especie/aegypius_monachus/), griffon vultures, harriers and buzzards. In winter the [little
+      bustard](/especie/tetrax_tetrax/) arrives and, more rarely, the [great bustard](/especie/otis_tarda/).
+      The clay cliffs hold swallow colonies, and on the river there are herons, cormorants, ducks and
+      [osprey](/especie/pandion_haliaetus/).
+
+
+      Reptiles are at ease in this heat: the [spur-thighed tortoise](/especie/testudo_graeca/), the [European
+      pond turtle](/especie/emys_orbicularis/), skinks, snakes and vipers live here. The Alazani holds
+      catfish, carp and barbel, and more than a hundred butterflies have been recorded.
+    history: >-
+      The dry lands of Vashlovani have a very old use as winter pasture. Winters with very little
+      precipitation and rarely any snow let herders bring their flocks down here when the mountains were
+      covered. Livestock keepers from Tusheti have practised this transhumance for generations, and in Soviet
+      times the pastures were allotted to collective farms. The tradition continues today on many holdings in
+      Kakheti, so protected nature and grazing share the same territory.
+
+
+      In 2015 the Council of Europe awarded the protected areas its European Diploma, renewed in 2020, in
+      recognition of their values, among them an exceptional geology.
+  fr:
+    intro: >-
+      Vachlovani surprend par ses terres ouvertes, si différentes des forêts humides du Caucase. À l'extrémité
+      orientale de la Kakhétie, près de la frontière avec l'Azerbaïdjan, se succèdent ravins d'argile, steppes
+      et bois secs jusqu'à la forêt riveraine de l'Alazani.
+
+
+      La réserve a été créée en 1935. Aujourd'hui l'ensemble couvre environ 35 000 hectares entre réserve,
+      parc national et trois monuments naturels : la gorge de l'Aigle, les volcans de boue de Takhti-Tepa et
+      la forêt alluviale de l'Alazani.
+    landscape: >-
+      Le nom évoque les pommiers : les pistachiers sauvages dispersés sur les pentes font penser à un verger.
+      Ce bois clair de pistachiers alterne avec le désert, le semi-désert, des steppes de graminées et des
+      fourrés épineux, ainsi que des genévriers, et au piémont apparaissent des chênaies et des frênaies avec
+      érables et ormes.
+
+
+      L'érosion a taillé des ravines formant des terres ravinées, dans l'une des zones les plus sèches de
+      Géorgie. De la boue, du pétrole et du gaz suintent encore des volcans de boue. Les couches rocheuses
+      conservent des coquillages marins du temps où la mer couvrait le lieu, et l'on a aussi trouvé une
+      omoplate fossile d'éléphant méridional.
+
+
+      Au bord de l'Alazani le paysage change complètement : chênes, peupliers et frênes poussent avec des
+      grenadiers et des noyers sauvages. Des parents sauvages de fruitiers cultivés y survivent, comme la
+      vigne, le cognassier, le cerisier et le pommier. Parmi les quelque 700 plantes connues figurent des
+      orchidées, l'iris de Géorgie, la tulipe d'Eichler et des pivoines.
+    wildlife: >-
+      [Chacals](/especie/canis_aureus/), [lynx](/especie/lynx_lynx/) et chats des marais figurent parmi les
+      mammifères documentés, avec des [loups](/especie/canis_lupus/), des [sangliers](/especie/sus_scrofa/),
+      des [ours bruns](/especie/ursus_arctos/), des renards et des porcs-épics.
+
+
+      La grande histoire récente est celle de la gazelle à goitre, disparue de Géorgie. Sa réintroduction a
+      commencé en 2013 avec des animaux venus d'Azerbaïdjan, avec la collaboration du WWF. Le comptage de 2026
+      a dénombré 729 individus, contre 519 l'année précédente.
+
+
+      Le ciel est parcouru par des [aigles impériaux](/especie/aquila_heliaca/), des [vautours
+      moines](/especie/aegypius_monachus/), des vautours fauves, des busards et des buses. L'hiver arrive
+      l'[outarde canepetière](/especie/tetrax_tetrax/) et, plus rarement, la [grande
+      outarde](/especie/otis_tarda/). Les falaises d'argile abritent des colonies d'hirondelles, et sur la
+      rivière on trouve hérons, cormorans, canards et [balbuzard pêcheur](/especie/pandion_haliaetus/).
+
+
+      Les reptiles sont à l'aise dans cette chaleur : la [tortue mauresque](/especie/testudo_graeca/), la
+      [cistude d'Europe](/especie/emys_orbicularis/), des scinques, des couleuvres et des vipères vivent ici.
+      L'Alazani héberge silures, carpes et barbeaux, et plus d'une centaine de papillons ont été signalés.
+    history: >-
+      Les terres sèches de Vachlovani servent depuis très longtemps de pâturage d'hiver. Des hivers très peu
+      arrosés et rarement enneigés permettaient aux bergers d'y descendre leurs troupeaux quand les montagnes
+      étaient couvertes. Les éleveurs de Touchétie ont pratiqué cette transhumance pendant des générations, et
+      à l'époque soviétique les pâturages furent attribués à des fermes collectives. La tradition se poursuit
+      aujourd'hui dans de nombreuses exploitations de Kakhétie, si bien que nature protégée et pâturage
+      partagent le même territoire.
+
+
+      En 2015, le Conseil de l'Europe a décerné aux aires protégées son Diplôme européen, renouvelé en 2020,
+      en reconnaissance de leurs valeurs, parmi lesquelles une géologie exceptionnelle.
+  de:
+    intro: >-
+      Waschlowani überrascht mit offenem Land, ganz anders als die feuchten Wälder des Kaukasus. Am östlichen
+      Zipfel Kachetiens, an der Grenze zu Aserbaidschan, folgen Lehmschluchten, Steppen und trockene Gehölze
+      aufeinander bis zum Auwald des Alasani.
+
+
+      Das Reservat wurde 1935 geschaffen. Heute umfasst der Komplex rund 35.000 Hektar aus Reservat,
+      Nationalpark und drei Naturdenkmälern: die Adlerschlucht, die Schlammvulkane von Tachti-Tepa und den
+      Auwald des Alasani.
+    landscape: >-
+      Der Name spielt auf Apfelbäume an: Die über die Hänge verstreuten Wildpistazien wirken wie ein
+      Obstgarten. Dieser lichte Pistazienwald wechselt mit Wüste, Halbwüste, Grassteppe und Dorngebüsch sowie
+      Wacholdern, und im Vorland finden sich Eichen- und Eschengehölze mit Ahorn und Ulme.
+
+
+      Die Erosion hat Rinnen und Schluchten zu einem zerfurchten Ödland geformt, in einer der trockensten
+      Gegenden Georgiens. Aus den Schlammvulkanen treten noch Schlamm, Öl und Gas aus. Die Gesteinsschichten
+      bewahren Meeresmuscheln aus der Zeit, als das Meer das Gebiet bedeckte, und auch ein fossiles
+      Schulterblatt eines Südelefanten wurde gefunden.
+
+
+      Am Alasani ändert sich die Landschaft völlig: Eichen, Pappeln und Eschen wachsen mit wilden Granatäpfeln
+      und Walnüssen. Dort überleben wilde Verwandte von Kulturobst wie Rebe, Quitte, Kirsche und Apfel. Unter
+      den rund 700 bekannten Pflanzen sind Orchideen, die Georgische Schwertlilie, die Eichler-Tulpe und
+      Pfingstrosen.
+    wildlife: >-
+      [Schakale](/especie/canis_aureus/), [Luchse](/especie/lynx_lynx/) und Rohrkatzen gehören zu den
+      nachgewiesenen Säugetieren, ebenso [Wölfe](/especie/canis_lupus/), [Wildschweine](/especie/sus_scrofa/),
+      [Braunbären](/especie/ursus_arctos/), Füchse und Stachelschweine.
+
+
+      Die große Geschichte der letzten Zeit ist die Kropfgazelle, die in Georgien verschwunden war. Ihre
+      Wiederansiedlung begann 2013 mit Tieren aus Aserbaidschan, in Zusammenarbeit mit dem WWF. Die Zählung
+      2026 erfasste 729 Tiere, nach 519 im Jahr davor.
+
+
+      Am Himmel kreisen [Kaiseradler](/especie/aquila_heliaca/), [Mönchsgeier](/especie/aegypius_monachus/),
+      Gänsegeier, Weihen und Bussarde. Im Winter kommt die [Zwergtrappe](/especie/tetrax_tetrax/) und seltener
+      die [Großtrappe](/especie/otis_tarda/). In den Lehmwänden nisten Schwalbenkolonien, am Fluss leben
+      Reiher, Kormorane, Enten und [Fischadler](/especie/pandion_haliaetus/).
+
+
+      Reptilien fühlen sich in dieser Wärme wohl: [Maurische Landschildkröte](/especie/testudo_graeca/),
+      [Europäische Sumpfschildkröte](/especie/emys_orbicularis/), Skinke, Nattern und Vipern leben hier. Im
+      Alasani schwimmen Welse, Karpfen und Barben, und mehr als hundert Tagfalter wurden gemeldet.
+    history: >-
+      Die trockenen Flächen von Waschlowani dienen seit sehr langer Zeit als Winterweide. Winter mit sehr
+      wenig Niederschlag und selten Schnee erlaubten es den Hirten, ihre Herden hierher zu treiben, wenn die
+      Berge zugeschneit waren. Viehhalter aus Tuschetien haben diese Wanderweidewirtschaft über Generationen
+      betrieben, und in sowjetischer Zeit wurden die Weiden an Kollektivbetriebe vergeben. Die Tradition lebt
+      heute in vielen Betrieben Kachetiens fort, sodass geschützte Natur und Beweidung dasselbe Gebiet teilen.
+
+
+      2015 verlieh der Europarat den Schutzgebieten sein Europadiplom, 2020 erneuert, in Anerkennung ihrer
+      Werte, darunter eine außergewöhnliche Geologie.
+  it:
+    intro: >-
+      Vashlovani sorprende con le sue terre aperte, così diverse dalle foreste umide del Caucaso.
+      All'estremità orientale della Cachezia, presso il confine con l'Azerbaigian, si susseguono calanchi
+      d'argilla, steppe e boscaglie secche fino al bosco ripariale dell'Alazani.
+
+
+      La riserva fu creata nel 1935. Oggi il complesso copre circa 35.000 ettari tra riserva, parco nazionale
+      e tre monumenti naturali: la gola dell'Aquila, i vulcani di fango di Takhti-Tepa e il bosco alluvionale
+      dell'Alazani.
+    landscape: >-
+      Il nome allude ai meli: i pistacchi selvatici sparsi sui pendii ricordano un frutteto. Questo bosco rado
+      di pistacchio si alterna con deserto, semideserto, steppe di graminacee e arbusteti spinosi, oltre a
+      ginepri, e ai piedi dei rilievi compaiono querceti e frassineti con aceri e olmi.
+
+
+      L'erosione ha scavato forre e solchi che formano un paesaggio di calanchi, in una delle zone più aride
+      della Georgia. Dai vulcani di fango trasudano ancora fango, petrolio e gas. Gli strati di roccia
+      custodiscono conchiglie marine di quando il mare copriva il luogo, ed è stata trovata anche una scapola
+      fossile di elefante meridionale.
+
+
+      Lungo l'Alazani il paesaggio cambia del tutto: querce, pioppi e frassini crescono con melograni e noci
+      selvatici. Vi sopravvivono parenti selvatici di frutti coltivati, come la vite, il cotogno, il ciliegio
+      e il melo. Tra le circa 700 piante note ci sono orchidee, l'iris di Georgia, il tulipano di Eichler e
+      peonie.
+    wildlife: >-
+      [Sciacalli](/especie/canis_aureus/), [linci](/especie/lynx_lynx/) e gatti della giungla figurano tra i
+      mammiferi documentati, insieme a [lupi](/especie/canis_lupus/), [cinghiali](/especie/sus_scrofa/), [orsi
+      bruni](/especie/ursus_arctos/), volpi e istrici.
+
+
+      La grande storia recente è quella della gazzella subgutturosa, scomparsa dalla Georgia. La sua
+      reintroduzione è iniziata nel 2013 con animali portati dall'Azerbaigian, con la collaborazione del WWF.
+      Il censimento del 2026 ha contato 729 individui, contro i 519 dell'anno precedente.
+
+
+      Il cielo è solcato da [aquile imperiali](/especie/aquila_heliaca/), [avvoltoi
+      monaci](/especie/aegypius_monachus/), grifoni, albanelle e poiane. D'inverno arriva la [gallina
+      prataiola](/especie/tetrax_tetrax/) e, più di rado, l'[otarda](/especie/otis_tarda/). Sulle pareti
+      d'argilla ci sono colonie di rondini, e sul fiume aironi, cormorani, anatre e [falco
+      pescatore](/especie/pandion_haliaetus/).
+
+
+      I rettili sono a loro agio in questo caldo: vivono qui la [testuggine greca](/especie/testudo_graeca/),
+      la [testuggine palustre europea](/especie/emys_orbicularis/), scinchi, bisce e vipere. L'Alazani ospita
+      siluri, carpe e barbi, e sono state segnalate più di cento farfalle.
+    history: >-
+      Le terre asciutte di Vashlovani hanno un uso antichissimo come pascolo invernale. Inverni con pochissime
+      precipitazioni e raramente neve permettevano ai pastori di portarvi le greggi quando le montagne erano
+      coperte. Gli allevatori della Tuscezia hanno praticato questa transumanza per generazioni, e in epoca
+      sovietica i pascoli furono assegnati a fattorie collettive. La tradizione continua oggi in molte aziende
+      della Cachezia, così che natura protetta e pascolo condividono lo stesso territorio.
+
+
+      Nel 2015 il Consiglio d'Europa ha conferito alle aree protette il suo Diploma europeo, rinnovato nel
+      2020, in riconoscimento dei loro valori, tra cui una geologia eccezionale.
+  pt:
+    intro: >-
+      Vashlovani surpreende pelas suas terras abertas, tão diferentes das florestas húmidas do Cáucaso. No
+      extremo oriental de Caquécia, junto à fronteira com o Azerbaijão, sucedem-se barrancos de argila,
+      estepes e arvoredos secos até à floresta ribeirinha do Alazani.
+
+
+      A reserva foi criada em 1935. Hoje o conjunto soma cerca de 35.000 hectares entre reserva, parque
+      nacional e três monumentos naturais: a garganta da Águia, os vulcões de lama de Takhti-Tepa e a floresta
+      aluvial do Alazani.
+    landscape: >-
+      O nome alude às macieiras: os pistácios-bravos, espalhados pelas encostas, lembram um pomar. Esse bosque
+      aberto de pistácio alterna com deserto, semideserto, estepes de gramíneas e matagais espinhosos, além de
+      zimbros, e no sopé das elevações surgem carvalhais e freixiais com áceres e ulmeiros.
+
+
+      A erosão talhou ravinas que formam um terreno árido e retalhado, numa das zonas mais secas da Geórgia.
+      Nos vulcões de lama ainda afloram lama, petróleo e gás. As camadas de rocha guardam conchas marinhas do
+      tempo em que o mar cobria o lugar, e também se encontrou uma omoplata fóssil de elefante-meridional.
+
+
+      Junto ao Alazani a paisagem muda por completo: carvalhos, choupos e freixos crescem com romãzeiras e
+      nogueiras bravas. Ali sobrevivem parentes silvestres de árvores de fruto e culturas, como a videira, o
+      marmeleiro, a cerejeira e a macieira. Entre as cerca de 700 plantas conhecidas há orquídeas, o
+      lírio-da-geórgia, a túlipa de Eichler e peónias.
+    wildlife: >-
+      [Chacais](/especie/canis_aureus/), [linces](/especie/lynx_lynx/) e gatos-da-selva figuram entre os
+      mamíferos documentados, juntamente com [lobos](/especie/canis_lupus/), [javalis](/especie/sus_scrofa/),
+      [ursos-pardos](/especie/ursus_arctos/), raposas e porcos-espinhos.
+
+
+      A grande história recente é a da gazela-persa, desaparecida da Geórgia. Em 2013 começou a sua
+      reintrodução com animais trazidos do Azerbaijão, com a colaboração do WWF. O censo de 2026 contou 729
+      indivíduos, face a 519 no ano anterior.
+
+
+      O céu é percorrido por [águias-imperiais](/especie/aquila_heliaca/),
+      [abutres-pretos](/especie/aegypius_monachus/), grifos, tartaranhões e búteos. No inverno chega o
+      [sisão](/especie/tetrax_tetrax/) e, mais raramente, a [abetarda](/especie/otis_tarda/). Nas escarpas de
+      argila há colónias de andorinhas, e no rio garças, corvos-marinhos, patos e
+      [águia-pesqueira](/especie/pandion_haliaetus/).
+
+
+      Os répteis sentem-se bem neste calor: vivem aqui a [tartaruga-grega](/especie/testudo_graeca/), o
+      [cágado-de-carapaça-estriada](/especie/emys_orbicularis/), escincos, cobras e víboras. O Alazani alberga
+      siluros, carpas e barbos, e foram citadas mais de uma centena de borboletas.
+    history: >-
+      As terras secas de Vashlovani têm um uso muito antigo como pastagem de inverno. Invernos com muito pouca
+      precipitação e raramente neve permitiam aos pastores descer com os rebanhos quando as montanhas ficavam
+      cobertas. Os criadores da Tushétia praticaram essa transumância durante gerações, e na época soviética
+      as pastagens foram atribuídas a explorações coletivas. A tradição continua hoje em muitas explorações de
+      Caquécia, de modo que natureza protegida e pastoreio partilham o mesmo território.
+
+
+      Em 2015 o Conselho da Europa concedeu às áreas protegidas o seu Diploma Europeu, renovado em 2020, em
+      reconhecimento dos seus valores, entre eles uma geologia excecional.
+fuentes:
+  - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=124
+    titulo: Agencia de Áreas Protegidas de Georgia
+    fecha_consulta: '2026-12-27'
+  - url: https://www.apa.gov.ge/En/Media/InnerNews?newsId=94
+    titulo: apa.gov.ge · InnerNews
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Usakhelo_Viewpoint_in_Vashlovani_NP.jpg
+    autor: Jelger Groeneveld
+    licencia: CC BY 4.0
+    url_licencia: https://creativecommons.org/licenses/by/4.0
+    fecha_descarga: '2026-12-27'

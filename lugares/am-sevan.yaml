@@ -1,0 +1,372 @@
+id: am-sevan
+estado_editorial: valoracion-revisada
+nombre:
+  es: Parque Nacional de Sevan
+  en: Sevan National Park
+  fr: Parc national de Sevan
+  de: Nationalpark Sewan
+  it: Parco nazionale di Sevan
+  pt: Parque Nacional de Sevan
+nombre_original: Սևան
+alias:
+  - Sevan
+paises:
+  - AM
+region:
+  es: Gegharkunik, Armenia (Cáucaso sur, extensión ecológica)
+  en: Gegharkunik, Armenia (South Caucasus, ecological extension)
+  fr: Gegharkunik, Arménie (Caucase du Sud, extension écologique)
+  de: Gegharkunik, Armenien (Südkaukasus, ökologische Erweiterung)
+  it: Gegharkunik, Armenia (Caucaso meridionale, estensione ecologica)
+  pt: Gegharkunik, Arménia (Cáucaso do Sul, extensão ecológica)
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/7845661
+  nombre_en_la_fuente: Սևան ազգային պարկ
+  capa: capas/osm/am-sevan.geojson
+habitats:
+  - lake
+  - wetland
+designaciones:
+  - national_park
+especies:
+  - tadorna_tadorna
+  - netta_rufina
+  - anas_platyrhynchos
+  - haliaeetus_albicilla
+  - pelecanus_onocrotalus
+  - pelecanus_crispus
+  - phoenicopterus_roseus
+  - cygnus_cygnus
+valoracion: 2
+enlaces_referencia:
+  - titulo: Ministerio de Medio Ambiente
+    url: https://environment.gov.am/en/national-parks
+  - titulo: Ramsar
+    url: https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-Armenia.pdf
+resumen:
+  es: Lago de montaña rodeado de cordilleras y refugio de aves acuáticas migratorias.
+  en: A mountain lake ringed by ranges, offering refuge to migratory waterbirds.
+  fr: Un lac de montagne entouré de chaînes, refuge pour les oiseaux d'eau migrateurs.
+  de: Ein von Gebirgszügen umgebener Bergsee und Zuflucht für ziehende Wasservögel.
+  it: Un lago di montagna circondato da catene montuose, rifugio di uccelli acquatici migratori.
+  pt: Um lago de montanha rodeado de cordilheiras, refúgio de aves aquáticas migradoras.
+unico:
+  es: Un gran escenario de agua entre montañas que sirve de refugio a las aves en sus viajes.
+  en: A great stretch of water among mountains that shelters birds on their journeys.
+  fr: Une grande étendue d'eau entre les montagnes qui abrite les oiseaux au fil de leurs voyages.
+  de: Eine große Wasserfläche zwischen Bergen, die Vögeln auf ihren Reisen Schutz bietet.
+  it: Una grande distesa d'acqua tra le montagne che offre riparo agli uccelli nei loro viaggi.
+  pt: Um grande espelho de água entre montanhas que abriga as aves nas suas viagens.
+texto:
+  es:
+    intro: >-
+      Sevan abre un claro azul entre montañas, con el agua como centro de la vida. Es tan grande que en la
+      Edad Media se le llamaba mar de Gegham, y su orilla ha cambiado mucho en menos de un siglo.
+    landscape: >-
+      El lago descansa a unos 1.900 metros de altitud, en Gegharkunik, rodeado por las cordilleras de Areguni,
+      Geghama, Vardenis, Pambak y Sevan. Se formó tal como hoy se conoce hace unos 25.000 a 30.000 años. Lo
+      alimentan 28 ríos y arroyos y solo uno, el Hrazdan, lo desagua. El parque nacional suma 147.343
+      hectáreas contando el agua; en tierra firme son 22.585.
+
+
+      La montaña aporta su propio paisaje. En las laderas de Areguni y Sevan, entre 1.950 y 2.500 metros,
+      sobreviven bosques abiertos de enebro, con varias especies del género Juniperus. El parque gestiona allí
+      un santuario de 1.807 hectáreas.
+    wildlife: >-
+      Las aves acuáticas migratorias encuentran aquí refugio. En el humedal de Sevan y su cuenca cría la
+      gaviota armenia (Larus armenicus), una especie que lleva el nombre del país. A su alrededor se mueven el
+      tarro canelo, el [tarro blanco](/especie/tadorna_tadorna/), el [pato colorado](/especie/netta_rufina/),
+      el [ánade azulón](/especie/anas_platyrhynchos/), la focha común y el avefría. Desde arriba vigila el
+      [pigargo](/especie/haliaeetus_albicilla/).
+
+
+      En el territorio del parque figuran también especies del Libro Rojo de Armenia, como el [pelícano
+      común](/especie/pelecanus_onocrotalus/), el [pelícano ceñudo](/especie/pelecanus_crispus/), el
+      [flamenco](/especie/phoenicopterus_roseus/), el [cisne cantor](/especie/cygnus_cygnus/) y el negrón
+      especulado.
+
+
+      Bajo la superficie viven peces propios del lago: la trucha de Sevan, el barbo de Sevan y una carpa
+      local. La trucha tiene formas distintas que desovan en épocas y lugares diferentes, unas en el propio
+      lago y otras en los ríos; la mayor, el bakhtak de invierno, llegaba a los 90 centímetros y puede haber
+      desaparecido del lago. La bajada del agua dañó su reproducción y la llegada de peces y cangrejos
+      introducidos le añadió competencia. Hoy algunas formas se mantienen sobre todo gracias a la cría en
+      piscifactoría. En las orillas y laderas hay además lagartijas de roca, culebras de agua, ranas y sapos
+      verdes.
+    history: >-
+      La historia reciente de Sevan es la de un lago que se vació en parte. En 1933 comenzaron las obras para
+      aprovechar sus aguas en el regadío de la llanura del Ararat y en una cadena de centrales hidroeléctricas
+      sobre el Hrazdan. Entonces la superficie estaba a unos 1.916 metros y cubría 1.416 kilómetros cuadrados.
+      Tras completarse en 1949 un túnel bajo el lago, el nivel empezó a caer más de un metro al año, hasta
+      acumular cerca de veinte. La isla del monasterio de Sevanavank quedó unida a tierra como península.
+
+
+      Para frenar el descenso se excavó un túnel de casi 50 kilómetros que trae agua del río Arpa, terminado
+      en 1981. El nivel se estabilizó, volvió a caer en los años noventa y después se recuperó varios metros,
+      sobre todo entre 2001 y 2011. El parque nacional, creado en 1978, protege los ecosistemas de altura y el
+      agua dulce en una cuenca que aún arrastra problemas, entre ellos proliferaciones de algas. También
+      guarda memoria humana: los monasterios medievales de Sevanavank, Hayravank y Vanevank y las cruces
+      talladas en piedra, los jachkares, de Noratus.
+  en:
+    intro: >-
+      Sevan opens a blue space among the mountains, with water at the centre of life. It is so large that in
+      the Middle Ages it was called the Sea of Gegham, and its shore has changed greatly in less than a
+      century.
+    landscape: >-
+      The lake rests at about 1,900 metres above sea level, in Gegharkunik, surrounded by the Areguni,
+      Geghama, Vardenis, Pambak and Sevan ranges. It took its present form some 25,000 to 30,000 years ago. It
+      is fed by 28 rivers and streams and only one, the Hrazdan, drains it. The national park covers 147,343
+      hectares including the water; on dry land it amounts to 22,585.
+
+
+      The mountains bring a landscape of their own. On the slopes of the Areguni and Sevan ranges, between
+      1,950 and 2,500 metres, open juniper woods survive, with several species of the genus Juniperus. There
+      the park manages a 1,807-hectare sanctuary.
+    wildlife: >-
+      Migratory waterbirds find refuge here. The Armenian gull (Larus armenicus), a species named after the
+      country, breeds in the wetland of Sevan and its basin. Around it move the ruddy shelduck, the [common
+      shelduck](/especie/tadorna_tadorna/), the [red-crested pochard](/especie/netta_rufina/), the
+      [mallard](/especie/anas_platyrhynchos/), the common coot and the lapwing. Watching from above is the
+      [white-tailed eagle](/especie/haliaeetus_albicilla/).
+
+
+      The park's territory also counts species listed in the Red Book of Armenia, such as the [great white
+      pelican](/especie/pelecanus_onocrotalus/), the [Dalmatian pelican](/especie/pelecanus_crispus/), the
+      [flamingo](/especie/phoenicopterus_roseus/), the [whooper swan](/especie/cygnus_cygnus/) and the velvet
+      scoter.
+
+
+      Beneath the surface live fish typical of the lake: Sevan trout, Sevan barbel and a local member of the
+      carp family. The trout has distinct forms that spawn at different times and places, some in the lake
+      itself and others in the rivers; the largest, the winter bakhtak, reached 90 centimetres and may have
+      disappeared from the lake. The fall in water harmed its reproduction, and introduced fish and crayfish
+      added competition. Today some forms are kept going mainly by hatchery breeding. On the shores and slopes
+      there are also rock lizards, water snakes, frogs and green toads.
+    history: >-
+      Sevan's recent history is that of a lake that was partly drained. In 1933 works began to use its waters
+      to irrigate the Ararat plain and to drive a chain of hydroelectric stations on the Hrazdan. At that time
+      the surface stood at about 1,916 metres and covered 1,416 square kilometres. After a tunnel under the
+      lake was completed in 1949, the level began to fall by more than a metre a year, adding up to nearly
+      twenty. The island of Sevanavank monastery became joined to the land as a peninsula.
+
+
+      To halt the decline, a tunnel almost 50 kilometres long was dug to bring water from the Arpa river,
+      completed in 1981. The level stabilised, fell again in the nineties and then recovered by several
+      metres, mostly between 2001 and 2011. The national park, created in 1978, protects the highland
+      ecosystems and fresh water in a basin that still carries problems, among them algal blooms. It also
+      holds human memory: the medieval monasteries of Sevanavank, Hayravank and Vanevank and the carved stone
+      crosses, or khachkars, of Noratus.
+  fr:
+    intro: >-
+      Sevan ouvre un espace bleu entre les montagnes, avec l'eau au cœur de la vie. Il est si vaste qu'au
+      Moyen Âge on l'appelait la mer de Gegham, et sa rive a beaucoup changé en moins d'un siècle.
+    landscape: >-
+      Le lac repose à environ 1 900 mètres d'altitude, dans le Gegharkunik, entouré par les chaînes d'Areguni,
+      de Geghama, de Vardenis, de Pambak et de Sevan. Il a pris sa forme actuelle il y a quelque 25 000 à 30
+      000 ans. Il est alimenté par 28 rivières et ruisseaux et un seul, le Hrazdan, lui sert d'exutoire. Le
+      parc national couvre 147 343 hectares, eau comprise ; en terre ferme, il en compte 22 585.
+
+
+      La montagne apporte son propre paysage. Sur les pentes des chaînes d'Areguni et de Sevan, entre 1 950 et
+      2 500 mètres, subsistent des forêts claires de genévriers, avec plusieurs espèces du genre Juniperus. Le
+      parc y gère un sanctuaire de 1 807 hectares.
+    wildlife: >-
+      Les oiseaux d'eau migrateurs trouvent ici un refuge. Le goéland d'Arménie (Larus armenicus), qui porte
+      le nom du pays, niche dans la zone humide de Sevan et de son bassin. Autour de lui évoluent le tadorne
+      casarca, le [tadorne de Belon](/especie/tadorna_tadorna/), la [nette rousse](/especie/netta_rufina/), le
+      [canard colvert](/especie/anas_platyrhynchos/), la foulque macroule et le vanneau huppé. D'en haut
+      veille le [pygargue à queue blanche](/especie/haliaeetus_albicilla/).
+
+
+      Le territoire du parc compte aussi des espèces inscrites au Livre rouge d'Arménie, comme le [pélican
+      blanc](/especie/pelecanus_onocrotalus/), le [pélican frisé](/especie/pelecanus_crispus/), le
+      [flamant](/especie/phoenicopterus_roseus/), le [cygne chanteur](/especie/cygnus_cygnus/) et la macreuse
+      brune.
+
+
+      Sous la surface vivent des poissons propres au lac : la truite de Sevan, le barbeau de Sevan et un
+      cyprinidé local. La truite présente des formes distinctes qui fraient à des moments et en des lieux
+      différents, les unes dans le lac, les autres dans les rivières ; la plus grande, le bakhtak d'hiver,
+      atteignait 90 centimètres et a peut-être disparu du lac. La baisse de l'eau a nui à sa reproduction, et
+      l'arrivée de poissons et d'écrevisses introduits a ajouté de la concurrence. Aujourd'hui, certaines
+      formes se maintiennent surtout grâce à l'élevage en pisciculture. Sur les rives et les pentes, on trouve
+      aussi des lézards des rochers, des couleuvres aquatiques, des grenouilles et des crapauds verts.
+    history: >-
+      L'histoire récente de Sevan est celle d'un lac en partie vidé. En 1933 commencèrent les travaux destinés
+      à utiliser ses eaux pour irriguer la plaine de l'Ararat et alimenter une série de centrales
+      hydroélectriques sur le Hrazdan. La surface se trouvait alors à environ 1 916 mètres et couvrait 1 416
+      kilomètres carrés. Après l'achèvement, en 1949, d'un tunnel sous le lac, le niveau se mit à baisser de
+      plus d'un mètre par an, jusqu'à près de vingt mètres au total. L'île du monastère de Sevanavank fut
+      reliée à la terre et devint une presqu'île.
+
+
+      Pour freiner la baisse, on creusa un tunnel de près de 50 kilomètres qui amène l'eau de l'Arpa, achevé
+      en 1981. Le niveau se stabilisa, rechuta dans les années quatre-vingt-dix, puis remonta de plusieurs
+      mètres, surtout entre 2001 et 2011. Le parc national, créé en 1978, protège les écosystèmes d'altitude
+      et l'eau douce dans un bassin qui connaît encore des problèmes, dont des proliférations d'algues. Il
+      garde aussi une mémoire humaine : les monastères médiévaux de Sevanavank, Hayravank et Vanevank et les
+      croix sculptées dans la pierre, les khatchkars, de Noratus.
+  de:
+    intro: >-
+      Sewan öffnet eine blaue Weite zwischen den Bergen, und das Wasser steht im Mittelpunkt des Lebens. Der
+      See ist so groß, dass man ihn im Mittelalter das Meer von Gegham nannte, und sein Ufer hat sich in
+      weniger als einem Jahrhundert stark verändert.
+    landscape: >-
+      Der See liegt auf rund 1.900 Metern Höhe in Gegharkunik, umgeben von den Gebirgszügen Areguni, Geghama,
+      Wardenis, Pambak und Sewan. Seine heutige Gestalt nahm er vor etwa 25.000 bis 30.000 Jahren an. 28
+      Flüsse und Bäche speisen ihn, und nur einer, der Hrasdan, entwässert ihn. Der Nationalpark umfasst
+      einschließlich des Wassers 147.343 Hektar; an Land sind es 22.585.
+
+
+      Die Berge bringen eine eigene Landschaft mit. An den Hängen von Areguni und Sewan haben sich zwischen
+      1.950 und 2.500 Metern lichte Wacholderwälder mit mehreren Arten der Gattung Juniperus erhalten. Dort
+      betreut der Park ein 1.807 Hektar großes Schutzgebiet.
+    wildlife: >-
+      Ziehende Wasservögel finden hier Zuflucht. Im Feuchtgebiet von Sewan und seinem Einzugsgebiet brütet die
+      Armeniermöwe (Larus armenicus), die nach dem Land benannt ist. Um sie herum leben Rostgans,
+      [Brandgans](/especie/tadorna_tadorna/), [Kolbenente](/especie/netta_rufina/),
+      [Stockente](/especie/anas_platyrhynchos/), Blässhuhn und Kiebitz. Von oben wacht der
+      [Seeadler](/especie/haliaeetus_albicilla/).
+
+
+      Im Gebiet des Parks kommen auch Arten aus dem Roten Buch Armeniens vor, etwa der
+      [Rosapelikan](/especie/pelecanus_onocrotalus/), der [Krauskopfpelikan](/especie/pelecanus_crispus/), der
+      [Flamingo](/especie/phoenicopterus_roseus/), der [Singschwan](/especie/cygnus_cygnus/) und die Samtente.
+
+
+      Unter der Oberfläche leben für den See typische Fische: die Sewanforelle, die Sewanbarbe und ein
+      heimischer Karpfenfisch. Die Forelle bildet verschiedene Formen, die zu unterschiedlichen Zeiten und an
+      unterschiedlichen Orten laichen, manche im See, andere in den Flüssen; die größte, der Winter-Bakhtak,
+      erreichte 90 Zentimeter und ist möglicherweise aus dem See verschwunden. Das Absinken des Wassers
+      schadete ihrer Fortpflanzung, und eingeschleppte Fische und Krebse brachten zusätzliche Konkurrenz.
+      Heute werden einige Formen vor allem durch Zucht in Brutanstalten erhalten. An Ufern und Hängen leben
+      außerdem Felseneidechsen, Wassernattern, Frösche und Wechselkröten.
+    history: >-
+      Die jüngere Geschichte des Sewan ist die eines teilweise geleerten Sees. 1933 begannen die Arbeiten, um
+      sein Wasser zur Bewässerung der Ararat-Ebene und für eine Kette von Wasserkraftwerken am Hrasdan zu
+      nutzen. Damals lag der Wasserspiegel auf etwa 1.916 Metern und der See bedeckte 1.416 Quadratkilometer.
+      Nachdem 1949 ein Tunnel unter dem See fertig war, begann der Pegel um mehr als einen Meter pro Jahr zu
+      sinken, insgesamt um fast zwanzig Meter. Die Insel mit dem Kloster Sewanawank wurde zur Halbinsel.
+
+
+      Um den Rückgang zu stoppen, grub man einen fast 50 Kilometer langen Tunnel, der Wasser aus dem Fluss
+      Arpa heranführt; er wurde 1981 fertig. Der Pegel stabilisierte sich, fiel in den Neunzigerjahren erneut
+      und stieg dann wieder um mehrere Meter, vor allem zwischen 2001 und 2011. Der 1978 gegründete
+      Nationalpark schützt die Hochlandökosysteme und das Süßwasser in einem Einzugsgebiet, das noch immer
+      Probleme hat, darunter Algenblüten. Auch menschliche Erinnerung ist hier bewahrt: die mittelalterlichen
+      Klöster Sewanawank, Hayrawank und Wanewank und die in Stein gehauenen Kreuzsteine, die Chatschkare, von
+      Noratus.
+  it:
+    intro: >-
+      Sevan apre uno spazio azzurro tra le montagne, con l'acqua al centro della vita. È così grande che nel
+      Medioevo lo chiamavano mare di Gegham, e la sua riva è cambiata molto in meno di un secolo.
+    landscape: >-
+      Il lago riposa a circa 1.900 metri di quota, nel Gegharkunik, circondato dalle catene di Areguni,
+      Geghama, Vardenis, Pambak e Sevan. Ha assunto la sua forma attuale circa 25.000-30.000 anni fa. Lo
+      alimentano 28 fiumi e torrenti e uno solo, lo Hrazdan, ne è l'emissario. Il parco nazionale conta
+      147.343 ettari compresa l'acqua; sulla terraferma sono 22.585.
+
+
+      La montagna porta un paesaggio proprio. Sui versanti delle catene di Areguni e Sevan, tra 1.950 e 2.500
+      metri, sopravvivono boschi radi di ginepro, con diverse specie del genere Juniperus. Lì il parco
+      gestisce un santuario di 1.807 ettari.
+    wildlife: >-
+      Gli uccelli acquatici migratori trovano qui rifugio. Nella zona umida di Sevan e del suo bacino nidifica
+      il gabbiano d'Armenia (Larus armenicus), che porta il nome del paese. Intorno si muovono la casarca, la
+      [volpoca](/especie/tadorna_tadorna/), il [fistione turco](/especie/netta_rufina/), il [germano
+      reale](/especie/anas_platyrhynchos/), la folaga e la pavoncella. Dall'alto vigila l'[aquila di
+      mare](/especie/haliaeetus_albicilla/).
+
+
+      Nel territorio del parco figurano anche specie del Libro rosso dell'Armenia, come il [pellicano
+      comune](/especie/pelecanus_onocrotalus/), il [pellicano riccio](/especie/pelecanus_crispus/), il
+      [fenicottero](/especie/phoenicopterus_roseus/), il [cigno selvatico](/especie/cygnus_cygnus/) e l'orco
+      marino.
+
+
+      Sotto la superficie vivono pesci tipici del lago: la trota di Sevan, il barbo di Sevan e un ciprinide
+      locale. La trota presenta forme diverse che depongono le uova in periodi e luoghi differenti, alcune nel
+      lago e altre nei fiumi; la più grande, il bakhtak invernale, raggiungeva i 90 centimetri e forse è
+      scomparsa dal lago. L'abbassamento dell'acqua ne ha danneggiato la riproduzione e l'arrivo di pesci e
+      gamberi introdotti ha aggiunto concorrenza. Oggi alcune forme si mantengono soprattutto grazie
+      all'allevamento in incubatoio. Sulle rive e sui pendii ci sono inoltre lucertole di roccia, bisce
+      d'acqua, rane e rospi smeraldini.
+    history: >-
+      La storia recente di Sevan è quella di un lago in parte svuotato. Nel 1933 iniziarono i lavori per usare
+      le sue acque nell'irrigazione della piana dell'Ararat e in una catena di centrali idroelettriche sullo
+      Hrazdan. Allora la superficie era a circa 1.916 metri e copriva 1.416 chilometri quadrati. Completato
+      nel 1949 un tunnel sotto il lago, il livello cominciò a scendere di oltre un metro l'anno, fino a
+      perderne quasi venti. L'isola del monastero di Sevanavank rimase unita alla terra come penisola.
+
+
+      Per frenare il calo si scavò un tunnel di quasi 50 chilometri che porta acqua dal fiume Arpa, terminato
+      nel 1981. Il livello si stabilizzò, tornò a scendere negli anni Novanta e poi recuperò diversi metri,
+      soprattutto tra il 2001 e il 2011. Il parco nazionale, creato nel 1978, protegge gli ecosistemi d'altura
+      e l'acqua dolce in un bacino che ha ancora problemi, tra cui le fioriture di alghe. Custodisce anche una
+      memoria umana: i monasteri medievali di Sevanavank, Hayravank e Vanevank e le croci scolpite nella
+      pietra, i khachkar, di Noratus.
+  pt:
+    intro: >-
+      Sevan abre uma clareira azul entre montanhas, com a água no centro da vida. É tão grande que na Idade
+      Média lhe chamavam mar de Gegham, e a sua margem mudou muito em menos de um século.
+    landscape: >-
+      O lago repousa a cerca de 1.900 metros de altitude, em Gegharkunik, rodeado pelas cordilheiras de
+      Areguni, Geghama, Vardenis, Pambak e Sevan. Ganhou a forma atual há uns 25.000 a 30.000 anos.
+      Alimentam-no 28 rios e ribeiros e só um, o Hrazdan, o escoa. O parque nacional soma 147.343 hectares
+      contando a água; em terra firme são 22.585.
+
+
+      A montanha traz a sua própria paisagem. Nas encostas das serras de Areguni e Sevan, entre os 1.950 e os
+      2.500 metros, sobrevivem bosques abertos de zimbro, com várias espécies do género Juniperus. Aí o parque
+      gere um santuário de 1.807 hectares.
+    wildlife: >-
+      As aves aquáticas migradoras encontram aqui refúgio. Na zona húmida de Sevan e da sua bacia nidifica a
+      gaivota-da-arménia (Larus armenicus), que leva o nome do país. À sua volta movem-se a pata-ferrugínea, o
+      [tadorno](/especie/tadorna_tadorna/), o [pato-de-bico-vermelho](/especie/netta_rufina/), o
+      [pato-real](/especie/anas_platyrhynchos/), o galeirão e o abibe. Do alto vigia a
+      [águia-rabalva](/especie/haliaeetus_albicilla/).
+
+
+      No território do parque constam também espécies do Livro Vermelho da Arménia, como o
+      [pelicano-branco](/especie/pelecanus_onocrotalus/), o [pelicano-crespo](/especie/pelecanus_crispus/), o
+      [flamingo](/especie/phoenicopterus_roseus/), o [cisne-bravo](/especie/cygnus_cygnus/) e a
+      negrola-d'asa-branca.
+
+
+      Sob a superfície vivem peixes próprios do lago: a truta de Sevan, o barbo de Sevan e um ciprinídeo
+      local. A truta tem formas distintas que desovam em épocas e lugares diferentes, umas no próprio lago e
+      outras nos rios; a maior, o bakhtak de inverno, chegava aos 90 centímetros e pode ter desaparecido do
+      lago. A descida da água prejudicou a sua reprodução, e a chegada de peixes e lagostins introduzidos
+      acrescentou concorrência. Hoje algumas formas mantêm-se sobretudo graças à criação em viveiro. Nas
+      margens e encostas há ainda lagartos das rochas, cobras-de-água, rãs e sapos-verdes.
+    history: >-
+      A história recente de Sevan é a de um lago em parte esvaziado. Em 1933 começaram as obras para
+      aproveitar as suas águas no regadio da planície do Ararat e numa cadeia de centrais hidroelétricas no
+      Hrazdan. Nessa altura a superfície estava a cerca de 1.916 metros e cobria 1.416 quilómetros quadrados.
+      Concluído em 1949 um túnel sob o lago, o nível começou a descer mais de um metro por ano, até acumular
+      perto de vinte. A ilha do mosteiro de Sevanavank ficou ligada à terra como península.
+
+
+      Para travar a descida escavou-se um túnel de quase 50 quilómetros que traz água do rio Arpa, terminado
+      em 1981. O nível estabilizou, voltou a cair nos anos noventa e depois recuperou vários metros, sobretudo
+      entre 2001 e 2011. O parque nacional, criado em 1978, protege os ecossistemas de altitude e a água doce
+      numa bacia que ainda tem problemas, entre eles proliferações de algas. Guarda também memória humana: os
+      mosteiros medievais de Sevanavank, Hayravank e Vanevank e as cruzes talhadas em pedra, os khachkars, de
+      Noratus.
+fuentes:
+  - url: https://environment.gov.am/en/national-parks
+    titulo: Ministerio de Medio Ambiente de Armenia
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%22Sevan%22_National_Park,_Armenia_01.jpg
+    autor: Beko
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

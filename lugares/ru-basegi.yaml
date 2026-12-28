@@ -1,0 +1,518 @@
+id: ru-basegi
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva Natural de Basegi
+  en: Basegi Nature Reserve
+  fr: Réserve naturelle Basségui
+  de: Naturreservat Bassegi
+  it: Riserva naturale Basegi
+  pt: Reserva Natural Basegi
+nombre_original: Басеги
+alias:
+  - Basegi
+  - Bassegi
+paises:
+  - RU
+region:
+  es: Krai de Perm, Rusia
+  en: Perm Krai, Russia
+  fr: Kraï de Perm, Russie
+  de: Region Perm, Russland
+  it: Territorio di Perm, Russia
+  pt: Krai de Perm, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: way/96744765
+  nombre_en_la_fuente: Заповедник «Басеги»
+  capa: capas/osm/ru-basegi.geojson
+habitats:
+  - alpine_meadow
+  - primary_forest
+designaciones:
+  - natural_reserve
+especies:
+  - alces_alces
+  - ursus_arctos
+  - lynx_lynx
+  - canis_lupus
+  - gulo_gulo
+  - lutra_lutra
+  - pteromys_volans
+  - tetrao_urogallus
+  - tetrao_tetrix
+  - buteo_buteo
+  - falco_tinnunculus
+  - ciconia_nigra
+  - aquila_chrysaetos
+  - pandion_haliaetus
+  - sciurus_vulgaris
+  - dryocopus_martius
+  - circus_cyaneus
+  - esox_lucius
+  - haliaeetus_albicilla
+  - falco_peregrinus
+  - crex_crex
+valoracion: 3
+enlaces_referencia:
+  - titulo: Reserva Basegi
+    url: https://basegi.ru/o-zapovednike/prirodnye-usloviya
+  - titulo: 'Reserva Basegi: fauna'
+    url: https://basegi.ru/o-zapovednike/prirodnye-usloviya/55-flora-i-fauna-zapovednika-basegi
+resumen:
+  es: Reserva natural en la vertiente occidental de los Urales medios, con bosques abiertos, canchales y prados.
+  en: A nature reserve on the western side of the Middle Urals, with open forests, scree and meadows.
+  fr: >-
+    Une réserve naturelle sur le versant occidental de l'Oural moyen, avec forêts claires, éboulis et
+    prairies.
+  de: Naturreservat an der Westseite des Mittleren Urals mit lichten Wäldern, Blockhalden und Wiesen.
+  it: Riserva naturale sul versante occidentale degli Urali medi, con boschi radi, ghiaioni e prati.
+  pt: Reserva natural na vertente ocidental dos Urais médios, com bosques abertos, cascalheiras e prados.
+unico:
+  es: Sus árboles bajos y retorcidos por el viento alternan con bosques abiertos, canchales y prados de montaña.
+  en: Low, wind-twisted trees alternate with open forest, scree and mountain meadows.
+  fr: Des arbres bas, tordus par le vent, côtoient forêts claires, éboulis et prairies de montagne.
+  de: Niedrige, vom Wind verdrehte Bäume wechseln sich mit lichtem Wald, Blockhalden und Bergwiesen ab.
+  it: Alberi bassi e piegati dal vento si alternano a boschi radi, ghiaioni e prati di montagna.
+  pt: Árvores baixas e retorcidas pelo vento alternam com bosques abertos, cascalheiras e prados de montanha.
+texto:
+  es:
+    intro: >-
+      En Basegi, en la vertiente occidental de los Urales medios, la montaña se lee por la forma de sus
+      árboles. Abajo crece un bosque denso de píceas y abetos. Ladera arriba se va abriendo, los troncos se
+      acortan y se retuercen, y al final quedan la piedra y la tundra.
+
+
+      La reserva protege la sierra de Basegi, que se extiende unos 24 kilómetros de norte a sur, paralela a la
+      divisoria principal, entre los valles del Usva y el Vilva. Su nombre se entiende como «bonito».
+    landscape: >-
+      La sierra destaca con claridad sobre las lomas bajas que la rodean y en días despejados se distingue
+      desde 40 o 50 kilómetros. Se divide en tres cumbres principales, el Basegi Norte, el Medio y el Sur. El
+      Medio es el más alto, con 994 metros.
+
+
+      Los hielos de las glaciaciones no llegaron a la sierra. Fue el trabajo del frío sobre la roca el que la
+      fragmentó, formando terrazas, «ríos» y «mares» de piedra, y crestas de cuarcita con peñascos aislados de
+      formas caprichosas.
+
+
+      El paisaje se ordena en tres pisos. El bosque de montaña llega hasta unos 600 o 680 metros, con un
+      límite difuso. En su parte alta los árboles apenas miden entre 4 y 8 metros y muchos tienen la punta
+      rota. Luego viene el piso subalpino, con arbolado claro, formas rastreras de pícea y enebro, canchales y
+      prados de hierbas altas. En las cumbres se extiende una estrecha franja de tundra de montaña. En las
+      laderas sur los árboles suben entre 100 y 150 metros más que en las del norte.
+
+
+      De la sierra bajan arroyos cada pocos cientos de metros. Son cursos pedregosos y rápidos, con muchos
+      rabiones, que alimentan el Usva y el Vilva, afluentes del Chusovaya. La nieve cubre el terreno desde
+      mediados de octubre hasta finales de abril, a veces hasta junio en la altura, y puede alcanzar dos
+      metros.
+    wildlife: >-
+      Aquí se juntan las floras boreales de Europa y de Siberia, y la pícea europea se cruza con la siberiana.
+      Se conocen más de 500 especies de plantas vasculares. En la tundra florecen especies como la gipsófila
+      de los Urales y la anémona de Perm entre arándanos rojos, camarinas y enebros achaparrados. Entre las
+      plantas protegidas está la calipso bulbosa, una pequeña orquídea, además de la rodiola rosada y el
+      liquen pulmonaria.
+
+
+      El inventario registra el [alce](/especie/alces_alces/), el [oso pardo](/especie/ursus_arctos/) y el
+      [lince boreal](/especie/lynx_lynx/), junto al [lobo](/especie/canis_lupus/) y la marta. El
+      [glotón](/especie/gulo_gulo/), la [nutria](/especie/lutra_lutra/) y la [ardilla
+      voladora](/especie/pteromys_volans/) son raros. El oso de estas montañas come lo que encuentra según el
+      momento: hierbas y hojas tiernas, bayas, larvas, huevos de hormiga o roedores.
+
+
+      Se han anotado cerca de 190 aves, en su mayoría pequeños pájaros cantores. En el bosque y las cortas
+      viven el [urogallo](/especie/tetrao_urogallus/), el [gallo lira](/especie/tetrao_tetrix/) y el grévol;
+      sobre los prados y la tundra cazan el [busardo ratonero](/especie/buteo_buteo/) y el
+      [cernícalo](/especie/falco_tinnunculus/). La [cigüeña negra](/especie/ciconia_nigra/), el [águila
+      real](/especie/aquila_chrysaetos/) y el [águila pescadora](/especie/pandion_haliaetus/) figuran entre
+      las especies protegidas.
+
+
+      En los ríos hay tímalos y, en el alto Usva, taimenes. La única especie de reptil es la lagartija de
+      turbera, y hay tres anfibios: dos ranas pardas y el sapo común.
+    history: >-
+      No todo el bosque ha tenido la misma vida. El bosque original de píceas y abetos ocupa en torno a un 15
+      % de la reserva y otro 25 % está poco alterado. Cerca de un tercio son antiguas zonas de corta que se
+      van regenerando a distintas edades.
+
+
+      La protección costó décadas. La flora de la sierra se estudió entre 1934 y 1944, y en 1947 se propuso en
+      la universidad de Perm crear una reserva. En 1959 se planteó un espacio mucho mayor, pero gran parte de
+      aquellos bosques pasó a las empresas madereras y se taló. Las expediciones universitarias de finales de
+      los años setenta demostraron que en la zona de montaña quedaba taiga intacta, importante además para
+      cuidar los ríos. La reserva nació el 1 de octubre de 1982.
+
+
+      Hoy sirve de referencia para estudiar cómo funciona la taiga sin intervención, con registros continuados
+      de clima, aguas, suelos, plantas y animales.
+  en:
+    intro: >-
+      In Basegi, on the western slope of the Middle Urals, the mountain can be read in the shape of its trees.
+      Below grows a dense forest of spruce and fir. Up the slope it opens out, the trunks grow shorter and
+      twisted, and in the end only stone and tundra remain.
+
+
+      The reserve protects the Basegi ridge, which runs about 24 kilometres from north to south, parallel to
+      the main watershed, between the valleys of the Usva and the Vilva. Its name is understood to mean
+      “beautiful”.
+    landscape: >-
+      The ridge stands out clearly above the low hills around it, and on clear days can be seen from 40 or 50
+      kilometres away. It is divided into three main summits, North, Middle and South Baseg. Middle Baseg is
+      the highest, at 994 metres.
+
+
+      The ice of the glaciations did not reach the ridge. It was the work of frost on rock that broke it up,
+      forming terraces, stone “rivers” and “seas”, and quartzite crests with isolated crags of whimsical
+      shapes.
+
+
+      The landscape is arranged in three belts. Mountain forest reaches about 600 or 680 metres, with a
+      blurred upper limit. In its upper part the trees are barely 4 to 8 metres tall and many have broken
+      tops. Then comes the subalpine belt, with open woodland, creeping forms of spruce and juniper, boulder
+      fields and meadows of tall herbs. On the summits lies a narrow strip of mountain tundra. On southern
+      slopes trees climb 100 to 150 metres higher than on northern ones.
+
+
+      Streams come down from the ridge every few hundred metres. They are stony, fast courses with many
+      rapids, feeding the Usva and the Vilva, tributaries of the Chusovaya. Snow covers the ground from
+      mid-October to late April, sometimes into June on the heights, and can reach two metres.
+    wildlife: >-
+      The boreal floras of Europe and Siberia meet here, and European spruce crosses with Siberian spruce.
+      More than 500 species of vascular plants are known. In the tundra, species such as the Ural gypsophila
+      and the Perm anemone flower among lingonberry, crowberry and low junipers. Protected plants include the
+      calypso, a small orchid, as well as roseroot and the lungwort lichen.
+
+
+      The inventory records the [elk](/especie/alces_alces/), the [brown bear](/especie/ursus_arctos/) and the
+      [Eurasian lynx](/especie/lynx_lynx/), along with the [wolf](/especie/canis_lupus/) and the marten. The
+      [wolverine](/especie/gulo_gulo/), the [otter](/especie/lutra_lutra/) and the [flying
+      squirrel](/especie/pteromys_volans/) are rare. The bears of these mountains eat what each moment offers:
+      grasses and young leaves, berries, larvae, ant eggs or rodents.
+
+
+      Nearly 190 birds have been noted, mostly small songbirds. The forest and old clearings hold the
+      [capercaillie](/especie/tetrao_urogallus/), the [black grouse](/especie/tetrao_tetrix/) and the hazel
+      grouse; over the meadows and tundra hunt the [buzzard](/especie/buteo_buteo/) and the
+      [kestrel](/especie/falco_tinnunculus/). The [black stork](/especie/ciconia_nigra/), the [golden
+      eagle](/especie/aquila_chrysaetos/) and the [osprey](/especie/pandion_haliaetus/) are among the
+      protected species.
+
+
+      The rivers hold grayling and, in the upper Usva, taimen. The only reptile species is the viviparous
+      lizard, and there are three amphibians: two brown frogs and the common toad.
+    history: >-
+      Not all the forest has had the same life. Original spruce and fir forest covers around 15 % of the
+      reserve and another 25 % is little altered. About a third is made up of old felling areas regenerating
+      at different ages.
+
+
+      Protection took decades. The ridge's flora was studied between 1934 and 1944, and in 1947 the creation
+      of a reserve was proposed at Perm university. In 1959 a much larger area was put forward, but much of
+      that forest went to timber companies and was felled. University expeditions in the late seventies showed
+      that intact taiga remained in the mountain zone, important also for looking after the rivers. The
+      reserve was born on 1 October 1982.
+
+
+      Today it serves as a benchmark for studying how the taiga works without intervention, with continuous
+      records of climate, waters, soils, plants and animals.
+  fr:
+    intro: >-
+      À Basegi, sur le versant occidental de l'Oural moyen, la montagne se lit dans la forme de ses arbres. En
+      bas pousse une forêt dense d'épicéas et de sapins. Plus haut elle s'éclaircit, les troncs raccourcissent
+      et se tordent, et il ne reste enfin que la pierre et la toundra.
+
+
+      La réserve protège la crête de Basegi, qui s'étire sur environ 24 kilomètres du nord au sud,
+      parallèlement à la ligne de partage principale, entre les vallées de l'Ousva et de la Vilva. Son nom est
+      compris comme « beau ».
+    landscape: >-
+      La crête se détache nettement des collines basses qui l'entourent et, par temps clair, se voit à 40 ou
+      50 kilomètres. Elle se divise en trois sommets principaux, le Basseg Nord, le Moyen et le Sud. Le Moyen
+      est le plus haut, avec 994 mètres.
+
+
+      Les glaces des glaciations n'ont pas atteint la crête. C'est le travail du gel sur la roche qui l'a
+      fragmentée, formant des terrasses, des « rivières » et des « mers » de pierres, et des arêtes de
+      quartzite aux rochers isolés de formes étranges.
+
+
+      Le paysage s'organise en trois étages. La forêt de montagne monte jusqu'à 600 ou 680 mètres environ,
+      avec une limite floue. Dans sa partie haute, les arbres mesurent à peine 4 à 8 mètres et beaucoup ont la
+      cime brisée. Vient ensuite l'étage subalpin, avec des boisements clairs, des formes rampantes d'épicéa
+      et de genévrier, des éboulis et des prairies à hautes herbes. Sur les sommets court une étroite bande de
+      toundra de montagne. Sur les versants sud, les arbres montent de 100 à 150 mètres plus haut qu'au nord.
+
+
+      Des ruisseaux descendent de la crête tous les quelques centaines de mètres. Caillouteux et rapides,
+      coupés de nombreux rapides, ils alimentent l'Ousva et la Vilva, affluents de la Tchoussovaïa. La neige
+      couvre le sol de la mi-octobre à la fin avril, parfois jusqu'en juin en altitude, et peut atteindre deux
+      mètres.
+    wildlife: >-
+      Les flores boréales d'Europe et de Sibérie se rencontrent ici, et l'épicéa commun s'y croise avec
+      l'épicéa de Sibérie. On connaît plus de 500 espèces de plantes vasculaires. Dans la toundra fleurissent
+      la gypsophile de l'Oural et l'anémone de Perm parmi les airelles, les camarines et les genévriers ras.
+      Parmi les plantes protégées figurent la calypso bulbeuse, une petite orchidée, l'orpin rose et le lichen
+      pulmonaire.
+
+
+      L'inventaire mentionne l'[élan](/especie/alces_alces/), l'[ours brun](/especie/ursus_arctos/) et le
+      [lynx boréal](/especie/lynx_lynx/), avec le [loup](/especie/canis_lupus/) et la martre. Le
+      [glouton](/especie/gulo_gulo/), la [loutre](/especie/lutra_lutra/) et l'[écureuil
+      volant](/especie/pteromys_volans/) sont rares. L'ours de ces montagnes mange ce que chaque moment lui
+      offre : herbes et jeunes feuilles, baies, larves, œufs de fourmis ou rongeurs.
+
+
+      Près de 190 oiseaux ont été notés, surtout de petits passereaux. La forêt et les anciennes coupes
+      abritent le [grand tétras](/especie/tetrao_urogallus/), le [tétras lyre](/especie/tetrao_tetrix/) et la
+      gélinotte ; au-dessus des prairies et de la toundra chassent la [buse variable](/especie/buteo_buteo/)
+      et le [faucon crécerelle](/especie/falco_tinnunculus/). La [cigogne noire](/especie/ciconia_nigra/),
+      l'[aigle royal](/especie/aquila_chrysaetos/) et le [balbuzard pêcheur](/especie/pandion_haliaetus/)
+      comptent parmi les espèces protégées.
+
+
+      Les rivières abritent des ombres et, dans la haute Ousva, des taïmens. La seule espèce de reptile est le
+      lézard vivipare, et l'on compte trois amphibiens : deux grenouilles brunes et le crapaud commun.
+    history: >-
+      Toute la forêt n'a pas connu la même vie. La forêt d'origine d'épicéas et de sapins couvre environ 15 %
+      de la réserve et 25 % de plus sont peu altérés. Près d'un tiers correspond à d'anciennes coupes qui se
+      régénèrent à des âges différents.
+
+
+      La protection a demandé des décennies. La flore de la crête fut étudiée entre 1934 et 1944, et en 1947
+      la création d'une réserve fut proposée à l'université de Perm. En 1959 on envisagea un espace bien plus
+      grand, mais une grande partie de ces forêts passa aux entreprises forestières et fut abattue. Les
+      expéditions universitaires de la fin des années soixante-dix montrèrent qu'il restait en montagne une
+      taïga intacte, importante aussi pour préserver les rivières. La réserve naquit le 1er octobre 1982.
+
+
+      Elle sert aujourd'hui de référence pour étudier le fonctionnement de la taïga sans intervention, avec
+      des relevés continus du climat, des eaux, des sols, des plantes et des animaux.
+  de:
+    intro: >-
+      In Basegi, an der Westabdachung des Mittleren Urals, liest man das Gebirge an der Gestalt seiner Bäume
+      ab. Unten wächst dichter Fichten- und Tannenwald. Hangaufwärts lichtet er sich, die Stämme werden kürzer
+      und krumm, und am Ende bleiben Stein und Tundra.
+
+
+      Das Reservat schützt den Bergrücken Basegi, der sich etwa 24 Kilometer von Norden nach Süden parallel
+      zur Hauptwasserscheide zwischen den Tälern von Uswa und Wilwa erstreckt. Sein Name wird als „schön“
+      verstanden.
+    landscape: >-
+      Der Rücken hebt sich deutlich von den niedrigen Höhen ringsum ab und ist an klaren Tagen aus 40 oder 50
+      Kilometern zu sehen. Er gliedert sich in drei Hauptgipfel: Nord-, Mittel- und Süd-Baseg. Der Mittlere
+      ist mit 994 Metern der höchste.
+
+
+      Das Eis der Kaltzeiten erreichte den Rücken nicht. Zerlegt hat ihn die Arbeit des Frostes am Gestein: Es
+      entstanden Terrassen, steinerne „Flüsse“ und „Meere“ sowie Quarzitgrate mit freistehenden Felsen in
+      bizarren Formen.
+
+
+      Die Landschaft ordnet sich in drei Stufen. Der Bergwald reicht mit unscharfer Grenze bis etwa 600 oder
+      680 Meter. In seinem oberen Teil sind die Bäume nur 4 bis 8 Meter hoch, viele mit abgebrochener Spitze.
+      Dann folgt die subalpine Stufe mit lichtem Gehölz, Kriechformen von Fichte und Wacholder, Blockhalden
+      und Hochstaudenwiesen. Auf den Gipfeln zieht sich ein schmaler Streifen Bergtundra hin. An Südhängen
+      steigen die Bäume 100 bis 150 Meter höher als an Nordhängen.
+
+
+      Vom Rücken kommen alle paar hundert Meter Bäche herab. Sie sind steinig, schnell und voller
+      Stromschnellen und speisen Uswa und Wilwa, Nebenflüsse der Tschussowaja. Schnee liegt von Mitte Oktober
+      bis Ende April, in der Höhe manchmal bis Juni, und kann zwei Meter erreichen.
+    wildlife: >-
+      Hier treffen die borealen Floren Europas und Sibiriens aufeinander, und die Europäische Fichte kreuzt
+      sich mit der Sibirischen. Mehr als 500 Gefäßpflanzenarten sind bekannt. In der Tundra blühen Arten wie
+      das Ural-Gipskraut und die Permer Anemone zwischen Preiselbeeren, Krähenbeeren und niedrigem Wacholder.
+      Zu den geschützten Pflanzen gehören die Norne, eine kleine Orchidee, außerdem Rosenwurz und die
+      Lungenflechte.
+
+
+      Das Inventar verzeichnet [Elch](/especie/alces_alces/), [Braunbär](/especie/ursus_arctos/) und
+      [Eurasischen Luchs](/especie/lynx_lynx/), dazu [Wolf](/especie/canis_lupus/) und Marder.
+      [Vielfraß](/especie/gulo_gulo/), [Fischotter](/especie/lutra_lutra/) und
+      [Flughörnchen](/especie/pteromys_volans/) sind selten. Der Bär dieser Berge frisst, was die jeweilige
+      Zeit bietet: Gräser und junge Blätter, Beeren, Larven, Ameiseneier oder Nagetiere.
+
+
+      Fast 190 Vogelarten wurden notiert, vor allem kleine Singvögel. In Wald und alten Schlägen leben
+      [Auerhuhn](/especie/tetrao_urogallus/), [Birkhuhn](/especie/tetrao_tetrix/) und Haselhuhn; über Wiesen
+      und Tundra jagen [Mäusebussard](/especie/buteo_buteo/) und [Turmfalke](/especie/falco_tinnunculus/).
+      [Schwarzstorch](/especie/ciconia_nigra/), [Steinadler](/especie/aquila_chrysaetos/) und
+      [Fischadler](/especie/pandion_haliaetus/) zählen zu den geschützten Arten.
+
+
+      In den Flüssen leben Äschen und in der oberen Uswa Taimen. Einzige Reptilienart ist die Waldeidechse,
+      dazu kommen drei Amphibien: zwei Braunfrösche und die Erdkröte.
+    history: >-
+      Nicht der ganze Wald hat dasselbe erlebt. Ursprünglicher Fichten- und Tannenwald bedeckt rund 15 % des
+      Reservats, weitere 25 % sind wenig verändert. Etwa ein Drittel sind alte Schlagflächen, die sich in
+      unterschiedlichem Alter erholen.
+
+
+      Der Schutz brauchte Jahrzehnte. Die Flora des Rückens wurde zwischen 1934 und 1944 erforscht, und 1947
+      wurde an der Universität Perm ein Reservat vorgeschlagen. 1959 war eine weit größere Fläche im Gespräch,
+      doch ein großer Teil dieser Wälder ging an Holzbetriebe und wurde gefällt. Universitätsexpeditionen Ende
+      der siebziger Jahre zeigten, dass im Bergland noch intakte Taiga stand, auch für den Schutz der Flüsse
+      wichtig. Am 1. Oktober 1982 entstand das Reservat.
+
+
+      Heute dient es als Vergleichsmaßstab, um zu erforschen, wie die Taiga ohne Eingriffe funktioniert, mit
+      fortlaufenden Aufzeichnungen zu Klima, Gewässern, Böden, Pflanzen und Tieren.
+  it:
+    intro: >-
+      A Basegi, sul versante occidentale degli Urali medi, la montagna si legge nella forma dei suoi alberi.
+      In basso cresce un fitto bosco di pecci e abeti. Salendo si dirada, i tronchi si accorciano e si
+      contorcono, e alla fine restano la pietra e la tundra.
+
+
+      La riserva protegge la dorsale di Basegi, che si estende per circa 24 chilometri da nord a sud,
+      parallela allo spartiacque principale, tra le valli dell'Us'va e della Vil'va. Il suo nome viene inteso
+      come «bello».
+    landscape: >-
+      La dorsale spicca nettamente sulle basse alture circostanti e nelle giornate limpide si distingue da 40
+      o 50 chilometri. Si divide in tre cime principali, il Baseg Nord, il Medio e il Sud. Il Medio è il più
+      alto, con 994 metri.
+
+
+      I ghiacci delle glaciazioni non raggiunsero la dorsale. A frammentarla è stato il lavoro del gelo sulla
+      roccia, che ha formato terrazzi, «fiumi» e «mari» di pietre e creste di quarzite con rupi isolate dalle
+      forme bizzarre.
+
+
+      Il paesaggio si ordina in tre fasce. Il bosco di montagna arriva fino a circa 600 o 680 metri, con un
+      limite sfumato. Nella parte alta gli alberi misurano appena 4-8 metri e molti hanno la punta spezzata.
+      Poi viene la fascia subalpina, con boscaglia rada, forme prostrate di peccio e ginepro, pietraie e prati
+      di erbe alte. Sulle cime corre una stretta striscia di tundra di montagna. Sui versanti sud gli alberi
+      salgono da 100 a 150 metri più in alto che a nord.
+
+
+      Dalla dorsale scendono torrenti ogni poche centinaia di metri. Sono corsi sassosi e veloci, pieni di
+      rapide, che alimentano l'Us'va e la Vil'va, affluenti della Čusovaja. La neve copre il terreno da metà
+      ottobre a fine aprile, a volte fino a giugno in quota, e può raggiungere i due metri.
+    wildlife: >-
+      Qui si incontrano le flore boreali d'Europa e di Siberia, e il peccio europeo si incrocia con quello
+      siberiano. Si conoscono più di 500 specie di piante vascolari. Nella tundra fioriscono specie come la
+      gipsofila degli Urali e l'anemone di Perm tra mirtilli rossi, empetro e ginepri bassi. Tra le piante
+      protette ci sono la calipso bulbosa, una piccola orchidea, la rodiola rosea e il lichene polmonario.
+
+
+      L'inventario registra l'[alce](/especie/alces_alces/), l'[orso bruno](/especie/ursus_arctos/) e la
+      [lince eurasiatica](/especie/lynx_lynx/), insieme al [lupo](/especie/canis_lupus/) e alla martora. Il
+      [ghiottone](/especie/gulo_gulo/), la [lontra](/especie/lutra_lutra/) e lo [scoiattolo
+      volante](/especie/pteromys_volans/) sono rari. L'orso di queste montagne mangia ciò che offre il
+      momento: erbe e foglie tenere, bacche, larve, uova di formica o roditori.
+
+
+      Sono stati annotati quasi 190 uccelli, in gran parte piccoli passeriformi. Nel bosco e nelle vecchie
+      tagliate vivono il [gallo cedrone](/especie/tetrao_urogallus/), il [fagiano di
+      monte](/especie/tetrao_tetrix/) e il francolino di monte; sopra prati e tundra cacciano la
+      [poiana](/especie/buteo_buteo/) e il [gheppio](/especie/falco_tinnunculus/). La [cicogna
+      nera](/especie/ciconia_nigra/), l'[aquila reale](/especie/aquila_chrysaetos/) e il [falco
+      pescatore](/especie/pandion_haliaetus/) sono tra le specie protette.
+
+
+      Nei fiumi ci sono temoli e, nell'alta Us'va, taimen. L'unica specie di rettile è la lucertola vivipara,
+      e gli anfibi sono tre: due rane rosse e il rospo comune.
+    history: >-
+      Non tutto il bosco ha avuto la stessa vita. La foresta originaria di pecci e abeti occupa circa il 15 %
+      della riserva e un altro 25 % è poco alterato. Quasi un terzo sono vecchie tagliate che si vanno
+      rigenerando a età diverse.
+
+
+      La protezione ha richiesto decenni. La flora della dorsale fu studiata tra il 1934 e il 1944, e nel 1947
+      all'università di Perm si propose di creare una riserva. Nel 1959 si ipotizzò un'area molto più grande,
+      ma gran parte di quei boschi passò alle aziende del legname e fu tagliata. Le spedizioni universitarie
+      della fine degli anni Settanta dimostrarono che in montagna restava taiga intatta, importante anche per
+      tutelare i fiumi. La riserva nacque il 1º ottobre 1982.
+
+
+      Oggi serve da riferimento per studiare come funziona la taiga senza interventi, con rilevazioni continue
+      di clima, acque, suoli, piante e animali.
+  pt:
+    intro: >-
+      Em Basegi, na vertente ocidental dos Urais médios, a montanha lê-se pela forma das árvores. Em baixo
+      cresce uma floresta densa de espruces e abetos. Encosta acima vai-se abrindo, os troncos encurtam e
+      retorcem-se, e no fim ficam a pedra e a tundra.
+
+
+      A reserva protege a serra de Basegi, que se estende por cerca de 24 quilómetros de norte a sul, paralela
+      à divisória principal, entre os vales do Usva e do Vilva. O seu nome entende-se como «bonito».
+    landscape: >-
+      A serra destaca-se claramente das colinas baixas em redor e em dias limpos avista-se a 40 ou 50
+      quilómetros. Divide-se em três cumes principais, o Baseg Norte, o Médio e o Sul. O Médio é o mais alto,
+      com 994 metros.
+
+
+      Os gelos das glaciações não chegaram à serra. Foi o trabalho do frio sobre a rocha que a fragmentou,
+      formando terraços, «rios» e «mares» de pedra e cristas de quartzito com penhascos isolados de formas
+      caprichosas.
+
+
+      A paisagem ordena-se em três andares. A floresta de montanha chega até cerca de 600 ou 680 metros, com
+      um limite difuso. Na parte alta as árvores medem apenas 4 a 8 metros e muitas têm o topo partido. Vem
+      depois o andar subalpino, com arvoredo aberto, formas rastejantes de espruce e zimbro, cascalheiras e
+      prados de ervas altas. Nos cumes estende-se uma estreita faixa de tundra de montanha. Nas encostas a sul
+      as árvores sobem 100 a 150 metros mais do que nas viradas a norte.
+
+
+      Da serra descem ribeiros a cada poucas centenas de metros. São cursos pedregosos e rápidos, cheios de
+      corredeiras, que alimentam o Usva e o Vilva, afluentes do Chusovaya. A neve cobre o terreno de meados de
+      outubro ao fim de abril, por vezes até junho nas alturas, e pode atingir dois metros.
+    wildlife: >-
+      Aqui juntam-se as floras boreais da Europa e da Sibéria, e o espruce europeu cruza-se com o siberiano.
+      Conhecem-se mais de 500 espécies de plantas vasculares. Na tundra florescem espécies como a gipsófila
+      dos Urais e a anémona de Perm entre arandos-vermelhos, camarinhas e zimbros rasteiros. Entre as plantas
+      protegidas estão a calipso bulbosa, uma pequena orquídea, a rodiola e o líquen pulmonária.
+
+
+      O inventário regista o [alce](/especie/alces_alces/), o [urso-pardo](/especie/ursus_arctos/) e o
+      [lince-euro-asiático](/especie/lynx_lynx/), junto com o [lobo](/especie/canis_lupus/) e a marta. O
+      [glutão](/especie/gulo_gulo/), a [lontra](/especie/lutra_lutra/) e o
+      [esquilo-voador](/especie/pteromys_volans/) são raros. O urso destas montanhas come o que cada momento
+      oferece: ervas e folhas tenras, bagas, larvas, ovos de formiga ou roedores.
+
+
+      Foram anotadas quase 190 aves, sobretudo pequenos pássaros canoros. Na floresta e nas antigas áreas
+      cortadas vivem o [tetraz-grande](/especie/tetrao_urogallus/), o [tetraz-lira](/especie/tetrao_tetrix/) e
+      a galinha-do-mato-avelã; sobre os prados e a tundra caçam a [águia-d'asa-redonda](/especie/buteo_buteo/)
+      e o [peneireiro](/especie/falco_tinnunculus/). A [cegonha-preta](/especie/ciconia_nigra/), a
+      [águia-real](/especie/aquila_chrysaetos/) e a [águia-pesqueira](/especie/pandion_haliaetus/) estão entre
+      as espécies protegidas.
+
+
+      Nos rios há timalos e, no alto Usva, taimens. A única espécie de réptil é a lagartixa-vivípara, e há
+      três anfíbios: duas rãs-castanhas e o sapo-comum.
+    history: >-
+      Nem toda a floresta teve a mesma vida. A floresta original de espruces e abetos ocupa cerca de 15 % da
+      reserva e outros 25 % estão pouco alterados. Quase um terço são antigas zonas de corte que se vão
+      regenerando em idades diferentes.
+
+
+      A proteção levou décadas. A flora da serra foi estudada entre 1934 e 1944, e em 1947 propôs-se na
+      universidade de Perm criar uma reserva. Em 1959 avançou-se com uma área muito maior, mas grande parte
+      dessas florestas passou para as empresas madeireiras e foi abatida. As expedições universitárias do fim
+      dos anos setenta mostraram que na zona de montanha restava taiga intacta, importante também para cuidar
+      dos rios. A reserva nasceu a 1 de outubro de 1982.
+
+
+      Hoje serve de referência para estudar como funciona a taiga sem intervenção, com registos contínuos do
+      clima, das águas, dos solos, das plantas e dos animais.
+fuentes:
+  - url: https://basegi.ru/o-zapovednike/missiya
+    titulo: 'Reserva Basegi: misión'
+    fecha_consulta: '2026-12-27'
+  - url: https://basegi.ru/o-zapovednike/prirodnye-usloviya/55-flora-i-fauna-zapovednika-basegi
+    titulo: Флора и фауна заповедника «Басеги» - Заповедник Басеги
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%81%D0%B5%D0%B3%D0%B8_04.JPG
+    autor: Расторгуев Максим
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

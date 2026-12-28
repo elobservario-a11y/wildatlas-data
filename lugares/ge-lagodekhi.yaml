@@ -1,0 +1,492 @@
+id: ge-lagodekhi
+estado_editorial: valoracion-revisada
+nombre:
+  es: Áreas protegidas de Lagodekhi
+  en: Lagodekhi Protected Areas
+  fr: Aires protégées de Lagodekhi
+  de: Schutzgebiete von Lagodechi
+  it: Aree protette di Lagodekhi
+  pt: Áreas protegidas de Lagodekhi
+nombre_original: ლაგოდეხი
+alias:
+  - Lagodekhi
+paises:
+  - GE
+region:
+  es: Lagodekhi, Georgia
+  en: Lagodekhi, Georgia
+  fr: Lagodekhi, Géorgie
+  de: Lagodechi, Georgien
+  it: Lagodekhi, Georgia
+  pt: Lagodekhi, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/13756790
+  nombre_en_la_fuente: ლაგოდეხის დაცული ტერიტორიები
+  capa: capas/osm/ge-lagodekhi.geojson
+habitats:
+  - primary_forest
+  - high_mountain
+  - alpine_meadow
+  - gorge_canyon
+  - lake
+especies:
+  - cervus_elaphus
+  - lynx_lynx
+  - canis_lupus
+  - ursus_arctos
+  - capreolus_capreolus
+  - sus_scrofa
+  - rupicapra_rupicapra
+  - gypaetus_barbatus
+  - aquila_chrysaetos
+  - aquila_heliaca
+  - tichodroma_muraria
+  - felis_silvestris
+valoracion: 4
+enlaces_oficiales:
+  - titulo: APA · Lagodekhi Managed Reserve
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=3
+  - titulo: APA · Lagodekhi trails
+    url: https://apa.gov.ge/En/Tourism/TrailList?areaId=3&areaTypeId=2&tourismTypeId=2
+  - titulo: APA · Lagodekhi administration
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=64
+enlaces_referencia:
+  - titulo: APA · áreas protegidas de Lagodekhi
+    url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=130
+  - titulo: APA · reserva estatal de Lagodekhi
+    url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=47
+resumen:
+  es: Bosques mixtos escalonados en la vertiente sur del Cáucaso.
+  en: Layered mixed forests on the southern side of the Caucasus.
+  fr: Forêts mixtes étagées sur le versant sud du Caucase.
+  de: Gestufte Mischwälder an der Südseite des Kaukasus.
+  it: Boschi misti a fasce sul versante meridionale del Caucaso.
+  pt: Bosques mistos em andares na vertente sul do Cáucaso.
+unico:
+  es: Hayas y carpes forman parte del bosque protegido por la reserva estatal.
+  en: Beech and hornbeam are part of the forest protected by the state reserve.
+  fr: Hêtres et charmes composent la forêt protégée par la réserve d'État.
+  de: Buchen und Hainbuchen gehören zum Wald des staatlichen Schutzreservats.
+  it: Faggi e carpini fanno parte del bosco protetto dalla riserva statale.
+  pt: Faias e carpinos fazem parte da floresta protegida pela reserva estatal.
+observaciones:
+  es: >-
+    El centro de visitantes, en la entrada principal, abre todos los días de 9:00 a 18:00 e informa de
+    tarifas, normas y rutas. Para entrar en la zona fronteriza necesitas un permiso previo de la Policía de
+    Fronteras.
+texto:
+  es:
+    intro: >-
+      En Lagodekhi la altitud ordena un mundo de bosques donde caben grandes mamíferos. En el extremo
+      nororiental de Georgia, en la vertiente sur del Gran Cáucaso y junto a Daguestán y Azerbaiyán, el
+      terreno asciende desde unos 590 hasta 3.500 metros.
+
+
+      Su reserva estatal, creada en 1912, fue la primera del territorio georgiano. Hoy el conjunto protegido
+      suma esa reserva estricta, de 19.755 hectáreas, y una reserva gestionada contigua.
+    landscape: >-
+      En la parte baja crecen carpes y robles, con bosques mixtos de carpe y haya. Entre los 850 y los 1.700
+      metros domina el hayedo, mezclado con carpe, roble de Georgia, fresno y tilo. Desde los 1.800 aparece el
+      bosque subalpino, con hayas, robles y arces del Cáucaso y abedules, hasta que el abedular marca el
+      límite del arbolado hacia los 2.300 metros. Los rododendros de hoja perenne siguen subiendo hasta los
+      2.700.
+
+
+      El agua recorre el conjunto en ríos de montaña como el Matsimistskali, que hace de frontera, o el
+      Lagodekhistskali. En las terrazas de las riberas crecen alisos, en las alturas hay lagos glaciares y
+      también brotan manantiales sulfurosos.
+
+
+      Se conocen unas 1.100 especies de plantas. Algunas llevan el nombre del lugar, como la genciana y la
+      campanilla de invierno de Lagodekhi, y la peonía de flor amarilla dedicada al naturalista Mlokosiewicz.
+      Los hongos forman otro mundo, con unas 230 especies de gran tamaño, entre ellas boletos, rebozuelos,
+      setas de ostra y un rebozuelo del Cáucaso que en Georgia solo se conoce en esta reserva.
+    wildlife: >-
+      El [ciervo rojo](/especie/cervus_elaphus/), el [lince](/especie/lynx_lynx/), el
+      [lobo](/especie/canis_lupus/) y el [oso pardo](/especie/ursus_arctos/) figuran entre los mamíferos
+      registrados. En el bosque caducifolio abunda el [corzo](/especie/capreolus_capreolus/) y en las
+      arboledas el [jabalí](/especie/sus_scrofa/), presas que sostienen a los grandes depredadores. Más arriba
+      viven el [rebeco](/especie/rupicapra_rupicapra/) y el tur oriental. Zorros, martas y gatos monteses
+      completan la fauna.
+
+
+      Los pastos alpinos son territorio de [quebrantahuesos](/especie/gypaetus_barbatus/), [águila
+      real](/especie/aquila_chrysaetos/), [águila imperial oriental](/especie/aquila_heliaca/) y buitres. Allí
+      están también el perdigallo del Cáucaso y el gallo lira caucásico, y por las laderas se mueven bandos de
+      perdices. El [treparriscos](/especie/tichodroma_muraria/), de alas rojas, pasa la estación cálida en la
+      montaña y solo en invierno baja al llano. En el bosque se oyen oropéndolas, carboneros, pinzones, cucos
+      y pájaros carpinteros.
+
+
+      La reserva es además un lugar destacado para los anfibios, con especies como el sapillo del Cáucaso.
+    visit: >-
+      La reserva gestionada tiene senderos que puedes recorrer a pie. Tres salen del centro de visitantes: el
+      de la cascada del Gallo Lira, de 10 kilómetros y entre 4 y 5 horas; el del Gato Montés, de 11 kilómetros
+      y entre 4 y 5 horas, y el de Ludwik Młokosiewicz, de 9 kilómetros y entre 2 y 3 horas. Los tres figuran
+      como fáciles. El de la cascada de Ninoskhevi parte del centro de información de Gurgeniani: son 12
+      kilómetros, entre 5 y 6 horas, de dificultad moderada.
+    history: >-
+      El valle guarda restos de poblamiento y enterramientos de la Edad del Bronce, pero la historia de la
+      reserva lleva el nombre de Ludwik Mlokosiewicz. Nacido en Varsovia en 1831, llegó a Lagodekhi en 1853
+      como militar y acabó viviendo allí, en una casa en el bosque, como inspector forestal. Estudió la flora
+      y la fauna durante décadas, descubrió decenas de especies, entre ellas el gallo lira caucásico, y desde
+      1889 pidió que se protegiera el monte.
+
+
+      La declaración llegó en 1912, tres años después de su muerte, impulsada también por la Sociedad
+      Geográfica Imperial Rusa y el geobotánico Nikolái Kuznetsov, que pidieron dejar de cortar leña en el
+      bosque. La reserva volvió a declararse en 1929 y en 1951 fue la única reserva estricta que se mantuvo en
+      Georgia.
+    before: >-
+      El centro de visitantes, en la entrada principal, abre todos los días de 9:00 a 18:00 e informa de
+      tarifas, normas y rutas. Para entrar en la zona fronteriza necesitas un permiso previo de la Policía de
+      Fronteras.
+  en:
+    intro: >-
+      At Lagodekhi altitude arranges a world of forests with room for large mammals. In the far north-east of
+      Georgia, on the southern slope of the Greater Caucasus and next to Dagestan and Azerbaijan, the land
+      rises from about 590 to 3,500 metres.
+
+
+      Its state reserve, created in 1912, was the first on Georgian territory. Today the protected complex
+      combines that strict reserve, of 19,755 hectares, with an adjoining managed reserve.
+    landscape: >-
+      The lower ground carries hornbeam and oak, with mixed forests of hornbeam and beech. Between 850 and
+      1,700 metres beech forest dominates, mixed with hornbeam, Georgian oak, ash and lime. From 1,800 the
+      subalpine forest appears, with beech, Caucasian oaks and maples and birches, until birch wood marks the
+      tree line at around 2,300 metres. Evergreen rhododendrons climb on to 2,700.
+
+
+      Water runs through the area in mountain rivers such as the Matsimistskali, which forms a border, or the
+      Lagodekhistskali. Alders grow on the riverside terraces, there are glacial lakes higher up and sulphur
+      springs rise too.
+
+
+      Some 1,100 plant species are known. Some carry the name of the place, like the Lagodekhi gentian and the
+      Lagodekhi snowdrop, and there is the yellow-flowered peony dedicated to the naturalist Młokosiewicz.
+      Fungi form another world, with about 230 species of larger fungi, among them boletes, chanterelles,
+      oyster mushrooms and a Caucasian chanterelle that in Georgia is known only from this reserve.
+    wildlife: >-
+      The [red deer](/especie/cervus_elaphus/), the [lynx](/especie/lynx_lynx/), the
+      [wolf](/especie/canis_lupus/) and the [brown bear](/especie/ursus_arctos/) are among the recorded
+      mammals. [Roe deer](/especie/capreolus_capreolus/) are abundant in the deciduous forest and [wild
+      boar](/especie/sus_scrofa/) in the groves, prey that sustains the large predators. Higher up live the
+      [chamois](/especie/rupicapra_rupicapra/) and the East Caucasian tur. Foxes, martens and wild cats
+      complete the fauna.
+
+
+      The alpine pastures are the territory of the [bearded vulture](/especie/gypaetus_barbatus/), the [golden
+      eagle](/especie/aquila_chrysaetos/), the [eastern imperial eagle](/especie/aquila_heliaca/) and
+      vultures. The Caucasian snowcock and the Caucasian black grouse are there too, and coveys of partridges
+      move across the slopes. The red-winged [wallcreeper](/especie/tichodroma_muraria/) spends the warm
+      season in the mountains and only in winter drops to the plain. In the forest you hear golden orioles,
+      tits, chaffinches, cuckoos and woodpeckers.
+
+
+      The reserve is also an outstanding place for amphibians, with species such as the Caucasian parsley
+      frog.
+    visit: >-
+      The managed reserve has trails you can walk. Three start at the visitor centre: the Black Grouse
+      Waterfall Trail, 10 kilometres and 4 to 5 hours; the Forest Cat Trail, 11 kilometres and 4 to 5 hours;
+      and the Ludwik Młokosiewicz Trail, 9 kilometres and 2 to 3 hours. All three are rated easy. The
+      Ninoskhevi Waterfall Trail starts at the Gurgeniani information centre: 12 kilometres, 5 to 6 hours,
+      moderate difficulty.
+    history: >-
+      The valley holds traces of Bronze Age settlement and burials, but the story of the reserve bears the
+      name of Ludwik Młokosiewicz. Born in Warsaw in 1831, he came to Lagodekhi in 1853 as a soldier and ended
+      up living there, in a house in the forest, as a forest inspector. He studied the flora and fauna for
+      decades, discovered dozens of species, among them the Caucasian black grouse, and from 1889 called for
+      the forest to be protected.
+
+
+      The designation came in 1912, three years after his death, also driven by the Imperial Russian
+      Geographical Society and the geobotanist Nikolai Kuznetsov, who asked for an end to firewood cutting in
+      the forest. The reserve was declared again in 1929, and in 1951 it was the only strict reserve retained
+      in Georgia.
+    before: >-
+      The visitor centre, at the main entrance, opens every day from 9:00 to 18:00 and gives information on
+      fees, rules and routes. To enter the border zone you need a permit from the Border Police in advance.
+  fr:
+    intro: >-
+      À Lagodekhi, l'altitude ordonne un monde de forêts où de grands mammifères trouvent place. À l'extrême
+      nord-est de la Géorgie, sur le versant sud du Grand Caucase et aux portes du Daghestan et de
+      l'Azerbaïdjan, le terrain s'élève d'environ 590 à 3 500 mètres.
+
+
+      Sa réserve d'État, créée en 1912, fut la première du territoire géorgien. Aujourd'hui l'ensemble protégé
+      associe cette réserve intégrale, de 19 755 hectares, à une réserve gérée voisine.
+    landscape: >-
+      La partie basse porte des charmes et des chênes, avec des forêts mêlées de charme et de hêtre. Entre 850
+      et 1 700 mètres domine la hêtraie, mêlée de charme, de chêne de Géorgie, de frêne et de tilleul. À
+      partir de 1 800 apparaît la forêt subalpine, avec hêtres, chênes et érables du Caucase et bouleaux,
+      jusqu'à ce que la boulaie marque la limite des arbres vers 2 300 mètres. Les rhododendrons à feuilles
+      persistantes montent encore jusqu'à 2 700.
+
+
+      L'eau parcourt l'ensemble dans des rivières de montagne comme le Matsimistskali, qui sert de frontière,
+      ou le Lagodekhistskali. Des aulnes poussent sur les terrasses des berges, on trouve des lacs glaciaires
+      en altitude et des sources sulfureuses jaillissent aussi.
+
+
+      On connaît quelque 1 100 espèces de plantes. Certaines portent le nom du lieu, comme la gentiane et le
+      perce-neige de Lagodekhi, ainsi que la pivoine à fleurs jaunes dédiée au naturaliste Młokosiewicz. Les
+      champignons forment un autre monde, avec environ 230 espèces de grande taille, parmi lesquelles des
+      bolets, des girolles, des pleurotes et une girolle du Caucase qui n'est connue en Géorgie que dans cette
+      réserve.
+    wildlife: >-
+      Le [cerf élaphe](/especie/cervus_elaphus/), le [lynx](/especie/lynx_lynx/), le
+      [loup](/especie/canis_lupus/) et l'[ours brun](/especie/ursus_arctos/) figurent parmi les mammifères
+      signalés. Le [chevreuil](/especie/capreolus_capreolus/) abonde dans la forêt de feuillus et le
+      [sanglier](/especie/sus_scrofa/) dans les bosquets, des proies qui font vivre les grands prédateurs.
+      Plus haut vivent le [chamois](/especie/rupicapra_rupicapra/) et le tur du Caucase oriental. Renards,
+      martes et chats sauvages complètent la faune.
+
+
+      Les pâturages alpins sont le domaine du [gypaète barbu](/especie/gypaetus_barbatus/), de l'[aigle
+      royal](/especie/aquila_chrysaetos/), de l'[aigle impérial oriental](/especie/aquila_heliaca/) et des
+      vautours. On y trouve aussi le tétraogalle et le tétras du Caucase, et des compagnies de perdrix
+      parcourent les versants. Le [tichodrome échelette](/especie/tichodroma_muraria/), aux ailes rouges,
+      passe la saison chaude en montagne et ne descend en plaine qu'en hiver. Dans la forêt on entend loriots,
+      mésanges, pinsons, coucous et pics.
+
+
+      La réserve est en outre un lieu remarquable pour les amphibiens, avec des espèces comme le pélodyte du
+      Caucase.
+    visit: >-
+      La réserve gérée propose des sentiers à parcourir à pied. Trois partent du centre d'accueil : celui de
+      la cascade du Tétras, 10 kilomètres et de 4 à 5 heures ; celui du Chat forestier, 11 kilomètres et de 4
+      à 5 heures ; et celui de Ludwik Młokosiewicz, 9 kilomètres et de 2 à 3 heures. Tous trois sont classés
+      faciles. Le sentier de la cascade de Ninoskhevi part du centre d'information de Gurgeniani : 12
+      kilomètres, de 5 à 6 heures, difficulté modérée.
+    history: >-
+      La vallée conserve des traces d'habitat et des sépultures de l'âge du bronze, mais l'histoire de la
+      réserve porte le nom de Ludwik Młokosiewicz. Né à Varsovie en 1831, il arriva à Lagodekhi en 1853 comme
+      militaire et finit par y vivre, dans une maison en forêt, en tant qu'inspecteur forestier. Il étudia la
+      flore et la faune pendant des décennies, découvrit des dizaines d'espèces, dont le tétras du Caucase, et
+      demanda dès 1889 la protection du massif.
+
+
+      La création intervint en 1912, trois ans après sa mort, portée aussi par la Société impériale russe de
+      géographie et le géobotaniste Nikolaï Kouznetsov, qui demandèrent l'arrêt de la coupe de bois de
+      chauffage en forêt. La réserve fut de nouveau proclamée en 1929 et, en 1951, elle fut la seule réserve
+      intégrale maintenue en Géorgie.
+    before: >-
+      Le centre d'accueil, à l'entrée principale, ouvre tous les jours de 9:00 à 18:00 et renseigne sur les
+      tarifs, les règles et les itinéraires. Pour entrer dans la zone frontalière, il faut un permis préalable
+      de la police des frontières.
+  de:
+    intro: >-
+      In Lagodechi ordnet die Höhe eine Waldwelt, in der große Säugetiere Platz finden. Im äußersten Nordosten
+      Georgiens, an der Südseite des Großen Kaukasus und an der Grenze zu Dagestan und Aserbaidschan, steigt
+      das Gelände von etwa 590 auf 3.500 Meter.
+
+
+      Das 1912 geschaffene staatliche Reservat war das erste auf georgischem Gebiet. Heute verbindet der
+      Schutzkomplex dieses strenge Reservat mit 19.755 Hektar und ein angrenzendes bewirtschaftetes Reservat.
+    landscape: >-
+      In den unteren Lagen wachsen Hainbuchen und Eichen sowie Mischwälder aus Hainbuche und Buche. Zwischen
+      850 und 1.700 Metern herrscht Buchenwald vor, durchmischt mit Hainbuche, Georgischer Eiche, Esche und
+      Linde. Ab 1.800 erscheint der subalpine Wald mit Buchen, kaukasischen Eichen und Ahornen und Birken, bis
+      der Birkenwald gegen 2.300 Meter die Baumgrenze markiert. Immergrüne Rhododendren steigen noch bis
+      2.700.
+
+
+      Das Wasser durchzieht das Gebiet in Bergflüssen wie dem Matsimistskali, der als Grenze dient, oder dem
+      Lagodechiszqali. Auf den Uferterrassen wachsen Erlen, in der Höhe liegen Gletscherseen, und auch
+      Schwefelquellen treten aus.
+
+
+      Bekannt sind rund 1.100 Pflanzenarten. Manche tragen den Namen des Ortes, wie der Lagodechi-Enzian und
+      das Lagodechi-Schneeglöckchen, dazu kommt die gelb blühende Pfingstrose, die dem Naturforscher
+      Młokosiewicz gewidmet ist. Die Pilze bilden eine eigene Welt mit etwa 230 Großpilzarten, darunter
+      Röhrlinge, Pfifferlinge, Austernseitlinge und ein Kaukasus-Pfifferling, der in Georgien nur aus diesem
+      Reservat bekannt ist.
+    wildlife: >-
+      [Rothirsch](/especie/cervus_elaphus/), [Luchs](/especie/lynx_lynx/), [Wolf](/especie/canis_lupus/) und
+      [Braunbär](/especie/ursus_arctos/) gehören zu den nachgewiesenen Säugetieren. Im Laubwald ist das
+      [Reh](/especie/capreolus_capreolus/) häufig, in den Gehölzen das [Wildschwein](/especie/sus_scrofa/),
+      Beute, von der die großen Raubtiere leben. Weiter oben leben [Gämse](/especie/rupicapra_rupicapra/) und
+      Ostkaukasischer Tur. Füchse, Marder und Wildkatzen vervollständigen die Fauna.
+
+
+      Die alpinen Weiden sind das Revier von [Bartgeier](/especie/gypaetus_barbatus/),
+      [Steinadler](/especie/aquila_chrysaetos/), [Kaiseradler](/especie/aquila_heliaca/) und Geiern. Dort
+      leben auch Kaukasus-Königshuhn und Kaukasus-Birkhuhn, und Trupps von Steinhühnern ziehen über die Hänge.
+      Der rotflügelige [Mauerläufer](/especie/tichodroma_muraria/) verbringt die warme Jahreszeit im Gebirge
+      und kommt nur im Winter in die Ebene. Im Wald hört man Pirole, Meisen, Buchfinken, Kuckucke und Spechte.
+
+
+      Das Reservat ist zudem ein herausragender Ort für Amphibien, mit Arten wie dem Kaukasischen
+      Schlammtaucher.
+    visit: >-
+      Im bewirtschafteten Schutzgebiet gibt es Wanderwege. Drei beginnen am Besucherzentrum: der Weg zum
+      Birkhuhn-Wasserfall mit 10 Kilometern und 4 bis 5 Stunden, der Wildkatzenweg mit 11 Kilometern und 4 bis
+      5 Stunden und der Ludwik-Młokosiewicz-Weg mit 9 Kilometern und 2 bis 3 Stunden. Alle drei gelten als
+      leicht. Der Weg zum Ninoskhevi-Wasserfall startet am Informationszentrum Gurgeniani: 12 Kilometer, 5 bis
+      6 Stunden, mittelschwer.
+    history: >-
+      Das Tal birgt Spuren bronzezeitlicher Besiedlung und Gräber, doch die Geschichte des Reservats trägt den
+      Namen Ludwik Młokosiewicz. 1831 in Warschau geboren, kam er 1853 als Soldat nach Lagodechi und lebte
+      schließlich dort, in einem Haus im Wald, als Forstinspektor. Jahrzehntelang erforschte er Flora und
+      Fauna, entdeckte Dutzende Arten, darunter das Kaukasus-Birkhuhn, und forderte seit 1889 den Schutz des
+      Waldes.
+
+
+      Die Ausweisung kam 1912, drei Jahre nach seinem Tod, vorangetrieben auch von der Kaiserlich Russischen
+      Geographischen Gesellschaft und dem Geobotaniker Nikolai Kusnezow, die ein Ende des Brennholzschlags im
+      Wald verlangten. 1929 wurde das Reservat erneut ausgewiesen, und 1951 war es das einzige strenge
+      Reservat, das in Georgien bestehen blieb.
+    before: >-
+      Das Besucherzentrum am Haupteingang ist täglich von 9:00 bis 18:00 Uhr geöffnet und informiert über
+      Gebühren, Regeln und Routen. Für die Grenzzone brauchst du vorab eine Genehmigung der Grenzpolizei.
+  it:
+    intro: >-
+      A Lagodekhi l'altitudine ordina un mondo di foreste dove trovano posto i grandi mammiferi. All'estremo
+      nord-est della Georgia, sul versante sud del Grande Caucaso e accanto a Daghestan e Azerbaigian, il
+      terreno sale da circa 590 a 3.500 metri.
+
+
+      La sua riserva statale, creata nel 1912, fu la prima del territorio georgiano. Oggi il complesso
+      protetto unisce quella riserva integrale, di 19.755 ettari, a una riserva gestita contigua.
+    landscape: >-
+      Nella parte bassa crescono carpini e querce, con boschi misti di carpino e faggio. Tra gli 850 e i 1.700
+      metri domina la faggeta, mescolata a carpino, quercia di Georgia, frassino e tiglio. Dai 1.800 compare
+      il bosco subalpino, con faggi, querce e aceri del Caucaso e betulle, finché il betulleto segna il limite
+      degli alberi verso i 2.300 metri. I rododendri sempreverdi salgono ancora fino ai 2.700.
+
+
+      L'acqua percorre il complesso in fiumi di montagna come il Matsimistskali, che fa da confine, o il
+      Lagodekhistskali. Sui terrazzi delle rive crescono ontani, in quota ci sono laghi glaciali e sgorgano
+      anche sorgenti sulfuree.
+
+
+      Si conoscono circa 1.100 specie di piante. Alcune portano il nome del luogo, come la genziana e il
+      bucaneve di Lagodekhi, e c'è la peonia a fiore giallo dedicata al naturalista Młokosiewicz. I funghi
+      formano un altro mondo, con circa 230 specie di grandi dimensioni, tra cui porcini, finferli, pleuroti e
+      un finferlo del Caucaso che in Georgia si conosce solo in questa riserva.
+    wildlife: >-
+      Il [cervo rosso](/especie/cervus_elaphus/), la [lince](/especie/lynx_lynx/), il
+      [lupo](/especie/canis_lupus/) e l'[orso bruno](/especie/ursus_arctos/) figurano tra i mammiferi
+      segnalati. Nel bosco di latifoglie abbonda il [capriolo](/especie/capreolus_capreolus/) e nelle
+      boscaglie il [cinghiale](/especie/sus_scrofa/), prede che sostengono i grandi predatori. Più in alto
+      vivono il [camoscio](/especie/rupicapra_rupicapra/) e il tur orientale. Volpi, martore e gatti selvatici
+      completano la fauna.
+
+
+      I pascoli alpini sono territorio del [gipeto](/especie/gypaetus_barbatus/), dell'[aquila
+      reale](/especie/aquila_chrysaetos/), dell'[aquila imperiale orientale](/especie/aquila_heliaca/) e degli
+      avvoltoi. Vi si trovano anche il tetraogallo e il fagiano di monte del Caucaso, e brigate di coturnici
+      si muovono sui versanti. Il [picchio muraiolo](/especie/tichodroma_muraria/), dalle ali rosse, passa la
+      stagione calda in montagna e solo d'inverno scende in pianura. Nel bosco si sentono rigogoli, cince,
+      fringuelli, cuculi e picchi.
+
+
+      La riserva è inoltre un luogo di rilievo per gli anfibi, con specie come il pelodite del Caucaso.
+    visit: >-
+      La riserva gestita ha sentieri da percorrere a piedi. Tre partono dal centro visitatori: quello della
+      cascata del Fagiano di monte, di 10 chilometri e da 4 a 5 ore; quello del Gatto selvatico, di 11
+      chilometri e da 4 a 5 ore; e quello di Ludwik Młokosiewicz, di 9 chilometri e da 2 a 3 ore. Tutti e tre
+      sono classificati facili. Il sentiero della cascata di Ninoskhevi parte dal centro informazioni di
+      Gurgeniani: 12 chilometri, da 5 a 6 ore, difficoltà moderata.
+    history: >-
+      La valle conserva tracce di insediamenti e sepolture dell'Età del bronzo, ma la storia della riserva
+      porta il nome di Ludwik Młokosiewicz. Nato a Varsavia nel 1831, arrivò a Lagodekhi nel 1853 come
+      militare e finì per viverci, in una casa nel bosco, come ispettore forestale. Studiò la flora e la fauna
+      per decenni, scoprì decine di specie, tra cui il fagiano di monte del Caucaso, e dal 1889 chiese che la
+      foresta fosse protetta.
+
+
+      L'istituzione arrivò nel 1912, tre anni dopo la sua morte, sostenuta anche dalla Società geografica
+      imperiale russa e dal geobotanico Nikolaj Kuznetsov, che chiesero di smettere di tagliare legna da
+      ardere nel bosco. La riserva fu di nuovo istituita nel 1929 e nel 1951 fu l'unica riserva integrale
+      mantenuta in Georgia.
+    before: >-
+      Il centro visitatori, all'ingresso principale, apre tutti i giorni dalle 9:00 alle 18:00 e informa su
+      tariffe, regole e percorsi. Per entrare nella zona di confine serve un permesso preventivo della Polizia
+      di frontiera.
+  pt:
+    intro: >-
+      Em Lagodekhi a altitude ordena um mundo de florestas onde cabem grandes mamíferos. No extremo nordeste
+      da Geórgia, na vertente sul do Grande Cáucaso e junto ao Daguestão e ao Azerbaijão, o terreno sobe de
+      cerca de 590 até 3.500 metros.
+
+
+      A sua reserva estatal, criada em 1912, foi a primeira do território georgiano. Hoje o conjunto protegido
+      junta essa reserva integral, de 19.755 hectares, a uma reserva gerida contígua.
+    landscape: >-
+      Na parte baixa crescem carpas e carvalhos, com florestas mistas de carpa e faia. Entre os 850 e os 1.700
+      metros domina o faial, misturado com carpa, carvalho-da-geórgia, freixo e tília. A partir dos 1.800
+      surge a floresta subalpina, com faias, carvalhos e áceres do Cáucaso e bétulas, até que o bosque de
+      bétulas marca o limite do arvoredo por volta dos 2.300 metros. Os rododendros de folha persistente
+      continuam a subir até aos 2.700.
+
+
+      A água percorre o conjunto em rios de montanha como o Matsimistskali, que faz de fronteira, ou o
+      Lagodekhistskali. Nos terraços das margens crescem amieiros, nas alturas há lagos glaciares e brotam
+      também nascentes sulfurosas.
+
+
+      Conhecem-se cerca de 1.100 espécies de plantas. Algumas têm o nome do lugar, como a genciana e o galanto
+      de Lagodekhi, e há a peónia de flor amarela dedicada ao naturalista Młokosiewicz. Os fungos formam outro
+      mundo, com cerca de 230 espécies de grande porte, entre elas boletos, cantarelos, pleurotos e um
+      cantarelo do Cáucaso que na Geórgia só se conhece nesta reserva.
+    wildlife: >-
+      O [veado-vermelho](/especie/cervus_elaphus/), o [lince](/especie/lynx_lynx/), o
+      [lobo](/especie/canis_lupus/) e o [urso-pardo](/especie/ursus_arctos/) figuram entre os mamíferos
+      registados. Na floresta caducifólia abunda o [corço](/especie/capreolus_capreolus/) e nos arvoredos o
+      [javali](/especie/sus_scrofa/), presas que sustentam os grandes predadores. Mais acima vivem a
+      [camurça](/especie/rupicapra_rupicapra/) e o tur oriental. Raposas, martas e gatos-bravos completam a
+      fauna.
+
+
+      As pastagens alpinas são território de [quebra-ossos](/especie/gypaetus_barbatus/),
+      [águia-real](/especie/aquila_chrysaetos/), [águia-imperial-oriental](/especie/aquila_heliaca/) e
+      abutres. Ali estão também o galo-da-neve-do-cáucaso e o galo-lira-do-cáucaso, e pelas encostas movem-se
+      bandos de perdizes. A [trepadeira-dos-muros](/especie/tichodroma_muraria/), de asas vermelhas, passa a
+      estação quente na montanha e só no inverno desce à planície. Na floresta ouvem-se papa-figos, chapins,
+      tentilhões, cucos e pica-paus.
+
+
+      A reserva é ainda um lugar de destaque para os anfíbios, com espécies como o sapinho-do-cáucaso.
+    visit: >-
+      A reserva gerida tem trilhos que podes percorrer a pé. Três partem do centro de visitantes: o da cascata
+      do Galo-lira, com 10 quilómetros e entre 4 e 5 horas; o do Gato-bravo, com 11 quilómetros e entre 4 e 5
+      horas; e o de Ludwik Młokosiewicz, com 9 quilómetros e entre 2 e 3 horas. Os três são classificados como
+      fáceis. O da cascata de Ninoskhevi parte do centro de informação de Gurgeniani: 12 quilómetros, entre 5
+      e 6 horas, de dificuldade moderada.
+    history: >-
+      O vale guarda vestígios de povoamento e sepulturas da Idade do Bronze, mas a história da reserva tem o
+      nome de Ludwik Młokosiewicz. Nascido em Varsóvia em 1831, chegou a Lagodekhi em 1853 como militar e
+      acabou por ali viver, numa casa na floresta, como inspetor florestal. Estudou a flora e a fauna durante
+      décadas, descobriu dezenas de espécies, entre elas o galo-lira-do-cáucaso, e desde 1889 pediu que a
+      floresta fosse protegida.
+
+
+      A declaração chegou em 1912, três anos depois da sua morte, impulsionada também pela Sociedade
+      Geográfica Imperial Russa e pelo geobotânico Nikolai Kuznetsov, que pediram o fim do corte de lenha na
+      floresta. A reserva voltou a ser declarada em 1929 e em 1951 foi a única reserva integral mantida na
+      Geórgia.
+    before: >-
+      O centro de visitantes, na entrada principal, abre todos os dias das 9:00 às 18:00 e informa sobre
+      tarifas, normas e percursos. Para entrar na zona fronteiriça precisas de uma autorização prévia da
+      Polícia de Fronteiras.
+fuentes:
+  - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=47
+    titulo: apa.gov.ge · ProtectedAreaDetails
+    fecha_consulta: '2026-12-27'
+  - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=130
+    titulo: APA · áreas protegidas de Lagodekhi · ProtectedAreaDetails
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Lake_Grdzeli,_Lagodekhi_Protected_Area,_Georgia_02.jpg
+    autor: Giorgi Balakhadze at Wikimedia Foundation Governance Wiki
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

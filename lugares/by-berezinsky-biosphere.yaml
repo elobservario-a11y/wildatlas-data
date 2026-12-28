@@ -1,0 +1,447 @@
+id: by-berezinsky-biosphere
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva de Biosfera de Berezinsky
+  en: Berezinsky Biosphere Reserve
+  fr: Réserve de biosphère de Berezinsky
+  de: Biosphärenreservat Beresinsky
+  it: Riserva della biosfera di Berezinsky
+  pt: Reserva da Biosfera de Berezinsky
+nombre_original: Березинский биосферный заповедник
+alias:
+  - Berezinsky
+  - Berezinskiy
+  - Березинский
+paises:
+  - BY
+region:
+  es: Bielorrusia
+  en: Belarus
+  fr: Biélorussie
+  de: Belarus
+  it: Bielorussia
+  pt: Bielorrússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/3400208
+  nombre_en_la_fuente: Бярэзінскі біясферны запаведнік
+  capa: capas/osm/by-berezinsky-biosphere.geojson
+habitats:
+  - wetland
+  - lake
+  - river_corridor
+designaciones:
+  - biosphere_reserve
+especies:
+  - canis_lupus
+  - bison_bonasus
+  - ursus_arctos
+  - alces_alces
+  - lynx_lynx
+  - castor_fiber
+  - lutra_lutra
+  - ciconia_nigra
+  - grus_grus
+  - pandion_haliaetus
+  - haliaeetus_albicilla
+  - aquila_chrysaetos
+  - falco_peregrinus
+  - bubo_bubo
+  - picoides_tridactylus
+  - bufo_calamita
+  - cygnus_cygnus
+  - pluvialis_apricaria
+valoracion: 4
+enlaces_referencia:
+  - titulo: UNESCO MAB
+    url: https://biodiversity.unesco.org/profile/site/BYBe1978/
+  - titulo: Decreto 439 · 2024
+    url: https://base.spinform.ru/show_doc.fwx?rgn=164654
+resumen:
+  es: Bosques, lagos, ríos y turberas cerca de la divisoria entre el mar Báltico y el mar Negro.
+  en: Forests, lakes, rivers and mires near the watershed between the Baltic and Black Seas.
+  fr: Forêts, lacs, rivières et tourbières près de la ligne de partage entre la Baltique et la mer Noire.
+  de: Wälder, Seen, Flüsse und Moore nahe der Wasserscheide zwischen Ostsee und Schwarzem Meer.
+  it: Foreste, laghi, fiumi e torbiere vicino allo spartiacque tra Mar Baltico e Mar Nero.
+  pt: Florestas, lagos, rios e turfeiras perto da divisória de águas entre o mar Báltico e o mar Negro.
+unico:
+  es: El bosque boreal y el de frondosas se entrelazan con una turbera que permanece sin drenar.
+  en: Boreal and broadleaved forest interweave with a mire that remains undrained.
+  fr: La forêt boréale et la forêt de feuillus s'entremêlent avec une tourbière restée sans drainage.
+  de: Borealer Wald und Laubwald verflechten sich hier mit einem Moor, das nicht entwässert wurde.
+  it: La foresta boreale e quella di latifoglie si intrecciano con una torbiera mai drenata.
+  pt: A floresta boreal e a de folhosas entrelaçam-se com uma turfeira que continua por drenar.
+texto:
+  es:
+    intro: >-
+      En Berezinsky, el norte y el sur del bosque europeo se dan la mano, con el agua siempre cerca. Pinares,
+      turberas y llanuras que se inundan se encajan unas en otras, cerca de la divisoria que reparte las aguas
+      entre el Báltico y el mar Negro.
+    landscape: >-
+      El río Berezina recorre la reserva a lo largo de unos 100 kilómetros, acompañado de decenas de afluentes
+      y arroyos, meandros abandonados, canales y lagos. Estos lagos son ricos en nutrientes y la vegetación va
+      ganándoles terreno con rapidez.
+
+
+      Dominan los grandes pinares, muchos de ellos húmedos y ligados a las turberas. En las partes elevadas
+      del centro y el norte se extienden las turberas altas y de transición, salpicadas de islas de suelo
+      mineral cubiertas de coníferas. Hacia el sur aparecen grandes turberas bajas, entre ellas toda la
+      llanura de inundación del Berezina. En el mosaico forestal, los árboles boreales se alternan con los de
+      hoja ancha, y entre las plantas predominan las que soportan el frío.
+
+
+      En total se cuentan 69 ríos y arroyos, y las turberas suman unas 50.700 hectáreas. En la cuenca del
+      Berezina hay además cuatro grandes lagos unidos entre sí, Olshitsa, Plavno, Manets y Domzheritskoye,
+      rodeados de muchas masas de agua más pequeñas.
+    wildlife: >-
+      Aquí viven cuatro grandes mamíferos: el [bisonte europeo](/especie/bison_bonasus/), el [oso
+      pardo](/especie/ursus_arctos/), el [alce](/especie/alces_alces/) y el [lince
+      boreal](/especie/lynx_lynx/). También están el [lobo](/especie/canis_lupus/), el
+      [castor](/especie/castor_fiber/), la [nutria](/especie/lutra_lutra/) y el tejón.
+
+
+      Se han citado unas 230 especies de aves, de las que 179 crían en la reserva, sobre todo de bosque y de
+      humedal. Entre ellas figuran la [cigüeña negra](/especie/ciconia_nigra/), la [grulla
+      común](/especie/grus_grus/), el [águila pescadora](/especie/pandion_haliaetus/), el [pigargo
+      europeo](/especie/haliaeetus_albicilla/), el [águila real](/especie/aquila_chrysaetos/), el [halcón
+      peregrino](/especie/falco_peregrinus/), el [búho real](/especie/bubo_bubo/) y el [pico
+      tridáctilo](/especie/picoides_tridactylus/). Los anfibios incluyen el [sapo
+      corredor](/especie/bufo_calamita/).
+
+
+      La lista de aves incluye también especies propias de latitudes más frías o de grandes espacios abiertos
+      encharcados, como el [cisne cantor](/especie/cygnus_cygnus/), el [chorlito dorado
+      europeo](/especie/pluvialis_apricaria/) y el lagópodo común. La flora aporta rarezas: aquí se han
+      identificado tres plantas que eran nuevas para Bielorrusia, entre ellas un helecho considerado reliquia,
+      Cystopteris sudetica.
+    history: >-
+      La idea de la reserva partió del científico Anatoli Fediushin, al frente de una comisión que estudiaba
+      el territorio en 1924. El 30 de enero de 1925 quedó creada, y fue una de las primeras reservas naturales
+      de la Unión Soviética. Su misión era proteger y criar animales valiosos, en especial el castor de río.
+      En 1935 se abrieron granjas experimentales para criar castores y alces.
+
+
+      La Segunda Guerra Mundial dejó edificios quemados y destruyó archivos y colecciones científicas. En 1951
+      las autoridades decidieron sustituir la reserva natural por una reserva de caza. En 1958 recuperó su
+      estatuto original, y en 1979 fue declarada reserva de la biosfera.
+
+
+      En los primeros años, entre 1928 y 1930, se emprendió el traslado de 30 caseríos aislados que había en
+      los terrenos protegidos. La superficie creció en 1936 hasta las 67.300 hectáreas, y en 1938 se le
+      restaron 18.700. Mucho después, en 1995, el Consejo de Europa le concedió el Diploma Europeo por su
+      labor de conservación, y en 2010 entró en la lista de humedales Ramsar. Ese mismo año se abrió un paso
+      subterráneo para anfibios bajo una carretera: las muertes en época de migración bajaron de al menos
+      1.500 por semana a no más de cinco.
+  en:
+    intro: >-
+      In Berezinsky, the north and south of the European forest meet, with water always close by. Pine woods,
+      mires and floodplains fit into one another near the watershed that sends rivers either to the Baltic or
+      to the Black Sea.
+    landscape: >-
+      The Berezina River runs through the reserve for about 100 kilometres, accompanied by dozens of
+      tributaries and streams, oxbows, canals and lakes. These lakes are rich in nutrients and vegetation is
+      quickly closing in on them.
+
+
+      Large pine forests dominate, many of them wet and tied to the mires. On the higher ground of the centre
+      and north lie raised and transitional bogs, dotted with islands of mineral soil covered in conifers.
+      Towards the south there are large fens, including the whole Berezina floodplain. In the forest mosaic,
+      boreal trees alternate with broad-leaved ones, and cold-tolerant species prevail among the plants.
+
+
+      In all there are 69 rivers and streams, and the mires add up to about 50,700 hectares. The Berezina
+      basin also holds four large interconnected lakes, Olshitsa, Plavno, Manets and Domzheritskoye,
+      surrounded by many smaller bodies of water.
+    wildlife: >-
+      Four large mammals live here: the [European bison](/especie/bison_bonasus/), the [brown
+      bear](/especie/ursus_arctos/), the [elk](/especie/alces_alces/) and the [Eurasian
+      lynx](/especie/lynx_lynx/). There are also the [wolf](/especie/canis_lupus/), the
+      [beaver](/especie/castor_fiber/), the [otter](/especie/lutra_lutra/) and the badger.
+
+
+      About 230 bird species have been recorded, 179 of them breeding in the reserve, mostly forest and
+      wetland birds. They include the [black stork](/especie/ciconia_nigra/), the [common
+      crane](/especie/grus_grus/), the [osprey](/especie/pandion_haliaetus/), the [white-tailed
+      eagle](/especie/haliaeetus_albicilla/), the [golden eagle](/especie/aquila_chrysaetos/), the [peregrine
+      falcon](/especie/falco_peregrinus/), the [eagle owl](/especie/bubo_bubo/) and the [three-toed
+      woodpecker](/especie/picoides_tridactylus/). Among the amphibians is the [natterjack
+      toad](/especie/bufo_calamita/).
+
+
+      The bird list also includes species typical of colder latitudes or of wide waterlogged open ground, such
+      as the [whooper swan](/especie/cygnus_cygnus/), the [European golden
+      plover](/especie/pluvialis_apricaria/) and the willow grouse. The flora has its own rarities: three
+      plants new to Belarus have been identified here, among them a fern regarded as a relict, Cystopteris
+      sudetica.
+    history: >-
+      The idea of a reserve came from the scientist Anatoly Fedyushin, who headed a commission surveying the
+      area in 1924. It was established on 30 January 1925 and was one of the first nature reserves in the
+      Soviet Union. Its task was to protect and breed valuable animals, especially the river beaver. In 1935
+      experimental farms were opened to breed beavers and elk.
+
+
+      The Second World War left buildings burnt and destroyed archives and scientific collections. In 1951 the
+      authorities decided to replace the nature reserve with a hunting reserve. In 1958 it regained its
+      original status, and in 1979 it was designated a biosphere reserve.
+
+
+      In the early years, between 1928 and 1930, work began on moving 30 isolated farmsteads off the protected
+      land. The area grew to 67,300 hectares in 1936, but lost 18,700 hectares in 1938. Much later, in 1995,
+      the Council of Europe awarded it the European Diploma for its conservation work, and in 2010 it joined
+      the Ramsar list of wetlands. That same year an underpass for amphibians was opened beneath a road:
+      deaths during migration fell from at least 1,500 a week to no more than five.
+  fr:
+    intro: >-
+      À Berezinsky, le nord et le sud de la forêt européenne se rejoignent, l'eau n'étant jamais loin.
+      Pinèdes, tourbières et plaines inondables s'emboîtent près de la ligne de partage des eaux entre la
+      Baltique et la mer Noire.
+    landscape: >-
+      La Bérézina traverse la réserve sur environ 100 kilomètres, accompagnée de dizaines d'affluents et de
+      ruisseaux, de bras morts, de canaux et de lacs. Ces lacs sont riches en nutriments et la végétation les
+      gagne rapidement.
+
+
+      Les grandes pinèdes dominent, souvent humides et liées aux tourbières. Sur les parties élevées du centre
+      et du nord s'étendent des tourbières hautes et de transition, parsemées d'îlots de sol minéral couverts
+      de conifères. Vers le sud apparaissent de vastes bas-marais, dont toute la plaine inondable de la
+      Bérézina. Dans la mosaïque forestière, les arbres boréaux alternent avec les feuillus, et parmi les
+      plantes prédominent celles qui supportent le froid.
+
+
+      On compte au total 69 rivières et ruisseaux, et les tourbières couvrent environ 50 700 hectares. Le
+      bassin de la Berezina abrite aussi quatre grands lacs reliés entre eux, Olshitsa, Plavno, Manets et
+      Domzheritskoïé, entourés de nombreux plans d’eau plus petits.
+    wildlife: >-
+      Quatre grands mammifères vivent ici : le [bison d'Europe](/especie/bison_bonasus/), l'[ours
+      brun](/especie/ursus_arctos/), l'[élan](/especie/alces_alces/) et le [lynx boréal](/especie/lynx_lynx/).
+      On trouve aussi le [loup](/especie/canis_lupus/), le [castor](/especie/castor_fiber/), la
+      [loutre](/especie/lutra_lutra/) et le blaireau.
+
+
+      Environ 230 espèces d'oiseaux ont été recensées, dont 179 nichent dans la réserve, surtout des oiseaux
+      forestiers et de zones humides. Parmi elles figurent la [cigogne noire](/especie/ciconia_nigra/), la
+      [grue cendrée](/especie/grus_grus/), le [balbuzard pêcheur](/especie/pandion_haliaetus/), le [pygargue à
+      queue blanche](/especie/haliaeetus_albicilla/), l'[aigle royal](/especie/aquila_chrysaetos/), le [faucon
+      pèlerin](/especie/falco_peregrinus/), le [grand-duc d'Europe](/especie/bubo_bubo/) et le [pic
+      tridactyle](/especie/picoides_tridactylus/). Les amphibiens comptent le [crapaud
+      calamite](/especie/bufo_calamita/).
+
+
+      La liste des oiseaux comprend aussi des espèces de latitudes plus froides ou de vastes milieux ouverts
+      détrempés, comme le [cygne chanteur](/especie/cygnus_cygnus/), le [pluvier
+      doré](/especie/pluvialis_apricaria/) et le lagopède des saules. La flore a ses raretés : trois plantes
+      nouvelles pour la Biélorussie y ont été identifiées, dont une fougère considérée comme relique,
+      Cystopteris sudetica.
+    history: >-
+      L'idée de la réserve est venue du scientifique Anatoli Fediouchine, à la tête d'une commission qui
+      étudiait le territoire en 1924. Créée le 30 janvier 1925, elle fut l'une des premières réserves
+      naturelles d'Union soviétique. Sa mission était de protéger et d'élever des animaux précieux, en
+      particulier le castor. En 1935, des fermes expérimentales furent ouvertes pour l'élevage de castors et
+      d'élans.
+
+
+      La Seconde Guerre mondiale laissa des bâtiments brûlés et détruisit archives et collections
+      scientifiques. En 1951, les autorités décidèrent de remplacer la réserve naturelle par une réserve de
+      chasse. En 1958, elle retrouva son statut d'origine, puis fut déclarée réserve de biosphère en 1979.
+
+
+      Dans les premières années, entre 1928 et 1930, on entreprit de déplacer 30 fermes isolées situées sur
+      les terres protégées. La superficie a atteint 67 300 hectares en 1936, puis on en a retranché 18 700 en
+      1938. Bien plus tard, en 1995, le Conseil de l’Europe lui a décerné le Diplôme européen pour son action
+      de conservation, et en 2010 elle a rejoint la liste des zones humides Ramsar. La même année, un passage
+      souterrain pour les amphibiens a été ouvert sous une route : la mortalité en période de migration est
+      passée d’au moins 1 500 par semaine à cinq au plus.
+  de:
+    intro: >-
+      In Berezinsky treffen der Norden und der Süden des europäischen Waldes aufeinander, und Wasser ist immer
+      nah. Kiefernwälder, Moore und Überschwemmungsflächen greifen ineinander, nahe der Wasserscheide zwischen
+      Ostsee und Schwarzem Meer.
+    landscape: >-
+      Die Beresina durchfließt das Reservat auf rund 100 Kilometern, begleitet von Dutzenden Nebenflüssen und
+      Bächen, Altarmen, Kanälen und Seen. Die Seen sind nährstoffreich und wachsen rasch zu.
+
+
+      Es dominieren große Kiefernwälder, viele davon feucht und mit den Mooren verbunden. Auf den höheren
+      Lagen in der Mitte und im Norden liegen Hoch- und Übergangsmoore, durchsetzt von Mineralbodeninseln mit
+      Nadelwald. Nach Süden hin folgen große Niedermoore, darunter die gesamte Überschwemmungsaue der
+      Beresina. Im Waldmosaik wechseln boreale Bäume mit Laubbäumen, und unter den Pflanzen überwiegen
+      kälteverträgliche Arten.
+
+
+      Insgesamt gibt es 69 Flüsse und Bäche, und die Moore umfassen rund 50.700 Hektar. Im Einzugsgebiet der
+      Beresina liegen außerdem vier große, miteinander verbundene Seen, Olschiza, Plawno, Manez und
+      Domscheriza-See, umgeben von vielen kleineren Gewässern.
+    wildlife: >-
+      Hier leben vier große Säugetiere: der [Wisent](/especie/bison_bonasus/), der
+      [Braunbär](/especie/ursus_arctos/), der [Elch](/especie/alces_alces/) und der [Eurasische
+      Luchs](/especie/lynx_lynx/). Dazu kommen [Wolf](/especie/canis_lupus/), [Biber](/especie/castor_fiber/),
+      [Fischotter](/especie/lutra_lutra/) und Dachs.
+
+
+      Rund 230 Vogelarten wurden nachgewiesen, 179 davon brüten im Reservat, vor allem Wald- und
+      Feuchtgebietsvögel. Zu ihnen zählen [Schwarzstorch](/especie/ciconia_nigra/),
+      [Kranich](/especie/grus_grus/), [Fischadler](/especie/pandion_haliaetus/),
+      [Seeadler](/especie/haliaeetus_albicilla/), [Steinadler](/especie/aquila_chrysaetos/),
+      [Wanderfalke](/especie/falco_peregrinus/), [Uhu](/especie/bubo_bubo/) und
+      [Dreizehenspecht](/especie/picoides_tridactylus/). Unter den Amphibien ist die
+      [Kreuzkröte](/especie/bufo_calamita/).
+
+
+      Zur Vogelliste gehören auch Arten kälterer Breiten oder weiter nasser Offenflächen, etwa der
+      [Singschwan](/especie/cygnus_cygnus/), der [Goldregenpfeifer](/especie/pluvialis_apricaria/) und das
+      Moorschneehuhn. Auch die Flora hat Besonderheiten: Hier wurden drei für Belarus neue Pflanzen
+      nachgewiesen, darunter ein als Relikt geltender Farn, Cystopteris sudetica.
+    history: >-
+      Die Idee zum Reservat stammte vom Wissenschaftler Anatoli Fedjuschin, der 1924 eine Kommission zur
+      Untersuchung des Gebiets leitete. Am 30. Januar 1925 wurde es gegründet und war eines der ersten
+      Naturreservate der Sowjetunion. Es sollte wertvolle Tiere schützen und vermehren, besonders den Biber.
+      1935 entstanden Versuchsfarmen zur Zucht von Bibern und Elchen.
+
+
+      Im Zweiten Weltkrieg brannten Gebäude nieder, Archive und wissenschaftliche Sammlungen wurden zerstört.
+      1951 beschlossen die Behörden, das Naturreservat durch ein Jagdreservat zu ersetzen. 1958 erhielt es
+      seinen ursprünglichen Status zurück, 1979 wurde es zum Biosphärenreservat erklärt.
+
+
+      In den ersten Jahren, zwischen 1928 und 1930, begann man, 30 Einzelgehöfte aus dem Schutzgebiet
+      umzusiedeln. 1936 wuchs die Fläche auf 67.300 Hektar, 1938 wurden 18.700 wieder abgezogen. Viel später,
+      1995, verlieh der Europarat dem Reservat für seine Schutzarbeit das Europadiplom, und 2010 kam es auf
+      die Ramsar-Liste der Feuchtgebiete. Im selben Jahr wurde unter einer Straße eine Unterführung für
+      Amphibien eröffnet: Die Verluste zur Wanderzeit sanken von mindestens 1.500 pro Woche auf höchstens
+      fünf.
+  it:
+    intro: >-
+      A Berezinsky il nord e il sud della foresta europea si incontrano, con l'acqua sempre vicina. Pinete,
+      torbiere e piane alluvionali si incastrano tra loro presso lo spartiacque che divide il Baltico dal Mar
+      Nero.
+    landscape: >-
+      Il fiume Beresina attraversa la riserva per circa 100 chilometri, accompagnato da decine di affluenti e
+      ruscelli, lanche, canali e laghi. Questi laghi sono ricchi di nutrienti e la vegetazione li sta
+      occupando rapidamente.
+
+
+      Dominano le grandi pinete, molte delle quali umide e legate alle torbiere. Nelle zone più alte del
+      centro e del nord si estendono torbiere alte e di transizione, punteggiate da isole di suolo minerale
+      coperte di conifere. Verso sud compaiono grandi torbiere basse, tra cui l'intera piana alluvionale della
+      Beresina. Nel mosaico forestale gli alberi boreali si alternano alle latifoglie, e tra le piante
+      prevalgono quelle che sopportano il freddo.
+
+
+      In tutto si contano 69 fiumi e torrenti, e le torbiere coprono circa 50.700 ettari. Nel bacino della
+      Berezina si trovano anche quattro grandi laghi collegati tra loro, Olshitsa, Plavno, Manets e
+      Domzheritskoye, circondati da molti specchi d’acqua più piccoli.
+    wildlife: >-
+      Qui vivono quattro grandi mammiferi: il [bisonte europeo](/especie/bison_bonasus/), l'[orso
+      bruno](/especie/ursus_arctos/), l'[alce](/especie/alces_alces/) e la [lince
+      eurasiatica](/especie/lynx_lynx/). Ci sono anche il [lupo](/especie/canis_lupus/), il
+      [castoro](/especie/castor_fiber/), la [lontra](/especie/lutra_lutra/) e il tasso.
+
+
+      Sono state segnalate circa 230 specie di uccelli, di cui 179 nidificano nella riserva, soprattutto
+      specie forestali e di zone umide. Tra queste figurano la [cicogna nera](/especie/ciconia_nigra/), la
+      [gru cenerina](/especie/grus_grus/), il [falco pescatore](/especie/pandion_haliaetus/), l'[aquila di
+      mare](/especie/haliaeetus_albicilla/), l'[aquila reale](/especie/aquila_chrysaetos/), il [falco
+      pellegrino](/especie/falco_peregrinus/), il [gufo reale](/especie/bubo_bubo/) e il [picchio
+      tridattilo](/especie/picoides_tridactylus/). Tra gli anfibi c'è il [rospo
+      calamita](/especie/bufo_calamita/).
+
+
+      L’elenco degli uccelli comprende anche specie di latitudini più fredde o di vasti ambienti aperti
+      impregnati d’acqua, come il [cigno selvatico](/especie/cygnus_cygnus/), il [piviere
+      dorato](/especie/pluvialis_apricaria/) e la pernice bianca nordica. Anche la flora ha le sue rarità: qui
+      sono state identificate tre piante nuove per la Bielorussia, tra cui una felce considerata un relitto,
+      Cystopteris sudetica.
+    history: >-
+      L'idea della riserva venne allo scienziato Anatolij Fedjušin, a capo di una commissione che studiava il
+      territorio nel 1924. Istituita il 30 gennaio 1925, fu una delle prime riserve naturali dell'Unione
+      Sovietica. Il suo compito era proteggere e allevare animali preziosi, in particolare il castoro. Nel
+      1935 si aprirono allevamenti sperimentali di castori e alci.
+
+
+      La Seconda guerra mondiale lasciò edifici bruciati e distrusse archivi e collezioni scientifiche. Nel
+      1951 le autorità decisero di sostituire la riserva naturale con una riserva di caccia. Nel 1958 riebbe
+      lo statuto originario e nel 1979 fu dichiarata riserva della biosfera.
+
+
+      Nei primi anni, tra il 1928 e il 1930, si avviò il trasferimento di 30 fattorie isolate che si trovavano
+      sui terreni protetti. La superficie salì a 67.300 ettari nel 1936, e nel 1938 ne furono sottratti
+      18.700. Molto più tardi, nel 1995, il Consiglio d’Europa le conferì il Diploma europeo per il lavoro di
+      conservazione, e nel 2010 entrò nell’elenco delle zone umide Ramsar. Lo stesso anno fu aperto un
+      sottopasso per anfibi sotto una strada: le morti in periodo di migrazione scesero da almeno 1.500 alla
+      settimana a non più di cinque.
+  pt:
+    intro: >-
+      Em Berezinsky, o norte e o sul da floresta europeia encontram-se, com a água sempre por perto. Pinhais,
+      turfeiras e planícies inundáveis encaixam uns nos outros, junto à linha que separa as águas do Báltico e
+      do mar Negro.
+    landscape: >-
+      O rio Berezina percorre a reserva ao longo de cerca de 100 quilómetros, acompanhado de dezenas de
+      afluentes e ribeiros, meandros abandonados, canais e lagos. Estes lagos são ricos em nutrientes e a
+      vegetação vai ganhando-lhes terreno rapidamente.
+
+
+      Dominam os grandes pinhais, muitos deles húmidos e ligados às turfeiras. Nas zonas mais altas do centro
+      e do norte estendem-se turfeiras altas e de transição, salpicadas de ilhas de solo mineral cobertas de
+      coníferas. Para sul surgem grandes turfeiras baixas, entre elas toda a planície de inundação do
+      Berezina. No mosaico florestal, as árvores boreais alternam com as de folha larga, e entre as plantas
+      predominam as que suportam o frio.
+
+
+      No total contam-se 69 rios e ribeiros, e as turfeiras somam cerca de 50.700 hectares. Na bacia do
+      Berezina há ainda quatro grandes lagos ligados entre si, Olshitsa, Plavno, Manets e Domzheritskoye,
+      rodeados de muitas massas de água mais pequenas.
+    wildlife: >-
+      Aqui vivem quatro grandes mamíferos: o [bisonte-europeu](/especie/bison_bonasus/), o
+      [urso-pardo](/especie/ursus_arctos/), o [alce](/especie/alces_alces/) e o
+      [lince-euroasiático](/especie/lynx_lynx/). Há também o [lobo](/especie/canis_lupus/), o
+      [castor](/especie/castor_fiber/), a [lontra](/especie/lutra_lutra/) e o texugo.
+
+
+      Foram registadas cerca de 230 espécies de aves, das quais 179 nidificam na reserva, sobretudo de
+      floresta e de zonas húmidas. Entre elas estão a [cegonha-preta](/especie/ciconia_nigra/), o
+      [grou-comum](/especie/grus_grus/), a [águia-pesqueira](/especie/pandion_haliaetus/), a
+      [águia-rabalva](/especie/haliaeetus_albicilla/), a [águia-real](/especie/aquila_chrysaetos/), o
+      [falcão-peregrino](/especie/falco_peregrinus/), o [bufo-real](/especie/bubo_bubo/) e o
+      [pica-pau-tridáctilo](/especie/picoides_tridactylus/). Nos anfíbios conta-se o
+      [sapo-corredor](/especie/bufo_calamita/).
+
+
+      A lista de aves inclui também espécies de latitudes mais frias ou de grandes espaços abertos
+      encharcados, como o [cisne-bravo](/especie/cygnus_cygnus/), a
+      [tarambola-dourada](/especie/pluvialis_apricaria/) e o lagópode-comum. A flora também tem raridades:
+      aqui foram identificadas três plantas novas para a Bielorrússia, entre elas um feto considerado
+      relíquia, Cystopteris sudetica.
+    history: >-
+      A ideia da reserva partiu do cientista Anatoli Fediushin, à frente de uma comissão que estudava o
+      território em 1924. Criada a 30 de janeiro de 1925, foi uma das primeiras reservas naturais da União
+      Soviética. A sua missão era proteger e criar animais valiosos, em especial o castor. Em 1935 abriram-se
+      explorações experimentais para criar castores e alces.
+
+
+      A Segunda Guerra Mundial deixou edifícios queimados e destruiu arquivos e coleções científicas. Em 1951
+      as autoridades decidiram substituir a reserva natural por uma reserva de caça. Em 1958 recuperou o
+      estatuto original e em 1979 foi declarada reserva da biosfera.
+
+
+      Nos primeiros anos, entre 1928 e 1930, iniciou-se a deslocação de 30 casais isolados que havia nos
+      terrenos protegidos. A área cresceu para 67.300 hectares em 1936 e, em 1938, foram-lhe retirados 18.700.
+      Muito mais tarde, em 1995, o Conselho da Europa atribuiu-lhe o Diploma Europeu pelo trabalho de
+      conservação, e em 2010 entrou na lista de zonas húmidas Ramsar. Nesse mesmo ano abriu-se uma passagem
+      subterrânea para anfíbios sob uma estrada: as mortes na época de migração desceram de pelo menos 1.500
+      por semana para não mais de cinco.
+fuentes:
+  - url: https://biodiversity.unesco.org/profile/site/BYBe1978/
+    titulo: UNESCO · Berezinsky
+    fecha_consulta: '2026-12-28'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Balota_-_Biarezinski_zapavednik.jpg
+    autor: User:Dalibor
+    licencia: Public domain
+    url_licencia: https://creativecommons.org/publicdomain/mark/1.0/
+    fecha_descarga: '2026-12-27'

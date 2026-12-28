@@ -1,8 +1,8 @@
 # Datos abiertos del Atlas de la Europa Salvaje
 
-Los datos y textos de [wildatlas.eu](https://wildatlas.eu): **568 lugares** de naturaleza bien conservada en 41 países y territorios, **225 especies**, 15 hábitats, sus fuentes, las referencias a sus fotos y las capas de contornos, en seis idiomas (es, en, fr, de, it, pt). El atlas es un proyecto independiente y de afición: sin cuentas, sin cookies y sin publicidad; las visitas se miden con Cloudflare Web Analytics, que no usa cookies ni sigue a nadie entre webs.
+Los datos y textos de [wildatlas.eu](https://wildatlas.eu): **661 lugares** de naturaleza bien conservada en 47 países y territorios, **226 especies**, 15 hábitats, sus fuentes, las referencias a sus fotos y las capas de contornos, en seis idiomas (es, en, fr, de, it, pt). El atlas es un proyecto independiente y de afición: sin cuentas, sin cookies y sin publicidad; las visitas se miden con Cloudflare Web Analytics, que no usa cookies ni sigue a nadie entre webs.
 
-*English: the open data and texts behind wildatlas.eu — 568 well-conserved natural places in 41 countries, 225 species, sources, photo references (never copies) and boundary layers, in six languages. Contributions welcome; see CONTRIBUTING.md.*
+*English: the open data and texts behind wildatlas.eu — 661 well-conserved natural places in 47 countries, 226 species, sources, photo references (never copies) and boundary layers, in six languages. Contributions welcome; see CONTRIBUTING.md.*
 
 ## Qué hay aquí
 
@@ -14,6 +14,12 @@ Los datos y textos de [wildatlas.eu](https://wildatlas.eu): **568 lugares** de n
 | `descargas/` | `lugares.csv` y `lugares.geojson` (generados desde los YAML) | CC BY 4.0 |
 | `capas/cdda/`, `capas/natura2000/` | Contornos de la EEA, simplificados | CC BY (EEA), ver `capas/README.md` |
 | `capas/osm/` | Contornos y puntos de origen OpenStreetMap | **ODbL 1.0**, © OpenStreetMap contributors |
+| `capas/reis/` | Contornos y puntos derivados | REİS, Ministerio de Ecología de Azerbaiyán, CC BY sin versión indicada |
+| `capas/oopt/` | Contornos y puntos derivados | БД по федеральным ООПТ РФ, 2011. © НП "Прозрачный мир", WRI, МСОЭС, ЦОДП. CC BY 3.0. Adjuntar [el acuerdo original](capas/oopt/pa_eula.doc) |
+| `capas/rsis/` | Contorno y punto derivado | Secretaría de la Convención sobre los Humedales, RSIS 2197, CC BY 4.0 |
+
+Los 15 puntos interiores derivados de REİS, OOPT y RSIS en `lugares/` y `descargas/` conservan la atribución y las condiciones de sus capas de origen. Quedan fuera de la licencia general de datos propios. [Fuentes, transformaciones e identificadores](capas/README.md).
+
 | `schema/` | Esquemas JSON de lugares y especies | CC BY 4.0 |
 
 Más detalle en [LICENSE.md](LICENSE.md). Para citar: «Atlas de la Europa Salvaje (wildatlas.eu), El Observario y colaboradores».
@@ -21,7 +27,7 @@ Más detalle en [LICENSE.md](LICENSE.md). Para citar: «Atlas de la Europa Salva
 ## Cosas que conviene saber
 
 - **El estado editorial no es el estado de conservación.** `estado_editorial` dice cuánto se ha revisado la ficha (`pendiente-de-revision`, `en-revision`, `valoracion-revisada`, `desactualizada`), no cómo está el espacio.
-- **Las ubicaciones son orientativas.** Casi todas son un punto o un círculo estimado, no una entrada ni un aparcamiento. Un contorno oficial, cuando existe, está en `capas/`.
+- **Las ubicaciones son orientativas.** Casi todas son un punto o un círculo estimado, no una entrada ni un aparcamiento. Los contornos pueden ser aproximados o históricos. Consulta [las fuentes y limitaciones](capas/README.md).
 - **Los textos están hechos con ayuda de modelos de lenguaje** a partir de fuentes públicas y de las notas de los autores; las traducciones parten del español y pueden tener errores. Si ves uno, corrígelo (ver [CONTRIBUTING.md](CONTRIBUTING.md)).
 - **Las fotos no están aquí.** Cada ficha referencia la página de la foto en Wikimedia Commons con su autor y licencia.
 - **No se publican** citas literales de las fuentes, contactos ni ubicaciones precisas de nidos, madrigueras o dormideros. Ver [POLITICA_EDITORIAL.md](POLITICA_EDITORIAL.md).

@@ -1,0 +1,455 @@
+id: ge-javakheti
+estado_editorial: valoracion-revisada
+nombre:
+  es: Áreas protegidas de Javakheti
+  en: Javakheti Protected Areas
+  fr: Aires protégées de Djavakhétie
+  de: Schutzgebiete von Dschawachetien
+  it: Aree protette di Javakheti
+  pt: Áreas protegidas de Javakheti
+nombre_original: ჯავახეთი
+alias:
+  - Javakheti
+  - Yavakhetia
+paises:
+  - GE
+region:
+  es: Javakheti, Georgia
+  en: Javakheti, Georgia
+  fr: Djavakhétie, Géorgie
+  de: Dschawachetien, Georgien
+  it: Javakheti, Georgia
+  pt: Javakheti, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/10035223,relation/17804779,way/724340656,relation/16858298,way/724340653,relation/10035228,relation/17804778,relation/17804780,relation/14629764,way/724340652
+  nombre_en_la_fuente: Javakheti Protected Areas
+  capa: capas/osm/ge-javakheti.geojson
+habitats:
+  - lake
+  - wetland
+especies:
+  - circus_aeruginosus
+  - lutra_lutra
+  - grus_grus
+  - pelecanus_onocrotalus
+  - pelecanus_crispus
+  - ciconia_ciconia
+  - buteo_rufinus
+  - canis_lupus
+  - aythya_ferina
+valoracion: 2
+enlaces_referencia:
+  - titulo: APA · Javakheti
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=135
+  - titulo: Caucasus Nature Fund · 2024
+    url: https://www.caucasus-naturefund.org/wp-content/uploads/2025/05/Annual-Report_CNF_2024.pdf#page=10
+resumen:
+  es: Lagos y marismas en un altiplano casi sin árboles.
+  en: Lakes and marshes on an almost treeless plateau.
+  fr: Lacs et marais sur un plateau presque sans arbres.
+  de: Seen und Sümpfe auf einer fast baumlosen Hochebene.
+  it: Laghi e paludi su un altopiano quasi senza alberi.
+  pt: Lagos e pântanos num planalto quase sem árvores.
+unico:
+  es: En invierno, las aves acuáticas pasan de los lagos helados a los ríos.
+  en: In winter, waterbirds move from frozen lakes to rivers.
+  fr: L'hiver, les oiseaux d'eau quittent les lacs gelés pour les rivières.
+  de: Im Winter wechseln Wasservögel von zugefrorenen Seen zu den Flüssen.
+  it: In inverno gli uccelli acquatici passano dai laghi gelati ai fiumi.
+  pt: No inverno, as aves aquáticas deixam os lagos gelados e procuram os rios.
+texto:
+  es:
+    intro: >-
+      Javakheti es un altiplano de agua y aves, donde las estaciones transforman el paisaje. En el sur de
+      Georgia, junto a Armenia y Turquía, se levanta entre 1.500 y 2.200 metros, con un clima continental frío
+      y seco.
+
+
+      Sus áreas protegidas se crearon en 2011, en buena parte para conservar lagos esenciales para las aves
+      que crían o están de paso.
+    landscape: >-
+      El altiplano tiene más de 60 lagos y numerosas marismas, rodeados de montañas volcánicas erosionadas,
+      estepas y praderas subalpinas y alpinas. Apenas hay árboles: quedan pequeños fragmentos de bosque
+      natural, el más importante junto al lago Kartsakhi, con abedules, membrilleros, rosales silvestres y
+      frambuesos.
+
+
+      Muchos lagos son someros y sus aguas se calientan bien, lo que favorece una gran abundancia de
+      invertebrados. El Khanchali apenas alcanza 80 cm de profundidad. El Madatapa, a unos 2.108 metros, se
+      hiela casi por completo desde noviembre hasta finales de abril.
+
+
+      En las turberas, las matas de cárices crecen hasta cubrir antiguas zonas de agua abierta.
+
+
+      Los lagos no se parecen entre sí. El Kartsakhi, compartido con Turquía, a unos 1.798 metros, mide 26,6
+      kilómetros cuadrados y alcanza cuatro de profundidad. No tiene desagüe y es bastante más salino que el
+      Madatapa. Aun estando más bajo, es uno de los más fríos de la región y suele permanecer helado de
+      diciembre a finales de marzo.
+    wildlife: >-
+      En el altiplano se ven regularmente más de 200 especies de aves. La [grulla común](/especie/grus_grus/)
+      cría aquí en una población transcaucásica, casi sedentaria, que carece de la mancha roja en la cabeza
+      típica de las grullas europeas. En 2022 se estimaron al menos 19 parejas.
+
+
+      También anidan el [pelícano común](/especie/pelecanus_onocrotalus/) y el [pelícano
+      ceñudo](/especie/pelecanus_crispus/), que buscan peces en los lagos poco profundos, y miles de parejas
+      de gaviota armenia. El tarro canelo se concentra por millares durante la muda. Hay [cigüeñas
+      blancas](/especie/ciconia_ciconia/), agachadizas y cigüeñuelas, y el [aguilucho
+      lagunero](/especie/circus_aeruginosus/) es, junto con el [busardo moro](/especie/buteo_rufinus/), una de
+      las rapaces más comunes.
+
+
+      El altiplano es una gran ruta migratoria, especialmente animada en otoño. Cuando los lagos se hielan,
+      muchas aves acuáticas pasan a los ríos. En 2024 hubo seguimiento de aves acuáticas migratorias.
+
+
+      Entre los mamíferos hay [nutrias](/especie/lutra_lutra/), [lobos](/especie/canis_lupus/), zorros,
+      tejones, liebres, turones jaspeados y hámsteres.
+
+
+      Los lagos reúnen además miles de fochas, ánsares y patos, entre ellos ánades silbones, cercetas
+      carretonas, ánades frisos y [porrones europeos](/especie/aythya_ferina/). En los campos de cereal se
+      oyen codornices y agachadizas. Se conocen 40 especies de mamíferos, con varios roedores propios del
+      Cáucaso, como el topo ciego de Nehring y el hámster turco, que sirven de alimento a otros animales.
+
+
+      El peso del altiplano para Georgia es enorme: toda la población reproductora georgiana de pelícano
+      común, pelícano ceñudo, grulla común, gaviota armenia y cigüeña blanca cría en Javakheti.
+    history: >-
+      El agua de Javakheti ha cambiado por la acción humana. La introducción de carpas y otros peces perjudicó
+      a las especies locales, como la trucha de los lagos. A comienzos de los años 90 se desecó parte del
+      Khanchali para crear pastos, con graves consecuencias para las aves. También se llevaron ratas
+      almizcleras a este lago, y desde allí se extendieron por casi todas las masas de agua del altiplano.
+  en:
+    intro: >-
+      Javakheti is a plateau of water and birds, where the seasons transform the landscape. In southern
+      Georgia, next to Armenia and Turkey, it rises between 1,500 and 2,200 metres, with a cold, dry
+      continental climate.
+
+
+      Its protected areas were created in 2011, largely to conserve lakes essential to breeding and passage
+      birds.
+    landscape: >-
+      The plateau has more than 60 lakes and numerous marshes, surrounded by weathered volcanic mountains,
+      steppes and subalpine and alpine grasslands. There are hardly any trees: small fragments of natural
+      forest remain, the most important beside Lake Kartsakhi, with birches, quinces, wild roses and
+      raspberries.
+
+
+      Many lakes are shallow and their waters warm well, favouring a great abundance of invertebrates.
+      Khanchali is barely 80 cm deep. Madatapa, at about 2,108 metres, freezes almost entirely from November
+      to late April.
+
+
+      In the swamps, sedge tussocks grow until they cover former open water.
+
+
+      The lakes are not alike. Kartsakhi, shared with Turkey, at about 1,798 metres, covers 26.6 square
+      kilometres and reaches four metres in depth. It has no outflow and is considerably saltier than
+      Madatapa. Despite lying lower, it is one of the coldest in the region and usually stays frozen from
+      December to the end of March.
+    wildlife: >-
+      More than 200 bird species are regularly seen on the plateau. The [common crane](/especie/grus_grus/)
+      breeds here as a Transcaucasian population, almost sedentary, that lacks the red head patch typical of
+      European cranes. In 2022 at least 19 pairs were estimated.
+
+
+      The [great white pelican](/especie/pelecanus_onocrotalus/) and the [Dalmatian
+      pelican](/especie/pelecanus_crispus/) also nest, fishing the shallow lakes, as do thousands of pairs of
+      Armenian gulls. Ruddy shelducks gather in thousands during the moult. There are [white
+      storks](/especie/ciconia_ciconia/), snipes and stilts, and the [marsh
+      harrier](/especie/circus_aeruginosus/) is, with the [long-legged buzzard](/especie/buteo_rufinus/), one
+      of the commonest birds of prey.
+
+
+      The plateau is a major migration route, especially lively in autumn. When the lakes freeze, many
+      waterbirds move to the rivers. In 2024 migratory waterbirds were monitored.
+
+
+      Mammals include [otters](/especie/lutra_lutra/), [wolves](/especie/canis_lupus/), foxes, badgers, hares,
+      marbled polecats and hamsters.
+
+
+      The lakes also gather thousands of coots, geese and ducks, among them wigeon, garganey, gadwall and
+      [common pochard](/especie/aythya_ferina/). In the cereal fields quail and snipe can be heard. Some 40
+      species of mammals are known, including several Caucasian rodents, such as Nehring’s blind mole rat and
+      the Turkish hamster, which provide food for other animals.
+
+
+      The plateau matters enormously for Georgia: Georgia’s entire breeding populations of white pelican,
+      Dalmatian pelican, common crane, Armenian gull and white stork are found in Javakheti.
+    history: >-
+      Human action has changed the waters of Javakheti. The introduction of carp and other fish harmed local
+      species, such as the lake trout. In the early 90s part of Khanchali was drained to create grassland,
+      with serious consequences for the birds. Muskrats were also brought to this lake, and from there they
+      spread to almost all the water bodies of the plateau.
+  fr:
+    intro: >-
+      Javakheti est un haut plateau d’eau et d’oiseaux, où les saisons transforment le paysage. Dans le sud de
+      la Géorgie, près de l’Arménie et de la Turquie, il s’élève entre 1 500 et 2 200 mètres, sous un climat
+      continental froid et sec.
+
+
+      Ses aires protégées ont été créées en 2011, en grande partie pour conserver des lacs essentiels aux
+      oiseaux nicheurs et de passage.
+    landscape: >-
+      Le plateau compte plus de 60 lacs et de nombreux marais, entourés de montagnes volcaniques érodées, de
+      steppes et de pelouses subalpines et alpines. Les arbres sont presque absents : il reste de petits
+      fragments de forêt naturelle, le plus important près du lac Kartsakhi, avec des bouleaux, des
+      cognassiers, des églantiers et des framboisiers.
+
+
+      Beaucoup de lacs sont peu profonds et leurs eaux se réchauffent bien, ce qui favorise une grande
+      abondance d’invertébrés. Le Khanchali atteint à peine 80 cm de profondeur. Le Madatapa, à environ 2 108
+      mètres, gèle presque entièrement de novembre à la fin avril.
+
+
+      Dans les marais, les touradons de laîches se développent jusqu’à recouvrir d’anciennes eaux libres.
+
+
+      Les lacs ne se ressemblent pas. Le Kartsakhi, partagé avec la Turquie, vers 1 798 mètres, couvre 26,6
+      kilomètres carrés et atteint quatre mètres de profondeur. Sans exutoire, il est nettement plus salé que
+      le Madatapa. Bien que situé plus bas, c’est l’un des plus froids de la région et il reste généralement
+      gelé de décembre à fin mars.
+    wildlife: >-
+      Plus de 200 espèces d’oiseaux sont régulièrement observées sur le plateau. La [grue
+      cendrée](/especie/grus_grus/) y niche sous la forme d’une population transcaucasienne, presque
+      sédentaire, dépourvue de la tache rouge sur la tête propre aux grues d’Europe. En 2022, on a estimé au
+      moins 19 couples.
+
+
+      Le [pélican blanc](/especie/pelecanus_onocrotalus/) et le [pélican frisé](/especie/pelecanus_crispus/)
+      nichent aussi et pêchent dans les lacs peu profonds, tout comme des milliers de couples de goélands
+      d’Arménie. Les tadornes casarcas se rassemblent par milliers pendant la mue. On trouve des [cigognes
+      blanches](/especie/ciconia_ciconia/), des bécassines et des échasses, et le [busard des
+      roseaux](/especie/circus_aeruginosus/) est, avec la [buse féroce](/especie/buteo_rufinus/), l’un des
+      rapaces les plus communs.
+
+
+      Le plateau est une grande voie migratoire, particulièrement animée en automne. Quand les lacs gèlent,
+      beaucoup d’oiseaux d’eau gagnent les rivières. En 2024, les oiseaux d’eau migrateurs ont fait l’objet
+      d’un suivi.
+
+
+      Parmi les mammifères figurent des [loutres](/especie/lutra_lutra/), des [loups](/especie/canis_lupus/),
+      des renards, des blaireaux, des lièvres, des putois marbrés et des hamsters.
+
+
+      Les lacs rassemblent aussi des milliers de foulques, d’oies et de canards, parmi lesquels des canards
+      siffleurs, des sarcelles d’été, des canards chipeaux et des [fuligules
+      milouins](/especie/aythya_ferina/). Dans les champs de céréales, on entend la caille et la bécassine. On
+      connaît 40 espèces de mammifères, dont plusieurs rongeurs du Caucase, comme le rat-taupe de Nehring et
+      le hamster turc, qui nourrissent d’autres animaux.
+
+
+      Le poids du plateau pour la Géorgie est considérable : la totalité des populations nicheuses géorgiennes
+      de pélican blanc, de pélican frisé, de grue cendrée, de goéland d’Arménie et de cigogne blanche se
+      trouve en Djavakhétie.
+    history: >-
+      L’action humaine a modifié les eaux du Javakheti. L’introduction de carpes et d’autres poissons a nui
+      aux espèces locales, comme la truite des lacs. Au début des années 90, une partie du Khanchali a été
+      asséchée pour créer des pâturages, avec de graves conséquences pour les oiseaux. Des rats musqués ont
+      aussi été introduits dans ce lac, d’où ils ont gagné presque toutes les eaux du plateau.
+  de:
+    intro: >-
+      Javakheti ist eine Hochebene des Wassers und der Vögel, deren Landschaft sich mit den Jahreszeiten
+      verwandelt. Im Süden Georgiens, neben Armenien und der Türkei, liegt sie zwischen 1.500 und 2.200
+      Metern, mit kaltem, trockenem Kontinentalklima.
+
+
+      Ihre Schutzgebiete wurden 2011 eingerichtet, vor allem um Seen zu bewahren, die für Brut- und Zugvögel
+      unentbehrlich sind.
+    landscape: >-
+      Die Hochebene besitzt mehr als 60 Seen und zahlreiche Sümpfe, umgeben von verwitterten Vulkanbergen,
+      Steppen sowie subalpinen und alpinen Matten. Bäume gibt es kaum: Erhalten sind kleine Reste natürlichen
+      Waldes, der wichtigste am Kartsakhi-See, mit Birken, Quitten, Wildrosen und Himbeeren.
+
+
+      Viele Seen sind flach und erwärmen sich gut, was eine große Fülle wirbelloser Tiere begünstigt. Der
+      Khanchali ist kaum 80 cm tief. Der Madatapa auf etwa 2.108 Metern friert von November bis Ende April
+      fast vollständig zu.
+
+
+      In den Sümpfen wachsen Seggenbulte, bis sie einst offene Wasserflächen bedecken.
+
+
+      Die Seen gleichen einander nicht. Der mit der Türkei geteilte Kartsakhi auf etwa 1.798 Metern misst 26,6
+      Quadratkilometer und wird vier Meter tief. Er hat keinen Abfluss und ist deutlich salziger als der
+      Madatapa. Obwohl er tiefer liegt, ist er einer der kältesten der Region und bleibt meist von Dezember
+      bis Ende März zugefroren.
+    wildlife: >-
+      Mehr als 200 Vogelarten werden regelmäßig auf der Hochebene beobachtet. Der
+      [Kranich](/especie/grus_grus/) brütet hier in einer transkaukasischen, fast ortstreuen Population, der
+      der rote Kopffleck der europäischen Kraniche fehlt. 2022 wurden mindestens 19 Paare geschätzt.
+
+
+      Auch [Rosapelikan](/especie/pelecanus_onocrotalus/) und [Krauskopfpelikan](/especie/pelecanus_crispus/)
+      nisten und fischen in den flachen Seen, ebenso Tausende Paare der Armeniermöwe. Rostgänse sammeln sich
+      während der Mauser zu Tausenden. Es gibt [Weißstörche](/especie/ciconia_ciconia/), Bekassinen und
+      Stelzenläufer, und die [Rohrweihe](/especie/circus_aeruginosus/) gehört mit dem
+      [Adlerbussard](/especie/buteo_rufinus/) zu den häufigsten Greifvögeln.
+
+
+      Die Hochebene ist eine bedeutende Zugroute, besonders belebt im Herbst. Wenn die Seen zufrieren, weichen
+      viele Wasservögel auf die Flüsse aus. 2024 wurden ziehende Wasservögel erfasst.
+
+
+      Zu den Säugetieren gehören [Fischotter](/especie/lutra_lutra/), [Wölfe](/especie/canis_lupus/), Füchse,
+      Dachse, Hasen, Tigeriltisse und Hamster.
+
+
+      An den Seen sammeln sich außerdem Tausende Blässhühner, Gänse und Enten, darunter Pfeifenten, Knäkenten,
+      Schnatterenten und [Tafelenten](/especie/aythya_ferina/). In den Getreidefeldern hört man Wachteln und
+      Bekassinen. Bekannt sind 40 Säugetierarten, darunter mehrere kaukasische Nagetiere wie Nehrings
+      Blindmaus und der Türkische Hamster, die anderen Tieren als Nahrung dienen.
+
+
+      Für Georgien hat das Hochland enormes Gewicht: Die gesamten georgischen Brutbestände von Rosapelikan,
+      Krauskopfpelikan, Kranich, Armeniermöwe und Weißstorch leben in Dschawachetien.
+    history: >-
+      Der Mensch hat die Gewässer von Javakheti verändert. Das Aussetzen von Karpfen und anderen Fischen
+      schadete heimischen Arten wie der Seeforelle. Anfang der 90er Jahre wurde ein Teil des Khanchali für
+      Grünland trockengelegt, mit schweren Folgen für die Vögel. In diesen See brachte man auch Bisamratten,
+      die sich von dort in fast alle Gewässer der Hochebene ausbreiteten.
+  it:
+    intro: >-
+      Javakheti è un altopiano di acque e uccelli, dove le stagioni trasformano il paesaggio. Nel sud della
+      Georgia, accanto all’Armenia e alla Turchia, si eleva tra 1.500 e 2.200 metri, con un clima continentale
+      freddo e secco.
+
+
+      Le sue aree protette sono state istituite nel 2011, in buona parte per conservare laghi essenziali per
+      gli uccelli nidificanti e di passo.
+    landscape: >-
+      L’altopiano ha più di 60 laghi e numerose paludi, circondati da montagne vulcaniche erose, steppe e
+      praterie subalpine e alpine. Gli alberi sono quasi assenti: restano piccoli frammenti di bosco naturale,
+      il più importante presso il lago Kartsakhi, con betulle, cotogni, rose selvatiche e lamponi.
+
+
+      Molti laghi sono poco profondi e le loro acque si scaldano bene, favorendo una grande abbondanza di
+      invertebrati. Il Khanchali raggiunge appena 80 cm di profondità. Il Madatapa, a circa 2.108 metri, gela
+      quasi del tutto da novembre alla fine di aprile.
+
+
+      Nelle paludi i cespi di carice crescono fino a ricoprire antichi specchi d’acqua.
+
+
+      I laghi non si somigliano. Il Kartsakhi, condiviso con la Turchia, a circa 1.798 metri, misura 26,6
+      chilometri quadrati e raggiunge quattro metri di profondità. Non ha emissari ed è molto più salato del
+      Madatapa. Pur trovandosi più in basso, è uno dei più freddi della regione e di solito resta ghiacciato
+      da dicembre alla fine di marzo.
+    wildlife: >-
+      Sull’altopiano si osservano regolarmente più di 200 specie di uccelli. La [gru](/especie/grus_grus/)
+      nidifica qui con una popolazione transcaucasica, quasi sedentaria, priva della macchia rossa sul capo
+      tipica delle gru europee. Nel 2022 sono state stimate almeno 19 coppie.
+
+
+      Nidificano anche il [pellicano bianco](/especie/pelecanus_onocrotalus/) e il [pellicano
+      riccio](/especie/pelecanus_crispus/), che pescano nei laghi bassi, e migliaia di coppie di gabbiano
+      d’Armenia. Le casarche si radunano a migliaia durante la muta. Ci sono [cicogne
+      bianche](/especie/ciconia_ciconia/), beccaccini e cavalieri d’Italia, e il [falco di
+      palude](/especie/circus_aeruginosus/) è, con la [poiana codabianca](/especie/buteo_rufinus/), uno dei
+      rapaci più comuni.
+
+
+      L’altopiano è una grande rotta migratoria, particolarmente animata in autunno. Quando i laghi gelano,
+      molti uccelli acquatici si spostano sui fiumi. Nel 2024 sono stati monitorati gli uccelli acquatici
+      migratori.
+
+
+      Tra i mammiferi ci sono [lontre](/especie/lutra_lutra/), [lupi](/especie/canis_lupus/), volpi, tassi,
+      lepri, puzzole marmorizzate e criceti.
+
+
+      I laghi radunano anche migliaia di folaghe, oche e anatre, tra cui fischioni, marzaiole, canapiglie e
+      [moriglioni](/especie/aythya_ferina/). Nei campi di cereali si sentono quaglie e beccaccini. Si
+      conoscono 40 specie di mammiferi, con diversi roditori del Caucaso, come lo spalace di Nehring e il
+      criceto turco, che servono da cibo ad altri animali.
+
+
+      Il peso dell’altopiano per la Georgia è enorme: l’intera popolazione nidificante georgiana di pellicano
+      bianco, pellicano riccio, gru cenerina, gabbiano d’Armenia e cicogna bianca si trova in Javakheti.
+    history: >-
+      L’azione umana ha cambiato le acque di Javakheti. L’introduzione di carpe e altri pesci ha danneggiato
+      le specie locali, come la trota di lago. All’inizio degli anni 90 parte del Khanchali fu prosciugata per
+      creare pascoli, con gravi conseguenze per gli uccelli. In questo lago furono portati anche i topi
+      muschiati, che da lì si diffusero in quasi tutte le acque dell’altopiano.
+  pt:
+    intro: >-
+      Javakheti é um planalto de água e aves, onde as estações transformam a paisagem. No sul da Geórgia,
+      junto à Arménia e à Turquia, ergue-se entre 1.500 e 2.200 metros, com um clima continental frio e seco.
+
+
+      As suas áreas protegidas foram criadas em 2011, em grande parte para conservar lagos essenciais às aves
+      nidificantes e de passagem.
+    landscape: >-
+      O planalto tem mais de 60 lagos e numerosos pauis, rodeados por montanhas vulcânicas erodidas, estepes e
+      prados subalpinos e alpinos. Quase não há árvores: restam pequenos fragmentos de floresta natural, o
+      mais importante junto ao lago Kartsakhi, com bétulas, marmeleiros, roseiras-bravas e framboeseiros.
+
+
+      Muitos lagos são pouco profundos e as suas águas aquecem bem, o que favorece uma grande abundância de
+      invertebrados. O Khanchali mal atinge 80 cm de profundidade. O Madatapa, a cerca de 2.108 metros, gela
+      quase por completo de novembro até ao fim de abril.
+
+
+      Nos pântanos, os tufos de cárices crescem até cobrir antigas zonas de água aberta.
+
+
+      Os lagos não se parecem entre si. O Kartsakhi, partilhado com a Turquia, a cerca de 1.798 metros, mede
+      26,6 quilómetros quadrados e atinge quatro metros de profundidade. Não tem escoamento e é bastante mais
+      salino do que o Madatapa. Apesar de estar mais baixo, é um dos mais frios da região e costuma permanecer
+      gelado de dezembro ao final de março.
+    wildlife: >-
+      No planalto observam-se regularmente mais de 200 espécies de aves. O [grou-comum](/especie/grus_grus/)
+      nidifica aqui numa população transcaucasiana, quase sedentária, sem a mancha vermelha na cabeça típica
+      dos grous europeus. Em 2022 estimaram-se pelo menos 19 casais.
+
+
+      Também nidificam o [pelicano-branco](/especie/pelecanus_onocrotalus/) e o
+      [pelicano-crespo](/especie/pelecanus_crispus/), que pescam nos lagos pouco fundos, e milhares de casais
+      de gaivota-da-arménia. Os patos-ferrugíneos juntam-se aos milhares durante a muda. Há
+      [cegonhas-brancas](/especie/ciconia_ciconia/), narcejas e pernilongos, e o
+      [tartaranhão-ruivo-dos-pauis](/especie/circus_aeruginosus/) é, com o
+      [búteo-mouro](/especie/buteo_rufinus/), uma das rapinas mais comuns.
+
+
+      O planalto é uma grande rota migratória, especialmente animada no outono. Quando os lagos gelam, muitas
+      aves aquáticas passam para os rios. Em 2024 houve monitorização de aves aquáticas migradoras.
+
+
+      Entre os mamíferos há [lontras](/especie/lutra_lutra/), [lobos](/especie/canis_lupus/), raposas,
+      texugos, lebres, toirões-marmoreados e hamsters.
+
+
+      Os lagos reúnem ainda milhares de galeirões, gansos e patos, entre eles piadeiras, marrecos, frisadas e
+      [zarros-comuns](/especie/aythya_ferina/). Nos campos de cereal ouvem-se codornizes e narcejas.
+      Conhecem-se 40 espécies de mamíferos, com vários roedores próprios do Cáucaso, como o rato-toupeira de
+      Nehring e o hamster-turco, que servem de alimento a outros animais.
+
+
+      O peso do planalto para a Geórgia é enorme: toda a população reprodutora georgiana de pelicano-branco,
+      pelicano-crespo, grou-comum, gaivota-da-arménia e cegonha-branca se encontra na Javakheti.
+    history: >-
+      A ação humana alterou as águas de Javakheti. A introdução de carpas e outros peixes prejudicou as
+      espécies locais, como a truta dos lagos. No início dos anos 90, parte do Khanchali foi drenada para
+      criar pastagens, com graves consequências para as aves. Também se levaram ratos-almiscarados para este
+      lago, e dali espalharam-se por quase todas as massas de água do planalto.
+fuentes:
+  - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=135
+    titulo: Agencia de Áreas Protegidas de Georgia
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Javakheti_National_Park.jpg
+    autor: Stratovara
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

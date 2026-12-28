@@ -1,0 +1,427 @@
+id: ru-zyuratkul
+estado_editorial: valoracion-revisada
+nombre:
+  es: Parque Nacional Zyuratkul
+  en: Zyuratkul National Park
+  fr: Parc national Ziouratkoul
+  de: Nationalpark Sjuratkul
+  it: Parco nazionale Zjuratkul'
+  pt: Parque Nacional Zyuratkul
+nombre_original: Зюраткуль
+alias:
+  - Zyuratkul
+  - Zjuratkul
+paises:
+  - RU
+region:
+  es: Cheliábinsk, Rusia
+  en: Chelyabinsk, Russia
+  fr: Tcheliabinsk, Russie
+  de: Oblast Tscheljabinsk, Russland
+  it: Čeljabinsk, Russia
+  pt: Cheliabinsk, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/12440766
+  nombre_en_la_fuente: Национальный парк «Зюраткуль»
+  capa: capas/osm/ru-zyuratkul.geojson
+habitats:
+  - lake
+  - river_corridor
+  - mature_forest
+designaciones:
+  - national_park
+especies:
+  - alces_alces
+  - ursus_arctos
+  - canis_lupus
+  - lynx_lynx
+  - lutra_lutra
+  - castor_fiber
+  - tetrao_tetrix
+  - tetrao_urogallus
+  - strix_uralensis
+  - aquila_chrysaetos
+  - esox_lucius
+  - sus_scrofa
+  - circus_pygargus
+  - picoides_tridactylus
+  - bubo_bubo
+  - saxicola_rubetra
+valoracion: 3
+enlaces_referencia:
+  - titulo: Parque Zyuratkul
+    url: https://www.zuratkul.ru/about-park
+  - titulo: 'Parque Zyuratkul: fauna'
+    url: https://www.zuratkul.ru/node/13013
+  - titulo: 'Parque Zyuratkul: ríos'
+    url: https://www.zuratkul.ru/node/13015
+  - titulo: zuratkul.ru
+    url: https://zuratkul.ru/node/12254
+resumen:
+  es: >-
+    Parque nacional de los Urales meridionales, con un lago en la vertiente occidental, ríos de montaña,
+    bosques y tundra.
+  en: >-
+    A national park in the Southern Urals, with a lake on the western side, mountain rivers, forests and
+    tundra.
+  fr: >-
+    Un parc national de l'Oural méridional, avec un lac sur le versant occidental, des rivières de montagne,
+    des forêts et de la toundra.
+  de: Nationalpark im Südlichen Ural mit einem See auf der Westseite, Bergflüssen, Wäldern und Tundra.
+  it: >-
+    Parco nazionale degli Urali meridionali, con un lago sul versante occidentale, torrenti di montagna,
+    boschi e tundra.
+  pt: >-
+    Parque nacional dos Urais meridionais, com um lago na vertente ocidental, rios de montanha, florestas e
+    tundra.
+unico:
+  es: El lago que le da nombre se encuentra en la vertiente occidental de los Urales.
+  en: The lake that gives it its name lies on the western side of the Urals.
+  fr: Le lac qui lui donne son nom se trouve sur le versant occidental de l'Oural.
+  de: Der namensgebende See liegt auf der Westseite des Urals.
+  it: Il lago che gli dà il nome si trova sul versante occidentale degli Urali.
+  pt: O lago que lhe dá nome fica na vertente ocidental dos Urais.
+texto:
+  es:
+    intro: >-
+      Zyuratkul significa, en bashkir, «lago corazón». El agua que da nombre al parque descansa a 724 metros
+      de altitud, en la vertiente occidental de los Urales meridionales, dentro de una cubeta en forma de hoz
+      rodeada de cordales. Bosque oscuro abajo, praderas y árboles cada vez más ralos en las laderas, tundra y
+      piedra en las cumbres: en poco desnivel cambias de mundo.
+    landscape: >-
+      Los cordales se alargan hacia el noreste, casi paralelos. Los más altos resisten gracias a las areniscas
+      cuarcíticas y las cuarcitas, rocas que la erosión desgasta despacio. En Nurgush llegan a 1.406 metros y
+      sostienen una meseta de tundra de unos 9 kilómetros cuadrados. En las cumbres quedan torres, muros y
+      peñascos aislados. En algunos bloques aún se ven las ondulaciones que dejó un mar antiguo sobre la
+      arena.
+
+
+      Más abajo aparecen los kurum, ríos de grandes bloques sueltos que resbalan muy despacio por las laderas,
+      hasta 40 centímetros al año. Cuando se detienen, el bosque los va cubriendo.
+
+
+      El bosque de piceas y abetos, con abedulares y álamos temblones, ocupa los niveles bajos. Buena parte se
+      taló en el pasado y hoy crecen en su lugar masas jóvenes y de abedul. Por encima vienen los abetales
+      ralos y las praderas subalpinas y, a partir de unos 1.000 a 1.100 metros, la tundra de montaña. En la
+      flora del parque hay unas 600 especies de plantas superiores, con endemismos de los Urales, como la
+      anémona de Perm, y supervivientes de la época glacial.
+
+
+      Los ríos bajan fríos y rápidos por lechos pedregosos. El Bolshoi Berezyak recoge arroyos entre Nurgush y
+      Urenga, y donde se une con el Maly Berezyak se calma en remansos con orillas pantanosas. Del lago sale
+      un único río, el Bolshaya Satka.
+    wildlife: >-
+      Entre los grandes mamíferos destacan el [alce](/especie/alces_alces/) y el [oso
+      pardo](/especie/ursus_arctos/), cuya población fue una de las razones para crear el parque. También
+      viven aquí el [lobo](/especie/canis_lupus/), el [lince boreal](/especie/lynx_lynx/), la
+      [nutria](/especie/lutra_lutra/) y el [castor](/especie/castor_fiber/). El corzo llega sobre todo en
+      verano: la nieve profunda le impide alcanzar el alimento. El jabalí también es visitante estival.
+
+
+      Las aves se reparten por pisos. En la tundra hay [gallo lira](/especie/tetrao_tetrix/) y tarabilla
+      norteña; en los bosques, [urogallo](/especie/tetrao_urogallus/) y [cárabo
+      uralense](/especie/strix_uralensis/). El [águila real](/especie/aquila_chrysaetos/) figura entre las
+      rarezas. En las aguas limpias vive el tímalo europeo, y entre las piedras soleadas asoman las lagartijas
+      vivíparas.
+
+
+      El invierno manda. El lago permanece helado unos seis o siete meses, desde finales de octubre hasta
+      comienzos de mayo, y en mayo e incluso en junio todavía pueden caer nevadas fuertes.
+    history: >-
+      En las orillas del lago se han hallado doce asentamientos antiguos del Mesolítico y el Neolítico. Mucho
+      más tarde, el agua se puso a trabajar. En 1898 se levantó una primera presa para transportar madera por
+      el río. En 1942 empezó la construcción de una central hidroeléctrica: el lago, que no pasaba de 6
+      kilómetros cuadrados, llegó a 13,5 y anegó 600 hectáreas de coníferas. La central se desmontó en 1978.
+
+
+      El parque nacional se creó el 3 de noviembre de 1993 para proteger este conjunto de agua, montaña y
+      bosque, con sus restos de taiga antigua y alerces que superan los 200 años.
+  en:
+    intro: >-
+      In Bashkir, Zyuratkul means “heart lake”. The water that gives the park its name lies at 724 metres
+      above sea level, on the western slope of the Southern Urals, in a sickle-shaped basin ringed by mountain
+      ridges. Dark forest below, meadows and ever sparser trees on the slopes, tundra and stone on the
+      summits: within a modest climb you change worlds.
+    landscape: >-
+      The ridges stretch towards the north-east, almost parallel. The highest ones stand out thanks to
+      quartzitic sandstones and quartzites, rocks that erosion wears down slowly. On Nurgush they reach 1,406
+      metres and carry a tundra plateau of about 9 square kilometres. Towers, walls and isolated crags remain
+      on the summits. Some blocks still show the ripples that an ancient sea left on the sand.
+
+
+      Lower down come the kurums, rivers of large loose blocks that creep very slowly down the slopes, up to
+      40 centimetres a year. When they stop, forest gradually covers them.
+
+
+      Spruce and fir forest, with birch and aspen stands, fills the lower levels. Much of it was felled in the
+      past, and young growth and birch now stand in its place. Above come open fir woods and subalpine meadows
+      and, from about 1,000 to 1,100 metres, mountain tundra. The park's flora includes some 600 species of
+      higher plants, with Ural endemics such as the Perm anemone and survivors from the Ice Age.
+
+
+      The rivers run cold and fast over stony beds. The Bolshoy Berezyak gathers streams between Nurgush and
+      Urenga, and where it joins the Maly Berezyak it slows into quiet reaches with marshy banks. Only one
+      river flows out of the lake, the Bolshaya Satka.
+    wildlife: >-
+      Among the large mammals are the [elk](/especie/alces_alces/) and the [brown
+      bear](/especie/ursus_arctos/), whose population was one of the reasons for creating the park. The
+      [wolf](/especie/canis_lupus/), [Eurasian lynx](/especie/lynx_lynx/), [otter](/especie/lutra_lutra/) and
+      [beaver](/especie/castor_fiber/) also live here. Roe deer come mainly in summer: deep snow keeps them
+      from reaching food. Wild boar are summer visitors too.
+
+
+      Birds are spread by altitude belts. The tundra has [black grouse](/especie/tetrao_tetrix/) and whinchat;
+      the forests, [capercaillie](/especie/tetrao_urogallus/) and [Ural owl](/especie/strix_uralensis/). The
+      [golden eagle](/especie/aquila_chrysaetos/) is one of the rarities. European grayling live in the clean
+      waters, and viviparous lizards appear among sunny stones.
+
+
+      Winter rules. The lake stays frozen for some six or seven months, from late October to early May, and
+      heavy snow can still fall in May and even in June.
+    history: >-
+      Twelve ancient settlement sites from the Mesolithic and Neolithic have been found on the lake shores.
+      Much later, the water was put to work. In 1898 a first dam was built to float timber down the river. In
+      1942 construction of a hydroelectric station began: the lake, previously no larger than 6 square
+      kilometres, grew to 13.5 and drowned 600 hectares of conifers. The station was dismantled in 1978.
+
+
+      The national park was created on 3 November 1993 to protect this ensemble of water, mountain and forest,
+      with its remnants of ancient taiga and larches more than 200 years old.
+  fr:
+    intro: >-
+      En bachkir, Zyuratkul signifie « lac cœur ». L'eau qui donne son nom au parc repose à 724 mètres
+      d'altitude, sur le versant occidental de l'Oural méridional, dans une cuvette en forme de faucille
+      entourée de crêtes. Forêt sombre en bas, prairies et arbres de plus en plus clairsemés sur les pentes,
+      toundra et pierre au sommet : en peu de dénivelé, tu changes de monde.
+    landscape: >-
+      Les crêtes s'allongent vers le nord-est, presque parallèles. Les plus hautes résistent grâce aux grès
+      quartzitiques et aux quartzites, des roches que l'érosion use lentement. Au Nourgouch, elles atteignent
+      1 406 mètres et portent un plateau de toundra d'environ 9 kilomètres carrés. Sur les sommets demeurent
+      des tours, des murs et des rochers isolés. Certains blocs montrent encore les rides qu'une mer ancienne
+      a laissées sur le sable.
+
+
+      Plus bas viennent les kouroums, des rivières de gros blocs libres qui glissent très lentement sur les
+      pentes, jusqu'à 40 centimètres par an. Quand ils s'arrêtent, la forêt les recouvre peu à peu.
+
+
+      La forêt d'épicéas et de sapins, avec des boulaies et des trembles, occupe les étages inférieurs. Une
+      bonne partie a été abattue autrefois, et de jeunes peuplements et des bouleaux ont pris sa place.
+      Au-dessus viennent les boisements clairs et les prairies subalpines puis, à partir d'environ 1 000 à 1
+      100 mètres, la toundra de montagne. La flore du parc compte quelque 600 espèces de plantes supérieures,
+      avec des endémiques de l'Oural, comme l'anémone de Perm, et des rescapées de l'époque glaciaire.
+
+
+      Les rivières descendent froides et rapides sur des lits de pierres. Le Bolchoï Bérézyak recueille les
+      ruisseaux entre le Nourgouch et l'Ourenga et, là où il rejoint le Maly Bérézyak, s'apaise en eaux calmes
+      aux berges marécageuses. Une seule rivière sort du lac, la Bolchaïa Satka.
+    wildlife: >-
+      Parmi les grands mammifères figurent l'[élan](/especie/alces_alces/) et l'[ours
+      brun](/especie/ursus_arctos/), dont la population fut l'une des raisons de créer le parc. Vivent aussi
+      ici le [loup](/especie/canis_lupus/), le [lynx boréal](/especie/lynx_lynx/), la
+      [loutre](/especie/lutra_lutra/) et le [castor](/especie/castor_fiber/). Le chevreuil arrive surtout
+      l'été : la neige profonde l'empêche d'atteindre sa nourriture. Le sanglier est lui aussi un visiteur
+      estival.
+
+
+      Les oiseaux se répartissent par étages. La toundra accueille le [tétras lyre](/especie/tetrao_tetrix/)
+      et le tarier des prés ; les forêts, le [grand tétras](/especie/tetrao_urogallus/) et la [chouette de
+      l'Oural](/especie/strix_uralensis/). L'[aigle royal](/especie/aquila_chrysaetos/) compte parmi les
+      raretés. L'ombre commun vit dans les eaux pures, et des lézards vivipares apparaissent entre les pierres
+      ensoleillées.
+
+
+      L'hiver commande. Le lac reste gelé environ six à sept mois, de la fin octobre au début mai, et de
+      fortes chutes de neige restent possibles en mai et même en juin.
+    history: >-
+      Douze sites d'habitat anciens du Mésolithique et du Néolithique ont été découverts sur les rives du lac.
+      Bien plus tard, l'eau fut mise au travail. En 1898, un premier barrage fut élevé pour faire flotter le
+      bois sur la rivière. En 1942 commença la construction d'une centrale hydroélectrique : le lac, qui ne
+      dépassait pas 6 kilomètres carrés, atteignit 13,5 et noya 600 hectares de conifères. La centrale fut
+      démontée en 1978.
+
+
+      Le parc national a été créé le 3 novembre 1993 pour protéger cet ensemble d'eau, de montagne et de
+      forêt, avec ses restes de taïga ancienne et des mélèzes de plus de 200 ans.
+  de:
+    intro: >-
+      Zyuratkul bedeutet auf Baschkirisch „Herzsee“. Das Wasser, das dem Park seinen Namen gibt, liegt auf 724
+      Metern Höhe an der Westseite des Südurals, in einem sichelförmigen Becken zwischen Bergketten. Unten
+      dunkler Wald, an den Hängen Wiesen und immer lichtere Bäume, oben Tundra und Stein: Schon bei geringem
+      Höhenunterschied wechselst du die Welt.
+    landscape: >-
+      Die Bergrücken ziehen fast parallel nach Nordosten. Die höchsten halten stand, weil sie aus
+      quarzitischem Sandstein und Quarzit bestehen, Gesteinen, die nur langsam abgetragen werden. Am Nurgusch
+      erreichen sie 1.406 Meter und tragen ein Tundraplateau von rund 9 Quadratkilometern. Auf den Gipfeln
+      stehen Türme, Mauern und einzelne Felsen. Manche Blöcke zeigen noch die Rippeln, die ein urzeitliches
+      Meer im Sand hinterließ.
+
+
+      Weiter unten liegen die Kurumen, Ströme aus großen losen Blöcken, die sehr langsam hangabwärts wandern,
+      bis zu 40 Zentimeter im Jahr. Kommen sie zur Ruhe, wächst allmählich Wald darüber.
+
+
+      Fichten- und Tannenwald mit Birken- und Espenbeständen füllt die unteren Lagen. Vieles wurde früher
+      gefällt, heute stehen dort junge Bestände und Birken. Darüber folgen lichte Tannenwälder und subalpine
+      Wiesen und ab etwa 1.000 bis 1.100 Metern die Bergtundra. Zur Flora des Parks gehören rund 600 Arten
+      höherer Pflanzen, darunter Endemiten des Urals wie die Permer Anemone und Überlebende der Eiszeit.
+
+
+      Die Flüsse fließen kalt und schnell über steinige Betten. Der Bolschoi Beresjak sammelt Bäche zwischen
+      Nurgusch und Urenga, und wo er auf den Maly Beresjak trifft, beruhigt er sich zu stillen Abschnitten mit
+      sumpfigen Ufern. Aus dem See fließt nur ein Fluss, die Bolschaja Satka.
+    wildlife: >-
+      Zu den großen Säugetieren gehören [Elch](/especie/alces_alces/) und [Braunbär](/especie/ursus_arctos/),
+      dessen Bestand einer der Gründe für die Parkgründung war. Auch [Wolf](/especie/canis_lupus/),
+      [Luchs](/especie/lynx_lynx/), [Fischotter](/especie/lutra_lutra/) und [Biber](/especie/castor_fiber/)
+      leben hier. Das Reh kommt vor allem im Sommer: Tiefer Schnee verwehrt ihm die Nahrung. Auch das
+      Wildschwein ist ein Sommergast.
+
+
+      Die Vögel verteilen sich nach Höhenstufen. In der Tundra leben [Birkhuhn](/especie/tetrao_tetrix/) und
+      Braunkehlchen, in den Wäldern [Auerhuhn](/especie/tetrao_urogallus/) und
+      [Habichtskauz](/especie/strix_uralensis/). Der [Steinadler](/especie/aquila_chrysaetos/) zählt zu den
+      Seltenheiten. Im sauberen Wasser schwimmt die Europäische Äsche, und zwischen sonnigen Steinen zeigen
+      sich Waldeidechsen.
+
+
+      Der Winter bestimmt den Takt. Der See bleibt rund sechs bis sieben Monate zugefroren, von Ende Oktober
+      bis Anfang Mai, und noch im Mai und sogar im Juni kann es kräftig schneien.
+    history: >-
+      An den Ufern des Sees wurden zwölf alte Siedlungsplätze aus Mesolithikum und Neolithikum gefunden. Viel
+      später musste das Wasser arbeiten. 1898 entstand ein erster Damm, um Holz auf dem Fluss zu flößen. 1942
+      begann der Bau eines Wasserkraftwerks: Der See, zuvor nicht größer als 6 Quadratkilometer, wuchs auf
+      13,5 und überflutete 600 Hektar Nadelwald. Das Kraftwerk wurde 1978 abgebaut.
+
+
+      Der Nationalpark wurde am 3. November 1993 gegründet, um dieses Ensemble aus Wasser, Berg und Wald zu
+      schützen, mit seinen Resten alter Taiga und Lärchen, die über 200 Jahre alt sind.
+  it:
+    intro: >-
+      In baschiro, Zyuratkul significa «lago cuore». L'acqua che dà il nome al parco riposa a 724 metri di
+      quota, sul versante occidentale degli Urali meridionali, in una conca a forma di falce circondata da
+      dorsali. In basso il bosco scuro, sui pendii praterie e alberi sempre più radi, in cima tundra e pietra:
+      con poco dislivello cambi mondo.
+    landscape: >-
+      Le dorsali si allungano verso nord-est, quasi parallele. Le più alte resistono grazie alle arenarie
+      quarzitiche e alle quarziti, rocce che l'erosione consuma lentamente. Sul Nurgush raggiungono 1.406
+      metri e reggono un altopiano di tundra di circa 9 chilometri quadrati. Sulle cime restano torri,
+      muraglie e rupi isolate. Su alcuni blocchi si vedono ancora le increspature che un mare antico lasciò
+      sulla sabbia.
+
+
+      Più in basso compaiono i kurum, fiumi di grandi massi sciolti che scivolano molto lentamente lungo i
+      pendii, fino a 40 centimetri l'anno. Quando si fermano, il bosco li ricopre.
+
+
+      Il bosco di abeti rossi e abeti bianchi, con betulle e pioppi tremuli, occupa le fasce basse. Buona
+      parte fu tagliata in passato e oggi al suo posto crescono popolamenti giovani e betulle. Più in alto
+      vengono i boschi radi e i prati subalpini e, da circa 1.000 a 1.100 metri, la tundra di montagna. La
+      flora del parco conta circa 600 specie di piante superiori, con endemismi degli Urali, come l'anemone di
+      Perm, e superstiti dell'era glaciale.
+
+
+      I fiumi scendono freddi e rapidi su letti sassosi. Il Bolshoy Berezyak raccoglie i torrenti tra Nurgush
+      e Urenga e, dove si unisce al Maly Berezyak, si placa in tratti calmi con rive paludose. Dal lago esce
+      un solo fiume, il Bolshaya Satka.
+    wildlife: >-
+      Tra i grandi mammiferi spiccano l'[alce](/especie/alces_alces/) e l'[orso
+      bruno](/especie/ursus_arctos/), la cui popolazione fu una delle ragioni per istituire il parco. Vivono
+      qui anche il [lupo](/especie/canis_lupus/), la [lince eurasiatica](/especie/lynx_lynx/), la
+      [lontra](/especie/lutra_lutra/) e il [castoro](/especie/castor_fiber/). Il capriolo arriva soprattutto
+      in estate: la neve alta gli impedisce di raggiungere il cibo. Anche il cinghiale è un ospite estivo.
+
+
+      Gli uccelli si distribuiscono per fasce. Nella tundra vivono il [fagiano di
+      monte](/especie/tetrao_tetrix/) e lo stiaccino; nei boschi il [gallo
+      cedrone](/especie/tetrao_urogallus/) e l'[allocco degli Urali](/especie/strix_uralensis/). L'[aquila
+      reale](/especie/aquila_chrysaetos/) è tra le rarità. Nelle acque pulite vive il temolo, e tra le pietre
+      al sole spuntano le lucertole vivipare.
+
+
+      Comanda l'inverno. Il lago resta ghiacciato per circa sei o sette mesi, dalla fine di ottobre all'inizio
+      di maggio, e forti nevicate sono possibili ancora in maggio e perfino in giugno.
+    history: >-
+      Sulle rive del lago sono stati trovati dodici insediamenti antichi del Mesolitico e del Neolitico. Molto
+      più tardi l'acqua fu messa al lavoro. Nel 1898 si costruì una prima diga per far fluitare il legname sul
+      fiume. Nel 1942 iniziò la costruzione di una centrale idroelettrica: il lago, che non superava 6
+      chilometri quadrati, arrivò a 13,5 e sommerse 600 ettari di conifere. La centrale fu smantellata nel
+      1978.
+
+
+      Il parco nazionale fu istituito il 3 novembre 1993 per proteggere questo insieme di acqua, montagna e
+      bosco, con i suoi lembi di taiga antica e larici che superano i 200 anni.
+  pt:
+    intro: >-
+      Em basquir, Zyuratkul significa «lago coração». A água que dá nome ao parque repousa a 724 metros de
+      altitude, na vertente ocidental dos Urais Meridionais, numa bacia em forma de foice rodeada de serras.
+      Floresta escura em baixo, prados e árvores cada vez mais dispersas nas encostas, tundra e pedra nos
+      cumes: com pouco desnível mudas de mundo.
+    landscape: >-
+      As serras alongam-se para nordeste, quase paralelas. As mais altas resistem graças aos arenitos
+      quartzíticos e aos quartzitos, rochas que a erosão desgasta devagar. No Nurgush chegam aos 1.406 metros
+      e sustentam um planalto de tundra com cerca de 9 quilómetros quadrados. Nos cumes ficam torres, muralhas
+      e penedos isolados. Em alguns blocos ainda se veem as ondulações que um mar antigo deixou na areia.
+
+
+      Mais abaixo surgem os kurums, rios de grandes blocos soltos que deslizam muito devagar pelas encostas,
+      até 40 centímetros por ano. Quando param, a floresta vai cobrindo-os.
+
+
+      A floresta de espruces e abetos, com bétulas e choupos tremedores, ocupa os níveis baixos. Boa parte foi
+      cortada no passado e hoje crescem no seu lugar povoamentos jovens e bétulas. Acima vêm os bosques
+      abertos e os prados subalpinos e, a partir de cerca de 1.000 a 1.100 metros, a tundra de montanha. A
+      flora do parque reúne cerca de 600 espécies de plantas superiores, com endemismos dos Urais, como a
+      anémona de Perm, e sobreviventes da era glaciar.
+
+
+      Os rios descem frios e rápidos por leitos pedregosos. O Bolshoi Berezyak recolhe ribeiros entre o
+      Nurgush e o Urenga e, onde se junta ao Maly Berezyak, acalma-se em remansos de margens pantanosas. Do
+      lago sai um único rio, o Bolshaya Satka.
+    wildlife: >-
+      Entre os grandes mamíferos destacam-se o [alce](/especie/alces_alces/) e o
+      [urso-pardo](/especie/ursus_arctos/), cuja população foi uma das razões para criar o parque. Também
+      vivem aqui o [lobo](/especie/canis_lupus/), o [lince-euroasiático](/especie/lynx_lynx/), a
+      [lontra](/especie/lutra_lutra/) e o [castor](/especie/castor_fiber/). O corço chega sobretudo no verão:
+      a neve funda impede-o de alcançar o alimento. O javali é igualmente um visitante estival.
+
+
+      As aves repartem-se por andares. Na tundra há [galo-lira](/especie/tetrao_tetrix/) e cartaxo-nortenho;
+      nas florestas, [tetraz-grande](/especie/tetrao_urogallus/) e
+      [coruja-dos-urais](/especie/strix_uralensis/). A [águia-real](/especie/aquila_chrysaetos/) conta-se
+      entre as raridades. Nas águas limpas vive o timalo, e entre as pedras ao sol aparecem
+      lagartos-vivíparos.
+
+
+      Manda o inverno. O lago fica gelado cerca de seis a sete meses, do fim de outubro ao início de maio, e
+      em maio e até em junho ainda podem cair fortes nevões.
+    history: >-
+      Nas margens do lago foram encontrados doze povoados antigos do Mesolítico e do Neolítico. Muito mais
+      tarde, a água foi posta a trabalhar. Em 1898 ergueu-se uma primeira barragem para transportar madeira
+      pelo rio. Em 1942 começou a construção de uma central hidroelétrica: o lago, que não passava de 6
+      quilómetros quadrados, chegou aos 13,5 e submergiu 600 hectares de coníferas. A central foi desmontada
+      em 1978.
+
+
+      O parque nacional foi criado a 3 de novembro de 1993 para proteger este conjunto de água, montanha e
+      floresta, com os seus restos de taiga antiga e lariços com mais de 200 anos.
+fuentes:
+  - url: https://www.zuratkul.ru/about-park
+    titulo: 'Parque Nacional Zyuratkul: presentación'
+    fecha_consulta: '2026-12-27'
+  - url: https://zuratkul.ru/node/12254
+    titulo: 'Parque Nacional Zyuratkul: 25 años'
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%27%D0%97%D1%8E%D1%80%D0%B0%D1%82%D0%BA%D1%83%D0%BB%D1%8C%27,_%D0%A1%D0%B0%D1%82%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD,_%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_9.jpg
+    autor: Azmanova Natalia
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

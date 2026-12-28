@@ -1,0 +1,470 @@
+id: saros-korfezi
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Área Especial de Protección Ambiental del Golfo de Saros
+  en: Gulf of Saros Special Environmental Protection Area
+  fr: Zone spéciale de protection de l'environnement du golfe de Saros
+  de: Besonderes Umweltschutzgebiet Golf von Saros
+  it: Area speciale di protezione ambientale del golfo di Saros
+  pt: Área Especial de Proteção Ambiental do Golfo de Saros
+nombre_original: Saros Körfezi Özel Çevre Koruma Bölgesi
+alias:
+  - Saroz Körfezi
+  - Gulf of Saros
+  - golfo de Saros
+paises:
+  - TR
+region:
+  es: Golfo de Saros, Edirne y Çanakkale, Turquía
+  en: Gulf of Saros, Edirne and Çanakkale, Turkey
+  fr: Golfe de Saros, Edirne et Çanakkale, Turquie
+  de: Golf von Saros, Edirne und Çanakkale, Türkei
+  it: Golfo di Saros, Edirne e Çanakkale, Turchia
+  pt: Golfo de Saros, Edirne e Çanakkale, Turquia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: way/1414475936
+  nombre_en_la_fuente: Saros Körfezi Özel Çevre Koruma Bölgesi
+  capa: capas/osm/saros-korfezi.geojson
+habitats:
+  - coast
+  - marine
+especies:
+  - posidonia_oceanica
+enlaces_oficiales:
+  - titulo: 'Gobierno del distrito de Keşan: normas de buceo'
+    url: https://kesan.gov.tr/edirne-ili-kesan-ilcesi-sportif-turizm-kurulu-sualti-sportif-faaliyetleri-kurul-kararlari
+enlaces_referencia:
+  - titulo: Ministerio de Medio Ambiente
+    url: https://webdosya.csb.gov.tr/db/ced/editordosya/canakkale_icdr2014.pdf#page=121
+  - titulo: Ministerio de Medio Ambiente · Saros
+    url: https://tvk.csb.gov.tr/saros-korfezi-402
+  - titulo: 'Ministerio: inventario'
+    url: https://webdosya.csb.gov.tr/db/destek/icerikler/saros_b-yoces_sonuc_raporu_25.12.14-20191127153530.pdf
+resumen:
+  es: Zona costera y marina protegida del Egeo, en las provincias de Edirne y Çanakkale.
+  en: A protected coastal and marine area of the Aegean, in Edirne and Çanakkale provinces.
+  fr: Zone côtière et marine protégée de la mer Égée, dans les provinces d'Edirne et de Çanakkale.
+  de: Geschütztes Küsten- und Meeresgebiet der Ägäis in den Provinzen Edirne und Çanakkale.
+  it: Area costiera e marina protetta dell'Egeo, nelle province di Edirne e Çanakkale.
+  pt: Área costeira e marinha protegida do Egeu, nas províncias de Edirne e Çanakkale.
+unico:
+  es: Praderas marinas y gorgonias blancas dan relieve natural a sus fondos.
+  en: Seagrass meadows and white sea fans give character to its seabed.
+  fr: Herbiers marins et gorgones blanches donnent leur relief naturel à ses fonds.
+  de: Seegraswiesen und weiße Gorgonien prägen den Meeresboden.
+  it: Praterie marine e gorgonie bianche caratterizzano i suoi fondali.
+  pt: Pradarias marinhas e gorgónias brancas dão carácter aos seus fundos.
+observaciones:
+  es: >-
+    No está permitido alimentar, capturar, molestar ni desplazar a los animales marinos, ni dejar residuos en
+    el mar.
+
+
+    Algunas zonas están cerradas al buceo o requieren autorización, entre ellas las militares, las
+    arqueológicas, los puertos y las áreas de baño señaladas.
+texto:
+  es:
+    intro: >-
+      En Saros, buena parte de la historia natural ocurre bajo la superficie del Egeo. El golfo se abre en el
+      extremo nororiental de ese mar, entre la península de Galípoli y la costa de Tracia, con unos 75
+      kilómetros de largo y 35 de ancho.
+
+
+      La zona especial de protección ambiental reúne costa y mar de las provincias de Edirne y Çanakkale, en
+      una superficie de 730 kilómetros cuadrados. Lejos de grandes áreas industriales y con corrientes
+      submarinas activas, sus aguas destacan por claras y bien oxigenadas.
+    landscape: >-
+      La costa alterna calas, playas de arena y tramos de roca. Al norte, los relieves de Koru Dağı rondan los
+      385 metros. Mar adentro se abre el Egeo, con las islas de Gökçeada y Samotracia más allá de la boca del
+      golfo.
+
+
+      La forma del golfo está ligada a la tectónica: por él pasa parte de la zona de falla del norte de
+      Anatolia, uno de los grandes accidentes geológicos de Turquía. El arroyo Kavak es uno de los principales
+      aportes de agua dulce.
+
+
+      En su interior circulan masas de agua con temperatura y salinidad distintas. El intercambio entre la
+      superficie y el fondo influye en la cantidad de oxígeno y en la productividad biológica, y ayuda a
+      explicar la variedad de la vida marina.
+
+
+      Bajo el agua, las praderas de [Posidonia oceanica](/especie/posidonia_oceanica/) y de Cymodocea nodosa
+      forman uno de los hábitats principales. Son plantas con raíces y flores, no algas, y sus hojas dan
+      alimento, cobijo y lugar de cría a muchos animales. También se han delimitado fondos coralígenos,
+      estructuras duras levantadas en buena parte por algas calcáreas, y zonas con corales pétreos.
+    wildlife: >-
+      El inventario oficial de la biodiversidad terrestre y marina, con muestreos en el mar en 2013 y 2014,
+      identificó 941 especies, entre ellas seis endémicas y ocho citadas por primera vez en Turquía. En el
+      apartado marino se contaron 209 taxones de algas y otros organismos vegetales.
+
+
+      Las cifras oficiales sobre el golfo incluyen además 144 especies de peces y 34 de esponjas. Las esponjas
+      y la gorgonia blanca (Eunicella singularis) son animales que viven fijos al fondo; la gorgonia forma
+      colonias ramificadas que añaden volumen al paisaje sumergido y ofrecen apoyo a otros organismos.
+
+
+      En los rizomas de la posidonia, los tallos que quedan entre la arena, crece a su vez una comunidad de
+      pequeños seres que aumenta la riqueza de la pradera. El inventario terrestre añadió anfibios y reptiles
+      de los distintos ambientes de la costa.
+    visit: >-
+      En la parte del golfo que pertenece al distrito de Keşan existe el buceo turístico, que solo pueden
+      organizar personas y empresas con los permisos y la autorización correspondientes.
+    history: >-
+      El nombre antiguo del golfo era Melas, «negro» en griego, y así aparece en autores de la Antigüedad como
+      Heródoto y Estrabón. Siglos después, el navegante otomano Piri Reis lo dibujó en sus mapas. En la costa
+      de Enez y en la península de Galípoli se conservan huellas de una larga ocupación humana, y la pesca y
+      la agricultura siguen formando parte de la vida del litoral.
+
+
+      La protección se aprobó en octubre de 2010 y se publicó en diciembre del mismo año. El plan de gestión,
+      de 2018, plantea cuidar la vida que hay sobre y bajo el agua junto con las actividades locales. Las
+      praderas y fondos coralígenos requieren seguimiento, porque el aumento de población en verano, las aguas
+      residuales, los residuos y la construcción en la orilla ejercen presión sobre el mar.
+    before: >-
+      No está permitido alimentar, capturar, molestar ni desplazar a los animales marinos, ni dejar residuos
+      en el mar.
+
+
+      Algunas zonas están cerradas al buceo o requieren autorización, entre ellas las militares, las
+      arqueológicas, los puertos y las áreas de baño señaladas.
+  en:
+    intro: >-
+      At Saros, much of the natural history happens beneath the surface of the Aegean. The gulf opens at the
+      north-eastern end of that sea, between the Gallipoli peninsula and the Thracian coast, about 75
+      kilometres long and 35 wide.
+
+
+      The Special Environmental Protection Area takes in coast and sea in Edirne and Çanakkale provinces, over
+      730 square kilometres. Far from large industrial areas and with active underwater currents, its waters
+      are noted for being clear and well oxygenated.
+    landscape: >-
+      The shore alternates coves, sandy beaches and rocky stretches. To the north, the hills of Koru Dağı
+      reach about 385 metres. Offshore lies the open Aegean, with the islands of Gökçeada and Samothrace
+      beyond the mouth of the gulf.
+
+
+      The shape of the gulf is tied to tectonics: part of the North Anatolian Fault Zone, one of Turkey's
+      great geological features, runs through it. The Kavak stream is one of the main sources of fresh water.
+
+
+      Water masses of differing temperature and salinity circulate inside it. Exchange between surface and
+      depths influences oxygen levels and biological productivity, and helps explain the variety of marine
+      life.
+
+
+      Underwater, meadows of [Posidonia oceanica](/especie/posidonia_oceanica/) and Cymodocea nodosa form one
+      of the main habitats. These are plants with roots and flowers, not seaweeds, and their leaves give many
+      animals food, shelter and breeding space. Coralligenous bottoms, hard structures built largely by
+      calcareous algae, and areas with stony corals have also been mapped.
+    wildlife: >-
+      The official inventory of land and marine biodiversity, with sea sampling in 2013 and 2014, identified
+      941 species, among them six endemics and eight recorded for the first time in Turkey. The marine section
+      counted 209 taxa of algae and other plant organisms.
+
+
+      Official figures for the gulf also include 144 fish and 34 sponge species. Sponges and the white
+      gorgonian (Eunicella singularis) are animals that live fixed to the bottom; the gorgonian forms
+      branching colonies that add volume to the underwater landscape and give support to other organisms.
+
+
+      On the rhizomes of posidonia, the stems lying among the sand, a community of tiny creatures grows in
+      turn, adding to the richness of the meadow. The land inventory added amphibians and reptiles from the
+      coast's different habitats.
+    visit: >-
+      In the part of the gulf belonging to the Keşan district there is recreational diving, which may only be
+      organised by individuals and companies holding the required permits and authorisation.
+    history: >-
+      The gulf's ancient name was Melas, “black” in Greek, and so it appears in ancient authors such as
+      Herodotus and Strabo. Centuries later the Ottoman navigator Piri Reis drew it on his maps. The coast at
+      Enez and the Gallipoli peninsula keep traces of long human settlement, and fishing and farming are still
+      part of coastal life.
+
+
+      Protection was approved in October 2010 and published that December. The 2018 management plan sets out
+      to care for life above and below the water alongside local activities. Seagrass meadows and
+      coralligenous bottoms need monitoring, because summer population growth, wastewater, litter and building
+      on the shore put pressure on the sea.
+    before: >-
+      Feeding, catching, disturbing or moving marine animals is not allowed, nor is leaving waste in the sea.
+
+
+      Some areas are closed to diving or require authorisation, including military and archaeological zones,
+      harbours and designated swimming areas.
+  fr:
+    intro: >-
+      À Saros, une bonne part de l'histoire naturelle se déroule sous la surface de l'Égée. Le golfe s'ouvre à
+      l'extrémité nord-est de cette mer, entre la péninsule de Gallipoli et la côte de Thrace, sur environ 75
+      kilomètres de long et 35 de large.
+
+
+      La zone spéciale de protection de l'environnement réunit côte et mer des provinces d'Edirne et de
+      Çanakkale, sur 730 kilomètres carrés. Loin des grandes zones industrielles et animées de courants
+      sous-marins, ses eaux se distinguent par leur clarté et leur bonne oxygénation.
+    landscape: >-
+      Le rivage alterne criques, plages de sable et portions rocheuses. Au nord, les reliefs du Koru Dağı
+      atteignent environ 385 mètres. Au large s'ouvre l'Égée, avec les îles de Gökçeada et de Samothrace
+      au-delà de l'entrée du golfe.
+
+
+      La forme du golfe est liée à la tectonique : une partie de la zone de faille nord-anatolienne, l'un des
+      grands accidents géologiques de Turquie, le traverse. Le ruisseau Kavak est l'un des principaux apports
+      d'eau douce.
+
+
+      Des masses d'eau de températures et de salinités différentes y circulent. Les échanges entre surface et
+      profondeur influent sur la quantité d'oxygène et la productivité biologique, et aident à comprendre la
+      variété de la vie marine.
+
+
+      Sous l'eau, les herbiers de [Posidonia oceanica](/especie/posidonia_oceanica/) et de Cymodocea nodosa
+      forment l'un des principaux habitats. Ce sont des plantes à racines et à fleurs, non des algues, et
+      leurs feuilles offrent nourriture, abri et lieu de reproduction à de nombreux animaux. On a aussi
+      délimité des fonds coralligènes, structures dures bâties en grande partie par des algues calcaires, et
+      des secteurs à coraux durs.
+    wildlife: >-
+      L'inventaire officiel de la biodiversité terrestre et marine, avec des prélèvements en mer en 2013 et
+      2014, a identifié 941 espèces, dont six endémiques et huit signalées pour la première fois en Turquie.
+      Le volet marin a compté 209 taxons d'algues et d'autres organismes végétaux.
+
+
+      Les chiffres officiels sur le golfe comprennent aussi 144 espèces de poissons et 34 d'éponges. Les
+      éponges et la gorgone blanche (Eunicella singularis) sont des animaux fixés au fond ; la gorgone forme
+      des colonies ramifiées qui donnent du volume au paysage immergé et offrent un support à d'autres
+      organismes.
+
+
+      Sur les rhizomes de la posidonie, les tiges qui courent dans le sable, pousse à son tour une communauté
+      de petits êtres qui accroît la richesse de l'herbier. L'inventaire terrestre a ajouté des amphibiens et
+      des reptiles des différents milieux de la côte.
+    visit: >-
+      Dans la partie du golfe relevant du district de Keşan, on pratique la plongée de loisir, que seules
+      peuvent organiser les personnes et entreprises disposant des permis et autorisations requis.
+    history: >-
+      Le golfe s'appelait autrefois Mélas, « noir » en grec, et figure ainsi chez des auteurs antiques comme
+      Hérodote et Strabon. Des siècles plus tard, le navigateur ottoman Piri Reis l'a dessiné sur ses cartes.
+      La côte d'Enez et la péninsule de Gallipoli gardent les traces d'une longue présence humaine, et la
+      pêche comme l'agriculture font toujours partie de la vie du littoral.
+
+
+      La protection a été approuvée en octobre 2010 et publiée en décembre de la même année. Le plan de
+      gestion de 2018 propose de préserver la vie au-dessus et au-dessous de l'eau avec les activités locales.
+      Herbiers et fonds coralligènes demandent un suivi, car l'afflux estival, les eaux usées, les déchets et
+      les constructions sur le rivage exercent une pression sur la mer.
+    before: >-
+      Il est interdit de nourrir, capturer, déranger ou déplacer les animaux marins, ainsi que de laisser des
+      déchets en mer.
+
+
+      Certains secteurs sont fermés à la plongée ou soumis à autorisation, notamment les zones militaires et
+      archéologiques, les ports et les zones de baignade signalées.
+  de:
+    intro: >-
+      In Saros spielt sich ein großer Teil der Naturgeschichte unter der Oberfläche der Ägäis ab. Der Golf
+      öffnet sich am nordöstlichen Ende dieses Meeres, zwischen der Halbinsel Gallipoli und der thrakischen
+      Küste, etwa 75 Kilometer lang und 35 breit.
+
+
+      Das besondere Umweltschutzgebiet umfasst Küste und Meer der Provinzen Edirne und Çanakkale auf 730
+      Quadratkilometern. Fern großer Industriegebiete und mit lebhaften Unterwasserströmungen gelten seine
+      Gewässer als klar und sauerstoffreich.
+    landscape: >-
+      An der Küste wechseln Buchten, Sandstrände und felsige Abschnitte. Im Norden erreichen die Höhen des
+      Koru Dağı etwa 385 Meter. Draußen liegt die offene Ägäis, mit den Inseln Gökçeada und Samothrake
+      jenseits der Golfmündung.
+
+
+      Die Form des Golfs hängt mit der Tektonik zusammen: Ein Teil der Nordanatolischen Verwerfungszone, einer
+      der großen geologischen Strukturen der Türkei, verläuft durch ihn. Der Bach Kavak ist einer der
+      wichtigsten Süßwasserzuflüsse.
+
+
+      In ihm zirkulieren Wassermassen unterschiedlicher Temperatur und Salinität. Der Austausch zwischen
+      Oberfläche und Tiefe beeinflusst Sauerstoffgehalt und biologische Produktivität und hilft, die Vielfalt
+      des Meereslebens zu erklären.
+
+
+      Unter Wasser bilden Wiesen aus [Posidonia oceanica](/especie/posidonia_oceanica/) und Cymodocea nodosa
+      einen der wichtigsten Lebensräume. Es sind Pflanzen mit Wurzeln und Blüten, keine Algen, und ihre
+      Blätter bieten vielen Tieren Nahrung, Schutz und Kinderstube. Kartiert wurden auch koralligene Böden,
+      harte, großenteils von Kalkalgen gebaute Strukturen, sowie Bereiche mit Steinkorallen.
+    wildlife: >-
+      Das amtliche Verzeichnis der Land- und Meeresvielfalt, mit Probenahmen im Meer 2013 und 2014, bestimmte
+      941 Arten, darunter sechs Endemiten und acht Erstnachweise für die Türkei. Im marinen Teil wurden 209
+      Taxa von Algen und anderen pflanzlichen Organismen gezählt.
+
+
+      Die amtlichen Zahlen zum Golf nennen außerdem 144 Fisch- und 34 Schwammarten. Schwämme und die Weiße
+      Gorgonie (Eunicella singularis) sind festsitzende Tiere; die Gorgonie bildet verzweigte Kolonien, die
+      der Unterwasserlandschaft Raum geben und anderen Organismen Halt bieten.
+
+
+      Auf den Rhizomen des Neptungrases, den im Sand liegenden Sprossen, wächst wiederum eine Gemeinschaft
+      kleiner Lebewesen, die den Reichtum der Wiese erhöht. Das Landverzeichnis ergänzte Amphibien und
+      Reptilien aus den verschiedenen Küstenlebensräumen.
+    visit: >-
+      Im Teil des Golfs, der zum Landkreis Keşan gehört, gibt es Sporttauchen für Touristen. Veranstalten
+      dürfen es nur Personen und Unternehmen mit den erforderlichen Genehmigungen.
+    history: >-
+      Der antike Name des Golfs war Melas, griechisch für „schwarz“, und so erscheint er bei antiken Autoren
+      wie Herodot und Strabon. Jahrhunderte später zeichnete ihn der osmanische Seefahrer Piri Reis auf seinen
+      Karten. Die Küste bei Enez und die Halbinsel Gallipoli bewahren Spuren langer Besiedlung, und Fischerei
+      und Landwirtschaft gehören noch immer zum Leben an der Küste.
+
+
+      Der Schutz wurde im Oktober 2010 beschlossen und im Dezember desselben Jahres veröffentlicht. Der
+      Managementplan von 2018 will das Leben über und unter Wasser zusammen mit den örtlichen Tätigkeiten
+      bewahren. Seegraswiesen und koralligene Böden brauchen Überwachung, denn sommerlicher
+      Bevölkerungszuwachs, Abwasser, Abfälle und Bebauung am Ufer belasten das Meer.
+    before: >-
+      Meerestiere dürfen weder gefüttert noch gefangen, gestört oder umgesetzt werden, und Abfälle dürfen
+      nicht im Meer zurückbleiben.
+
+
+      Manche Bereiche sind für das Tauchen gesperrt oder genehmigungspflichtig, darunter militärische und
+      archäologische Zonen, Häfen und ausgewiesene Badebereiche.
+  it:
+    intro: >-
+      A Saros buona parte della storia naturale si svolge sotto la superficie dell'Egeo. Il golfo si apre
+      all'estremità nordorientale di quel mare, tra la penisola di Gallipoli e la costa della Tracia, lungo
+      circa 75 chilometri e largo 35.
+
+
+      L'area speciale di protezione ambientale riunisce costa e mare delle province di Edirne e Çanakkale, su
+      730 chilometri quadrati. Lontane dalle grandi aree industriali e mosse da correnti sottomarine, le sue
+      acque si distinguono per limpidezza e buona ossigenazione.
+    landscape: >-
+      La costa alterna calette, spiagge di sabbia e tratti rocciosi. A nord i rilievi del Koru Dağı arrivano a
+      circa 385 metri. Al largo si apre l'Egeo, con le isole di Gökçeada e Samotracia oltre l'imboccatura del
+      golfo.
+
+
+      La forma del golfo è legata alla tettonica: lo attraversa parte della zona di faglia nord-anatolica, una
+      delle grandi strutture geologiche della Turchia. Il torrente Kavak è uno dei principali apporti di acqua
+      dolce.
+
+
+      Al suo interno circolano masse d'acqua di temperatura e salinità diverse. Lo scambio tra superficie e
+      fondo influisce sull'ossigeno e sulla produttività biologica e aiuta a spiegare la varietà della vita
+      marina.
+
+
+      Sott'acqua, le praterie di [Posidonia oceanica](/especie/posidonia_oceanica/) e di Cymodocea nodosa
+      formano uno degli habitat principali. Sono piante con radici e fiori, non alghe, e le loro foglie
+      offrono a molti animali cibo, riparo e luogo di riproduzione. Sono stati delimitati anche fondali
+      coralligeni, strutture dure costruite in buona parte da alghe calcaree, e zone con madrepore.
+    wildlife: >-
+      L'inventario ufficiale della biodiversità terrestre e marina, con campionamenti in mare nel 2013 e 2014,
+      ha identificato 941 specie, tra cui sei endemiche e otto segnalate per la prima volta in Turchia. La
+      parte marina ha contato 209 taxa di alghe e altri organismi vegetali.
+
+
+      Le cifre ufficiali sul golfo comprendono inoltre 144 specie di pesci e 34 di spugne. Le spugne e la
+      gorgonia bianca (Eunicella singularis) sono animali fissi al fondo; la gorgonia forma colonie ramificate
+      che danno volume al paesaggio sommerso e offrono sostegno ad altri organismi.
+
+
+      Sui rizomi della posidonia, i fusti che restano tra la sabbia, cresce a sua volta una comunità di
+      piccoli esseri che aumenta la ricchezza della prateria. L'inventario terrestre ha aggiunto anfibi e
+      rettili dei diversi ambienti della costa.
+    visit: >-
+      Nella parte del golfo che appartiene al distretto di Keşan si pratica l’immersione turistica, che può
+      essere organizzata solo da persone e imprese con i permessi e le autorizzazioni richiesti.
+    history: >-
+      L'antico nome del golfo era Melas, «nero» in greco, e così compare in autori antichi come Erodoto e
+      Strabone. Secoli dopo, il navigatore ottomano Piri Reis lo disegnò nelle sue carte. La costa di Enez e
+      la penisola di Gallipoli conservano tracce di un lungo popolamento, e pesca e agricoltura fanno ancora
+      parte della vita del litorale.
+
+
+      La protezione fu approvata nell'ottobre 2010 e pubblicata nel dicembre dello stesso anno. Il piano di
+      gestione del 2018 si propone di tutelare la vita sopra e sotto l'acqua insieme alle attività locali.
+      Praterie e fondali coralligeni richiedono monitoraggio, perché l'aumento estivo della popolazione, le
+      acque reflue, i rifiuti e le costruzioni sulla riva esercitano pressione sul mare.
+    before: >-
+      È vietato nutrire, catturare, disturbare o spostare gli animali marini, così come lasciare rifiuti in
+      mare.
+
+
+      Alcune zone sono chiuse alle immersioni o richiedono un’autorizzazione, tra cui quelle militari e
+      archeologiche, i porti e le aree di balneazione segnalate.
+  pt:
+    intro: >-
+      Em Saros, boa parte da história natural acontece sob a superfície do Egeu. O golfo abre-se no extremo
+      nordeste desse mar, entre a península de Galípoli e a costa da Trácia, com cerca de 75 quilómetros de
+      comprimento e 35 de largura.
+
+
+      A zona especial de proteção ambiental reúne costa e mar das províncias de Edirne e Çanakkale, numa
+      superfície de 730 quilómetros quadrados. Longe de grandes áreas industriais e com correntes submarinas
+      ativas, as suas águas destacam-se por serem límpidas e bem oxigenadas.
+    landscape: >-
+      A costa alterna enseadas, praias de areia e troços rochosos. A norte, os relevos de Koru Dağı rondam os
+      385 metros. Ao largo abre-se o Egeu, com as ilhas de Gökçeada e Samotrácia para lá da entrada do golfo.
+
+
+      A forma do golfo está ligada à tectónica: por ele passa parte da zona de falha do norte da Anatólia, um
+      dos grandes acidentes geológicos da Turquia. O ribeiro Kavak é um dos principais aportes de água doce.
+
+
+      No seu interior circulam massas de água com temperatura e salinidade diferentes. A troca entre a
+      superfície e o fundo influencia o oxigénio e a produtividade biológica e ajuda a explicar a variedade da
+      vida marinha.
+
+
+      Debaixo de água, as pradarias de [Posidonia oceanica](/especie/posidonia_oceanica/) e de Cymodocea
+      nodosa formam um dos principais habitats. São plantas com raízes e flores, não algas, e as suas folhas
+      dão a muitos animais alimento, abrigo e local de reprodução. Foram também delimitados fundos
+      coralígenos, estruturas duras construídas em boa parte por algas calcárias, e zonas com corais pétreos.
+    wildlife: >-
+      O inventário oficial da biodiversidade terrestre e marinha, com amostragens no mar em 2013 e 2014,
+      identificou 941 espécies, entre elas seis endémicas e oito registadas pela primeira vez na Turquia. Na
+      parte marinha contaram-se 209 táxones de algas e outros organismos vegetais.
+
+
+      Os números oficiais sobre o golfo incluem ainda 144 espécies de peixes e 34 de esponjas. As esponjas e a
+      gorgónia branca (Eunicella singularis) são animais fixos ao fundo; a gorgónia forma colónias ramificadas
+      que dão volume à paisagem submersa e oferecem apoio a outros organismos.
+
+
+      Nos rizomas da posidónia, os caules que ficam entre a areia, cresce por sua vez uma comunidade de
+      pequenos seres que aumenta a riqueza da pradaria. O inventário terrestre acrescentou anfíbios e répteis
+      dos vários ambientes da costa.
+    visit: >-
+      Na parte do golfo pertencente ao distrito de Keşan há mergulho turístico, que só pode ser organizado por
+      pessoas e empresas com as licenças e autorizações exigidas.
+    history: >-
+      O nome antigo do golfo era Melas, «negro» em grego, e assim surge em autores antigos como Heródoto e
+      Estrabão. Séculos depois, o navegador otomano Piri Reis desenhou-o nos seus mapas. A costa de Enez e a
+      península de Galípoli conservam vestígios de uma longa ocupação humana, e a pesca e a agricultura
+      continuam a fazer parte da vida do litoral.
+
+
+      A proteção foi aprovada em outubro de 2010 e publicada em dezembro desse ano. O plano de gestão de 2018
+      propõe cuidar da vida acima e abaixo da água em conjunto com as atividades locais. As pradarias e os
+      fundos coralígenos exigem acompanhamento, porque o aumento de população no verão, as águas residuais, o
+      lixo e a construção na margem exercem pressão sobre o mar.
+    before: >-
+      Não é permitido alimentar, capturar, perturbar ou deslocar os animais marinhos, nem deixar resíduos no
+      mar.
+
+
+      Algumas zonas estão fechadas ao mergulho ou exigem autorização, entre elas as militares e arqueológicas,
+      os portos e as áreas balneares assinaladas.
+fuentes:
+  - url: https://webdosya.csb.gov.tr/db/destek/icerikler/saros_b-yoces_sonuc_raporu_25.12.14-20191127153530.pdf
+    titulo: Ministerio de Medio Ambiente · Inventario de Saros
+    fecha_consulta: '2026-12-28'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Edirne_Ke%C5%9Fan_Saros_K%C3%B6rfezi.jpg
+    autor: Spiral Nine
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

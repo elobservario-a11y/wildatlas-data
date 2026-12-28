@@ -1,0 +1,435 @@
+id: gala-golu-milli-parki
+estado_editorial: valoracion-revisada
+nombre:
+  es: Parque Nacional del Lago Gala
+  en: Lake Gala National Park
+  fr: Parc national du lac Gala
+  de: Nationalpark Gala-See
+  it: Parco nazionale del lago Gala
+  pt: Parque Nacional do Lago Gala
+nombre_original: Gala Gölü Milli Parkı
+alias:
+  - Gala Lake National Park
+  - lago Gala
+paises:
+  - TR
+region:
+  es: Enez e İpsala, Edirne, Turquía
+  en: Enez and İpsala, Edirne, Turkey
+  fr: Enez et İpsala, Edirne, Turquie
+  de: Enez und İpsala, Edirne, Türkei
+  it: Enez e İpsala, Edirne, Turchia
+  pt: Enez e İpsala, Edirne, Turquia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: way/126625397
+  nombre_en_la_fuente: Gala Gölü Millî Parkı
+  capa: capas/osm/gala-golu-milli-parki.geojson
+habitats:
+  - wetland
+  - lake
+designaciones:
+  - national_park
+especies:
+  - pelecanus_crispus
+  - pandion_haliaetus
+  - haliaeetus_albicilla
+  - phoenicopterus_roseus
+  - anguilla_anguilla
+  - esox_lucius
+  - emys_orbicularis
+valoracion: 2
+enlaces_oficiales:
+  - titulo: 'Gobierno del distrito de Enez: lago Gala'
+    url: https://www.enez.gov.tr/enez-gala-golu
+  - titulo: Ley turca 2873 de parques nacionales
+    url: https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2873.pdf
+enlaces_referencia:
+  - titulo: DKMP
+    url: https://bolge1.tarimorman.gov.tr/BelgelerArsiv/ilanlar/%C4%B0hale/Gala%20G%C3%B6l%C3%BC%20Milli%20Park%C4%B1/gala_ilan.pdf
+  - titulo: MORECARE
+    url: https://web.archive.org/web/2024/https://morecare-bgtr.eu/wp-content/uploads/2019/07/GALA_Final-Report_TR.pdf#page=24
+  - titulo: DKMP · Gala Gölü
+    url: https://bolge1.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=2
+resumen:
+  es: Lagos, carrizales y laderas boscosas en la parte turca del sistema del Meriç o Evros.
+  en: Lakes, reedbeds and wooded slopes in the Turkish part of the Meriç or Evros system.
+  fr: Lacs, roselières et versants boisés dans la partie turque du système du Meriç, ou Évros.
+  de: Seen, Schilfflächen und bewaldete Hänge im türkischen Teil des Meriç- oder Evros-Systems.
+  it: Laghi, canneti e versanti boscosi nella parte turca del sistema del Meriç o Evros.
+  pt: Lagos, caniçais e encostas arborizadas na parte turca do sistema do Meriç ou Evros.
+unico:
+  es: Lagos y carrizales se encuentran con las laderas boscosas de Hisarlı.
+  en: Lakes and reedbeds meet the wooded slopes of Hisarlı.
+  fr: Lacs et roselières y rencontrent les versants boisés de Hisarlı.
+  de: Seen und Schilf treffen auf die bewaldeten Hänge von Hisarlı.
+  it: Laghi e canneti incontrano i versanti boscosi di Hisarlı.
+  pt: Lagos e caniçais encontram as encostas arborizadas de Hisarlı.
+observaciones:
+  es: >-
+    En los espacios que protege la ley turca de parques nacionales no se puede alterar el equilibrio
+    ecológico, dañar la fauna ni contaminar el suelo, el agua o el aire.
+texto:
+  es:
+    intro: >-
+      El lago Gala abre la puerta turca de un gran sistema de agua: el del Meriç, o Evros. Los aluviones del
+      río fueron cerrando zonas del delta y dejaron un conjunto de lagos y lagunas rodeados de pantanos y
+      carrizales.
+
+
+      El parque nacional reúne 6.090 hectáreas: algo más de la mitad son agua y humedal, y unas 3.000
+      corresponden a las laderas arboladas de Hisarlı. Para las aves que entran en Turquía desde el oeste, el
+      delta es el primer gran humedal del camino.
+    landscape: >-
+      Büyük Gala, Küçük Gala y Pamuklu son las tres láminas de agua del parque. Son lagos poco profundos, cuya
+      superficie cambia mucho según el año y la estación. Büyük Gala, de unas 560 hectáreas, no pasa de metro
+      y medio de hondo. Küçük Gala, con 190 hectáreas, apenas alcanza 20 o 25 centímetros, está salpicado de
+      islotes de vegetación y en veranos secos se convierte en ciénaga. Con las grandes crecidas, Gala y
+      Pamuklu pueden unirse en un solo lago.
+
+
+      Al sur se levanta el macizo volcánico de Hisarlı, y al oeste discurre el Meriç. El relieve introduce un
+      paisaje muy distinto al del delta: maquis, robledales y bosques mixtos de hoja ancha. Crecen allí la
+      coscoja, el roble pubescente, el peral silvestre, el almendro silvestre, el espino albar, el labiérnago
+      y el espino de Cristo. Una parcela de 60 hectáreas conserva el patrimonio genético del arce de
+      Montpellier.
+
+
+      El inventario botánico del parque suma 311 especies, cinco de ellas endémicas.
+    wildlife: >-
+      Los recuentos de aves varían según la fuente y la fecha, desde algo más de 160 especies hasta unas 250.
+      Uno de ellos distingue 46 presentes todo el año, 90 estivales y 27 invernantes. En las migraciones de
+      primavera y otoño el humedal sirve de lugar de descanso y alimento.
+
+
+      Entre las aves registradas están el [pelícano ceñudo](/especie/pelecanus_crispus/), el [águila
+      pescadora](/especie/pandion_haliaetus/), el [pigargo europeo](/especie/haliaeetus_albicilla/), el
+      cormorán pigmeo y la malvasía cabeciblanca. Cisnes, gansos y patos utilizan las zonas inundadas, sobre
+      todo en invierno. En febrero de 2018 se informó de la llegada de cerca de diez mil
+      [flamencos](/especie/phoenicopterus_roseus/), que aquel invierno suave permanecieron en el lago.
+
+
+      Bajo el agua se han identificado 16 tipos de peces, con la [anguila](/especie/anguilla_anguilla/), la
+      lucioperca, la carpa y el [lucio](/especie/esox_lucius/) entre ellos. En los márgenes viven galápagos,
+      incluido el [europeo](/especie/emys_orbicularis/), y en tierra hay erizos, liebres y ardillas
+      terrestres.
+    visit: >-
+      El distrito de Enez propone dos formas de conocer el parque: acercarse a la zona de Tuztepe para ver
+      aves migratorias y caminar por un recorrido de 12 km.
+    history: >-
+      La protección empezó en 1991, cuando 2.369 hectáreas en torno a Gala y Pamuklu fueron declaradas reserva
+      natural. En 2002, biólogos de la Universidad de Tracia pidieron elevar su categoría ante la
+      contaminación por pesticidas y fertilizantes, la pesca sin control y la caza furtiva de aves. El 5 de
+      marzo de 2005 se amplió la superficie y nació el parque nacional.
+
+
+      El humedal sigue dependiendo de lo que ocurre a su alrededor. La agricultura, las sustancias que llegan
+      al agua, los años de menos lluvia y el descenso del nivel reducen las aguas abiertas, mientras el
+      carrizo gana terreno.
+    before: >-
+      En los espacios que protege la ley turca de parques nacionales no se puede alterar el equilibrio
+      ecológico, dañar la fauna ni contaminar el suelo, el agua o el aire.
+  en:
+    intro: >-
+      Lake Gala is the Turkish gateway to a great water system: that of the Meriç, or Evros. The river's
+      alluvium gradually closed off parts of the delta, leaving a set of lakes and lagoons surrounded by marsh
+      and reedbed.
+
+
+      The national park covers 6,090 hectares: just over half is water and wetland, and about 3,000 correspond
+      to the wooded slopes of Hisarlı. For birds entering Turkey from the west, the delta is the first great
+      wetland on the way.
+    landscape: >-
+      Büyük Gala, Küçük Gala and Pamuklu are the park's three sheets of water. They are shallow lakes whose
+      area changes greatly with the year and season. Büyük Gala, about 560 hectares, is no more than a metre
+      and a half deep. Küçük Gala, 190 hectares, barely reaches 20 or 25 centimetres, is dotted with islets of
+      vegetation and turns into a bog in dry summers. In major floods, Gala and Pamuklu can merge into a
+      single lake.
+
+
+      To the south rises the volcanic massif of Hisarlı, and to the west flows the Meriç. The relief brings a
+      landscape quite unlike the delta: maquis, oak woods and mixed broadleaved forest. Kermes oak, downy oak,
+      wild pear, wild almond, hawthorn, phillyrea and Christ's thorn grow there. A 60-hectare stand conserves
+      the genetic heritage of Montpellier maple.
+
+
+      The park's botanical inventory totals 311 species, five of them endemic.
+    wildlife: >-
+      Bird counts vary with source and date, from just over 160 species to about 250. One distinguishes 46
+      present all year, 90 summer visitors and 27 winter visitors. During spring and autumn migration the
+      wetland is a place to rest and feed.
+
+
+      Recorded birds include the [Dalmatian pelican](/especie/pelecanus_crispus/),
+      [osprey](/especie/pandion_haliaetus/), [white-tailed eagle](/especie/haliaeetus_albicilla/), pygmy
+      cormorant and white-headed duck. Swans, geese and ducks use the flooded ground, especially in winter. In
+      February 2018 nearly ten thousand [flamingos](/especie/phoenicopterus_roseus/) were reported arriving,
+      staying on the lake through that mild winter.
+
+
+      Under the water 16 kinds of fish have been identified, including [eel](/especie/anguilla_anguilla/),
+      zander, carp and [pike](/especie/esox_lucius/). Terrapins live along the margins, including the
+      [European pond turtle](/especie/emys_orbicularis/), and on land there are hedgehogs, hares and ground
+      squirrels.
+    visit: >-
+      The Enez district authority suggests two ways to get to know the park: going to the Tuztepe area to
+      watch migratory birds and walking a 12 km route.
+    history: >-
+      Protection began in 1991, when 2,369 hectares around Gala and Pamuklu were declared a nature reserve. In
+      2002, biologists from Trakya University asked for a higher status because of pesticide and fertiliser
+      pollution, uncontrolled fishing and bird poaching. On 5 March 2005 the area was enlarged and the
+      national park was born.
+
+
+      The wetland still depends on what happens around it. Farming, substances reaching the water, drier years
+      and falling levels shrink the open water, while reeds gain ground.
+    before: >-
+      In the areas protected under Turkey's national parks law you may not disturb the ecological balance,
+      harm wildlife or pollute soil, water or air.
+  fr:
+    intro: >-
+      Le lac Gala ouvre la porte turque d'un grand système d'eau : celui du Meriç, ou Évros. Les alluvions du
+      fleuve ont peu à peu fermé des parties du delta, laissant un ensemble de lacs et de lagunes entourés de
+      marais et de roselières.
+
+
+      Le parc national réunit 6 090 hectares : un peu plus de la moitié en eau et zones humides, et environ 3
+      000 sur les versants boisés de Hisarlı. Pour les oiseaux qui entrent en Turquie par l'ouest, le delta
+      est la première grande zone humide du parcours.
+    landscape: >-
+      Büyük Gala, Küçük Gala et Pamuklu sont les trois plans d'eau du parc. Ces lacs peu profonds voient leur
+      surface changer beaucoup selon l'année et la saison. Büyük Gala, d'environ 560 hectares, ne dépasse pas
+      un mètre et demi de profondeur. Küçük Gala, de 190 hectares, atteint à peine 20 ou 25 centimètres, est
+      parsemé d'îlots de végétation et devient un marécage les étés secs. Lors des grandes crues, Gala et
+      Pamuklu peuvent ne former qu'un seul lac.
+
+
+      Au sud s'élève le massif volcanique de Hisarlı et à l'ouest coule le Meriç. Le relief introduit un
+      paysage très différent du delta : maquis, chênaies et forêts mixtes de feuillus. On y trouve le chêne
+      kermès, le chêne pubescent, le poirier sauvage, l'amandier sauvage, l'aubépine, la filaire et le
+      paliure. Un peuplement de 60 hectares conserve le patrimoine génétique de l'érable de Montpellier.
+
+
+      L'inventaire botanique du parc compte 311 espèces, dont cinq endémiques.
+    wildlife: >-
+      Les décomptes d'oiseaux varient selon la source et la date, d'un peu plus de 160 espèces à environ 250.
+      L'un distingue 46 présentes toute l'année, 90 estivantes et 27 hivernantes. Lors des migrations de
+      printemps et d'automne, la zone humide sert au repos et à l'alimentation.
+
+
+      Parmi les oiseaux signalés figurent le [pélican frisé](/especie/pelecanus_crispus/), le [balbuzard
+      pêcheur](/especie/pandion_haliaetus/), le [pygargue à queue blanche](/especie/haliaeetus_albicilla/), le
+      cormoran pygmée et l'érismature à tête blanche. Cygnes, oies et canards utilisent les terres inondées,
+      surtout en hiver. En février 2018, on a annoncé l'arrivée de près de dix mille
+      [flamants](/especie/phoenicopterus_roseus/), restés sur le lac durant cet hiver doux.
+
+
+      Sous l'eau, 16 types de poissons ont été identifiés, dont l'[anguille](/especie/anguilla_anguilla/), le
+      sandre, la carpe et le [brochet](/especie/esox_lucius/). Des tortues d'eau douce vivent sur les bords,
+      parmi lesquelles la [cistude](/especie/emys_orbicularis/), et à terre on trouve hérissons, lièvres et
+      spermophiles.
+    visit: >-
+      Le district d’Enez propose deux façons de découvrir le parc : se rendre dans le secteur de Tuztepe pour
+      voir les oiseaux migrateurs et marcher sur un parcours de 12 km.
+    history: >-
+      La protection a commencé en 1991, quand 2 369 hectares autour de Gala et Pamuklu ont été classés réserve
+      naturelle. En 2002, des biologistes de l'Université de Thrace ont demandé un statut supérieur face à la
+      pollution par les pesticides et les engrais, à la pêche incontrôlée et au braconnage des oiseaux. Le 5
+      mars 2005, la surface a été agrandie et le parc national est né.
+
+
+      La zone humide dépend toujours de ce qui se passe autour d'elle. L'agriculture, les substances qui
+      gagnent l'eau, les années moins pluvieuses et la baisse du niveau réduisent l'eau libre, tandis que les
+      roseaux avancent.
+    before: >-
+      Dans les espaces protégés par la loi turque sur les parcs nationaux, il est interdit de perturber
+      l’équilibre écologique, de nuire à la faune ou de polluer le sol, l’eau ou l’air.
+  de:
+    intro: >-
+      Der Gala-See ist das türkische Tor zu einem großen Gewässersystem: dem des Meriç oder Evros. Die
+      Ablagerungen des Flusses schlossen nach und nach Teile des Deltas ab und hinterließen Seen und Lagunen,
+      umgeben von Sümpfen und Schilf.
+
+
+      Der Nationalpark umfasst 6.090 Hektar: Etwas mehr als die Hälfte ist Wasser und Feuchtgebiet, rund 3.000
+      Hektar liegen an den bewaldeten Hängen des Hisarlı. Für Vögel, die von Westen in die Türkei kommen, ist
+      das Delta das erste große Feuchtgebiet am Weg.
+    landscape: >-
+      Büyük Gala, Küçük Gala und Pamuklu sind die drei Wasserflächen des Parks. Es sind flache Seen, deren
+      Ausdehnung je nach Jahr und Jahreszeit stark schwankt. Der etwa 560 Hektar große Büyük Gala ist
+      höchstens anderthalb Meter tief. Der Küçük Gala mit 190 Hektar erreicht kaum 20 bis 25 Zentimeter, ist
+      mit Pflanzeninseln durchsetzt und wird in trockenen Sommern zum Sumpf. Bei großen Hochwassern können
+      Gala und Pamuklu zu einem See verschmelzen.
+
+
+      Im Süden erhebt sich das vulkanische Hisarlı-Massiv, im Westen fließt der Meriç. Das Relief bringt eine
+      ganz andere Landschaft als das Delta: Macchie, Eichenwälder und Laubmischwälder. Dort wachsen
+      Kermeseiche, Flaumeiche, Wildbirne, Wildmandel, Weißdorn, Steinlinde und Christusdorn. Ein 60 Hektar
+      großer Bestand bewahrt das genetische Erbe des Französischen Ahorns.
+
+
+      Das Pflanzenverzeichnis des Parks zählt 311 Arten, fünf davon endemisch.
+    wildlife: >-
+      Die Vogelzahlen schwanken je nach Quelle und Datum, von etwas über 160 bis rund 250 Arten. Eine Zählung
+      unterscheidet 46 ganzjährige Arten, 90 Sommergäste und 27 Wintergäste. Während des Frühjahrs- und
+      Herbstzugs dient das Feuchtgebiet zum Rasten und Fressen.
+
+
+      Zu den nachgewiesenen Vögeln gehören [Krauskopfpelikan](/especie/pelecanus_crispus/),
+      [Fischadler](/especie/pandion_haliaetus/), [Seeadler](/especie/haliaeetus_albicilla/), Zwergscharbe und
+      Weißkopf-Ruderente. Schwäne, Gänse und Enten nutzen die überfluteten Flächen, vor allem im Winter. Im
+      Februar 2018 wurde die Ankunft von fast zehntausend [Flamingos](/especie/phoenicopterus_roseus/)
+      gemeldet, die in jenem milden Winter am See blieben.
+
+
+      Im Wasser wurden 16 Fischtypen bestimmt, darunter [Aal](/especie/anguilla_anguilla/), Zander, Karpfen
+      und [Hecht](/especie/esox_lucius/). An den Ufern leben Wasserschildkröten, auch die [Europäische
+      Sumpfschildkröte](/especie/emys_orbicularis/), an Land Igel, Hasen und Ziesel.
+    visit: >-
+      Der Landkreis Enez schlägt zwei Arten vor, den Park kennenzulernen: im Gebiet Tuztepe Zugvögel
+      beobachten und eine 12 km lange Route wandern.
+    history: >-
+      Der Schutz begann 1991, als 2.369 Hektar um Gala und Pamuklu zum Naturreservat erklärt wurden. 2002
+      forderten Biologen der Trakya-Universität einen höheren Status angesichts der Belastung durch Pestizide
+      und Dünger, unkontrollierter Fischerei und Vogelwilderei. Am 5. März 2005 wurde die Fläche erweitert und
+      der Nationalpark gegründet.
+
+
+      Das Feuchtgebiet hängt weiterhin davon ab, was in seiner Umgebung geschieht. Landwirtschaft, ins Wasser
+      gelangende Stoffe, regenärmere Jahre und sinkende Pegel verkleinern die offenen Wasserflächen, während
+      das Schilf vordringt.
+    before: >-
+      In den Gebieten, die das türkische Nationalparkgesetz schützt, darf man weder das ökologische
+      Gleichgewicht stören noch Wildtiere schädigen oder Boden, Wasser oder Luft verschmutzen.
+  it:
+    intro: >-
+      Il lago Gala apre la porta turca di un grande sistema d'acqua: quello del Meriç, o Evros. I sedimenti
+      del fiume hanno via via chiuso parti del delta, lasciando un insieme di laghi e lagune circondati da
+      paludi e canneti.
+
+
+      Il parco nazionale riunisce 6.090 ettari: poco più della metà è acqua e zona umida, e circa 3.000
+      corrispondono ai pendii boscosi di Hisarlı. Per gli uccelli che entrano in Turchia da ovest, il delta è
+      la prima grande zona umida del percorso.
+    landscape: >-
+      Büyük Gala, Küçük Gala e Pamuklu sono i tre specchi d'acqua del parco. Sono laghi poco profondi, la cui
+      superficie cambia molto secondo l'anno e la stagione. Büyük Gala, di circa 560 ettari, non supera il
+      metro e mezzo di profondità. Küçük Gala, di 190 ettari, raggiunge appena 20 o 25 centimetri, è
+      punteggiato di isolotti di vegetazione e nelle estati secche diventa un acquitrino. Con le grandi piene,
+      Gala e Pamuklu possono unirsi in un solo lago.
+
+
+      A sud si alza il massiccio vulcanico di Hisarlı e a ovest scorre il Meriç. Il rilievo introduce un
+      paesaggio molto diverso dal delta: macchia, querceti e boschi misti di latifoglie. Vi crescono quercia
+      spinosa, roverella, pero selvatico, mandorlo selvatico, biancospino, fillirea e marruca. Un popolamento
+      di 60 ettari conserva il patrimonio genetico dell'acero minore.
+
+
+      L'inventario botanico del parco conta 311 specie, cinque delle quali endemiche.
+    wildlife: >-
+      I conteggi degli uccelli variano secondo fonte e data, da poco più di 160 specie a circa 250. Uno
+      distingue 46 presenti tutto l'anno, 90 estive e 27 svernanti. Durante le migrazioni di primavera e
+      autunno la zona umida serve per riposare e nutrirsi.
+
+
+      Tra gli uccelli registrati ci sono il [pellicano riccio](/especie/pelecanus_crispus/), il [falco
+      pescatore](/especie/pandion_haliaetus/), l'[aquila di mare](/especie/haliaeetus_albicilla/), il
+      marangone minore e il gobbo rugginoso. Cigni, oche e anatre usano i terreni allagati, soprattutto in
+      inverno. Nel febbraio 2018 fu segnalato l'arrivo di quasi diecimila
+      [fenicotteri](/especie/phoenicopterus_roseus/), rimasti sul lago in quell'inverno mite.
+
+
+      Sott'acqua sono stati identificati 16 tipi di pesci, tra cui [anguilla](/especie/anguilla_anguilla/),
+      lucioperca, carpa e [luccio](/especie/esox_lucius/). Ai margini vivono testuggini d'acqua, compresa la
+      [testuggine palustre europea](/especie/emys_orbicularis/), e a terra ricci, lepri e citelli.
+    visit: >-
+      Il distretto di Enez propone due modi di conoscere il parco: andare nella zona di Tuztepe per osservare
+      gli uccelli migratori e camminare lungo un percorso di 12 km.
+    history: >-
+      La protezione iniziò nel 1991, quando 2.369 ettari attorno a Gala e Pamuklu furono dichiarati riserva
+      naturale. Nel 2002 i biologi dell'Università di Tracia chiesero uno status superiore per l'inquinamento
+      da pesticidi e fertilizzanti, la pesca incontrollata e il bracconaggio degli uccelli. Il 5 marzo 2005 la
+      superficie fu ampliata e nacque il parco nazionale.
+
+
+      La zona umida dipende ancora da ciò che accade intorno. L'agricoltura, le sostanze che arrivano
+      nell'acqua, le annate meno piovose e il calo del livello riducono le acque aperte, mentre le canne
+      avanzano.
+    before: >-
+      Nelle aree protette dalla legge turca sui parchi nazionali è vietato alterare l’equilibrio ecologico,
+      danneggiare la fauna e inquinare il suolo, l’acqua o l’aria.
+  pt:
+    intro: >-
+      O lago Gala abre a porta turca de um grande sistema de água: o do Meriç, ou Evros. Os aluviões do rio
+      foram fechando partes do delta e deixaram um conjunto de lagos e lagunas rodeados de pântanos e
+      caniçais.
+
+
+      O parque nacional reúne 6.090 hectares: pouco mais de metade é água e zona húmida, e cerca de 3.000
+      correspondem às encostas arborizadas de Hisarlı. Para as aves que entram na Turquia por oeste, o delta é
+      a primeira grande zona húmida do percurso.
+    landscape: >-
+      Büyük Gala, Küçük Gala e Pamuklu são os três planos de água do parque. São lagos pouco profundos, cuja
+      superfície muda muito conforme o ano e a estação. Büyük Gala, com cerca de 560 hectares, não ultrapassa
+      metro e meio de fundo. Küçük Gala, com 190 hectares, mal atinge 20 ou 25 centímetros, está salpicado de
+      ilhotas de vegetação e nos verões secos torna-se um lamaçal. Com as grandes cheias, Gala e Pamuklu podem
+      unir-se num só lago.
+
+
+      A sul ergue-se o maciço vulcânico de Hisarlı e a oeste corre o Meriç. O relevo introduz uma paisagem
+      muito diferente da do delta: maquis, carvalhais e bosques mistos de folhosas. Ali crescem o carrasco, o
+      carvalho-pubescente, a pereira-brava, a amendoeira-brava, o pilriteiro, o aderno e o
+      espinheiro-de-cristo. Um povoamento de 60 hectares conserva o património genético do bordo de
+      Montpellier.
+
+
+      O inventário botânico do parque soma 311 espécies, cinco delas endémicas.
+    wildlife: >-
+      As contagens de aves variam com a fonte e a data, de pouco mais de 160 espécies a cerca de 250. Uma
+      delas distingue 46 presentes todo o ano, 90 estivais e 27 invernantes. Nas migrações de primavera e
+      outono a zona húmida serve de local de descanso e alimento.
+
+
+      Entre as aves registadas estão o [pelicano-crespo](/especie/pelecanus_crispus/), a
+      [águia-pesqueira](/especie/pandion_haliaetus/), a [águia-rabalva](/especie/haliaeetus_albicilla/), o
+      corvo-marinho-pigmeu e o pato-de-rabo-alçado. Cisnes, gansos e patos usam as zonas alagadas, sobretudo
+      no inverno. Em fevereiro de 2018 foi noticiada a chegada de quase dez mil
+      [flamingos](/especie/phoenicopterus_roseus/), que nesse inverno ameno permaneceram no lago.
+
+
+      Debaixo de água foram identificados 16 tipos de peixes, entre eles a
+      [enguia](/especie/anguilla_anguilla/), o lúcio-perca, a carpa e o [lúcio](/especie/esox_lucius/). Nas
+      margens vivem cágados, incluindo o [cágado-de-carapaça-estriada](/especie/emys_orbicularis/), e em terra
+      há ouriços, lebres e esquilos terrestres.
+    visit: >-
+      O distrito de Enez propõe duas formas de conhecer o parque: ir à zona de Tuztepe para ver aves
+      migratórias e caminhar por um percurso de 12 km.
+    history: >-
+      A proteção começou em 1991, quando 2.369 hectares em torno de Gala e Pamuklu foram declarados reserva
+      natural. Em 2002, biólogos da Universidade da Trácia pediram um estatuto superior perante a poluição por
+      pesticidas e fertilizantes, a pesca sem controlo e a caça furtiva de aves. A 5 de março de 2005 a área
+      foi ampliada e nasceu o parque nacional.
+
+
+      A zona húmida continua a depender do que acontece à sua volta. A agricultura, as substâncias que chegam
+      à água, os anos menos chuvosos e a descida do nível reduzem as águas abertas, enquanto o caniço ganha
+      terreno.
+    before: >-
+      Nas áreas protegidas pela lei turca dos parques nacionais não é permitido alterar o equilíbrio
+      ecológico, prejudicar a fauna nem poluir o solo, a água ou o ar.
+fuentes:
+  - url: https://bolge1.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=2
+    titulo: DKMP · Gala Gölü
+    fecha_consulta: '2026-12-28'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:A_Day_in_Gala_Lake_National_Park.jpg
+    autor: Cems77
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

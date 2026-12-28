@@ -1,0 +1,441 @@
+id: am-khosrov
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Reserva Estatal del Bosque de Khosrov
+  en: Khosrov Forest State Reserve
+  fr: Réserve d'État de la forêt de Khosrov
+  de: Staatsreservat Chosrow-Wald
+  it: Riserva statale della foresta di Khosrov
+  pt: Reserva Estatal da Floresta de Khosrov
+nombre_original: Խոսրովի անտառ
+alias:
+  - Khosrov Forest
+  - Khosrov
+paises:
+  - AM
+region:
+  es: Cuencas del Azat y el Vedi, Ararat, Armenia (Cáucaso sur, extensión ecológica)
+  en: Azat and Vedi basins, Ararat, Armenia (South Caucasus, ecological extension)
+  fr: Bassins de l'Azat et du Vedi, Ararat, Arménie (Caucase du Sud, extension écologique)
+  de: Einzugsgebiete von Azat und Vedi, Ararat, Armenien (Südkaukasus, ökologische Erweiterung)
+  it: Bacini dell'Azat e del Vedi, Ararat, Armenia (Caucaso meridionale, estensione ecologica)
+  pt: Bacias do Azat e do Vedi, Ararat, Arménia (Cáucaso do Sul, extensão ecológica)
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/7849370
+  nombre_en_la_fuente: Խոսրովի անտառ պետական արգելոց
+  capa: capas/osm/am-khosrov.geojson
+habitats:
+  - steppe
+  - gorge_canyon
+  - alpine_meadow
+designaciones:
+  - natural_reserve
+especies:
+  - lynx_lynx
+  - ursus_arctos
+  - canis_lupus
+  - felis_silvestris
+  - sus_scrofa
+  - capra_aegagrus
+  - aegypius_monachus
+  - gypaetus_barbatus
+  - neophron_percnopterus
+  - gyps_fulvus
+  - falco_peregrinus
+  - tetraogallus_caspius
+enlaces_referencia:
+  - titulo: Ministerio de Medio Ambiente
+    url: https://environment.gov.am/en/%D5%A1%D6%80%D5%A3%D5%A5%D5%AC%D5%B8%D6%81%D5%B6%D5%A5%D6%80
+resumen:
+  es: Enebros, robles y vegetación de semidesierto en las laderas meridionales de Geghama.
+  en: Junipers, oaks and semi-desert vegetation on the southern Geghama slopes.
+  fr: Genévriers, chênes et végétation semi-désertique sur les versants sud du Geghama.
+  de: Wacholder, Eichen und Halbwüstenvegetation an den Südhängen des Geghama.
+  it: Ginepri, querce e vegetazione semidesertica sui versanti meridionali del Geghama.
+  pt: Zimbros, carvalhos e vegetação semidesértica nas encostas meridionais de Geghama.
+unico:
+  es: Bosque y semidesierto ofrecen un intenso contraste en un mismo territorio.
+  en: Forest and semi-desert create a sharp contrast within one territory.
+  fr: Forêt et semi-désert offrent un vif contraste sur un même territoire.
+  de: Wald und Halbwüste bilden einen starken Kontrast auf engem Raum.
+  it: Foresta e semideserto creano un netto contrasto nello stesso territorio.
+  pt: Floresta e semideserto criam um forte contraste no mesmo território.
+texto:
+  es:
+    intro: >-
+      En Khosrov, el árbol se encuentra con la sequedad. A pocos pasos ecológicos del semidesierto crecen
+      enebros y robles que, según el Ministerio de Medio Ambiente de Armenia, persisten aquí desde el
+      Terciario. Para entender cómo caben mundos tan distintos en una sola reserva, mira hacia arriba: casi
+      todo depende de la altura.
+    landscape: >-
+      La reserva ocupa las laderas meridionales de la cordillera de Geghama y los montes Urts y Yeranos, cerca
+      del río Araks, en las cuencas del Azat y el Vedi. Va desde los 800 hasta los 2.800 metros de altitud. Es
+      un relieve quebrado, de crestas, altas mesetas y cañones profundos, con volcanes en escudo por encima.
+      El viento, el calor y el agua han tallado en la roca formas que parecen pirámides, torres y hornacinas.
+
+
+      Abajo domina el semidesierto, con ajenjos y plantas amigas de la sal. En las laderas pedregosas crece un
+      matorral bajo, denso y a menudo espinoso, la friganá, donde aparecen almendros silvestres, pistacheros,
+      zumaques y efedras. Más arriba llegan las estepas secas y los bosques claros de enebro, sobre todo entre
+      1.500 y 2.100 metros. El roble caucásico forma bosque entre 1.600 y 2.300 metros, acompañado de fresnos,
+      arces, serbales y perales. Y al final se abren los prados subalpinos y alpinos.
+
+
+      El agua marca el ritmo. El Azat y el Vedi van crecidos en abril y mayo. La primavera es corta en las
+      zonas bajas y deja paso, desde mediados de mayo, a un verano cálido y seco.
+    wildlife: >-
+      Las cifras sorprenden para un lugar tan árido: 1.849 especies de plantas superiores, entre ellas un
+      peral, Pyrus chosrovica, cuyo nombre recuerda a Khosrov. También se han registrado 192 especies de aves,
+      44 de mamíferos, 33 de reptiles, cinco de anfibios y nueve de peces.
+
+
+      Entre los mamíferos están el leopardo persa, el [lince boreal](/especie/lynx_lynx/), el [oso
+      pardo](/especie/ursus_arctos/), el [lobo](/especie/canis_lupus/), el [gato
+      montés](/especie/felis_silvestris/), el [jabalí](/especie/sus_scrofa/) y la [cabra
+      bezoar](/especie/capra_aegagrus/). El oso recorre desde los bosques claros secos hasta los prados
+      alpinos, y la presencia de frutos, bayas y nueces influye mucho en dónde se mueve.
+
+
+      El cielo tiene sus propios carroñeros. El [buitre negro](/especie/aegypius_monachus/) anida en las copas
+      de los enebros, y la lista de rapaces incluye también el [quebrantahuesos](/especie/gypaetus_barbatus/),
+      el [alimoche](/especie/neophron_percnopterus/), el [buitre leonado](/especie/gyps_fulvus/) y el [halcón
+      peregrino](/especie/falco_peregrinus/). Cerca del límite superior del bosque y en los prados vecinos
+      vive el [perdigallo del Caspio](/especie/tetraogallus_caspius/).
+
+
+      Entre las grietas de las rocas y los enebrales se refugia la culebra ratonera de Transcaucasia. Sale de
+      la hibernación en la primera mitad de abril, pone los huevos a mediados de junio y las crías nacen a
+      principios de septiembre.
+    history: >-
+      Este bosque tiene una biografía larga. La tradición sitúa su origen en el siglo IV, cuando el rey
+      armenio Khosrov Kotak ordenó crear un bosque protegido que le dio su nombre. El historiador Fausto de
+      Bizancio habla de dos bosques cercados a orillas del Azat, y aquellas tierras sirvieron también de
+      cazadero real y lugar de ejercicios militares.
+
+
+      La huella humana sigue visible en monasterios, iglesias, capillas y fortalezas. La cabra bezoar aparece
+      en pinturas rupestres y en adornos de monumentos medievales, una señal de lo antigua que es su
+      convivencia con la gente del lugar.
+
+
+      La reserva estatal actual nació el 13 de septiembre de 1958. La caza y la tala han sido presiones
+      constantes, con un episodio de furtivismo y cortas ilegales entre finales de los años ochenta y
+      principios de los noventa. Las enfermedades también han dañado enebros y otros árboles de ambiente seco.
+  en:
+    intro: >-
+      In Khosrov, trees meet dryness. Just an ecological step from semi-desert grow junipers and oaks which,
+      according to Armenia's Ministry of Environment, have persisted here since the Tertiary period. To
+      understand how such different worlds fit into a single reserve, look upwards: almost everything depends
+      on altitude.
+    landscape: >-
+      The reserve covers the southern slopes of the Geghama range and the Urts and Yeranos mountains, near the
+      Araks River, in the basins of the Azat and the Vedi. It rises from 800 to 2,800 metres above sea level.
+      This is broken country of ridges, high plateaus and deep canyons, with shield volcanoes above. Wind,
+      heat and water have carved the rock into shapes resembling pyramids, towers and niches.
+
+
+      Semi-desert rules the lower ground, with wormwood and salt-loving plants. Stony slopes carry a low,
+      dense and often thorny scrub, phrygana, where wild almonds, pistachios, sumac and ephedra appear. Higher
+      up come dry steppes and open juniper woodland, mainly between 1,500 and 2,100 metres. Caucasian oak
+      forms forest between 1,600 and 2,300 metres, alongside ash, maple, rowan and pear. Finally, subalpine
+      and alpine meadows open out.
+
+
+      Water sets the pace. The Azat and the Vedi run high in April and May. Spring is short on the lower
+      ground and gives way, from mid-May, to a hot, dry summer.
+    wildlife: >-
+      The figures are striking for such an arid place: 1,849 species of higher plants, including a pear, Pyrus
+      chosrovica, whose name recalls Khosrov. There are also records of 192 bird species, 44 mammals, 33
+      reptiles, five amphibians and nine fish.
+
+
+      Mammals include the Persian leopard, the [Eurasian lynx](/especie/lynx_lynx/), the [brown
+      bear](/especie/ursus_arctos/), the [wolf](/especie/canis_lupus/), the
+      [wildcat](/especie/felis_silvestris/), the [wild boar](/especie/sus_scrofa/) and the [bezoar
+      goat](/especie/capra_aegagrus/). The bear ranges from dry open woodland to alpine meadows, and the
+      supply of fruit, berries and nuts strongly influences where it goes.
+
+
+      The sky has its own scavengers. The [cinereous vulture](/especie/aegypius_monachus/) nests in the crowns
+      of junipers, and the list of birds of prey also includes the [bearded
+      vulture](/especie/gypaetus_barbatus/), the [Egyptian vulture](/especie/neophron_percnopterus/), the
+      [griffon vulture](/especie/gyps_fulvus/) and the [peregrine falcon](/especie/falco_peregrinus/). Near
+      the upper edge of the forest and in the neighbouring meadows lives the [Caspian
+      snowcock](/especie/tetraogallus_caspius/).
+
+
+      The Transcaucasian ratsnake shelters in rock crevices and juniper woodland. It leaves hibernation in the
+      first half of April, lays its eggs in mid-June, and the young hatch in early September.
+    history: >-
+      This forest has a long biography. Tradition places its origin in the fourth century, when the Armenian
+      king Khosrov Kotak ordered the creation of a protected forest that took his name. The historian Faustus
+      of Byzantium tells of two enclosed forests on the banks of the Azat, and these lands also served as a
+      royal hunting ground and a place for military exercises.
+
+
+      The human imprint is still visible in monasteries, churches, chapels and fortresses. The bezoar goat
+      appears in rock paintings and in the ornaments of medieval monuments, a sign of how long it has lived
+      alongside the people of this land.
+
+
+      Today's state reserve was born on 13 September 1958. Hunting and tree felling have been constant
+      pressures, with a spell of poaching and illegal logging from the late eighties to the early nineties.
+      Disease has also damaged junipers and other dry-climate trees.
+  fr:
+    intro: >-
+      À Khosrov, l'arbre rencontre la sécheresse. À un pas écologique du semi-désert poussent des genévriers
+      et des chênes qui, selon le ministère arménien de l'Environnement, se maintiennent ici depuis le
+      Tertiaire. Pour comprendre comment des mondes si différents tiennent dans une seule réserve, levez les
+      yeux : presque tout dépend de l'altitude.
+    landscape: >-
+      La réserve occupe les versants sud de la chaîne de Geghama et les monts Urts et Yeranos, près de
+      l'Araxe, dans les bassins de l'Azat et du Vedi. Elle s'étage de 800 à 2 800 mètres d'altitude. C'est un
+      relief accidenté, fait de crêtes, de hauts plateaux et de canyons profonds, dominé par des volcans
+      boucliers. Le vent, la chaleur et l'eau ont sculpté dans la roche des formes évoquant des pyramides, des
+      tours et des niches.
+
+
+      En bas règne le semi-désert, avec des armoises et des plantes amies du sel. Sur les pentes pierreuses
+      pousse un fourré bas, dense et souvent épineux, la phrygana, où l'on trouve amandiers sauvages,
+      pistachiers, sumacs et éphèdres. Plus haut viennent les steppes sèches et les bois clairs de genévriers,
+      surtout entre 1 500 et 2 100 mètres. Le chêne du Caucase forme des forêts entre 1 600 et 2 300 mètres,
+      accompagné de frênes, d'érables, de sorbiers et de poiriers. Enfin s'ouvrent les prairies subalpines et
+      alpines.
+
+
+      L'eau donne le rythme. L'Azat et le Vedi sont en crue en avril et mai. Le printemps est court dans les
+      parties basses et cède la place, dès la mi-mai, à un été chaud et sec.
+    wildlife: >-
+      Les chiffres surprennent pour un lieu aussi aride : 1 849 espèces de plantes supérieures, dont un
+      poirier, Pyrus chosrovica, au nom qui rappelle Khosrov. On y a aussi recensé 192 espèces d'oiseaux, 44
+      de mammifères, 33 de reptiles, cinq d'amphibiens et neuf de poissons.
+
+
+      Parmi les mammifères figurent le léopard de Perse, le [lynx boréal](/especie/lynx_lynx/), l'[ours
+      brun](/especie/ursus_arctos/), le [loup](/especie/canis_lupus/), le [chat
+      forestier](/especie/felis_silvestris/), le [sanglier](/especie/sus_scrofa/) et la [chèvre à
+      bézoard](/especie/capra_aegagrus/). L'ours va des bois clairs et secs jusqu'aux prairies alpines, et la
+      présence de fruits, de baies et de noix pèse beaucoup sur ses déplacements.
+
+
+      Le ciel a ses propres charognards. Le [vautour moine](/especie/aegypius_monachus/) niche à la cime des
+      genévriers, et la liste des rapaces compte aussi le [gypaète barbu](/especie/gypaetus_barbatus/), le
+      [vautour percnoptère](/especie/neophron_percnopterus/), le [vautour fauve](/especie/gyps_fulvus/) et le
+      [faucon pèlerin](/especie/falco_peregrinus/). Près de la limite supérieure de la forêt et dans les
+      prairies voisines vit le [tétraogalle de la Caspienne](/especie/tetraogallus_caspius/).
+
+
+      La couleuvre ratière de Transcaucasie s'abrite dans les fissures des rochers et les bois de genévriers.
+      Elle sort d'hibernation dans la première moitié d'avril, pond à la mi-juin et les petits naissent début
+      septembre.
+    history: >-
+      Cette forêt a une longue biographie. La tradition situe son origine au IVe siècle, lorsque le roi
+      arménien Khosrov Kotak ordonna de créer une forêt protégée qui prit son nom. L'historien Fauste de
+      Byzance parle de deux forêts encloses sur les rives de l'Azat, et ces terres servirent aussi de chasse
+      royale et de lieu d'exercices militaires.
+
+
+      L'empreinte humaine reste visible dans les monastères, les églises, les chapelles et les forteresses. La
+      chèvre à bézoard figure dans des peintures rupestres et sur les ornements de monuments médiévaux, signe
+      de l'ancienneté de sa vie aux côtés des habitants.
+
+
+      La réserve d'État actuelle est née le 13 septembre 1958. La chasse et l'abattage des arbres ont été des
+      pressions constantes, avec un épisode de braconnage et de coupes illégales de la fin des années
+      quatre-vingt au début des années quatre-vingt-dix. Des maladies ont aussi abîmé les genévriers et
+      d'autres arbres des milieux secs.
+  de:
+    intro: >-
+      In Khosrov trifft der Baum auf die Trockenheit. Ökologisch nur einen Schritt von der Halbwüste entfernt
+      wachsen Wacholder und Eichen, die sich nach Angaben des armenischen Umweltministeriums hier seit dem
+      Tertiär halten. Wie so verschiedene Welten in ein einziges Schutzgebiet passen, verrät der Blick nach
+      oben: Fast alles hängt von der Höhe ab.
+    landscape: >-
+      Das Reservat umfasst die Südhänge der Geghama-Kette sowie die Urts- und Yeranos-Berge nahe dem Fluss
+      Aras, in den Einzugsgebieten von Azat und Vedi. Es reicht von 800 bis 2.800 Meter Höhe. Das Gelände ist
+      zerklüftet, mit Kämmen, Hochflächen und tiefen Schluchten, überragt von Schildvulkanen. Wind, Hitze und
+      Wasser haben aus dem Gestein Formen geschaffen, die an Pyramiden, Türme und Nischen erinnern.
+
+
+      Unten herrscht die Halbwüste mit Beifuß und salzliebenden Pflanzen. An steinigen Hängen wächst ein
+      niedriges, dichtes und oft dorniges Gebüsch, die Phrygana, mit Wildmandeln, Pistazien, Sumach und
+      Meerträubel. Weiter oben folgen trockene Steppen und lichte Wacholderwälder, vor allem zwischen 1.500
+      und 2.100 Metern. Die Kaukasische Eiche bildet zwischen 1.600 und 2.300 Metern Wald, begleitet von
+      Eschen, Ahornen, Ebereschen und Birnbäumen. Ganz oben öffnen sich subalpine und alpine Wiesen.
+
+
+      Das Wasser gibt den Takt vor. Azat und Vedi führen im April und Mai viel Wasser. Der Frühling ist in den
+      tiefen Lagen kurz und geht ab Mitte Mai in einen heißen, trockenen Sommer über.
+    wildlife: >-
+      Für einen so trockenen Ort überraschen die Zahlen: 1.849 Arten höherer Pflanzen, darunter eine Birne,
+      Pyrus chosrovica, deren Name an Khosrov erinnert. Außerdem wurden 192 Vogelarten, 44 Säugetiere, 33
+      Reptilien, fünf Amphibien und neun Fische nachgewiesen.
+
+
+      Zu den Säugetieren zählen der Persische Leopard, der [Eurasische Luchs](/especie/lynx_lynx/), der
+      [Braunbär](/especie/ursus_arctos/), der [Wolf](/especie/canis_lupus/), die
+      [Wildkatze](/especie/felis_silvestris/), das [Wildschwein](/especie/sus_scrofa/) und die
+      [Bezoarziege](/especie/capra_aegagrus/). Der Bär streift von den trockenen lichten Wäldern bis zu den
+      alpinen Wiesen, und das Angebot an Früchten, Beeren und Nüssen bestimmt stark, wo er sich aufhält.
+
+
+      Der Himmel hat seine eigenen Aasfresser. Der [Mönchsgeier](/especie/aegypius_monachus/) nistet in den
+      Wipfeln der Wacholder, und zu den Greifvögeln gehören auch der [Bartgeier](/especie/gypaetus_barbatus/),
+      der [Schmutzgeier](/especie/neophron_percnopterus/), der [Gänsegeier](/especie/gyps_fulvus/) und der
+      [Wanderfalke](/especie/falco_peregrinus/). Nahe der oberen Waldgrenze und auf den angrenzenden Wiesen
+      lebt das [Kaspische Königshuhn](/especie/tetraogallus_caspius/).
+
+
+      In Felsspalten und Wacholderbeständen findet die Transkaukasische Kletternatter Schutz. Sie erwacht in
+      der ersten Aprilhälfte aus der Winterruhe, legt Mitte Juni ihre Eier, und Anfang September schlüpfen die
+      Jungen.
+    history: >-
+      Dieser Wald hat eine lange Biografie. Die Überlieferung verlegt seinen Ursprung ins vierte Jahrhundert,
+      als der armenische König Khosrov Kotak einen geschützten Wald anlegen ließ, der seinen Namen erhielt.
+      Der Geschichtsschreiber Faustus von Byzanz berichtet von zwei eingehegten Wäldern am Ufer des Azat, und
+      das Land diente auch als königliches Jagdrevier und für militärische Übungen.
+
+
+      Die Spuren der Menschen sind noch in Klöstern, Kirchen, Kapellen und Festungen sichtbar. Die Bezoarziege
+      erscheint auf Felsmalereien und im Schmuck mittelalterlicher Bauten, ein Zeichen dafür, wie lange sie
+      schon neben den Menschen hier lebt.
+
+
+      Das heutige staatliche Reservat entstand am 13. September 1958. Jagd und Holzeinschlag waren dauerhafte
+      Belastungen, mit einer Phase von Wilderei und illegalen Fällungen von den späten Achtziger- bis zu den
+      frühen Neunzigerjahren. Auch Krankheiten haben Wacholder und andere Bäume trockener Standorte
+      geschädigt.
+  it:
+    intro: >-
+      A Khosrov l'albero incontra l'aridità. A un passo ecologico dal semideserto crescono ginepri e querce
+      che, secondo il Ministero dell'Ambiente armeno, resistono qui fin dal Terziario. Per capire come mondi
+      così diversi stiano in un'unica riserva, guarda verso l'alto: quasi tutto dipende dalla quota.
+    landscape: >-
+      La riserva occupa i versanti meridionali della catena di Geghama e i monti Urts e Yeranos, vicino al
+      fiume Arasse, nei bacini dell'Azat e del Vedi. Si estende da 800 a 2.800 metri di altitudine. È un
+      rilievo accidentato, di creste, altopiani e canyon profondi, sovrastato da vulcani a scudo. Vento, caldo
+      e acqua hanno scolpito nella roccia forme che ricordano piramidi, torri e nicchie.
+
+
+      In basso domina il semideserto, con artemisie e piante amanti del sale. Sui pendii sassosi cresce una
+      boscaglia bassa, fitta e spesso spinosa, la frigana, dove compaiono mandorli selvatici, pistacchi,
+      sommacchi ed efedre. Più in alto arrivano le steppe secche e i boschi radi di ginepro, soprattutto tra
+      1.500 e 2.100 metri. La quercia del Caucaso forma boschi tra 1.600 e 2.300 metri, insieme a frassini,
+      aceri, sorbi e peri. Infine si aprono le praterie subalpine e alpine.
+
+
+      L'acqua detta il ritmo. L'Azat e il Vedi sono in piena ad aprile e maggio. La primavera è breve nelle
+      zone basse e lascia il posto, da metà maggio, a un'estate calda e secca.
+    wildlife: >-
+      Le cifre sorprendono per un luogo così arido: 1.849 specie di piante superiori, tra cui un pero, Pyrus
+      chosrovica, il cui nome richiama Khosrov. Sono state registrate anche 192 specie di uccelli, 44 di
+      mammiferi, 33 di rettili, cinque di anfibi e nove di pesci.
+
+
+      Tra i mammiferi ci sono il leopardo persiano, la [lince eurasiatica](/especie/lynx_lynx/), l'[orso
+      bruno](/especie/ursus_arctos/), il [lupo](/especie/canis_lupus/), il [gatto
+      selvatico](/especie/felis_silvestris/), il [cinghiale](/especie/sus_scrofa/) e la [capra del
+      bezoar](/especie/capra_aegagrus/). L'orso si muove dai boschi radi e secchi fino alle praterie alpine, e
+      la disponibilità di frutti, bacche e noci influisce molto sui suoi spostamenti.
+
+
+      Il cielo ha i suoi spazzini. L'[avvoltoio monaco](/especie/aegypius_monachus/) nidifica sulle chiome dei
+      ginepri, e tra i rapaci ci sono anche il [gipeto](/especie/gypaetus_barbatus/), il
+      [capovaccaio](/especie/neophron_percnopterus/), il [grifone](/especie/gyps_fulvus/) e il [falco
+      pellegrino](/especie/falco_peregrinus/). Vicino al limite superiore del bosco e nelle praterie
+      confinanti vive il [tetraogallo del Caspio](/especie/tetraogallus_caspius/).
+
+
+      Tra le fessure delle rocce e nei ginepreti si rifugia il colubro della Transcaucasia. Esce dal letargo
+      nella prima metà di aprile, depone le uova a metà giugno e i piccoli nascono ai primi di settembre.
+    history: >-
+      Questo bosco ha una lunga biografia. La tradizione ne colloca l'origine nel IV secolo, quando il re
+      armeno Khosrov Kotak ordinò di creare un bosco protetto che prese il suo nome. Lo storico Fausto di
+      Bisanzio parla di due boschi recintati sulle rive dell'Azat, e quelle terre servirono anche da riserva
+      di caccia reale e da luogo di esercitazioni militari.
+
+
+      L'impronta umana è ancora visibile in monasteri, chiese, cappelle e fortezze. La capra del bezoar
+      compare in pitture rupestri e negli ornamenti di monumenti medievali, segno di quanto sia antica la sua
+      convivenza con la gente del posto.
+
+
+      La riserva statale di oggi è nata il 13 settembre 1958. La caccia e il taglio degli alberi sono stati
+      pressioni costanti, con un periodo di bracconaggio e disboscamento illegale tra la fine degli anni
+      Ottanta e l'inizio dei Novanta. Anche le malattie hanno danneggiato ginepri e altri alberi degli
+      ambienti secchi.
+  pt:
+    intro: >-
+      Em Khosrov, a árvore encontra a secura. A um passo ecológico do semideserto crescem zimbros e carvalhos
+      que, segundo o Ministério do Ambiente da Arménia, persistem aqui desde o Terciário. Para perceber como
+      mundos tão diferentes cabem numa só reserva, olha para cima: quase tudo depende da altitude.
+    landscape: >-
+      A reserva ocupa as encostas meridionais da cordilheira de Geghama e os montes Urts e Yeranos, perto do
+      rio Araxes, nas bacias do Azat e do Vedi. Vai dos 800 aos 2.800 metros de altitude. É um relevo
+      recortado, de cristas, planaltos e desfiladeiros fundos, com vulcões-escudo por cima. O vento, o calor e
+      a água esculpiram na rocha formas que lembram pirâmides, torres e nichos.
+
+
+      Em baixo domina o semideserto, com artemísias e plantas amigas do sal. Nas encostas pedregosas cresce um
+      mato baixo, denso e muitas vezes espinhoso, a frígana, onde surgem amendoeiras bravas, pistaceiras,
+      sumagres e éfedras. Mais acima chegam as estepes secas e os bosques abertos de zimbro, sobretudo entre
+      1.500 e 2.100 metros. O carvalho do Cáucaso forma floresta entre 1.600 e 2.300 metros, acompanhado de
+      freixos, bordos, sorveiras e pereiras. No topo abrem-se os prados subalpinos e alpinos.
+
+
+      A água marca o ritmo. O Azat e o Vedi vão cheios em abril e maio. A primavera é curta nas zonas baixas e
+      dá lugar, a partir de meados de maio, a um verão quente e seco.
+    wildlife: >-
+      Os números surpreendem num lugar tão árido: 1.849 espécies de plantas superiores, entre elas uma
+      pereira, Pyrus chosrovica, cujo nome recorda Khosrov. Registaram-se também 192 espécies de aves, 44 de
+      mamíferos, 33 de répteis, cinco de anfíbios e nove de peixes.
+
+
+      Entre os mamíferos estão o leopardo-da-pérsia, o [lince-euroasiático](/especie/lynx_lynx/), o
+      [urso-pardo](/especie/ursus_arctos/), o [lobo](/especie/canis_lupus/), o
+      [gato-bravo](/especie/felis_silvestris/), o [javali](/especie/sus_scrofa/) e a
+      [cabra-bezoar](/especie/capra_aegagrus/). O urso vai dos bosques abertos e secos até aos prados alpinos,
+      e a existência de frutos, bagas e nozes pesa muito nos seus movimentos.
+
+
+      O céu tem os seus necrófagos. O [abutre-preto](/especie/aegypius_monachus/) nidifica nas copas dos
+      zimbros, e a lista de rapinas inclui também o [quebra-ossos](/especie/gypaetus_barbatus/), o
+      [abutre-do-egito](/especie/neophron_percnopterus/), o [grifo](/especie/gyps_fulvus/) e o
+      [falcão-peregrino](/especie/falco_peregrinus/). Junto ao limite superior da floresta e nos prados
+      vizinhos vive o [perdigalo-do-cáspio](/especie/tetraogallus_caspius/).
+
+
+      A cobra-rateira da Transcaucásia abriga-se nas fendas das rochas e nos zimbrais. Sai da hibernação na
+      primeira metade de abril, põe os ovos em meados de junho e as crias nascem no início de setembro.
+    history: >-
+      Esta floresta tem uma biografia longa. A tradição situa a sua origem no século IV, quando o rei arménio
+      Khosrov Kotak mandou criar uma floresta protegida que ficou com o seu nome. O historiador Fausto de
+      Bizâncio fala de dois bosques cercados nas margens do Azat, e estas terras serviram também de coutada
+      real e de local de exercícios militares.
+
+
+      A marca humana continua visível em mosteiros, igrejas, capelas e fortalezas. A cabra-bezoar aparece em
+      pinturas rupestres e em ornamentos de monumentos medievais, sinal de como é antiga a sua convivência com
+      as gentes do lugar.
+
+
+      A atual reserva estatal nasceu a 13 de setembro de 1958. A caça e o abate de árvores foram pressões
+      constantes, com um período de caça furtiva e cortes ilegais entre o fim dos anos oitenta e o início dos
+      noventa. Também as doenças danificaram zimbros e outras árvores de ambientes secos.
+fuentes:
+  - url: https://environment.gov.am/en/%D5%A1%D6%80%D5%A3%D5%A5%D5%AC%D5%B8%D6%81%D5%B6%D5%A5%D6%80
+    titulo: Ministerio de Medio Ambiente de Armenia
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Khosrov_forest,_Armenia.jpg
+    autor: Ogannes
+    licencia: CC BY-SA 2.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/2.0
+    fecha_descarga: '2026-12-27'

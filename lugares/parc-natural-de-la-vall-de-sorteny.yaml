@@ -1,0 +1,602 @@
+id: parc-natural-de-la-vall-de-sorteny
+estado_editorial: valoracion-revisada
+nombre:
+  es: Parc Natural de la Vall de Sorteny
+  en: Parc Natural de la Vall de Sorteny
+  fr: Parc Natural de la Vall de Sorteny
+  de: Parc Natural de la Vall de Sorteny
+  it: Parc Natural de la Vall de Sorteny
+  pt: Parc Natural de la Vall de Sorteny
+nombre_original: Parc Natural de la Vall de Sorteny
+alias:
+  - Parc naturel de la vallée de Sorteny
+  - valle de Sorteny
+paises:
+  - AD
+region:
+  es: Ordino, Andorra
+  en: Ordino, Andorra
+  fr: Ordino, Andorre
+  de: Ordino, Andorra
+  it: Ordino, Andorra
+  pt: Ordino, Andorra
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/5761660
+  nombre_en_la_fuente: Parc Natural de la Vall de Sorteny
+  capa: capas/osm/parc-natural-de-la-vall-de-sorteny.geojson
+habitats:
+  - wetland
+  - alpine_meadow
+  - lake
+  - high_mountain
+  - glacial
+designaciones:
+  - natural_park
+  - ramsar
+especies:
+  - galemys_pyrenaicus
+  - salmo_trutta
+  - rupicapra_pyrenaica
+  - capreolus_capreolus
+  - sus_scrofa
+  - lagopus_muta
+  - tetrao_urogallus
+  - aquila_chrysaetos
+  - martes_martes
+  - gyps_fulvus
+  - buteo_buteo
+  - saxicola_rubetra
+valoracion: 3
+enlaces_oficiales:
+  - titulo: 'Parc natural de la vall de Sorteny: equipamientos'
+    url: https://sorteny.ad/equipaments
+  - titulo: 'Parc natural de la vall de Sorteny: acceso'
+    url: https://sorteny.ad/acces-al-parc
+  - titulo: 'Comú d’Ordino: ordenanza del parque'
+    url: https://sorteny.ad/pagines/media/Ordinacio-reguladora-activitats-Sorteny-2024.pdf
+  - titulo: 'Comú d’Ordino: plan rector'
+    url: https://sorteny.ad/pagines/media/Pla-rector-del-25-2-2026-del-parc-natural-de-la-vall-de-Sorteny.pdf
+enlaces_referencia:
+  - titulo: Comú d’Ordino
+    url: https://www.ordino.ad/comu/agricultura-medi-ambient/medi-ambient/in-naturam-esp
+  - titulo: Ramsar
+    url: https://rsis.ramsar.org/ris/2071
+  - titulo: Pla rector de Sorteny
+    url: https://sorteny.ad/pagines/media/Pla-rector-del-25-2-2026-del-parc-natural-de-la-vall-de-Sorteny.pdf
+  - titulo: sorteny.ad
+    url: https://sorteny.ad/patrimoni/fauna
+resumen:
+  es: >-
+    Un valle pirenaico de Ordino donde el agua reúne prados húmedos, turberas, charcas y un pequeño lago
+    alpino.
+  en: A Pyrenean valley in Ordino where water brings together wet meadows, mires, pools and a small alpine lake.
+  fr: Une vallée pyrénéenne d'Ordino où l'eau réunit prairies humides, tourbières, mares et un petit lac alpin.
+  de: >-
+    Ein Pyrenäental in Ordino, wo das Wasser Feuchtwiesen, Moore, Tümpel und einen kleinen Bergsee
+    zusammenbringt.
+  it: >-
+    Una valle pirenaica di Ordino dove l'acqua riunisce prati umidi, torbiere, stagni e un piccolo lago
+    alpino.
+  pt: Um vale pirenaico de Ordino onde a água reúne prados húmidos, turfeiras, charcos e um pequeno lago alpino.
+unico:
+  es: Un mosaico de humedales de montaña que ayuda a depurar el agua y a mantener el equilibrio hídrico.
+  en: A mosaic of mountain wetlands that helps to purify water and keep the water balance.
+  fr: >-
+    Une mosaïque de zones humides de montagne qui contribue à épurer l'eau et à maintenir l'équilibre
+    hydrique.
+  de: >-
+    Ein Mosaik aus Feuchtgebieten im Gebirge, das hilft, Wasser zu reinigen und den Wasserhaushalt im
+    Gleichgewicht zu halten.
+  it: Un mosaico di zone umide di montagna che aiuta a depurare l'acqua e a mantenere l'equilibrio idrico.
+  pt: Um mosaico de zonas húmidas de montanha que ajuda a depurar a água e a manter o equilíbrio hídrico.
+observaciones:
+  es: >-
+    La pista forestal del parque está cerrada a los vehículos de junio a septiembre entre las 8.30 y las 18 h,
+    y en invierno la nieve impide circular. Las autocaravanas pueden entrar y estacionar de 8 a 20 h, sin
+    pernoctar.
+
+
+    Los perros van con correa y sus excrementos se recogen. No está permitido bañarse, y para volar un dron
+    necesitas autorización. En las zonas de reserva y de uso restringido y en los hábitats protegidos no se
+    puede salir de los caminos marcados.
+
+
+    La acampada libre no está permitida, salvo en el cercado situado detrás del refugio Borda de Sorteny
+    cuando no hay ganado. El vivac se admite por encima de 2.200 m, fuera de las zonas de reserva, de 18 a 8 h
+    y una sola noche. No enciendas fuego de campamento.
+texto:
+  es:
+    intro: >-
+      En Sorteny, el Pirineo se entiende siguiendo el agua. Nace arriba, baja deprisa y muy fría, empapa los
+      prados, sostiene las turberas, se detiene en las charcas y se remansa en un pequeño lago alpino. El
+      parque natural, en la parroquia andorrana de Ordino, ocupa 1.080 hectáreas y es la zona central de la
+      reserva de la biosfera de Ordino.
+    landscape: >-
+      El hielo dio forma a esta cuenca. Los glaciares del Cuaternario y la alternancia de hielo y deshielo
+      dejaron cuatro circos, morrenas, rocas pulidas, glaciares rocosos y la hoya que hoy ocupa el estany de
+      l'Estanyó, a 2.339 metros y con apenas hectárea y media. Debajo hay rocas metamórficas de época
+      cambro-ordovícica: antiguos sedimentos que la presión y el calor transformaron. En ellas quedan también
+      filones de hierro y cobre.
+
+
+      El eje del valle es el río de Sorteny, que se forma a 2.082 metros donde se unen los ríos de la Serrera
+      y de la Cebollera. A su alrededor conviven prados húmedos, turberas alcalinas, turberas arboladas y
+      charcas. No son solo paisaje: ayudan a depurar el agua y a mantener el equilibrio hídrico.
+
+
+      Ladera arriba, la vegetación cambia por pisos. Hasta unos 2.400 metros mandan los bosques de pino negro,
+      los pinares con abeto, los abedulares y los prados de siega. Más arriba dominan los pastos alpinos, con
+      pedreras, roquedos y neveros que tardan en soltar la nieve; las landas aparecen a ambos lados de ese
+      límite. La altitud, la orientación, el tipo de roca y la humedad deciden qué crece en cada rincón, y el
+      resultado es un mosaico apretado.
+    wildlife: >-
+      La flora es la gran sorpresa de un espacio tan pequeño: más de 700 especies de plantas con flor, de las
+      que más de 50 son endémicas del Pirineo. En las turberas crecen los montículos de esfagnos y la drosera,
+      una planta diminuta que completa su dieta atrapando insectos. En prados y roquedos aparecen el iris, los
+      narcisos, el lirio de los Pirineos y la genciana.
+
+
+      Entre los animales manda un reptil pequeño: la lagartija pallaresa (*Iberolacerta aurelioi*), que solo
+      vive en un sector muy reducido del eje pirenaico. Comparte la montaña húmeda con el tritón pirenaico
+      (*Calotriton asper*) y con el [desmán ibérico](/especie/galemys_pyrenaicus/), un mamífero de vida
+      acuática. En los ríos nada la [trucha común](/especie/salmo_trutta/) autóctona.
+
+
+      Los ungulados más habituales son el [rebeco pirenaico](/especie/rupicapra_pyrenaica/), el
+      [corzo](/especie/capreolus_capreolus/) y el [jabalí](/especie/sus_scrofa/). Se han citado alrededor de
+      sesenta aves, entre ellas la [perdiz nival](/especie/lagopus_muta/), el
+      [urogallo](/especie/tetrao_urogallus/) y el [águila real](/especie/aquila_chrysaetos/). Y en los meses
+      de flor destaca por su abundancia la mariposa apolo.
+    visit: >-
+      Sorteny se visita a pie y se entiende mejor si empiezas por sus equipamientos. El centro de
+      interpretación In Naturam explica la flora, la fauna y la ganadería tradicional que han dado forma a
+      estos ecosistemas. El jardín botánico ordena las plantas por ambientes, desde los prados de siega hasta
+      las pedreras. La caseta de información abre por temporadas, en verano y en invierno.
+    history: >-
+      Lo que parece naturaleza intacta tiene siglos de trabajo encima. La ganadería abrió y mantuvo prados de
+      siega y pastos, y esa mezcla de bosque y claros explica buena parte de la variedad que hay hoy. Orris,
+      pletas, cabañas y muros de piedra seca recuerdan a quienes pasaban aquí el verano. Las rutinas del
+      ganado siguen vivas: vacas y yeguas del común todavía suben a pastar.
+
+
+      El subsuelo también dio trabajo, con una antigua explotación de hierro. Un texto de 1748, que podría
+      referirse a este valle, relaciona ese mineral y el carbón de los bosques con las forjas. Y había otra
+      cosecha, más ligera: a Sorteny se subía, incluso desde Cataluña, a recoger plantas medicinales como
+      árnica, comino o genciana. Un jardín botánico dedica parte de su espacio a esos saberes.
+
+
+      El Comú d'Ordino creó el parque natural el 15 de junio de 1999. En 2012, sus humedales entraron en la
+      lista Ramsar de importancia internacional, la primera zona de Andorra en hacerlo. Hoy la conservación
+      convive con el pastoreo y con el seguimiento científico de turberas, anfibios, reptiles, aves y
+      mariposas, atento a lo que el cambio climático mueve en la montaña.
+    before: >-
+      La pista forestal del parque está cerrada a los vehículos de junio a septiembre entre las 8.30 y las 18
+      h, y en invierno la nieve impide circular. Las autocaravanas pueden entrar y estacionar de 8 a 20 h, sin
+      pernoctar.
+
+
+      Los perros van con correa y sus excrementos se recogen. No está permitido bañarse, y para volar un dron
+      necesitas autorización. En las zonas de reserva y de uso restringido y en los hábitats protegidos no se
+      puede salir de los caminos marcados.
+
+
+      La acampada libre no está permitida, salvo en el cercado situado detrás del refugio Borda de Sorteny
+      cuando no hay ganado. El vivac se admite por encima de 2.200 m, fuera de las zonas de reserva, de 18 a 8
+      h y una sola noche. No enciendas fuego de campamento.
+  en:
+    intro: >-
+      In Sorteny, you understand the Pyrenees by following the water. It rises high up, rushes down ice-cold,
+      soaks the meadows, sustains the mires, pauses in the pools and settles in a small alpine lake. The
+      nature park, in the Andorran parish of Ordino, covers 1,080 hectares and is the core area of the Ordino
+      biosphere reserve.
+    landscape: >-
+      Ice shaped this basin. Quaternary glaciers and the cycle of freeze and thaw left four cirques, moraines,
+      polished rock, rock glaciers and the hollow now filled by the Estanyó lake, at 2,339 metres and barely
+      one and a half hectares. Underneath lie metamorphic rocks of Cambrian and Ordovician age: old sediments
+      transformed by pressure and heat. They also hold veins of iron and copper.
+
+
+      The backbone of the valley is the Sorteny river, which forms at 2,082 metres where the Serrera and
+      Cebollera streams meet. Around it sit wet meadows, alkaline fens, wooded mires and pools. They are more
+      than scenery: they help to purify water and maintain the water balance.
+
+
+      Up the slopes, the vegetation changes in tiers. Up to about 2,400 metres it is the realm of mountain
+      pine forest, mixed pine and fir, birch woods and hay meadows. Higher up, alpine grasslands take over,
+      with screes, crags and snow beds that are slow to let go of their snow; heaths occur on both sides of
+      that line. Altitude, aspect, bedrock and moisture decide what grows in each corner, and the result is a
+      tightly packed mosaic.
+    wildlife: >-
+      The flora is the great surprise of such a small area: more than 700 species of flowering plants, over 50
+      of them endemic to the Pyrenees. The mires hold cushions of sphagnum moss and sundew, a tiny plant that
+      tops up its diet by trapping insects. Meadows and rocks bring irises, daffodils, Pyrenean lilies and
+      gentians.
+
+
+      Among the animals, a small reptile takes pride of place: Aurelio's rock lizard (*Iberolacerta
+      aurelioi*), which lives only in a very limited stretch of the central Pyrenean chain. It shares these
+      damp mountains with the Pyrenean brook newt (*Calotriton asper*) and the [Pyrenean
+      desman](/especie/galemys_pyrenaicus/), a mammal that lives in water. The native [brown
+      trout](/especie/salmo_trutta/) swims in the rivers.
+
+
+      The most frequent hoofed animals are the [Pyrenean chamois](/especie/rupicapra_pyrenaica/), the [roe
+      deer](/especie/capreolus_capreolus/) and the [wild boar](/especie/sus_scrofa/). Around sixty birds have
+      been recorded, among them the [ptarmigan](/especie/lagopus_muta/), the
+      [capercaillie](/especie/tetrao_urogallus/) and the [golden eagle](/especie/aquila_chrysaetos/). And in
+      flowering time the Apollo butterfly stands out for its abundance.
+    visit: >-
+      Sorteny is a place to visit on foot, and its facilities are a good place to begin. The In Naturam
+      interpretation centre explains the flora, the fauna and the traditional livestock farming that have
+      shaped these ecosystems. The botanical garden arranges plants by habitat, from hay meadows to scree. The
+      information hut opens seasonally, in summer and in winter.
+    history: >-
+      What looks like untouched nature carries centuries of work. Livestock farming opened and maintained hay
+      meadows and pastures, and that blend of forest and clearings explains much of today's variety. Stone
+      milking pens, folds, huts and dry-stone walls recall the people who spent their summers here. The
+      herding routines are still alive: the commune's cattle and mares still come up to graze.
+
+
+      The rock provided work too, with an old iron working. A text from 1748, which may refer to this valley,
+      links that ore and charcoal from the forests to the forges. There was also a lighter harvest: people
+      climbed to Sorteny, even from Catalonia, to gather medicinal plants such as arnica, caraway or gentian.
+      A botanical garden devotes part of its space to that knowledge.
+
+
+      The Comú of Ordino, the parish council, created the nature park on 15 June 1999. In 2012 its wetlands
+      joined the Ramsar list of international importance, the first site in Andorra to do so. Today
+      conservation goes hand in hand with grazing and with scientific monitoring of mires, amphibians,
+      reptiles, birds and butterflies, watching what climate change is shifting in the mountains.
+    before: >-
+      The park's forest track is closed to vehicles from June to September between 8.30 and 18, and in winter
+      snow makes it impassable. Motorhomes may enter and park from 8 to 20, with no overnight stays.
+
+
+      Dogs must be on a lead and their droppings picked up. Bathing is not allowed, and flying a drone
+      requires permission. In reserve and restricted-use zones and in protected habitats you may not leave the
+      marked paths.
+
+
+      Wild camping is not allowed, except in the enclosure behind the Borda de Sorteny refuge when there is no
+      livestock. Bivouacking is allowed above 2,200 m, outside reserve zones, from 18 to 8 and for one night
+      only. Do not light campfires.
+  fr:
+    intro: >-
+      À Sorteny, on comprend les Pyrénées en suivant l'eau. Elle naît là-haut, dévale très froide, imbibe les
+      prairies, nourrit les tourbières, s'arrête dans les mares et s'apaise dans un petit lac alpin. Le parc
+      naturel, dans la paroisse andorrane d'Ordino, couvre 1 080 hectares et constitue l'aire centrale de la
+      réserve de biosphère d'Ordino.
+    landscape: >-
+      La glace a façonné ce bassin. Les glaciers du Quaternaire et l'alternance du gel et du dégel ont laissé
+      quatre cirques, des moraines, des roches polies, des glaciers rocheux et la cuvette qu'occupe
+      aujourd'hui l'étang de l'Estanyó, à 2 339 mètres, avec à peine un hectare et demi. En dessous se
+      trouvent des roches métamorphiques d'âge cambro-ordovicien : d'anciens sédiments transformés par la
+      pression et la chaleur. Elles renferment aussi des filons de fer et de cuivre.
+
+
+      L'axe de la vallée est la rivière de Sorteny, qui se forme à 2 082 mètres à la rencontre des torrents de
+      la Serrera et de la Cebollera. Autour d'elle voisinent prairies humides, tourbières alcalines,
+      tourbières boisées et mares. Ce n'est pas qu'un décor : elles aident à épurer l'eau et à maintenir
+      l'équilibre hydrique.
+
+
+      En montant, la végétation change par étages. Jusqu'à environ 2 400 mètres règnent les forêts de pins à
+      crochets, les pinèdes mêlées de sapins, les boulaies et les prés de fauche. Plus haut dominent les
+      pelouses alpines, avec des éboulis, des rochers et des combes à neige lentes à se découvrir ; les landes
+      se rencontrent de part et d'autre de cette limite. L'altitude, l'exposition, la roche et l'humidité
+      décident de ce qui pousse dans chaque recoin, et le résultat est une mosaïque serrée.
+    wildlife: >-
+      La flore est la grande surprise d'un espace aussi petit : plus de 700 espèces de plantes à fleurs, dont
+      plus de 50 endémiques des Pyrénées. Dans les tourbières poussent les buttes de sphaignes et la drosera,
+      une plante minuscule qui complète son menu en piégeant des insectes. Prairies et rochers offrent des
+      iris, des narcisses, le lis des Pyrénées et la gentiane.
+
+
+      Parmi les animaux, un petit reptile tient la vedette : le lézard d'Aurelio (*Iberolacerta aurelioi*),
+      qui ne vit que dans un secteur très réduit de la chaîne pyrénéenne. Il partage cette montagne humide
+      avec le calotriton des Pyrénées (*Calotriton asper*) et le [desman des
+      Pyrénées](/especie/galemys_pyrenaicus/), un mammifère à la vie aquatique. La [truite
+      commune](/especie/salmo_trutta/) autochtone nage dans les rivières.
+
+
+      Les ongulés les plus fréquents sont l'[isard](/especie/rupicapra_pyrenaica/), le
+      [chevreuil](/especie/capreolus_capreolus/) et le [sanglier](/especie/sus_scrofa/). Une soixantaine
+      d'oiseaux ont été signalés, dont le [lagopède alpin](/especie/lagopus_muta/), le [grand
+      tétras](/especie/tetrao_urogallus/) et l'[aigle royal](/especie/aquila_chrysaetos/). Et à la saison des
+      fleurs, le papillon apollon se distingue par son abondance.
+    visit: >-
+      Sorteny se découvre à pied, et ses équipements sont un bon point de départ. Le centre d’interprétation
+      In Naturam raconte la flore, la faune et l’élevage traditionnel qui ont façonné ces écosystèmes. Le
+      jardin botanique présente les plantes par milieux, des prés de fauche aux éboulis. Le point
+      d’information ouvre par saisons, en été et en hiver.
+    history: >-
+      Ce qui ressemble à une nature intacte porte des siècles de travail. L'élevage a ouvert et entretenu prés
+      de fauche et pâturages, et ce mélange de forêt et de clairières explique une bonne part de la diversité
+      actuelle. Couloirs de traite en pierre, enclos, cabanes et murs en pierre sèche rappellent ceux qui
+      passaient l'été ici. Les habitudes pastorales restent vivantes : vaches et juments de la commune montent
+      toujours paître.
+
+
+      Le sous-sol a lui aussi donné du travail, avec une ancienne exploitation de fer. Un texte de 1748, qui
+      pourrait désigner cette vallée, associe ce minerai et le charbon des forêts aux forges. Il y avait une
+      autre récolte, plus légère : on montait à Sorteny, même depuis la Catalogne, cueillir des plantes
+      médicinales comme l'arnica, le carvi ou la gentiane. Un jardin botanique consacre une partie de son
+      espace à ces savoirs.
+
+
+      Le Comú d'Ordino, l'administration de la paroisse, a créé le parc naturel le 15 juin 1999. En 2012, ses
+      zones humides sont entrées sur la liste Ramsar d'importance internationale, les premières d'Andorre.
+      Aujourd'hui, la conservation va de pair avec le pâturage et le suivi scientifique des tourbières, des
+      amphibiens, des reptiles, des oiseaux et des papillons, attentif à ce que le changement climatique
+      déplace dans la montagne.
+    before: >-
+      La piste forestière du parc est fermée aux véhicules de juin à septembre entre 8.30 et 18 h, et en hiver
+      la neige empêche d’y circuler. Les camping-cars peuvent entrer et stationner de 8 h à 20 h, sans y
+      passer la nuit.
+
+
+      Les chiens sont tenus en laisse et leurs déjections ramassées. La baignade est interdite et il faut une
+      autorisation pour faire voler un drone. Dans les zones de réserve et d’usage restreint et dans les
+      habitats protégés, on ne quitte pas les chemins balisés.
+
+
+      Le camping sauvage est interdit, sauf dans l’enclos situé derrière le refuge Borda de Sorteny en
+      l’absence de bétail. Le bivouac est admis au-dessus de 2 200 m, hors des zones de réserve, de 18 h à 8 h
+      et pour une seule nuit. N’allumez pas de feu de camp.
+  de:
+    intro: >-
+      In Sorteny versteht man die Pyrenäen, wenn man dem Wasser folgt. Es entspringt hoch oben, stürzt eiskalt
+      talwärts, tränkt die Wiesen, erhält die Moore, verweilt in Tümpeln und kommt in einem kleinen Bergsee
+      zur Ruhe. Der Naturpark in der andorranischen Gemeinde Ordino umfasst 1.080 Hektar und bildet die
+      Kernzone des Biosphärenreservats Ordino.
+    landscape: >-
+      Eis hat dieses Becken geformt. Die Gletscher des Quartärs und der Wechsel von Frost und Tauwetter
+      hinterließen vier Kare, Moränen, glatt geschliffene Felsen, Blockgletscher und die Mulde, in der heute
+      der See Estanyó liegt, auf 2.339 Metern und kaum anderthalb Hektar groß. Darunter liegen metamorphe
+      Gesteine aus Kambrium und Ordovizium: alte Sedimente, die Druck und Hitze umgewandelt haben. Sie bergen
+      auch Eisen- und Kupferadern.
+
+
+      Die Lebensader des Tals ist der Fluss von Sorteny, der auf 2.082 Metern aus den Bächen Serrera und
+      Cebollera entsteht. Um ihn herum liegen Feuchtwiesen, kalkreiche Niedermoore, Moorwälder und Tümpel. Sie
+      sind mehr als Kulisse: Sie helfen, das Wasser zu reinigen und den Wasserhaushalt im Gleichgewicht zu
+      halten.
+
+
+      Hangaufwärts wechselt die Vegetation in Stufen. Bis etwa 2.400 Meter herrschen Wälder aus Bergkiefern,
+      Kiefern-Tannen-Bestände, Birkenwälder und Mähwiesen. Darüber herrschen alpine Rasen mit Schutthalden,
+      Felsen und Schneeböden, die ihren Schnee nur zögernd freigeben; Zwergstrauchheiden kommen beiderseits
+      dieser Grenze vor. Höhe, Ausrichtung, Gestein und Feuchtigkeit entscheiden, was in jedem Winkel wächst,
+      und so entsteht ein dicht gewebtes Mosaik.
+    wildlife: >-
+      Die Pflanzenwelt ist die große Überraschung eines so kleinen Gebiets: mehr als 700 Arten von
+      Blütenpflanzen, davon über 50 nur in den Pyrenäen heimisch. In den Mooren wachsen Torfmoospolster und
+      Sonnentau, ein winziges Gewächs, das seine Kost mit gefangenen Insekten aufbessert. Auf Wiesen und
+      Felsen zeigen sich Schwertlilien, Narzissen, die Pyrenäen-Lilie und Enziane.
+
+
+      Unter den Tieren steht ein kleines Reptil an erster Stelle: die Aurelio-Gebirgseidechse (*Iberolacerta
+      aurelioi*), die nur in einem sehr kleinen Abschnitt des Pyrenäenhauptkamms lebt. Sie teilt die feuchte
+      Bergwelt mit dem Pyrenäen-Gebirgsmolch (*Calotriton asper*) und dem
+      [Pyrenäen-Desman](/especie/galemys_pyrenaicus/), einem im Wasser lebenden Säugetier. In den Flüssen
+      schwimmt die heimische [Bachforelle](/especie/salmo_trutta/).
+
+
+      Die häufigsten Huftiere sind die [Pyrenäen-Gämse](/especie/rupicapra_pyrenaica/), das
+      [Reh](/especie/capreolus_capreolus/) und das [Wildschwein](/especie/sus_scrofa/). Rund sechzig
+      Vogelarten wurden nachgewiesen, darunter [Alpenschneehuhn](/especie/lagopus_muta/),
+      [Auerhuhn](/especie/tetrao_urogallus/) und [Steinadler](/especie/aquila_chrysaetos/). Zur Blütezeit
+      fällt außerdem der häufige Apollofalter auf.
+    visit: >-
+      Sorteny erkundest du zu Fuß, und seine Einrichtungen sind ein guter Anfang. Das Informationszentrum In
+      Naturam erklärt Flora, Fauna und die traditionelle Viehwirtschaft, die diese Ökosysteme geprägt haben.
+      Der botanische Garten ordnet die Pflanzen nach Lebensräumen, von den Mähwiesen bis zu den Schutthalden.
+      Das Infohäuschen ist saisonal geöffnet, im Sommer und im Winter.
+    history: >-
+      Was wie unberührte Natur wirkt, trägt Jahrhunderte Arbeit in sich. Die Viehwirtschaft schuf und pflegte
+      Mähwiesen und Weiden, und dieses Nebeneinander von Wald und Lichtungen erklärt viel von der heutigen
+      Vielfalt. Steinerne Melkgänge, Pferche, Hütten und Trockenmauern erinnern an die Menschen, die hier den
+      Sommer verbrachten. Der Weidegang lebt fort: Rinder und Stuten der Gemeinde ziehen noch immer herauf.
+
+
+      Auch der Fels gab Arbeit, denn hier wurde früher Eisen abgebaut. Ein Text von 1748, der sich auf dieses
+      Tal beziehen könnte, bringt dieses Erz und die Holzkohle der Wälder mit den Schmieden in Verbindung. Und
+      es gab eine leichtere Ernte: Nach Sorteny stieg man, sogar aus Katalonien, um Heilpflanzen wie Arnika,
+      Kümmel oder Enzian zu sammeln. Ein botanischer Garten widmet diesem Wissen einen Teil seiner Fläche.
+
+
+      Der Comú von Ordino, die Gemeindeverwaltung, richtete den Naturpark am 15. Juni 1999 ein. 2012 kamen
+      seine Feuchtgebiete auf die Ramsar-Liste von internationaler Bedeutung, als erstes Gebiet Andorras.
+      Heute gehen Naturschutz, Beweidung und wissenschaftliche Beobachtung von Mooren, Amphibien, Reptilien,
+      Vögeln und Schmetterlingen Hand in Hand, mit Blick darauf, was der Klimawandel im Gebirge verschiebt.
+    before: >-
+      Die Forstpiste des Parks ist von Juni bis September zwischen 8.30 und 18 Uhr für Fahrzeuge gesperrt, im
+      Winter ist sie wegen Schnees nicht befahrbar. Wohnmobile dürfen von 8 bis 20 Uhr einfahren und parken,
+      Übernachten ist nicht erlaubt.
+
+
+      Hunde gehören an die Leine, und ihr Kot wird eingesammelt. Baden ist verboten, und für Drohnenflüge
+      brauchst du eine Genehmigung. In Reservats- und eingeschränkt genutzten Zonen sowie in geschützten
+      Lebensräumen darfst du die markierten Wege nicht verlassen.
+
+
+      Wildes Zelten ist nicht erlaubt, außer in der Einzäunung hinter der Schutzhütte Borda de Sorteny, wenn
+      dort kein Vieh ist. Biwakieren ist oberhalb von 2.200 m außerhalb der Reservatszonen erlaubt, von 18 bis
+      8 Uhr und nur für eine Nacht. Entzünde kein Lagerfeuer.
+  it:
+    intro: >-
+      A Sorteny i Pirenei si capiscono seguendo l'acqua. Nasce in alto, scende rapida e freddissima, impregna
+      i prati, sostiene le torbiere, si ferma negli stagni e si placa in un piccolo lago alpino. Il parco
+      naturale, nella parrocchia andorrana di Ordino, si estende su 1.080 ettari ed è l'area centrale della
+      riserva della biosfera di Ordino.
+    landscape: >-
+      Il ghiaccio ha modellato questo bacino. I ghiacciai del Quaternario e l'alternanza di gelo e disgelo
+      hanno lasciato quattro circhi, morene, rocce levigate, ghiacciai rocciosi e la conca oggi occupata dal
+      lago dell'Estanyó, a 2.339 metri e grande appena un ettaro e mezzo. Sotto ci sono rocce metamorfiche di
+      età cambro-ordoviciana: antichi sedimenti trasformati da pressione e calore. Conservano anche filoni di
+      ferro e rame.
+
+
+      L'asse della valle è il fiume di Sorteny, che si forma a 2.082 metri dove si uniscono i torrenti della
+      Serrera e della Cebollera. Intorno convivono prati umidi, torbiere alcaline, torbiere boscate e stagni.
+      Non sono solo paesaggio: aiutano a depurare l'acqua e a mantenere l'equilibrio idrico.
+
+
+      Salendo, la vegetazione cambia per fasce. Fino a circa 2.400 metri dominano i boschi di pino uncinato,
+      le pinete con abete, i betulleti e i prati da sfalcio. Più in alto dominano le praterie alpine, con
+      ghiaioni, rupi e vallette nivali lente a liberarsi dalla neve; le brughiere si trovano su entrambi i
+      lati di quel limite. Quota, esposizione, tipo di roccia e umidità decidono che cosa cresce in ogni
+      angolo, e ne nasce un mosaico fitto.
+    wildlife: >-
+      La flora è la grande sorpresa di uno spazio così piccolo: più di 700 specie di piante con fiore, oltre
+      50 delle quali endemiche dei Pirenei. Nelle torbiere crescono i cuscini di sfagno e la drosera, una
+      pianta minuscola che completa la dieta catturando insetti. Tra prati e rocce compaiono iris, narcisi, il
+      giglio dei Pirenei e la genziana.
+
+
+      Fra gli animali il posto d'onore spetta a un piccolo rettile: la lucertola di Aurelio (*Iberolacerta
+      aurelioi*), che vive solo in un settore molto ridotto della catena pirenaica. Condivide questa montagna
+      umida con il tritone dei Pirenei (*Calotriton asper*) e con il [desman dei
+      Pirenei](/especie/galemys_pyrenaicus/), un mammifero di vita acquatica. Nei fiumi nuota la [trota
+      fario](/especie/salmo_trutta/) autoctona.
+
+
+      Gli ungulati più comuni sono il [camoscio dei Pirenei](/especie/rupicapra_pyrenaica/), il
+      [capriolo](/especie/capreolus_capreolus/) e il [cinghiale](/especie/sus_scrofa/). Sono stati segnalati
+      circa sessanta uccelli, tra cui la [pernice bianca](/especie/lagopus_muta/), il [gallo
+      cedrone](/especie/tetrao_urogallus/) e l'[aquila reale](/especie/aquila_chrysaetos/). E nel periodo
+      delle fioriture spicca per abbondanza la farfalla apollo.
+    visit: >-
+      Sorteny si visita a piedi, e le sue strutture sono un buon punto di partenza. Il centro di
+      interpretazione In Naturam racconta la flora, la fauna e l’allevamento tradizionale che hanno modellato
+      questi ecosistemi. Il giardino botanico ordina le piante per ambienti, dai prati da sfalcio ai ghiaioni.
+      Il punto informazioni apre per stagioni, d’estate e d’inverno.
+    history: >-
+      Quella che sembra natura intatta porta addosso secoli di lavoro. L'allevamento ha aperto e mantenuto
+      prati da sfalcio e pascoli, e questo intreccio di bosco e radure spiega buona parte della varietà di
+      oggi. Corridoi di mungitura in pietra, recinti, capanne e muri a secco ricordano chi passava qui
+      l'estate. Le consuetudini pastorali sono ancora vive: mucche e cavalle della comunità salgono tuttora al
+      pascolo.
+
+
+      Anche il sottosuolo ha dato lavoro, con un'antica coltivazione del ferro. Un testo del 1748, che
+      potrebbe riferirsi a questa valle, collega quel minerale e il carbone dei boschi alle fucine. E c'era un
+      raccolto più leggero: a Sorteny si saliva, perfino dalla Catalogna, per raccogliere piante medicinali
+      come arnica, cumino o genziana. Un giardino botanico dedica a questi saperi una parte del suo spazio.
+
+
+      Il Comú di Ordino, l'amministrazione della parrocchia, istituì il parco naturale il 15 giugno 1999. Nel
+      2012 le sue zone umide entrarono nella lista Ramsar di importanza internazionale, prime in Andorra. Oggi
+      la conservazione convive con il pascolo e con il monitoraggio scientifico di torbiere, anfibi, rettili,
+      uccelli e farfalle, attento a ciò che il cambiamento climatico sposta in montagna.
+    before: >-
+      La pista forestale del parco è chiusa ai veicoli da giugno a settembre tra le 8.30 e le 18, e d’inverno
+      la neve impedisce di percorrerla. I camper possono entrare e sostare dalle 8 alle 20, senza pernottare.
+
+
+      I cani vanno tenuti al guinzaglio e le loro deiezioni raccolte. È vietato fare il bagno e per far volare
+      un drone serve un’autorizzazione. Nelle zone di riserva e a uso limitato e negli habitat protetti non si
+      possono lasciare i sentieri segnalati.
+
+
+      Il campeggio libero è vietato, tranne nel recinto dietro il rifugio Borda de Sorteny quando non c’è
+      bestiame. Il bivacco è ammesso oltre i 2.200 m, fuori dalle zone di riserva, dalle 18 alle 8 e per una
+      sola notte. Non accendere fuochi da campo.
+  pt:
+    intro: >-
+      Em Sorteny, os Pirenéus percebem-se seguindo a água. Nasce no alto, desce depressa e muito fria, ensopa
+      os prados, sustenta as turfeiras, detém-se nos charcos e aquieta-se num pequeno lago alpino. O parque
+      natural, na paróquia andorrana de Ordino, ocupa 1080 hectares e é a zona central da reserva da biosfera
+      de Ordino.
+    landscape: >-
+      O gelo deu forma a esta bacia. Os glaciares do Quaternário e a alternância de gelo e degelo deixaram
+      quatro circos, moreias, rochas polidas, glaciares rochosos e a cova hoje ocupada pelo lago de l'Estanyó,
+      a 2339 metros e com apenas um hectare e meio. Por baixo há rochas metamórficas de idade
+      câmbrico-ordovícica: antigos sedimentos transformados pela pressão e pelo calor. Guardam também filões
+      de ferro e cobre.
+
+
+      O eixo do vale é o rio de Sorteny, que se forma a 2082 metros onde se unem os ribeiros da Serrera e da
+      Cebollera. À sua volta convivem prados húmidos, turfeiras alcalinas, turfeiras arborizadas e charcos.
+      Não são só paisagem: ajudam a depurar a água e a manter o equilíbrio hídrico.
+
+
+      Encosta acima, a vegetação muda por andares. Até cerca de 2400 metros mandam os bosques de
+      pinheiro-da-montanha, os pinhais com abeto, os bidoais e os prados de feno. Mais acima dominam as
+      pastagens alpinas, com cascalheiras, rochedos e nevados que demoram a largar a neve; as charnecas surgem
+      de ambos os lados desse limite. A altitude, a exposição, o tipo de rocha e a humidade decidem o que
+      cresce em cada recanto, e o resultado é um mosaico apertado.
+    wildlife: >-
+      A flora é a grande surpresa de um espaço tão pequeno: mais de 700 espécies de plantas com flor, mais de
+      50 das quais endémicas dos Pirenéus. Nas turfeiras crescem os montículos de esfagno e a orvalhinha, uma
+      planta minúscula que completa a dieta capturando insetos. Em prados e rochas surgem lírios, narcisos, o
+      lírio-dos-pirenéus e a genciana.
+
+
+      Entre os animais manda um pequeno réptil: a lagartixa-de-aurelio (*Iberolacerta aurelioi*), que só vive
+      num sector muito reduzido da cordilheira pirenaica. Partilha esta montanha húmida com o
+      tritão-dos-pirenéus (*Calotriton asper*) e com a [toupeira-de-água](/especie/galemys_pyrenaicus/), um
+      mamífero de vida aquática. Nos rios nada a [truta comum](/especie/salmo_trutta/) autóctone.
+
+
+      Os ungulados mais habituais são a [camurça-dos-pirenéus](/especie/rupicapra_pyrenaica/), o
+      [corço](/especie/capreolus_capreolus/) e o [javali](/especie/sus_scrofa/). Estão assinaladas cerca de
+      sessenta aves, entre elas o [lagópode-branco](/especie/lagopus_muta/), o
+      [tetraz](/especie/tetrao_urogallus/) e a [águia-real](/especie/aquila_chrysaetos/). E na época das
+      flores destaca-se pela abundância a borboleta apolo.
+    visit: >-
+      Sorteny visita-se a pé, e os seus equipamentos são um bom ponto de partida. O centro de interpretação In
+      Naturam explica a flora, a fauna e a pecuária tradicional que moldaram estes ecossistemas. O jardim
+      botânico organiza as plantas por ambientes, dos prados de feno às cascalheiras. O posto de informação
+      abre por temporadas, no verão e no inverno.
+    history: >-
+      O que parece natureza intacta traz em cima séculos de trabalho. A pecuária abriu e manteve prados de
+      feno e pastagens, e essa mistura de floresta e clareiras explica boa parte da variedade atual.
+      Corredores de ordenha em pedra, cercados, cabanas e muros de pedra seca lembram quem passava aqui o
+      verão. As rotinas do gado continuam vivas: vacas e éguas da comunidade ainda sobem para pastar.
+
+
+      O subsolo também deu trabalho, com uma antiga exploração de ferro. Um texto de 1748, que poderá
+      referir-se a este vale, relaciona esse minério e o carvão das florestas com as forjas. E havia outra
+      colheita, mais leve: subia-se a Sorteny, até da Catalunha, para apanhar plantas medicinais como arnica,
+      alcaravia ou genciana. Um jardim botânico dedica parte do seu espaço a esses saberes.
+
+
+      O Comú de Ordino, a administração da paróquia, criou o parque natural a 15 de junho de 1999. Em 2012, as
+      suas zonas húmidas entraram na lista Ramsar de importância internacional, as primeiras de Andorra. Hoje
+      a conservação convive com o pastoreio e com o acompanhamento científico de turfeiras, anfíbios, répteis,
+      aves e borboletas, atento ao que as alterações climáticas vão mudando na montanha.
+    before: >-
+      A pista florestal do parque está fechada a veículos de junho a setembro entre as 8.30 e as 18h, e no
+      inverno a neve impede a circulação. As autocaravanas podem entrar e estacionar das 8h às 20h, sem
+      pernoitar.
+
+
+      Os cães andam com trela e os dejetos são recolhidos. É proibido tomar banho e para voar um drone
+      precisas de autorização. Nas zonas de reserva e de uso restrito e nos habitats protegidos não se pode
+      sair dos caminhos marcados.
+
+
+      O campismo selvagem não é permitido, salvo no cercado atrás do refúgio Borda de Sorteny quando não há
+      gado. O bivaque é admitido acima dos 2.200 m, fora das zonas de reserva, das 18h às 8h e por uma só
+      noite. Não acendas fogueiras.
+fuentes:
+  - url: https://www.sorteny.ad/presentacio
+    titulo: Parc natural de la vall de Sorteny
+    fecha_consulta: '2026-12-27'
+  - url: https://sorteny.ad/patrimoni/hidrografia
+    titulo: Parc natural de la vall de Sorteny
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Vall_de_Sorteny_(Ordino)_-_14.jpg
+    autor: Ferran Llorens
+    licencia: CC BY-SA 2.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/2.0
+    fecha_descarga: '2026-12-27'

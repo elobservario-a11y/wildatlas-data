@@ -1,0 +1,421 @@
+id: kasatura-korfezi
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Reserva Natural de la Bahía de Kasatura
+  en: Kasatura Bay Nature Reserve
+  fr: Réserve naturelle de la baie de Kasatura
+  de: Naturschutzgebiet Bucht von Kasatura
+  it: Riserva naturale della baia di Kasatura
+  pt: Reserva Natural da Baía de Kasatura
+nombre_original: Kasatura Körfezi Tabiatı Koruma Alanı
+alias:
+  - Kasatura Bay Nature Reserve
+  - bahía de Kasatura
+paises:
+  - TR
+region:
+  es: Kırklareli, Turquía
+  en: Kırklareli, Turkey
+  fr: Kırklareli, Turquie
+  de: Kırklareli, Türkei
+  it: Kırklareli, Turchia
+  pt: Kırklareli, Turquia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/1717368
+  nombre_en_la_fuente: Kasatura Körfezi Doğa Koruma Alanı
+  capa: capas/osm/kasatura-korfezi.geojson
+habitats:
+  - mediterranean_forest
+  - coast
+  - wetland
+designaciones:
+  - natural_reserve
+especies:
+  - capreolus_capreolus
+  - cervus_elaphus
+  - canis_aureus
+  - canis_lupus
+  - sus_scrofa
+  - lutra_lutra
+  - felis_silvestris
+  - spermophilus_citellus
+  - martes_martes
+  - sciurus_vulgaris
+  - myotis_myotis
+  - calluna_vulgaris
+  - pinus_nigra
+enlaces_referencia:
+  - titulo: DKMP
+    url: https://bolge1.tarimorman.gov.tr/Menu/47/Tabiat-Koruma-Alanlari
+  - titulo: Estudio de mamíferos
+    url: https://dergipark.org.tr/tr/download/article-file/3548369#page=1
+  - titulo: Anatolian Bryology
+    url: https://dergipark.org.tr/en/pub/anatolianbryology/article/1196492
+  - titulo: dergipark.org.tr
+    url: https://dergipark.org.tr/tr/download/article-file/3548369
+resumen:
+  es: Pinar, robles, matorral y dunas en la costa del mar Negro, en Kırklareli.
+  en: Pine forest, oaks, scrub and dunes on the Black Sea coast in Kırklareli.
+  fr: Pinède, chênes, maquis et dunes sur la côte de la mer Noire, à Kırklareli.
+  de: Kiefernwald, Eichen, Gebüsch und Dünen an der Schwarzmeerküste in Kırklareli.
+  it: Pineta, querce, macchia e dune sulla costa del mar Nero, a Kırklareli.
+  pt: Pinhal, carvalhos, matos e dunas na costa do mar Negro, em Kırklareli.
+unico:
+  es: En una pequeña reserva se juntan pinar, robledal, matorral mediterráneo y dunas.
+  en: Pine, oak, Mediterranean scrub and dunes meet in a small reserve.
+  fr: Une petite réserve réunit pinède, chênes, maquis méditerranéen et dunes.
+  de: Ein kleines Schutzgebiet vereint Kiefern, Eichen, mediterranes Gebüsch und Dünen.
+  it: Una piccola riserva unisce pineta, querce, macchia mediterranea e dune.
+  pt: Uma pequena reserva junta pinhal, carvalhos, matos mediterrânicos e dunas.
+texto:
+  es:
+    intro: >-
+      En la bahía de Kasatura, el bosque llega a la costa del mar Negro y convive con las dunas. La reserva es
+      pequeña, 315 hectáreas en Kırklareli, pero junta en ese espacio un arenal litoral extenso, un arroyo,
+      una laguna y varios tipos de bosque.
+
+
+      Su razón de ser está en los árboles: conserva un pinar natural maduro de pino negro, el único de este
+      tipo en toda la Tracia turca.
+    landscape: >-
+      El arroyo Bahçe, también llamado Kastro, baja hasta la cala de Kasatura y marca el límite entre las
+      provincias de Kırklareli y Tekirdağ. En su desembocadura se ha formado una laguna. Junto a ella se
+      extiende un sistema de dunas con una flora notable, rodeado de montes que en buena parte se aprovecharon
+      como monte bajo.
+
+
+      El pinar de pino negro de Anatolia aparece solo o mezclado con robles. Hay además robledales, manchas de
+      maquis, zonas que se inundan y algunas repoblaciones de pino. En el bosque de pino y roble albar crecen
+      el labiérnago, la zarzaparrilla y el serbal; en los claros y bordes dominan el madroño, los brezos y la
+      jara de hoja de salvia.
+
+
+      Esta mezcla refleja su posición entre dos mundos vegetales. La base es el bosque caducifolio
+      eurosiberiano propio del norte, pero el madroño y otras plantas del maquis delatan la influencia
+      mediterránea. En cambio, la huella de las estepas del interior de Asia apenas se percibe.
+
+
+      El pino negro que llega hasta el nivel del mar es una de las rarezas del lugar, porque en otras regiones
+      esta especie se asocia sobre todo a la montaña.
+    wildlife: >-
+      La vida pequeña también ha dado resultados. Un estudio de campo de 2021 recogió 37 muestras de
+      hepáticas, plantas diminutas emparentadas con los musgos, e identificó 13 especies de 11 familias.
+      Frullania dilatata fue la más extendida. Era el primer trabajo de este grupo en una reserva natural
+      turca de esta categoría.
+
+
+      Ese mismo año se colocaron cinco cámaras trampa durante siete meses. Registraron
+      [ciervo](/especie/cervus_elaphus/), por primera vez fotografiado así en la zona,
+      [corzo](/especie/capreolus_capreolus/), [lobo](/especie/canis_lupus/), [chacal
+      dorado](/especie/canis_aureus/), zorro, tejón y [jabalí](/especie/sus_scrofa/). El ciervo se asocia
+      especialmente a las partes de bosque viejo y denso.
+
+
+      El inventario más amplio eleva a 49 las especies de mamíferos y a 223 las de vertebrados sin contar los
+      peces. Incluye la [nutria](/especie/lutra_lutra/), el [gato montés](/especie/felis_silvestris/), el
+      turón jaspeado, el [suslik europeo](/especie/spermophilus_citellus/) y numerosos murciélagos.
+    history: >-
+      El 18 de abril de 1987 Kasatura fue declarada reserva de protección estricta para salvaguardar el pinar
+      natural maduro. La legislación turca destina esta categoría a ecosistemas y especies raros o amenazados
+      que deben conservarse íntegramente, con fines científicos y educativos.
+
+
+      El valor de la reserva va más allá de sus límites. Los investigadores la describen como un refugio desde
+      el que la fauna puede sostener poblaciones en los montes y paisajes agrícolas cercanos, y advierten de
+      que cualquier deterioro aquí acabaría notándose alrededor. La coincidencia de dunas, agua dulce y bosque
+      maduro en tan poco espacio explica buena parte de esa importancia.
+  en:
+    intro: >-
+      At Kasatura Bay the forest reaches the Black Sea coast and lives alongside dunes. The reserve is small,
+      315 hectares in Kırklareli, yet within it are an extensive coastal sand system, a stream, a lagoon and
+      several kinds of forest.
+
+
+      Its purpose lies in the trees: it preserves a mature natural black pine stand, the only one of its kind
+      in all of Turkish Thrace.
+    landscape: >-
+      The Bahçe stream, also called Kastro, runs down to Kasatura cove and marks the boundary between
+      Kırklareli and Tekirdağ provinces. A lagoon has formed at its mouth. Beside it stretches a dune system
+      with a remarkable flora, surrounded by woodland much of which was once managed as coppice.
+
+
+      Anatolian black pine grows alone or mixed with oaks. There are also oak woods, patches of maquis, ground
+      that floods and some pine plantations. The pine and sessile oak forest holds phillyrea, smilax and wild
+      service tree; in openings and edges strawberry tree, heaths and sage-leaved cistus prevail.
+
+
+      This blend reflects its position between two plant worlds. The base is the northern Euro-Siberian
+      deciduous forest, but strawberry tree and other maquis plants reveal Mediterranean influence. The mark
+      of the Asian interior steppes, by contrast, is barely perceptible.
+
+
+      Black pine reaching down to sea level is one of the site's rarities, since elsewhere this species is
+      associated mainly with mountains.
+    wildlife: >-
+      Small life has yielded results too. A 2021 field study collected 37 samples of liverworts, tiny plants
+      related to mosses, and identified 13 species in 11 families. Frullania dilatata was the most widespread.
+      It was the first study of this group in a Turkish nature reserve of this category.
+
+
+      That same year five camera traps were set for seven months. They recorded [red
+      deer](/especie/cervus_elaphus/), photographed this way in the area for the first time, [roe
+      deer](/especie/capreolus_capreolus/), [wolf](/especie/canis_lupus/), [golden
+      jackal](/especie/canis_aureus/), fox, badger and [wild boar](/especie/sus_scrofa/). Red deer are
+      especially associated with the dense old forest.
+
+
+      The wider inventory raises the total to 49 mammal species and 223 vertebrates excluding fish. It
+      includes [otter](/especie/lutra_lutra/), [wildcat](/especie/felis_silvestris/), marbled polecat,
+      [European souslik](/especie/spermophilus_citellus/) and numerous bats.
+    history: >-
+      On 18 April 1987 Kasatura was declared a strict nature reserve to safeguard the mature natural pine
+      forest. Turkish law reserves this category for rare or threatened ecosystems and species that must be
+      kept intact, for scientific and educational purposes.
+
+
+      The reserve's value extends beyond its limits. Researchers describe it as a refuge from which wildlife
+      can sustain populations in nearby woodland and farmland, and warn that any damage here would eventually
+      be felt around it. The meeting of dunes, fresh water and mature forest in so little space explains much
+      of that importance.
+  fr:
+    intro: >-
+      Dans la baie de Kasatura, la forêt atteint la côte de la mer Noire et côtoie les dunes. La réserve est
+      petite, 315 hectares dans la province de Kırklareli, mais réunit un vaste ensemble de sables littoraux,
+      un ruisseau, une lagune et plusieurs types de forêts.
+
+
+      Sa raison d'être tient aux arbres : elle conserve une pinède naturelle mûre de pin noir, unique en son
+      genre dans toute la Thrace turque.
+    landscape: >-
+      Le ruisseau Bahçe, aussi appelé Kastro, descend jusqu'à l'anse de Kasatura et marque la limite entre les
+      provinces de Kırklareli et de Tekirdağ. Une lagune s'est formée à son embouchure. À côté s'étend un
+      système dunaire à la flore remarquable, entouré de bois en grande partie exploités autrefois en taillis.
+
+
+      Le pin noir d'Anatolie pousse seul ou mêlé aux chênes. On trouve aussi des chênaies, des taches de
+      maquis, des terrains inondables et quelques plantations de pins. Dans la forêt de pins et de chênes
+      sessiles croissent la filaire, la salsepareille et l'alisier torminal ; dans les clairières et les
+      lisières dominent l'arbousier, les bruyères et le ciste à feuilles de sauge.
+
+
+      Ce mélange reflète sa position entre deux mondes végétaux. La base est la forêt caducifoliée
+      eurosibérienne du nord, mais l'arbousier et d'autres plantes du maquis trahissent l'influence
+      méditerranéenne. La marque des steppes de l'intérieur de l'Asie, en revanche, se perçoit à peine.
+
+
+      Le pin noir qui descend jusqu'au niveau de la mer est l'une des raretés du lieu, car ailleurs cette
+      espèce est surtout associée à la montagne.
+    wildlife: >-
+      La petite vie a aussi livré des résultats. Une étude de terrain de 2021 a recueilli 37 échantillons
+      d'hépatiques, de minuscules plantes apparentées aux mousses, et identifié 13 espèces de 11 familles.
+      Frullania dilatata était la plus répandue. C'était le premier travail sur ce groupe dans une réserve
+      naturelle turque de cette catégorie.
+
+
+      La même année, cinq pièges photographiques ont été posés pendant sept mois. Ils ont enregistré le
+      [cerf](/especie/cervus_elaphus/), photographié ainsi pour la première fois dans la zone, le
+      [chevreuil](/especie/capreolus_capreolus/), le [loup](/especie/canis_lupus/), le [chacal
+      doré](/especie/canis_aureus/), le renard, le blaireau et le [sanglier](/especie/sus_scrofa/). Le cerf
+      est particulièrement lié aux parties de forêt ancienne et dense.
+
+
+      L'inventaire élargi porte à 49 le nombre d'espèces de mammifères et à 223 celui des vertébrés hors
+      poissons. Il comprend la [loutre](/especie/lutra_lutra/), le [chat
+      forestier](/especie/felis_silvestris/), le putois marbré, le [spermophile
+      d'Europe](/especie/spermophilus_citellus/) et de nombreuses chauves-souris.
+    history: >-
+      Le 18 avril 1987, Kasatura a été déclarée réserve intégrale pour sauvegarder la pinède naturelle mûre.
+      La loi turque destine cette catégorie aux écosystèmes et espèces rares ou menacés à conserver
+      intégralement, à des fins scientifiques et éducatives.
+
+
+      La valeur de la réserve dépasse ses limites. Les chercheurs la décrivent comme un refuge depuis lequel
+      la faune peut soutenir des populations dans les bois et les terres agricoles voisins, et préviennent que
+      toute dégradation ici finirait par se ressentir alentour. La rencontre de dunes, d'eau douce et de forêt
+      mûre sur si peu d'espace explique une bonne part de cette importance.
+  de:
+    intro: >-
+      In der Bucht von Kasatura reicht der Wald bis an die Schwarzmeerküste und grenzt an Dünen. Das Reservat
+      ist klein, 315 Hektar in Kırklareli, vereint aber ein ausgedehntes Küstensandgebiet, einen Bach, eine
+      Lagune und mehrere Waldtypen.
+
+
+      Sein Sinn liegt in den Bäumen: Es bewahrt einen reifen natürlichen Schwarzkiefernbestand, den einzigen
+      dieser Art im ganzen türkischen Thrakien.
+    landscape: >-
+      Der Bach Bahçe, auch Kastro genannt, fließt zur Bucht von Kasatura und bildet die Grenze zwischen den
+      Provinzen Kırklareli und Tekirdağ. An seiner Mündung ist eine Lagune entstanden. Daneben erstreckt sich
+      ein Dünensystem mit bemerkenswerter Flora, umgeben von Wäldern, die großenteils früher als Niederwald
+      genutzt wurden.
+
+
+      Die Anatolische Schwarzkiefer wächst rein oder gemischt mit Eichen. Außerdem gibt es Eichenwälder,
+      Macchieflecken, Überschwemmungsflächen und einige Kiefernaufforstungen. Im Kiefern-Traubeneichen-Wald
+      wachsen Steinlinde, Stechwinde und Elsbeere; in Lichtungen und Rändern herrschen Erdbeerbaum, Heiden und
+      Salbeiblättrige Zistrose vor.
+
+
+      Diese Mischung spiegelt die Lage zwischen zwei Pflanzenwelten. Die Grundlage ist der nördliche
+      eurosibirische Laubwald, doch Erdbeerbaum und andere Macchiepflanzen verraten den mediterranen Einfluss.
+      Die Spur der innerasiatischen Steppen ist dagegen kaum wahrnehmbar.
+
+
+      Die bis auf Meereshöhe reichende Schwarzkiefer ist eine Seltenheit des Ortes, denn anderswo wird diese
+      Art vor allem mit Gebirgen verbunden.
+    wildlife: >-
+      Auch das kleine Leben brachte Ergebnisse. Eine Feldstudie von 2021 sammelte 37 Proben von Lebermoosen,
+      winzigen Verwandten der Laubmoose, und bestimmte 13 Arten aus 11 Familien. Frullania dilatata war am
+      weitesten verbreitet. Es war die erste Arbeit zu dieser Gruppe in einem türkischen Naturreservat dieser
+      Kategorie.
+
+
+      Im selben Jahr standen fünf Kamerafallen sieben Monate lang im Gelände. Sie erfassten
+      [Rothirsch](/especie/cervus_elaphus/), erstmals so im Gebiet fotografiert,
+      [Reh](/especie/capreolus_capreolus/), [Wolf](/especie/canis_lupus/),
+      [Goldschakal](/especie/canis_aureus/), Fuchs, Dachs und [Wildschwein](/especie/sus_scrofa/). Der
+      Rothirsch ist besonders mit den dichten alten Waldteilen verbunden.
+
+
+      Das breitere Verzeichnis kommt auf 49 Säugetierarten und 223 Wirbeltierarten ohne Fische. Dazu gehören
+      [Fischotter](/especie/lutra_lutra/), [Wildkatze](/especie/felis_silvestris/), Tigeriltis, [Europäischer
+      Ziesel](/especie/spermophilus_citellus/) und zahlreiche Fledermäuse.
+    history: >-
+      Am 18. April 1987 wurde Kasatura zum strengen Naturreservat erklärt, um den reifen natürlichen
+      Kiefernwald zu sichern. Das türkische Recht sieht diese Kategorie für seltene oder bedrohte Ökosysteme
+      und Arten vor, die vollständig erhalten werden müssen und wissenschaftlichen und pädagogischen Zwecken
+      dienen.
+
+
+      Der Wert des Reservats reicht über seine Grenzen hinaus. Forschende beschreiben es als Rückzugsraum, von
+      dem aus die Tierwelt Bestände in den umliegenden Wäldern und Agrarlandschaften stützen kann, und warnen,
+      jede Schädigung hier wäre schließlich auch ringsum spürbar. Dass Dünen, Süßwasser und alter Wald auf so
+      engem Raum zusammentreffen, erklärt viel von dieser Bedeutung.
+  it:
+    intro: >-
+      Nella baia di Kasatura la foresta raggiunge la costa del Mar Nero e convive con le dune. La riserva è
+      piccola, 315 ettari nella provincia di Kırklareli, ma riunisce un ampio sistema sabbioso costiero, un
+      torrente, una laguna e diversi tipi di bosco.
+
+
+      La sua ragion d'essere sta negli alberi: conserva una pineta naturale matura di pino nero, l'unica di
+      questo genere in tutta la Tracia turca.
+    landscape: >-
+      Il torrente Bahçe, detto anche Kastro, scende fino alla cala di Kasatura e segna il confine tra le
+      province di Kırklareli e Tekirdağ. Alla foce si è formata una laguna. Accanto si estende un sistema di
+      dune con una flora notevole, circondato da boschi in buona parte un tempo governati a ceduo.
+
+
+      Il pino nero d'Anatolia cresce da solo o misto a querce. Ci sono inoltre querceti, chiazze di macchia,
+      terreni allagabili e alcuni rimboschimenti di pino. Nel bosco di pino e rovere crescono fillirea,
+      salsapariglia e ciavardello; nelle radure e ai margini dominano corbezzolo, eriche e cisto femmina.
+
+
+      Questa mescolanza riflette la sua posizione tra due mondi vegetali. La base è la foresta decidua
+      eurosiberiana del nord, ma il corbezzolo e altre piante della macchia rivelano l'influsso mediterraneo.
+      L'impronta delle steppe dell'interno asiatico, invece, si percepisce appena.
+
+
+      Il pino nero che scende fino al livello del mare è una delle rarità del luogo, perché altrove questa
+      specie è associata soprattutto alla montagna.
+    wildlife: >-
+      Anche la vita minuta ha dato risultati. Uno studio sul campo del 2021 ha raccolto 37 campioni di
+      epatiche, piante minuscole affini ai muschi, e identificato 13 specie di 11 famiglie. Frullania dilatata
+      era la più diffusa. Fu il primo lavoro su questo gruppo in una riserva naturale turca di questa
+      categoria.
+
+
+      Lo stesso anno cinque fototrappole rimasero attive per sette mesi. Registrarono
+      [cervo](/especie/cervus_elaphus/), fotografato così nella zona per la prima volta,
+      [capriolo](/especie/capreolus_capreolus/), [lupo](/especie/canis_lupus/), [sciacallo
+      dorato](/especie/canis_aureus/), volpe, tasso e [cinghiale](/especie/sus_scrofa/). Il cervo è legato
+      soprattutto alle parti di bosco vecchio e fitto.
+
+
+      L'inventario più ampio porta a 49 le specie di mammiferi e a 223 quelle di vertebrati esclusi i pesci.
+      Comprende la [lontra](/especie/lutra_lutra/), il [gatto selvatico](/especie/felis_silvestris/), la
+      puzzola marmorizzata, il [citello europeo](/especie/spermophilus_citellus/) e numerosi pipistrelli.
+    history: >-
+      Il 18 aprile 1987 Kasatura fu dichiarata riserva integrale per salvaguardare la pineta naturale matura.
+      La legge turca destina questa categoria a ecosistemi e specie rari o minacciati da conservare
+      integralmente, per fini scientifici ed educativi.
+
+
+      Il valore della riserva va oltre i suoi confini. I ricercatori la descrivono come un rifugio da cui la
+      fauna può sostenere popolazioni nei boschi e nei paesaggi agricoli vicini, e avvertono che qualsiasi
+      danno qui finirebbe per farsi sentire intorno. L'incontro di dune, acqua dolce e bosco maturo in così
+      poco spazio spiega buona parte di questa importanza.
+  pt:
+    intro: >-
+      Na baía de Kasatura, a floresta chega à costa do mar Negro e convive com as dunas. A reserva é pequena,
+      315 hectares em Kırklareli, mas junta um extenso areal litoral, um ribeiro, uma laguna e vários tipos de
+      floresta.
+
+
+      A sua razão de ser está nas árvores: conserva um pinhal natural maduro de pinheiro-negro, o único deste
+      tipo em toda a Trácia turca.
+    landscape: >-
+      O ribeiro Bahçe, também chamado Kastro, desce até à enseada de Kasatura e marca o limite entre as
+      províncias de Kırklareli e Tekirdağ. Na sua foz formou-se uma laguna. Junto dela estende-se um sistema
+      de dunas com uma flora notável, rodeado de matas em boa parte outrora exploradas em talhadia.
+
+
+      O pinheiro-negro da Anatólia surge sozinho ou misturado com carvalhos. Há ainda carvalhais, manchas de
+      maquis, zonas alagáveis e algumas plantações de pinheiro. Na floresta de pinheiro e carvalho crescem o
+      aderno, a salsaparrilha e o mostajeiro; nas clareiras e orlas dominam o medronheiro, as urzes e o
+      sargaço-mouro.
+
+
+      Esta mistura reflete a sua posição entre dois mundos vegetais. A base é a floresta caducifólia
+      eurossiberiana do norte, mas o medronheiro e outras plantas do maquis denunciam a influência
+      mediterrânica. Já a marca das estepes do interior da Ásia mal se percebe.
+
+
+      O pinheiro-negro que chega ao nível do mar é uma das raridades do lugar, pois noutras regiões esta
+      espécie associa-se sobretudo à montanha.
+    wildlife: >-
+      A vida miúda também deu resultados. Um estudo de campo de 2021 recolheu 37 amostras de hepáticas,
+      plantas minúsculas aparentadas com os musgos, e identificou 13 espécies de 11 famílias. Frullania
+      dilatata foi a mais difundida. Foi o primeiro trabalho sobre este grupo numa reserva natural turca desta
+      categoria.
+
+
+      No mesmo ano, cinco câmaras de armadilhagem funcionaram durante sete meses. Registaram
+      [veado](/especie/cervus_elaphus/), pela primeira vez fotografado assim na zona,
+      [corço](/especie/capreolus_capreolus/), [lobo](/especie/canis_lupus/),
+      [chacal-dourado](/especie/canis_aureus/), raposa, texugo e [javali](/especie/sus_scrofa/). O veado
+      associa-se sobretudo às partes de floresta velha e densa.
+
+
+      O inventário mais amplo eleva para 49 as espécies de mamíferos e para 223 as de vertebrados sem contar
+      os peixes. Inclui a [lontra](/especie/lutra_lutra/), o [gato-bravo](/especie/felis_silvestris/), o
+      toirão-marmoreado, o [esquilo-terrestre-europeu](/especie/spermophilus_citellus/) e numerosos morcegos.
+    history: >-
+      A 18 de abril de 1987 Kasatura foi declarada reserva de proteção estrita para salvaguardar o pinhal
+      natural maduro. A lei turca destina esta categoria a ecossistemas e espécies raros ou ameaçados que
+      devem conservar-se integralmente, com fins científicos e educativos.
+
+
+      O valor da reserva ultrapassa os seus limites. Os investigadores descrevem-na como um refúgio a partir
+      do qual a fauna pode sustentar populações nas matas e paisagens agrícolas vizinhas, e avisam que
+      qualquer degradação aqui acabaria por se sentir em redor. O encontro de dunas, água doce e floresta
+      madura em tão pouco espaço explica boa parte dessa importância.
+fuentes:
+  - url: https://dergipark.org.tr/tr/download/article-file/2738764#page=2
+    titulo: 'Anatolian Bryology: hepáticas de Kasatura'
+    fecha_consulta: '2026-12-27'
+  - url: https://dergipark.org.tr/tr/pub/fenveteknik/article/1393379
+    titulo: Mamíferos de Kasatura
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Tepeden_Kastro_%C3%87ay%C4%B1..._-_panoramio.jpg
+    autor: Sinan Şahin
+    licencia: CC BY 3.0
+    url_licencia: https://creativecommons.org/licenses/by/3.0
+    fecha_descarga: '2026-12-27'

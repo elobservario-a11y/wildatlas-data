@@ -8,6 +8,12 @@ El contenido de este repositorio se publica por capas, cada una con su licencia.
 | Datos estructurados propios (identificadores, relaciones, cifras, ubicaciones estimadas, enlaces), `habitats.yaml`, `paises.yaml`, `proyectos-actuales.yaml`, `descargas/`, `schema/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.es) |
 | `capas/cdda/` y `capas/natura2000/` — contornos de la Agencia Europea de Medio Ambiente (CDDA, Natura 2000), simplificados | CC BY, atribución a la EEA; ver `capas/README.md` |
 | `capas/osm/` — contornos y puntos de origen OpenStreetMap, simplificados o derivados | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors |
+| `capas/reis/` | REİS, Ministerio de Ecología de Azerbaiyán, CC BY sin versión indicada |
+| `capas/oopt/` | БД по федеральным ООПТ РФ, 2011. © НП "Прозрачный мир", WRI, МСОЭС, ЦОДП. CC BY 3.0. Adjuntar [el acuerdo original](capas/oopt/pa_eula.doc) |
+| `capas/rsis/` | Secretaría de la Convención sobre los Humedales, RSIS 2197, CC BY 4.0 |
+
+Los 15 puntos interiores derivados de REİS, OOPT y RSIS en `lugares/` y `descargas/` conservan la atribución y las condiciones de sus capas de origen. Quedan fuera de la licencia general de datos propios. [Fuentes, transformaciones e identificadores](capas/README.md).
+
 
 Los archivos de `lugares/` y `especies/` mezclan datos y texto: si extraes solo los datos, aplica CC BY 4.0; si usas los textos, CC BY-SA 4.0.
 

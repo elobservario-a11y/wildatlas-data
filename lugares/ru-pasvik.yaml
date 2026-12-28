@@ -1,0 +1,431 @@
+id: ru-pasvik
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva Natural de Pasvik, sector ruso
+  en: Pasvik Nature Reserve, Russian sector
+  fr: Réserve naturelle de Pasvik, secteur russe
+  de: Naturreservat Pasvik, russischer Teil
+  it: Riserva naturale di Pasvik, settore russo
+  pt: Reserva Natural de Pasvik, setor russo
+nombre_original: Заповедник «Пасвик»
+alias:
+  - Pasvik
+  - Paz
+paises:
+  - RU
+region:
+  es: Óblast de Múrmansk, Rusia
+  en: Murmansk Oblast, Russia
+  fr: Oblast de Mourmansk, Russie
+  de: Oblast Murmansk, Russland
+  it: Oblast di Murmansk, Russia
+  pt: Oblast de Murmansk, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/15425928
+  nombre_en_la_fuente: Заповедник «Пасвик»
+  capa: capas/osm/ru-pasvik.geojson
+habitats:
+  - mature_forest
+  - wetland
+designaciones:
+  - natural_reserve
+especies:
+  - alces_alces
+  - ursus_arctos
+  - tetrao_urogallus
+  - picoides_tridactylus
+  - aquila_chrysaetos
+  - gulo_gulo
+  - salmo_trutta
+valoracion: 4
+enlaces_referencia:
+  - titulo: 'Reserva Pasvik: historia'
+    url: https://pasvik-reserve.ru/history
+  - titulo: 'Reserva Pasvik: biotopos'
+    url: https://pasvik-reserve.ru/tpost/6urmzd07g1-biotopi-sosnyak
+  - titulo: 'Reserva Pasvik: fauna'
+    url: https://pasvik-reserve.ru/fauna
+resumen:
+  es: La orilla rusa del Pasvik, con pinares abiertos junto a un río compartido entre tres países.
+  en: The Russian side of the Pasvik, with open pine forests beside a river shared by three countries.
+  fr: La rive russe du Pasvik, avec des pinèdes claires au bord d'une rivière partagée entre trois pays.
+  de: Die russische Seite des Pasvik mit lichten Kiefernwäldern an einem Fluss, den sich drei Länder teilen.
+  it: La sponda russa del Pasvik, con pinete rade lungo un fiume condiviso fra tre paesi.
+  pt: A margem russa do Pasvik, com pinhais abertos junto a um rio partilhado por três países.
+unico:
+  es: Pinos separados y longevos en una cuenca fronteriza transformada por embalses.
+  en: Widely spaced, long-lived pines in a border river basin reshaped by reservoirs.
+  fr: Des pins espacés et âgés dans un bassin frontalier transformé par des retenues.
+  de: >-
+    Weit auseinander stehende, alte Kiefern in einem von Stauseen veränderten grenzüberschreitenden
+    Einzugsgebiet.
+  it: Pini distanziati e longevi in un bacino di confine trasformato dagli invasi.
+  pt: Pinheiros afastados e antigos numa bacia fronteiriça transformada por albufeiras.
+texto:
+  es:
+    intro: >-
+      En el Pasvik, la frontera sigue el cauce del río, y a un lado queda esta reserva rusa.
+
+
+      Al otro lado continúa la misma naturaleza. Por eso la protección se planteó a dos orillas: la reserva
+      rusa nació en julio de 1992 y la noruega, en octubre de 1993. Hoy ambas forman parte de una cooperación
+      de tres países con Finlandia.
+    landscape: >-
+      Casi la mitad de la reserva son pinares de la variedad septentrional del pino silvestre. Los árboles
+      crecen separados, con mucha luz entre ellos. Más de la mitad de estos pinares supera los 140 años y
+      algún pino pasa de los cuatro siglos y medio.
+
+
+      No todos son iguales. El más extendido tiene el suelo tapizado de musgos y matas bajas; otro crece sobre
+      musgos de turbera; en los terrenos más secos y pedregosos, los líquenes llegan a cubrir buena parte del
+      suelo. El abedul domina sobre todo junto al agua y en antiguos terrenos abiertos.
+
+
+      El relieve guarda la memoria del hielo. Al fundirse, hace unos 10.000 años, dejó esker, morrenas y
+      grandes bloques. Hoy grandes turberas y lagunas rompen la continuidad del pinar a lo largo del río.
+
+
+      Los inviernos duran meses, aunque el aire del Atlántico los suaviza para la latitud; la temporada de
+      crecimiento apenas alcanza cuatro meses.
+    wildlife: >-
+      El corazón de la reserva es el lago Höyhenjärvi, el tramo menos alterado del Pasvik. Allí el hielo se
+      funde pronto y tarda en formarse, así que muchas aves migratorias lo usan para descansar y patos y
+      limícolas crían en abundancia. La serreta chica, que anida en huecos de árboles, es una de las aves más
+      características del río y figura en el emblema de la reserva.
+
+
+      En el bosque viven especies del este como el carbonero lapón, el arrendajo siberiano y el ampelis
+      europeo, junto al [urogallo](/especie/tetrao_urogallus/) y el [pico
+      tridáctilo](/especie/picoides_tridactylus/). El [águila real](/especie/aquila_chrysaetos/) es escasa.
+      Los topillos marcan el ritmo de algunos cazadores: cuando faltan, el busardo calzado no llega a criar.
+
+
+      El [oso pardo](/especie/ursus_arctos/) mantiene una población viable, compartida con Finlandia y el
+      resto de Rusia; desde 2007 se estudia con trampas de pelo, sin capturar animales. El
+      [alce](/especie/alces_alces/) ha aumentado al abrirse el bosque con las talas. El
+      [glotón](/especie/gulo_gulo/), antes abundante, es hoy un visitante raro.
+
+
+      En el río, los embalses han reducido el espacio donde el salmón atlántico puede vivir y reproducirse. La
+      [trucha](/especie/salmo_trutta/) y el tímalo, amantes de la corriente, también han salido perdiendo,
+      mientras el lucio, la perca y los corégonos se han visto favorecidos.
+    history: >-
+      A finales del siglo XIX y comienzos del XX, el naturalista noruego Hans Schaanning vivió junto al Pasvik
+      y publicó en 1907 el primer gran repaso de sus aves. La idea de protegerlas tardó en cuajar porque el
+      río marca la frontera.
+
+
+      El valle ha sido lugar de encuentro de samis, fineses, rusos y noruegos, y en él hay restos de la Edad
+      de Piedra. Desde 1942 se levantaron centrales sobre sus rápidos; hoy siete presas, rusas y noruegas,
+      convierten largos tramos en embalses. La cuenca, de unos 18.000 kilómetros cuadrados, se reparte sobre
+      todo entre Finlandia y Rusia, con una pequeña parte en Noruega.
+  en:
+    intro: >-
+      On the Pasvik, the border follows the river, and this Russian reserve lies on one side.
+
+
+      The same nature carries on across the water. That is why protection was planned on both banks: the
+      Russian reserve was born in July 1992 and the Norwegian one in October 1993. Today both take part in a
+      three-country cooperation with Finland.
+    landscape: >-
+      Almost half of the reserve is pine forest of the northern form of Scots pine. The trees stand well
+      apart, with plenty of light between them. More than half of these pinewoods are over 140 years old, and
+      some pines have passed four and a half centuries.
+
+
+      Not all of them are alike. The most widespread type has a floor carpeted with mosses and low shrubs;
+      another grows on bog mosses; on drier, stonier ground, lichens can cover much of the soil. Birch
+      dominates mainly beside water and on former open land.
+
+
+      The terrain keeps the memory of the ice. As it melted some 10,000 years ago, it left eskers, moraines
+      and large boulders. Today large mires and pools break up the pine forest along the river.
+
+
+      Winters last for months, although Atlantic air softens them for the latitude; the growing season barely
+      reaches four months.
+    wildlife: >-
+      The heart of the reserve is Lake Höyhenjärvi, the least altered stretch of the Pasvik. There the ice
+      melts early and forms late, so many migratory birds use it to rest, and ducks and waders nest in
+      abundance. The smew, a tree-hole nester, is one of the most typical birds of the river and appears on
+      the reserve's emblem.
+
+
+      The forest holds eastern species such as the Siberian tit, the Siberian jay and the waxwing, along with
+      the [capercaillie](/especie/tetrao_urogallus/) and the [three-toed
+      woodpecker](/especie/picoides_tridactylus/). The [golden eagle](/especie/aquila_chrysaetos/) is scarce.
+      Voles set the pace for some hunters: when they are lacking, the rough-legged buzzard does not breed.
+
+
+      The [brown bear](/especie/ursus_arctos/) keeps a viable population, shared with Finland and the rest of
+      Russia; since 2007 it has been studied with hair traps, without capturing animals. The
+      [elk](/especie/alces_alces/) has increased as logging opened up the forest. The
+      [wolverine](/especie/gulo_gulo/), once abundant, is now a rare visitor.
+
+
+      In the river, reservoirs have reduced the space where Atlantic salmon can live and reproduce.
+      [Trout](/especie/salmo_trutta/) and grayling, lovers of running water, have also lost out, while pike,
+      perch and whitefish have benefited.
+    history: >-
+      In the late nineteenth and early twentieth centuries, the Norwegian naturalist Hans Schaanning lived
+      beside the Pasvik and in 1907 published the first major account of its birds. The idea of protecting
+      them took a long time to take shape because the river marks the border.
+
+
+      The valley has been a meeting place of Sami, Finns, Russians and Norwegians, and it holds remains from
+      the Stone Age. From 1942 power stations were built on its rapids; today seven dams, Russian and
+      Norwegian, turn long stretches into reservoirs. The catchment, about 18,000 square kilometres, is shared
+      mostly between Finland and Russia, with a small part in Norway.
+  fr:
+    intro: >-
+      Sur le Pasvik, la frontière suit le cours de la rivière, et cette réserve russe se trouve d'un côté.
+
+
+      De l'autre, la même nature se poursuit. C'est pourquoi la protection a été pensée sur les deux rives :
+      la réserve russe est née en juillet 1992 et la norvégienne en octobre 1993. Toutes deux participent
+      aujourd'hui à une coopération à trois pays avec la Finlande.
+    landscape: >-
+      Près de la moitié de la réserve est couverte de pinèdes de la forme septentrionale du pin sylvestre. Les
+      arbres sont espacés et laissent passer beaucoup de lumière. Plus de la moitié de ces pinèdes dépassent
+      140 ans et certains pins ont plus de quatre siècles et demi.
+
+
+      Toutes ne se ressemblent pas. La plus répandue a un sol tapissé de mousses et de petits arbrisseaux ;
+      une autre pousse sur des sphaignes ; sur les terrains plus secs et pierreux, les lichens couvrent
+      parfois une bonne partie du sol. Le bouleau domine surtout au bord de l'eau et sur d'anciens espaces
+      ouverts.
+
+
+      Le relief garde la mémoire de la glace. En fondant, il y a quelque 10 000 ans, elle a laissé des eskers,
+      des moraines et de gros blocs. Aujourd'hui, de vastes tourbières et des mares interrompent la pinède le
+      long de la rivière.
+
+
+      Les hivers durent des mois, même si l'air atlantique les adoucit pour cette latitude ; la saison de
+      végétation atteint à peine quatre mois.
+    wildlife: >-
+      Le cœur de la réserve est le lac Höyhenjärvi, la partie la moins altérée du Pasvik. La glace y fond tôt
+      et se forme tard, si bien que de nombreux oiseaux migrateurs s'y reposent et que canards et limicoles y
+      nichent en abondance. Le harle piette, qui niche dans les cavités des arbres, est l'un des oiseaux les
+      plus typiques de la rivière et figure sur l'emblème de la réserve.
+
+
+      La forêt abrite des espèces orientales comme la mésange lapone, le mésangeai imitateur et le jaseur
+      boréal, aux côtés du [grand tétras](/especie/tetrao_urogallus/) et du [pic
+      tridactyle](/especie/picoides_tridactylus/). L'[aigle royal](/especie/aquila_chrysaetos/) est rare. Les
+      campagnols rythment la vie de certains chasseurs : quand ils manquent, la buse pattue ne niche pas.
+
+
+      L'[ours brun](/especie/ursus_arctos/) conserve une population viable, partagée avec la Finlande et le
+      reste de la Russie ; depuis 2007, on l'étudie avec des pièges à poils, sans capturer les animaux.
+      L'[élan](/especie/alces_alces/) a augmenté à mesure que les coupes ouvraient la forêt. Le
+      [glouton](/especie/gulo_gulo/), autrefois abondant, n'est plus qu'un visiteur rare.
+
+
+      Dans la rivière, les retenues ont réduit l'espace où le saumon atlantique peut vivre et se reproduire.
+      La [truite](/especie/salmo_trutta/) et l'ombre commun, amateurs de courant, y ont aussi perdu, tandis
+      que le brochet, la perche et les corégones en ont profité.
+    history: >-
+      À la fin du XIXe et au début du XXe siècle, le naturaliste norvégien Hans Schaanning vécut au bord du
+      Pasvik et publia en 1907 le premier grand inventaire de ses oiseaux. L'idée de les protéger a mis
+      longtemps à se concrétiser, car la rivière marque la frontière.
+
+
+      La vallée a été un lieu de rencontre entre Samis, Finnois, Russes et Norvégiens, et elle conserve des
+      vestiges de l'âge de la pierre. À partir de 1942, des centrales ont été bâties sur ses rapides ;
+      aujourd'hui sept barrages, russes et norvégiens, transforment de longs tronçons en retenues. Le bassin,
+      d'environ 18 000 kilomètres carrés, se partage surtout entre la Finlande et la Russie, avec une petite
+      part en Norvège.
+  de:
+    intro: >-
+      Am Pasvik folgt die Grenze dem Flusslauf, und auf einer Seite liegt dieses russische Reservat.
+
+
+      Am anderen Ufer setzt sich dieselbe Natur fort. Deshalb wurde der Schutz auf beiden Seiten geplant: Das
+      russische Reservat entstand im Juli 1992, das norwegische im Oktober 1993. Heute gehören beide zu einer
+      Zusammenarbeit dreier Länder mit Finnland.
+    landscape: >-
+      Fast die Hälfte des Reservats besteht aus Kiefernwäldern der nördlichen Form der Waldkiefer. Die Bäume
+      stehen weit auseinander und lassen viel Licht durch. Mehr als die Hälfte dieser Wälder ist über 140
+      Jahre alt, und manche Kiefer hat mehr als viereinhalb Jahrhunderte erlebt.
+
+
+      Nicht alle gleichen sich. Der häufigste Typ hat einen Boden aus Moosen und niedrigen Sträuchern, ein
+      anderer wächst auf Torfmoosen; auf trockenerem, steinigem Grund bedecken Flechten oft einen großen Teil
+      des Bodens. Die Birke herrscht vor allem am Wasser und auf früher offenem Land vor.
+
+
+      Das Relief bewahrt die Erinnerung an das Eis. Als es vor rund 10.000 Jahren schmolz, hinterließ es Oser,
+      Moränen und große Blöcke. Heute unterbrechen ausgedehnte Moore und Tümpel die Kiefernwälder entlang des
+      Flusses.
+
+
+      Die Winter dauern Monate, auch wenn die Atlantikluft sie für diese Breite mildert; die Vegetationszeit
+      erreicht kaum vier Monate.
+    wildlife: >-
+      Das Herz des Reservats ist der See Höyhenjärvi, der am wenigsten veränderte Abschnitt des Pasvik. Dort
+      schmilzt das Eis früh und bildet sich spät, deshalb rasten viele Zugvögel, und Enten und Watvögel brüten
+      in großer Zahl. Der Zwergsäger, ein Höhlenbrüter, gehört zu den typischsten Vögeln des Flusses und ziert
+      das Zeichen des Reservats.
+
+
+      Im Wald leben östliche Arten wie Lapplandmeise, Unglückshäher und Seidenschwanz, dazu
+      [Auerhuhn](/especie/tetrao_urogallus/) und [Dreizehenspecht](/especie/picoides_tridactylus/). Der
+      [Steinadler](/especie/aquila_chrysaetos/) ist selten. Die Wühlmäuse bestimmen den Takt mancher Jäger:
+      Fehlen sie, brütet der Raufußbussard nicht.
+
+
+      Der [Braunbär](/especie/ursus_arctos/) hält einen lebensfähigen Bestand, den sich die Region mit
+      Finnland und dem übrigen Russland teilt; seit 2007 wird er mit Haarfallen erforscht, ohne Tiere zu
+      fangen. Der [Elch](/especie/alces_alces/) hat zugenommen, weil der Holzeinschlag den Wald geöffnet hat.
+      Der [Vielfraß](/especie/gulo_gulo/), früher häufig, ist heute ein seltener Gast.
+
+
+      Im Fluss haben die Stauseen den Raum verkleinert, in dem der Atlantische Lachs leben und sich
+      fortpflanzen kann. [Forelle](/especie/salmo_trutta/) und Äsche, die Strömung lieben, haben ebenfalls
+      verloren, während Hecht, Flussbarsch und Renken profitiert haben.
+    history: >-
+      Ende des neunzehnten und Anfang des zwanzigsten Jahrhunderts, lebte der norwegische Naturforscher Hans
+      Schaanning am Pasvik und veröffentlichte 1907 die erste große Übersicht seiner Vögel. Die Idee, sie zu
+      schützen, brauchte lange, weil der Fluss die Grenze bildet.
+
+
+      Das Tal war Begegnungsort von Samen, Finnen, Russen und Norwegern und bewahrt Spuren der Steinzeit. Ab
+      1942 entstanden Kraftwerke an seinen Stromschnellen; heute verwandeln sieben russische und norwegische
+      Staustufen lange Abschnitte in Stauseen. Das Einzugsgebiet von rund 18.000 Quadratkilometern verteilt
+      sich vor allem auf Finnland und Russland, ein kleiner Teil liegt in Norwegen.
+  it:
+    intro: >-
+      Sul Pasvik il confine segue il corso del fiume, e da un lato si trova questa riserva russa.
+
+
+      Dall'altra parte la stessa natura continua. Per questo la tutela fu pensata sulle due sponde: la riserva
+      russa nacque nel luglio 1992 e quella norvegese nell'ottobre 1993. Oggi entrambe fanno parte di una
+      cooperazione a tre paesi con la Finlandia.
+    landscape: >-
+      Quasi metà della riserva è formata da pinete della forma settentrionale del pino silvestre. Gli alberi
+      crescono distanziati, con molta luce fra loro. Più della metà di queste pinete supera i 140 anni e
+      qualche pino oltrepassa i quattro secoli e mezzo.
+
+
+      Non sono tutte uguali. La più diffusa ha il suolo tappezzato di muschi e piccoli arbusti; un'altra
+      cresce sugli sfagni; nei terreni più asciutti e pietrosi i licheni arrivano a coprire buona parte del
+      suolo. La betulla domina soprattutto presso l'acqua e in antichi spazi aperti.
+
+
+      Il rilievo conserva la memoria del ghiaccio. Sciogliendosi, circa 10.000 anni fa, lasciò esker, morene e
+      grandi massi. Oggi vaste torbiere e pozze interrompono la pineta lungo il fiume.
+
+
+      Gli inverni durano mesi, anche se l'aria atlantica li mitiga rispetto alla latitudine; la stagione
+      vegetativa raggiunge a malapena i quattro mesi.
+    wildlife: >-
+      Il cuore della riserva è il lago Höyhenjärvi, il tratto meno alterato del Pasvik. Lì il ghiaccio si
+      scioglie presto e si forma tardi, così molti uccelli migratori vi sostano e anatre e limicoli nidificano
+      in abbondanza. La pesciaiola, che nidifica nelle cavità degli alberi, è uno degli uccelli più tipici del
+      fiume e compare nello stemma della riserva.
+
+
+      Nel bosco vivono specie orientali come la cincia siberiana, la ghiandaia siberiana e il beccofrusone,
+      insieme al [gallo cedrone](/especie/tetrao_urogallus/) e al [picchio
+      tridattilo](/especie/picoides_tridactylus/). L'[aquila reale](/especie/aquila_chrysaetos/) è scarsa. Le
+      arvicole scandiscono la vita di alcuni cacciatori: quando mancano, la poiana calzata non nidifica.
+
+
+      L'[orso bruno](/especie/ursus_arctos/) mantiene una popolazione vitale, condivisa con la Finlandia e il
+      resto della Russia; dal 2007 lo si studia con trappole per peli, senza catturare animali.
+      L'[alce](/especie/alces_alces/) è aumentato con l'apertura del bosco dovuta ai tagli. Il
+      [ghiottone](/especie/gulo_gulo/), un tempo abbondante, è oggi un visitatore raro.
+
+
+      Nel fiume gli invasi hanno ridotto lo spazio in cui il salmone atlantico può vivere e riprodursi. Anche
+      la [trota](/especie/salmo_trutta/) e il temolo, amanti della corrente, ci hanno rimesso, mentre luccio,
+      persico e coregoni ne hanno tratto vantaggio.
+    history: >-
+      Tra la fine dell'Ottocento e l'inizio del Novecento, il naturalista norvegese Hans Schaanning visse sul
+      Pasvik e nel 1907 pubblicò la prima grande rassegna dei suoi uccelli. L'idea di proteggerli tardò a
+      concretizzarsi perché il fiume segna il confine.
+
+
+      La valle è stata un luogo d'incontro di sami, finlandesi, russi e norvegesi e conserva resti dell'età
+      della pietra. Dal 1942 sulle sue rapide furono costruite centrali; oggi sette dighe, russe e norvegesi,
+      trasformano lunghi tratti in invasi. Il bacino, di circa 18.000 chilometri quadrati, si divide
+      soprattutto tra Finlandia e Russia, con una piccola parte in Norvegia.
+  pt:
+    intro: >-
+      No Pasvik, a fronteira segue o curso do rio, e de um lado fica esta reserva russa.
+
+
+      Na outra margem continua a mesma natureza. Por isso a proteção foi pensada nas duas margens: a reserva
+      russa nasceu em julho de 1992 e a norueguesa em outubro de 1993. Hoje ambas fazem parte de uma
+      cooperação de três países com a Finlândia.
+    landscape: >-
+      Quase metade da reserva são pinhais da variedade setentrional do pinheiro-silvestre. As árvores crescem
+      afastadas, com muita luz entre elas. Mais de metade destes pinhais ultrapassa os 140 anos e algum
+      pinheiro passa dos quatro séculos e meio.
+
+
+      Nem todos são iguais. O mais comum tem o chão atapetado de musgos e pequenos arbustos; outro cresce
+      sobre musgos de turfeira; nos terrenos mais secos e pedregosos, os líquenes chegam a cobrir boa parte do
+      solo. A bétula domina sobretudo junto à água e em antigos terrenos abertos.
+
+
+      O relevo guarda a memória do gelo. Ao derreter, há cerca de 10.000 anos, deixou eskers, moreias e
+      grandes blocos. Hoje grandes turfeiras e charcos interrompem o pinhal ao longo do rio.
+
+
+      Os invernos duram meses, embora o ar do Atlântico os suavize para a latitude; a estação de crescimento
+      mal chega aos quatro meses.
+    wildlife: >-
+      O coração da reserva é o lago Höyhenjärvi, o troço menos alterado do Pasvik. Ali o gelo derrete cedo e
+      forma-se tarde, pelo que muitas aves migratórias o usam para descansar e patos e limícolas nidificam em
+      abundância. O merganso-pequeno, que nidifica em buracos de árvores, é uma das aves mais típicas do rio e
+      figura no emblema da reserva.
+
+
+      Na floresta vivem espécies orientais como o chapim-siberiano, o gaio-siberiano e o tagarela-europeu,
+      além do [tetraz-grande](/especie/tetrao_urogallus/) e do
+      [pica-pau-tridáctilo](/especie/picoides_tridactylus/). A [águia-real](/especie/aquila_chrysaetos/) é
+      escassa. Os ratos-do-campo marcam o ritmo de alguns caçadores: quando faltam, o bútio-calçado não chega
+      a criar.
+
+
+      O [urso-pardo](/especie/ursus_arctos/) mantém uma população viável, partilhada com a Finlândia e o resto
+      da Rússia; desde 2007 é estudado com armadilhas de pelo, sem capturar animais. O
+      [alce](/especie/alces_alces/) aumentou com a abertura da floresta pelos abates. O
+      [glutão](/especie/gulo_gulo/), outrora abundante, é hoje um visitante raro.
+
+
+      No rio, as albufeiras reduziram o espaço onde o salmão-do-atlântico pode viver e reproduzir-se. A
+      [truta](/especie/salmo_trutta/) e o peixe-sombra, amantes da corrente, também ficaram a perder, enquanto
+      o lúcio, a perca e os coregonos foram favorecidos.
+    history: >-
+      No fim do século XIX e início do XX, o naturalista norueguês Hans Schaanning viveu junto ao Pasvik e
+      publicou em 1907 o primeiro grande levantamento das suas aves. A ideia de as proteger tardou a
+      concretizar-se porque o rio marca a fronteira.
+
+
+      O vale tem sido lugar de encontro de samis, finlandeses, russos e noruegueses, e nele há vestígios da
+      Idade da Pedra. A partir de 1942 construíram-se centrais sobre os seus rápidos; hoje sete barragens,
+      russas e norueguesas, transformam longos troços em albufeiras. A bacia, com cerca de 18.000 quilómetros
+      quadrados, reparte-se sobretudo entre a Finlândia e a Rússia, com uma pequena parte na Noruega.
+fuentes:
+  - url: https://prosjekt.statsforvalteren.no/contentassets/12b7bd0f4a2c4406a253533071c8c7da/signed_action-plan-2019-2028_pasvik-inari-trilateral-park-min.pdf#page=14
+    titulo: Pasvik-Inari Trilateral Park Action Plan
+    fecha_consulta: '2026-12-27'
+  - url: https://pasvik-reserve.ru/history
+    titulo: Заповедник «Пасвик»
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Pasvik_Zapovednik,_River_Paz.jpg
+    autor: Andrei Humala (Panoramio)
+    licencia: CC BY-SA 3.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/3.0
+    fecha_descarga: '2026-12-27'

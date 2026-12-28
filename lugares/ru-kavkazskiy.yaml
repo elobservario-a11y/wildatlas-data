@@ -1,0 +1,479 @@
+id: ru-kavkazskiy
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva del Cáucaso
+  en: Caucasus Nature Reserve
+  fr: Réserve naturelle du Caucase
+  de: Kaukasus-Naturreservat
+  it: Riserva naturale del Caucaso
+  pt: Reserva Natural do Cáucaso
+nombre_original: Кавказский заповедник
+alias:
+  - Kavkazskiy
+  - Reserva de la Biosfera del Cáucaso
+paises:
+  - RU
+region:
+  es: Cáucaso occidental, Rusia
+  en: Western Caucasus, Russia
+  fr: Caucase occidental, Russie
+  de: Westkaukasus, Russland
+  it: Caucaso occidentale, Russia
+  pt: Cáucaso Ocidental, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/4666522,way/97569042
+  nombre_en_la_fuente: Кавказский заповедник
+  capa: capas/osm/ru-kavkazskiy.geojson
+habitats:
+  - high_mountain
+  - alpine_meadow
+  - primary_forest
+designaciones:
+  - natural_reserve
+  - biosphere_reserve
+especies:
+  - rupicapra_rupicapra
+  - cervus_elaphus
+  - capreolus_capreolus
+  - ursus_arctos
+  - canis_lupus
+  - lynx_lynx
+  - felis_silvestris
+  - canis_aureus
+  - gypaetus_barbatus
+  - aegypius_monachus
+  - gyps_fulvus
+  - aquila_chrysaetos
+  - falco_peregrinus
+  - tichodroma_muraria
+  - haliaeetus_albicilla
+  - salmo_trutta
+  - lutra_lutra
+  - sciurus_vulgaris
+  - martes_martes
+  - sus_scrofa
+  - testudo_graeca
+  - pandion_haliaetus
+  - aquila_pomarina
+  - falco_naumanni
+valoracion: 4
+enlaces_referencia:
+  - titulo: Kavkazskiy · flora y fauna
+    url: https://www.kavkazzapoved.ru/rastitelnyy-i-zhivotnyy-mir
+  - titulo: Kavkazskiy · ungulados
+    url: https://www.kavkazzapoved.ru/zhivotnyy-mir-zapovednika
+resumen:
+  es: Bosques de montaña, praderas y roquedos en el Cáucaso occidental.
+  en: Mountain forests, meadows and rocky ground in the Western Caucasus.
+  fr: Forêts de montagne, prairies et terrains rocheux dans le Caucase occidental.
+  de: Bergwälder, Wiesen und felsiges Gelände im Westkaukasus.
+  it: Foreste montane, praterie e ambienti rocciosi nel Caucaso occidentale.
+  pt: Florestas de montanha, prados e zonas rochosas no Cáucaso Ocidental.
+unico:
+  es: La altura transforma el paisaje, desde los bosques montanos hasta las praderas alpinas.
+  en: Altitude transforms the landscape, from montane forests to alpine meadows.
+  fr: L'altitude transforme le paysage, des forêts montagnardes aux prairies alpines.
+  de: Die Höhe verwandelt die Landschaft, vom Bergwald bis zu den alpinen Wiesen.
+  it: L'altitudine trasforma il paesaggio, dalle foreste montane alle praterie alpine.
+  pt: A altitude transforma a paisagem, das florestas de montanha aos prados alpinos.
+texto:
+  es:
+    intro: >-
+      En el Cáucaso occidental, subir es cambiar de mundo. Empiezas entre robles y arbustos perennes,
+      atraviesas hayedos y abetales y acabas donde la nieve y el viento ya no dejan crecer un árbol. La
+      Reserva del Cáucaso, reserva de la biosfera que lleva el nombre de H. G. Shaposhnikov, guarda esa
+      escalera entera.
+    landscape: >-
+      El Gran Cáucaso es el armazón del relieve. Hay glaciares, zonas kársticas con numerosas cuevas y más de
+      120 lagos.
+
+
+      La vertiente que mira al mar Negro tiene bosques frondosos, mixtos y de abeto con un sotobosque heredero
+      de la antigua Cólquide: rododendro del Ponto, acebo colquídeo y laurel cerezo se mantienen verdes todo
+      el año. En el bosque de Josta, el tejo, superviviente de épocas anteriores a las glaciaciones, comparte
+      espacio con lianas y musgos que cuelgan de los troncos.
+
+
+      En la vertiente norte mandan robledales, hayedos y sobre todo abetales. Bajo las copas anchas de las
+      hayas apenas llega luz, así que muchas flores se adelantan y aparecen cuando las ramas siguen desnudas.
+      Algunos abetos superan los 60 metros de altura.
+
+
+      Cerca del límite del bosque, el peso de la nieve retuerce hayas y abedules enanos. En los claros húmedos
+      crecen hierbas gigantes, con tallos de heracleum que pueden alcanzar entre 3,5 y 5 metros. Hacia los
+      2000 o 2300 metros desaparecen los árboles. Empiezan los mantos de rododendro caucásico, las praderas,
+      los pedregales y los roquedos. Donde la nieve tarda en irse, las plantas forman una alfombra de apenas
+      un par de centímetros.
+
+
+      En total se han registrado alrededor de 1700 especies de plantas vasculares.
+    wildlife: >-
+      El [rebeco](/especie/rupicapra_rupicapra/), el tur del Cáucaso occidental, el
+      [ciervo](/especie/cervus_elaphus/), el [corzo](/especie/capreolus_capreolus/) y el bisonte de montaña
+      reparten su vida entre bosques y alturas. Con ellos conviven el [oso pardo](/especie/ursus_arctos/), el
+      [lobo](/especie/canis_lupus/), el [lince](/especie/lynx_lynx/), el [gato
+      montés](/especie/felis_silvestris/) y el [chacal dorado](/especie/canis_aureus/). El leopardo había
+      desaparecido del Cáucaso occidental hacía unas ocho décadas. Entre 2016 y 2018 se liberaron cuatro
+      ejemplares dentro de un programa de reintroducción.
+
+
+      En el cielo se han anotado 213 especies de aves. Anidan el
+      [quebrantahuesos](/especie/gypaetus_barbatus/), el [buitre negro](/especie/aegypius_monachus/), el
+      [buitre leonado](/especie/gyps_fulvus/), el [águila real](/especie/aquila_chrysaetos/) y el [halcón
+      peregrino](/especie/falco_peregrinus/). Arriba se mueven el gallo lira del Cáucaso, el perdigallo
+      caucásico y el [treparriscos](/especie/tichodroma_muraria/). En invierno llega el [pigargo
+      europeo](/especie/haliaeetus_albicilla/).
+
+
+      Los anfibios y reptiles suman también historias propias, como el sapo de la Cólquide o la víbora de
+      Dinnik, propia de las alturas. En los ríos vive la [trucha](/especie/salmo_trutta/), y en los prados de
+      montaña corretean los topillos.
+    history: >-
+      En 1888 estas montañas se convirtieron en el cazadero de los grandes duques, con guardas encargados de
+      vigilar a los animales raros. El naturalista Shaposhnikov propuso en 1909 crear una reserva para salvar
+      al bisonte caucásico, que se estaba perdiendo. La reserva se aprobó el 12 de mayo de 1924, demasiado
+      tarde: en 1927 ya no quedaban bisontes.
+
+
+      La vuelta empezó en 1940, cuando llegaron cinco animales híbridos de bisonte europeo y americano, con
+      predominio europeo, y ese mismo otoño nacieron los primeros terneros. Los inviernos de mucha nieve y la
+      caza furtiva de los años noventa volvieron a golpear a la manada y a otros ungulados.
+
+
+      En 1979 llegó el reconocimiento como reserva de la biosfera, y en 1999 el territorio entró en el
+      Patrimonio Mundial de la UNESCO como parte del Cáucaso Occidental. Desde 2007 lleva el nombre de su
+      impulsor.
+  en:
+    intro: >-
+      In the Western Caucasus, climbing means changing worlds. You start among oaks and evergreen shrubs,
+      cross beech and fir forests and end up where snow and wind no longer let a tree grow. The Caucasus
+      Reserve, a biosphere reserve named after Kh. G. Shaposhnikov, holds that whole staircase.
+    landscape: >-
+      The Greater Caucasus is the backbone of the relief. There are glaciers, karst areas with many caves and
+      more than 120 lakes.
+
+
+      The slope facing the Black Sea has broadleaved, mixed and fir forests with an undergrowth inherited from
+      ancient Colchis: Pontic rhododendron, Colchic holly and cherry laurel stay green all year. In the Khosta
+      grove, yew, a survivor from before the ice ages, shares space with lianas and mosses hanging from the
+      trunks.
+
+
+      On the northern slope, oak woods, beech woods and above all fir forests prevail. Little light gets
+      through the broad beech crowns, so many flowers come early and appear while the branches are still bare.
+      Some firs exceed 60 metres in height.
+
+
+      Near the tree line, the weight of snow twists stunted beeches and birches. In damp clearings grow giant
+      herbs, with hogweed stems that can reach 3.5 to 5 metres. Around 2,000 to 2,300 metres the trees
+      disappear. Here begin the carpets of Caucasian rhododendron, the meadows, the scree and the crags. Where
+      snow lingers, plants form a mat barely a couple of centimetres high.
+
+
+      In all, around 1,700 species of vascular plants have been recorded.
+    wildlife: >-
+      The [chamois](/especie/rupicapra_rupicapra/), the West Caucasian tur, the [red
+      deer](/especie/cervus_elaphus/), the [roe deer](/especie/capreolus_capreolus/) and the mountain bison
+      divide their lives between forest and heights. Alongside them live the [brown
+      bear](/especie/ursus_arctos/), the [wolf](/especie/canis_lupus/), the [lynx](/especie/lynx_lynx/), the
+      [wildcat](/especie/felis_silvestris/) and the [golden jackal](/especie/canis_aureus/). The leopard had
+      vanished from the Western Caucasus some eight decades earlier. Between 2016 and 2018 four animals were
+      released as part of a reintroduction programme.
+
+
+      In the skies, 213 bird species have been recorded. The [bearded vulture](/especie/gypaetus_barbatus/),
+      [cinereous vulture](/especie/aegypius_monachus/), [griffon vulture](/especie/gyps_fulvus/), [golden
+      eagle](/especie/aquila_chrysaetos/) and [peregrine falcon](/especie/falco_peregrinus/) nest here. Higher
+      up live the Caucasian black grouse, the Caucasian snowcock and the
+      [wallcreeper](/especie/tichodroma_muraria/). In winter the [white-tailed
+      eagle](/especie/haliaeetus_albicilla/) arrives.
+
+
+      Amphibians and reptiles add stories of their own, such as the Caucasian toad or Dinnik's viper, a
+      creature of the heights. The [trout](/especie/salmo_trutta/) lives in the rivers, and voles scurry
+      across the mountain meadows.
+    history: >-
+      In 1888 these mountains became the hunting grounds of the grand dukes, with guards charged with watching
+      over rare animals. In 1909 the naturalist Shaposhnikov proposed a reserve to save the Caucasian bison,
+      which was disappearing. The reserve was approved on 12 May 1924, too late: by 1927 no bison were left.
+
+
+      The return began in 1940, when five hybrid animals of European and American bison, mostly European,
+      arrived, and the first calves were born that same autumn. Snowy winters and poaching in the nineties
+      struck the herd and other ungulates once again.
+
+
+      In 1979 came recognition as a biosphere reserve, and in 1999 the territory joined the UNESCO World
+      Heritage List as part of the Western Caucasus. Since 2007 it has borne the name of its champion.
+  fr:
+    intro: >-
+      Dans le Caucase occidental, monter, c'est changer de monde. Tu pars parmi les chênes et les arbustes
+      persistants, tu traverses des hêtraies et des sapinières et tu arrives là où la neige et le vent ne
+      laissent plus pousser un arbre. La réserve du Caucase, réserve de biosphère qui porte le nom de Kh. G.
+      Chapochnikov, abrite tout cet escalier.
+    landscape: >-
+      Le Grand Caucase forme l'ossature du relief. On y trouve des glaciers, des zones karstiques percées de
+      nombreuses grottes et plus de 120 lacs.
+
+
+      Le versant tourné vers la mer Noire porte des forêts feuillues, mixtes et de sapins, avec un sous-bois
+      hérité de l'ancienne Colchide : rhododendron pontique, houx de Colchide et laurier-cerise restent verts
+      toute l'année. Dans le bois de Khosta, l'if, une essence rescapée d'avant les glaciations, partage
+      l'espace avec des lianes et des mousses accrochées aux troncs.
+
+
+      Sur le versant nord dominent les chênaies, les hêtraies et surtout les sapinières. La lumière passe à
+      peine entre les larges cimes des hêtres, si bien que beaucoup de fleurs prennent de l'avance et
+      s'ouvrent quand les branches sont encore nues. Certains sapins dépassent 60 mètres de haut.
+
+
+      Près de la limite de la forêt, le poids de la neige tord les hêtres et les bouleaux nains. Dans les
+      clairières humides poussent des herbes géantes, dont des berces aux tiges pouvant atteindre 3,5 à 5
+      mètres. Vers 2 000 ou 2 300 mètres, les arbres disparaissent. Commencent alors les tapis de rhododendron
+      du Caucase, les prairies, les éboulis et les rochers. Là où la neige s'attarde, les plantes forment un
+      tapis d'à peine deux centimètres.
+
+
+      Au total, environ 1 700 espèces de plantes vasculaires ont été recensées.
+    wildlife: >-
+      Le [chamois](/especie/rupicapra_rupicapra/), le tur du Caucase occidental, le
+      [cerf](/especie/cervus_elaphus/), le [chevreuil](/especie/capreolus_capreolus/) et le bison de montagne
+      partagent leur vie entre forêts et hauteurs. Avec eux vivent l'[ours brun](/especie/ursus_arctos/), le
+      [loup](/especie/canis_lupus/), le [lynx](/especie/lynx_lynx/), le [chat
+      forestier](/especie/felis_silvestris/) et le [chacal doré](/especie/canis_aureus/). Le léopard avait
+      disparu du Caucase occidental depuis environ huit décennies. Entre 2016 et 2018, quatre individus ont
+      été relâchés dans le cadre d'un programme de réintroduction.
+
+
+      Dans le ciel, 213 espèces d'oiseaux ont été notées. Le [gypaète barbu](/especie/gypaetus_barbatus/), le
+      [vautour moine](/especie/aegypius_monachus/), le [vautour fauve](/especie/gyps_fulvus/), l'[aigle
+      royal](/especie/aquila_chrysaetos/) et le [faucon pèlerin](/especie/falco_peregrinus/) y nichent. Plus
+      haut vivent le tétras du Caucase, le tétraogalle du Caucase et le [tichodrome
+      échelette](/especie/tichodroma_muraria/). L'hiver amène le [pygargue à queue
+      blanche](/especie/haliaeetus_albicilla/).
+
+
+      Amphibiens et reptiles ont aussi leurs histoires, comme le crapaud du Caucase ou la vipère de Dinnik,
+      habitante des hauteurs. La [truite](/especie/salmo_trutta/) vit dans les rivières, et les campagnols
+      trottent dans les prairies d'altitude.
+    history: >-
+      En 1888, ces montagnes devinrent le domaine de chasse des grands-ducs, avec des gardes chargés de
+      veiller sur les animaux rares. En 1909, le naturaliste Chapochnikov proposa de créer une réserve pour
+      sauver le bison du Caucase, qui disparaissait. La réserve fut approuvée le 12 mai 1924, trop tard : en
+      1927, il ne restait plus de bisons.
+
+
+      Le retour commença en 1940, avec l'arrivée de cinq hybrides de bison d'Europe et de bison d'Amérique, à
+      dominante européenne, et les premiers veaux naquirent dès l'automne. Les hivers très enneigés et le
+      braconnage des années quatre-vingt-dix frappèrent de nouveau le troupeau et d'autres ongulés.
+
+
+      En 1979 vint la reconnaissance comme réserve de biosphère, et en 1999 le territoire entra au patrimoine
+      mondial de l'UNESCO au sein du Caucase occidental. Depuis 2007, il porte le nom de son initiateur.
+  de:
+    intro: >-
+      Im Westkaukasus heißt aufsteigen, die Welt zu wechseln. Du beginnst zwischen Eichen und immergrünen
+      Sträuchern, durchquerst Buchen- und Tannenwälder und landest dort, wo Schnee und Wind keinen Baum mehr
+      wachsen lassen. Das Kaukasus-Reservat, ein Biosphärenreservat, das den Namen von Ch. G. Schaposchnikow
+      trägt, bewahrt diese ganze Treppe.
+    landscape: >-
+      Der Große Kaukasus bildet das Gerüst des Reliefs. Es gibt Gletscher, Karstgebiete mit zahlreichen Höhlen
+      und mehr als 120 Seen.
+
+
+      Die dem Schwarzen Meer zugewandte Seite trägt Laub-, Misch- und Tannenwälder mit einem Unterwuchs, der
+      aus der alten Kolchis stammt: Pontischer Rhododendron, Kolchische Stechpalme und Kirschlorbeer bleiben
+      das ganze Jahr grün. Im Hain von Chosta teilt sich die Eibe, eine Baumart aus der Zeit vor den
+      Eiszeiten, den Raum mit Lianen und Moosen, die von den Stämmen hängen.
+
+
+      Am Nordhang herrschen Eichen-, Buchen- und vor allem Tannenwälder. Durch die breiten Buchenkronen dringt
+      kaum Licht, deshalb sind viele Blumen früh dran und blühen, wenn die Äste noch kahl sind. Manche Tannen
+      werden über 60 Meter hoch.
+
+
+      Nahe der Waldgrenze verbiegt das Gewicht des Schnees niedrige Buchen und Birken. Auf feuchten Lichtungen
+      wachsen riesige Stauden, darunter Bärenklau mit Stängeln von 3,5 bis 5 Metern. Bei etwa 2000 bis 2300
+      Metern verschwinden die Bäume. Dort beginnen die Teppiche des Kaukasischen Rhododendrons, die Wiesen,
+      die Schutthalden und Felsen. Wo der Schnee lange liegt, bilden die Pflanzen eine Decke von kaum ein paar
+      Zentimetern.
+
+
+      Insgesamt wurden rund 1700 Arten von Gefäßpflanzen erfasst.
+    wildlife: >-
+      [Gämse](/especie/rupicapra_rupicapra/), Westkaukasischer Tur, [Rothirsch](/especie/cervus_elaphus/),
+      [Reh](/especie/capreolus_capreolus/) und Bergwisent verbringen ihr Leben zwischen Wald und Höhen. Mit
+      ihnen leben [Braunbär](/especie/ursus_arctos/), [Wolf](/especie/canis_lupus/),
+      [Luchs](/especie/lynx_lynx/), [Wildkatze](/especie/felis_silvestris/) und
+      [Goldschakal](/especie/canis_aureus/). Der Leopard war seit etwa acht Jahrzehnten aus dem Westkaukasus
+      verschwunden. Zwischen 2016 und 2018 wurden im Rahmen eines Wiederansiedlungsprogramms vier Tiere
+      freigelassen.
+
+
+      Am Himmel wurden 213 Vogelarten nachgewiesen. Es brüten [Bartgeier](/especie/gypaetus_barbatus/),
+      [Mönchsgeier](/especie/aegypius_monachus/), [Gänsegeier](/especie/gyps_fulvus/),
+      [Steinadler](/especie/aquila_chrysaetos/) und [Wanderfalke](/especie/falco_peregrinus/). Weiter oben
+      leben Kaukasusbirkhuhn, Kaukasus-Königshuhn und [Mauerläufer](/especie/tichodroma_muraria/). Im Winter
+      kommt der [Seeadler](/especie/haliaeetus_albicilla/).
+
+
+      Auch Amphibien und Reptilien haben eigene Geschichten, etwa die Kaukasische Erdkröte oder die
+      Dinnik-Viper, ein Tier der Höhenlagen. In den Flüssen lebt die [Forelle](/especie/salmo_trutta/), und
+      auf den Bergwiesen huschen Wühlmäuse umher.
+    history: >-
+      1888 wurden diese Berge zum Jagdgebiet der Großfürsten, mit Wächtern, die auf seltene Tiere achten
+      sollten. 1909 schlug der Naturforscher Schaposchnikow ein Reservat vor, um den verschwindenden
+      Kaukasischen Wisent zu retten. Genehmigt wurde es am 12. Mai 1924, zu spät: 1927 gab es keine Wisente
+      mehr.
+
+
+      Die Rückkehr begann 1940, als fünf Mischlinge aus Wisent und amerikanischem Bison mit überwiegend
+      europäischem Erbe ankamen, und noch im selben Herbst wurden die ersten Kälber geboren. Schneereiche
+      Winter und die Wilderei der neunziger Jahre trafen die Herde und andere Huftiere erneut.
+
+
+      1979 folgte die Anerkennung als Biosphärenreservat, und 1999 kam das Gebiet als Teil des Westkaukasus
+      auf die UNESCO-Welterbeliste. Seit 2007 trägt es den Namen seines Wegbereiters.
+  it:
+    intro: >-
+      Nel Caucaso occidentale, salire significa cambiare mondo. Parti tra querce e arbusti sempreverdi,
+      attraversi faggete e abetine e arrivi dove neve e vento non lasciano più crescere un albero. La Riserva
+      del Caucaso, riserva della biosfera che porta il nome di Ch. G. Šapošnikov, custodisce l'intera scala.
+    landscape: >-
+      Il Grande Caucaso è l'ossatura del rilievo. Ci sono ghiacciai, zone carsiche con numerose grotte e più
+      di 120 laghi.
+
+
+      Il versante rivolto al mar Nero ha boschi di latifoglie, misti e di abete con un sottobosco ereditato
+      dall'antica Colchide: rododendro pontico, agrifoglio colchico e lauroceraso restano verdi tutto l'anno.
+      Nel bosco di Chosta il tasso, una specie sopravvissuta da prima delle glaciazioni, divide lo spazio con
+      liane e muschi che pendono dai tronchi.
+
+
+      Sul versante nord prevalgono querceti, faggete e soprattutto abetine. Tra le ampie chiome dei faggi
+      passa poca luce, perciò molti fiori giocano d'anticipo e sbocciano quando i rami sono ancora spogli.
+      Alcuni abeti superano i 60 metri di altezza.
+
+
+      Vicino al limite del bosco, il peso della neve contorce faggi e betulle nane. Nelle radure umide
+      crescono erbe giganti, con fusti di panace che possono raggiungere da 3,5 a 5 metri. Verso i 2000 o 2300
+      metri gli alberi scompaiono. Cominciano i tappeti di rododendro del Caucaso, le praterie, i ghiaioni e
+      le rupi. Dove la neve resta a lungo, le piante formano un manto alto appena un paio di centimetri.
+
+
+      In tutto sono state registrate circa 1700 specie di piante vascolari.
+    wildlife: >-
+      Il [camoscio](/especie/rupicapra_rupicapra/), il tur del Caucaso occidentale, il
+      [cervo](/especie/cervus_elaphus/), il [capriolo](/especie/capreolus_capreolus/) e il bisonte di montagna
+      dividono la vita tra boschi e alture. Con loro vivono l'[orso bruno](/especie/ursus_arctos/), il
+      [lupo](/especie/canis_lupus/), la [lince](/especie/lynx_lynx/), il [gatto
+      selvatico](/especie/felis_silvestris/) e lo [sciacallo dorato](/especie/canis_aureus/). Il leopardo era
+      scomparso dal Caucaso occidentale da circa otto decenni. Tra il 2016 e il 2018 sono stati liberati
+      quattro esemplari nell'ambito di un programma di reintroduzione.
+
+
+      Nel cielo sono state annotate 213 specie di uccelli. Vi nidificano il
+      [gipeto](/especie/gypaetus_barbatus/), l'[avvoltoio monaco](/especie/aegypius_monachus/), il
+      [grifone](/especie/gyps_fulvus/), l'[aquila reale](/especie/aquila_chrysaetos/) e il [falco
+      pellegrino](/especie/falco_peregrinus/). Più in alto vivono il fagiano di monte del Caucaso, il
+      tetraogallo del Caucaso e il [picchio muraiolo](/especie/tichodroma_muraria/). D'inverno arriva
+      l'[aquila di mare](/especie/haliaeetus_albicilla/).
+
+
+      Anche anfibi e rettili hanno le loro storie, come il rospo caucasico o la vipera di Dinnik, abitante
+      delle quote alte. Nei fiumi vive la [trota](/especie/salmo_trutta/), e nei prati di montagna
+      trotterellano le arvicole.
+    history: >-
+      Nel 1888 queste montagne diventarono la riserva di caccia dei granduchi, con guardie incaricate di
+      vigilare sugli animali rari. Nel 1909 il naturalista Šapošnikov propose una riserva per salvare il
+      bisonte caucasico, che stava scomparendo. La riserva fu approvata il 12 maggio 1924, troppo tardi: nel
+      1927 non c'erano più bisonti.
+
+
+      Il ritorno cominciò nel 1940, quando arrivarono cinque ibridi di bisonte europeo e americano, in
+      prevalenza europei, e già quell'autunno nacquero i primi vitelli. Gli inverni molto nevosi e il
+      bracconaggio degli anni Novanta colpirono di nuovo il branco e altri ungulati.
+
+
+      Nel 1979 arrivò il riconoscimento come riserva della biosfera, e nel 1999 il territorio entrò nel
+      Patrimonio mondiale UNESCO come parte del Caucaso occidentale. Dal 2007 porta il nome del suo promotore.
+  pt:
+    intro: >-
+      No Cáucaso Ocidental, subir é mudar de mundo. Começas entre carvalhos e arbustos perenes, atravessas
+      faiais e abetais e acabas onde a neve e o vento já não deixam crescer uma árvore. A Reserva do Cáucaso,
+      reserva da biosfera com o nome de H. G. Shaposhnikov, guarda essa escada inteira.
+    landscape: >-
+      O Grande Cáucaso é a estrutura do relevo. Há glaciares, zonas cársicas com numerosas grutas e mais de
+      120 lagos.
+
+
+      A vertente virada para o mar Negro tem florestas de folhosas, mistas e de abeto, com um sub-bosque
+      herdado da antiga Cólquida: rododendro-do-ponto, azevinho-da-cólquida e loureiro-cerejo mantêm-se verdes
+      todo o ano. No bosque de Khosta, o teixo, uma espécie sobrevivente de antes das glaciações, partilha o
+      espaço com lianas e musgos que pendem dos troncos.
+
+
+      Na vertente norte dominam carvalhais, faiais e sobretudo abetais. Sob as copas largas das faias quase
+      não chega luz, por isso muitas flores antecipam-se e abrem quando os ramos ainda estão nus. Alguns
+      abetos ultrapassam os 60 metros de altura.
+
+
+      Perto do limite da floresta, o peso da neve retorce faias e bétulas anãs. Nas clareiras húmidas crescem
+      ervas gigantes, com caules de heracleum que podem chegar a 3,5 a 5 metros. Por volta dos 2000 a 2300
+      metros as árvores desaparecem. Começam os tapetes de rododendro-do-cáucaso, os prados, as cascalheiras e
+      as fragas. Onde a neve demora a partir, as plantas formam um manto com apenas um par de centímetros.
+
+
+      No total, foram registadas cerca de 1700 espécies de plantas vasculares.
+    wildlife: >-
+      A [camurça](/especie/rupicapra_rupicapra/), o tur do Cáucaso Ocidental, o
+      [veado](/especie/cervus_elaphus/), o [corço](/especie/capreolus_capreolus/) e o bisonte-de-montanha
+      repartem a vida entre florestas e alturas. Com eles vivem o [urso-pardo](/especie/ursus_arctos/), o
+      [lobo](/especie/canis_lupus/), o [lince](/especie/lynx_lynx/), o
+      [gato-bravo](/especie/felis_silvestris/) e o [chacal-dourado](/especie/canis_aureus/). O leopardo tinha
+      desaparecido do Cáucaso Ocidental havia cerca de oito décadas. Entre 2016 e 2018 foram libertados quatro
+      exemplares num programa de reintrodução.
+
+
+      No céu foram anotadas 213 espécies de aves. Nidificam o [quebra-ossos](/especie/gypaetus_barbatus/), o
+      [abutre-preto](/especie/aegypius_monachus/), o [grifo](/especie/gyps_fulvus/), a
+      [águia-real](/especie/aquila_chrysaetos/) e o [falcão-peregrino](/especie/falco_peregrinus/). Mais acima
+      vivem o galo-lira-do-cáucaso, o galo-da-neve-do-cáucaso e a
+      [trepadeira-dos-muros](/especie/tichodroma_muraria/). No inverno chega a
+      [águia-rabalva](/especie/haliaeetus_albicilla/).
+
+
+      Anfíbios e répteis têm também as suas histórias, como o sapo-do-cáucaso ou a víbora de Dinnik, própria
+      das alturas. Nos rios vive a [truta](/especie/salmo_trutta/), e nos prados de montanha correm os
+      ratos-do-campo.
+    history: >-
+      Em 1888 estas montanhas tornaram-se a coutada dos grão-duques, com guardas encarregados de vigiar os
+      animais raros. Em 1909 o naturalista Shaposhnikov propôs uma reserva para salvar o bisonte caucasiano,
+      que estava a desaparecer. A reserva foi aprovada a 12 de maio de 1924, demasiado tarde: em 1927 já não
+      havia bisontes.
+
+
+      O regresso começou em 1940, quando chegaram cinco híbridos de bisonte europeu e americano, sobretudo
+      europeus, e nesse outono nasceram as primeiras crias. Os invernos de muita neve e a caça furtiva dos
+      anos noventa voltaram a atingir a manada e outros ungulados.
+
+
+      Em 1979 veio o reconhecimento como reserva da biosfera, e em 1999 o território entrou no Património
+      Mundial da UNESCO como parte do Cáucaso Ocidental. Desde 2007 tem o nome do seu impulsionador.
+fuentes:
+  - url: https://www.kavkazzapoved.ru/rastitelnyy-i-zhivotnyy-mir
+    titulo: Flora y fauna de la reserva del Cáucaso
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:PeakSakharnyPseashkho.JPG
+    autor: SKas
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

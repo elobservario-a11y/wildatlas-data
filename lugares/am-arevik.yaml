@@ -1,0 +1,383 @@
+id: am-arevik
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Parque Nacional de Arevik
+  en: Arevik National Park
+  fr: Parc national d'Arevik
+  de: Nationalpark Arewik
+  it: Parco nazionale di Arevik
+  pt: Parque Nacional de Arevik
+nombre_original: Արևիկ
+alias:
+  - Arevik
+paises:
+  - AM
+region:
+  es: Meghri, Syunik, Armenia (Cáucaso sur, extensión ecológica)
+  en: Meghri, Syunik, Armenia (South Caucasus, ecological extension)
+  fr: Meghri, Syunik, Arménie (Caucase du Sud, extension écologique)
+  de: Meghri, Sjunik, Armenien (Südkaukasus, ökologische Erweiterung)
+  it: Meghri, Syunik, Armenia (Caucaso meridionale, estensione ecologica)
+  pt: Meghri, Syunik, Arménia (Cáucaso do Sul, extensão ecológica)
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/7906211
+  nombre_en_la_fuente: Արևիք ազգային պարկ
+  capa: capas/osm/am-arevik.geojson
+habitats:
+  - high_mountain
+designaciones:
+  - national_park
+especies:
+  - ursus_arctos
+  - capra_aegagrus
+  - tetraogallus_caspius
+  - ovis_gmelini
+  - lutra_lutra
+  - testudo_graeca
+  - gypaetus_barbatus
+  - gyps_fulvus
+  - neophron_percnopterus
+  - aquila_chrysaetos
+  - falco_peregrinus
+enlaces_referencia:
+  - titulo: Ministerio de Medio Ambiente
+    url: https://environment.gov.am/en/national-parks
+resumen:
+  es: Montañas y valles de la región florística de Meghri, entre los macizos de Meghri y Zangezur.
+  en: Mountains and valleys of the Meghri floristic region, between the Meghri and Zangezur ranges.
+  fr: Montagnes et vallées de la région floristique de Meghri, entre les massifs de Meghri et du Zanguezour.
+  de: Berge und Täler der Florenregion Meghri zwischen den Gebirgen von Meghri und Sangesur.
+  it: Monti e valli della regione floristica di Meghri, tra i massicci di Meghri e Zangezur.
+  pt: Montanhas e vales da região florística de Meghri, entre os maciços de Meghri e Zangezur.
+unico:
+  es: Une relieves y valles en los que la protección alcanza a fauna de montaña.
+  en: It links ridges and valleys where protection extends to mountain wildlife.
+  fr: Il réunit reliefs et vallées où la protection s'étend à la faune de montagne.
+  de: Er verbindet Höhenzüge und Täler, in denen auch die Bergfauna unter Schutz steht.
+  it: Unisce rilievi e valli in cui la tutela si estende alla fauna di montagna.
+  pt: Une relevos e vales onde a proteção abrange a fauna de montanha.
+texto:
+  es:
+    intro: >-
+      Arevik es tierra de crestas y valles, el sur montañoso de Armenia. En el extremo meridional del país,
+      sus laderas reúnen animales que necesitan monte amplio y plantas que apenas se encuentran en otro sitio.
+    landscape: >-
+      El parque nacional ocupa algo más de 31.000 hectáreas en la región de Meghri, en Syunik. Se asienta en
+      las laderas meridionales de la cordillera de Meghri y en los valles de los ríos Meghri, Nyuvadi y
+      Shvanidzor, además de otros cursos de poco caudal. Los macizos de Meghri y Zangezur dibujan el
+      horizonte.
+
+
+      Esta es la región florística de Meghri, un mundo de montaña con personalidad propia. La divisoria de la
+      cordillera separa Arevik de la reserva de Shikahogh, al norte, donde dominan robles y hayas.
+
+
+      Según WWF, los bosques de roble y enebro cubren más de dos tercios del parque, con carpes, arces y
+      fresnos. El resto se reparte entre semidesiertos, llanos de montaña y praderas alpinas llenas de flores.
+      Aquí coinciden animales de origen iraní, anatolio, caucásico y centroasiático.
+    wildlife: >-
+      Entre los grandes animales del parque están el leopardo del Cáucaso, también llamado persa, la [cabra
+      bezoar](/especie/capra_aegagrus/), el [muflón armenio](/especie/ovis_gmelini/) y el [oso
+      pardo](/especie/ursus_arctos/). En las aguas vive la [nutria](/especie/lutra_lutra/), y entre los
+      reptiles destacan la [tortuga mora](/especie/testudo_graeca/) y la víbora de Armenia. En las zonas altas
+      se mueven dos aves muy de montaña, el [perdigallo del Caspio](/especie/tetraogallus_caspius/) y el gallo
+      lira del Cáucaso. WWF cita además la hiena rayada y el faisán de la Cólquida.
+
+
+      El cielo tiene su propia lista. Se han registrado más de 180 especies de aves, entre ellas rapaces como
+      el [quebrantahuesos](/especie/gypaetus_barbatus/), el [buitre leonado](/especie/gyps_fulvus/), el
+      [alimoche](/especie/neophron_percnopterus/), el [águila real](/especie/aquila_chrysaetos/) y el [halcón
+      peregrino](/especie/falco_peregrinus/), además del gavilán griego y el alcaudón común. Las mariposas son
+      otro tesoro: más de 150 especies, con la apolo, la apolo negra, Papilio alexanor o Colias aurorina entre
+      las incluidas en el Libro Rojo de Armenia. La zona cuenta con siete áreas prioritarias para mariposas,
+      la mayoría al menos en parte dentro del parque.
+
+
+      Entre las plantas hay rarezas propias de Meghri, algunas inscritas en el Libro Rojo, y una población de
+      un lirio amenazado, Iris grossheimii, que puede seguirse y protegerse de forma continuada.
+    history: >-
+      Arevik se creó el 11 de octubre de 2009. Nació para proteger el paisaje y la diversidad biológica de una
+      región montañosa muy característica, incluida la del santuario de Boghakar, junto con las especies
+      raras, endémicas y amenazadas, el patrimonio natural y los recursos del territorio. Su planteamiento une
+      conservar, restaurar, permitir que las especies se reproduzcan y usar los recursos de forma sostenible.
+
+
+      La historia del leopardo pesa en este rincón. Según WWF, todavía abundaba en el Cáucaso a comienzos del
+      siglo XX, pero la caza furtiva, la actividad militar y la deforestación pusieron en peligro su
+      supervivencia. La región iraní que linda con Arevik se considera hoy la principal zona de origen de los
+      leopardos caucásicos, y por eso importan los corredores que unen espacios protegidos a ambos lados de
+      las fronteras.
+  en:
+    intro: >-
+      Arevik is a land of ridges and valleys, the mountainous south of Armenia. At the country's southern tip,
+      its slopes bring together animals that need broad wild hills and plants hardly found anywhere else.
+    landscape: >-
+      The national park covers a little over 31,000 hectares in the Meghri region of Syunik. It lies on the
+      southern slopes of the Meghri ridge and in the valleys of the Meghri, Nyuvadi and Shvanidzor rivers, as
+      well as other low-water streams. The Meghri and Zangezur ranges shape the horizon.
+
+
+      This is the Meghri floristic region, a mountain world with a character of its own. The watershed of the
+      ridge separates Arevik from the Shikahogh reserve to the north, where oaks and beeches dominate.
+
+
+      According to WWF, oak and juniper forests cover more than two thirds of the park, with hornbeams, maples
+      and ashes. The rest is shared between semi-deserts, mountain plains and alpine meadows full of flowers.
+      Animals of Iranian, Anatolian, Caucasian and Central Asian origin meet here.
+    wildlife: >-
+      Among the park's large animals are the Caucasian leopard, also called the Persian leopard, the [bezoar
+      goat](/especie/capra_aegagrus/), the [Armenian mouflon](/especie/ovis_gmelini/) and the [brown
+      bear](/especie/ursus_arctos/). The [otter](/especie/lutra_lutra/) lives in its waters, and among the
+      reptiles the [spur-thighed tortoise](/especie/testudo_graeca/) and the Armenian viper stand out. On the
+      high ground move two true mountain birds, the [Caspian snowcock](/especie/tetraogallus_caspius/) and the
+      Caucasian black grouse. WWF also lists the striped hyena and the Colchic pheasant.
+
+
+      The sky has its own list. More than 180 bird species have been recorded, among them raptors such as the
+      [bearded vulture](/especie/gypaetus_barbatus/), the [griffon vulture](/especie/gyps_fulvus/), the
+      [Egyptian vulture](/especie/neophron_percnopterus/), the [golden eagle](/especie/aquila_chrysaetos/) and
+      the [peregrine falcon](/especie/falco_peregrinus/), as well as the Levant sparrowhawk and the woodchat
+      shrike. Butterflies are another treasure: more than 150 species, with the Apollo, the clouded Apollo,
+      Papilio alexanor and Colias aurorina among those listed in the Red Book of Armenia. The area has seven
+      priority areas for butterflies, most of them at least partly inside the park.
+
+
+      Among the plants are rarities particular to Meghri, some listed in the Red Book, and a population of a
+      threatened iris, Iris grossheimii, which can be monitored and protected continuously.
+    history: >-
+      Arevik was created on 11 October 2009. It was born to protect the landscape and biological diversity of
+      a very characteristic mountain region, including that of the Boghakar sanctuary, along with rare,
+      endemic and endangered species, the natural heritage and the territory's resources. Its approach
+      combines conserving, restoring, allowing species to reproduce and using resources sustainably.
+
+
+      The story of the leopard weighs heavily in this corner. According to WWF, it was still abundant in the
+      Caucasus in the early twentieth century, but poaching, military activity and deforestation put its
+      survival at risk. The Iranian region bordering Arevik is today considered the main source area of
+      Caucasian leopards, which is why corridors linking protected areas across borders matter.
+  fr:
+    intro: >-
+      Arevik est une terre de crêtes et de vallées, le sud montagneux de l'Arménie. À l'extrémité méridionale
+      du pays, ses versants réunissent des animaux qui ont besoin de vastes montagnes et des plantes qu'on ne
+      trouve guère ailleurs.
+    landscape: >-
+      Le parc national couvre un peu plus de 31 000 hectares dans la région de Meghri, au Syunik. Il occupe
+      les versants sud de la chaîne de Meghri et les vallées des rivières Meghri, Nyuvadi et Shvanidzor, ainsi
+      que d'autres cours d'eau à faible débit. Les chaînes de Meghri et du Zanguezour dessinent l'horizon.
+
+
+      C'est la région floristique de Meghri, un monde de montagne à la personnalité propre. La ligne de
+      partage des eaux de la chaîne sépare Arevik de la réserve de Shikahogh, au nord, où dominent chênes et
+      hêtres.
+
+
+      Selon le WWF, les forêts de chênes et de genévriers couvrent plus des deux tiers du parc, avec des
+      charmes, des érables et des frênes. Le reste se partage entre semi-déserts, plateaux de montagne et
+      prairies alpines pleines de fleurs. Des animaux d'origine iranienne, anatolienne, caucasienne et
+      centrasiatique se rencontrent ici.
+    wildlife: >-
+      Parmi les grands animaux du parc figurent le léopard du Caucase, dit aussi de Perse, la [chèvre
+      bézoard](/especie/capra_aegagrus/), le [mouflon d'Arménie](/especie/ovis_gmelini/) et l'[ours
+      brun](/especie/ursus_arctos/). La [loutre](/especie/lutra_lutra/) vit dans ses eaux, et parmi les
+      reptiles se distinguent la [tortue grecque](/especie/testudo_graeca/) et la vipère d'Arménie. Sur les
+      hauteurs évoluent deux oiseaux typiquement montagnards, le [tétraogalle de la
+      Caspienne](/especie/tetraogallus_caspius/) et le tétras du Caucase. Le WWF cite en outre l'hyène rayée
+      et le faisan de Colchide.
+
+
+      Le ciel a sa propre liste. Plus de 180 espèces d'oiseaux ont été recensées, dont des rapaces comme le
+      [gypaète barbu](/especie/gypaetus_barbatus/), le [vautour fauve](/especie/gyps_fulvus/), le [vautour
+      percnoptère](/especie/neophron_percnopterus/), l'[aigle royal](/especie/aquila_chrysaetos/) et le
+      [faucon pèlerin](/especie/falco_peregrinus/), ainsi que l'épervier à pieds courts et la pie-grièche à
+      tête rousse. Les papillons sont un autre trésor : plus de 150 espèces, avec l'apollon, le semi-apollon,
+      Papilio alexanor ou Colias aurorina parmi celles inscrites au Livre rouge d'Arménie. La région compte
+      sept zones prioritaires pour les papillons, la plupart au moins en partie dans le parc.
+
+
+      Parmi les plantes figurent des raretés propres à Meghri, certaines inscrites au Livre rouge, et une
+      population d'un iris menacé, Iris grossheimii, que l'on peut suivre et protéger de façon continue.
+    history: >-
+      Arevik a été créé le 11 octobre 2009. Il est né pour protéger le paysage et la diversité biologique
+      d'une région montagneuse très caractéristique, y compris celle du sanctuaire de Boghakar, ainsi que les
+      espèces rares, endémiques et menacées, le patrimoine naturel et les ressources du territoire. Sa
+      démarche associe conserver, restaurer, permettre aux espèces de se reproduire et utiliser les ressources
+      de façon durable.
+
+
+      L'histoire du léopard pèse lourd dans ce coin. Selon le WWF, il abondait encore dans le Caucase au début
+      du XXe siècle, mais le braconnage, les activités militaires et la déforestation ont mis sa survie en
+      péril. La région iranienne qui borde Arevik est aujourd'hui considérée comme la principale zone source
+      des léopards du Caucase, d'où l'importance des corridors reliant les aires protégées par-delà les
+      frontières.
+  de:
+    intro: >-
+      Arevik ist ein Land aus Kämmen und Tälern, der bergige Süden Armeniens. An der Südspitze des Landes
+      vereinen seine Hänge Tiere, die weite Bergwildnis brauchen, und Pflanzen, die anderswo kaum vorkommen.
+    landscape: >-
+      Der Nationalpark umfasst gut 31.000 Hektar in der Region Meghri in Sjunik. Er liegt an den Südhängen des
+      Meghri-Kamms und in den Tälern der Flüsse Meghri, Njuwadi und Schwanidsor sowie weiterer wasserarmer
+      Läufe. Die Gebirgszüge von Meghri und Sangesur prägen den Horizont.
+
+
+      Dies ist die floristische Region von Meghri, eine Bergwelt mit eigenem Charakter. Die Wasserscheide des
+      Kamms trennt Arevik vom nördlich gelegenen Reservat Schikahogh, wo Eichen und Buchen vorherrschen.
+
+
+      Nach Angaben des WWF bedecken Eichen- und Wacholderwälder mehr als zwei Drittel des Parks, mit
+      Hainbuchen, Ahornen und Eschen. Den Rest teilen sich Halbwüsten, Gebirgsebenen und blumenreiche
+      Alpenmatten. Hier treffen Tiere iranischer, anatolischer, kaukasischer und zentralasiatischer Herkunft
+      aufeinander.
+    wildlife: >-
+      Zu den großen Tieren des Parks gehören der Kaukasische, auch Persische Leopard, die
+      [Bezoarziege](/especie/capra_aegagrus/), das [Armenische Mufflon](/especie/ovis_gmelini/) und der
+      [Braunbär](/especie/ursus_arctos/). In den Gewässern lebt der [Fischotter](/especie/lutra_lutra/), und
+      unter den Reptilien fallen die [Maurische Landschildkröte](/especie/testudo_graeca/) und die Armenische
+      Viper auf. In den Höhen bewegen sich zwei typische Bergvögel, das
+      [Kaspikönigshuhn](/especie/tetraogallus_caspius/) und das Kaukasus-Birkhuhn. Der WWF nennt außerdem die
+      Streifenhyäne und den Kolchischen Fasan.
+
+
+      Der Himmel hat seine eigene Liste. Mehr als 180 Vogelarten wurden erfasst, darunter Greifvögel wie
+      [Bartgeier](/especie/gypaetus_barbatus/), [Gänsegeier](/especie/gyps_fulvus/),
+      [Schmutzgeier](/especie/neophron_percnopterus/), [Steinadler](/especie/aquila_chrysaetos/) und
+      [Wanderfalke](/especie/falco_peregrinus/) sowie Kurzfangsperber und Rotkopfwürger. Schmetterlinge sind
+      ein weiterer Schatz: mehr als 150 Arten, darunter Apollofalter, Schwarzer Apollo, Papilio alexanor oder
+      Colias aurorina, die im Roten Buch Armeniens stehen. Die Gegend hat sieben Schwerpunktgebiete für
+      Schmetterlinge, die meisten zumindest teilweise im Park.
+
+
+      Unter den Pflanzen finden sich Seltenheiten, die für Meghri typisch sind, einige davon im Roten Buch,
+      und ein Vorkommen einer bedrohten Schwertlilie, Iris grossheimii, das sich fortlaufend beobachten und
+      schützen lässt.
+    history: >-
+      Arevik wurde am 11. Oktober 2009 gegründet. Er entstand, um Landschaft und biologische Vielfalt einer
+      sehr charakteristischen Bergregion zu schützen, einschließlich jener des Schutzgebiets Boghakar, dazu
+      seltene, endemische und gefährdete Arten, das Naturerbe und die Ressourcen des Gebiets. Sein Ansatz
+      verbindet Bewahren, Wiederherstellen, die Fortpflanzung der Arten ermöglichen und die Ressourcen
+      nachhaltig nutzen.
+
+
+      Die Geschichte des Leoparden wiegt in diesem Winkel schwer. Nach Angaben des WWF war er im Kaukasus zu
+      Beginn des zwanzigsten Jahrhunderts noch häufig, doch Wilderei, militärische Aktivitäten und Entwaldung
+      gefährdeten sein Überleben. Die an Arevik grenzende iranische Region gilt heute als wichtigstes
+      Ursprungsgebiet der Kaukasus-Leoparden, weshalb Korridore zwischen Schutzgebieten über die Grenzen
+      hinweg wichtig sind.
+  it:
+    intro: >-
+      Arevik è terra di creste e valli, il sud montuoso dell'Armenia. All'estremità meridionale del paese, i
+      suoi versanti riuniscono animali che hanno bisogno di ampie montagne e piante che difficilmente si
+      trovano altrove.
+    landscape: >-
+      Il parco nazionale occupa poco più di 31.000 ettari nella regione di Meghri, nel Syunik. Si trova sui
+      versanti meridionali della catena di Meghri e nelle valli dei fiumi Meghri, Nyuvadi e Shvanidzor, oltre
+      che di altri corsi d'acqua di scarsa portata. Le catene di Meghri e Zangezur disegnano l'orizzonte.
+
+
+      Questa è la regione floristica di Meghri, un mondo di montagna con una personalità propria. Lo
+      spartiacque della catena separa Arevik dalla riserva di Shikahogh, a nord, dove dominano querce e faggi.
+
+
+      Secondo il WWF, i boschi di querce e ginepri coprono più di due terzi del parco, con carpini, aceri e
+      frassini. Il resto è diviso tra semideserti, pianori montani e praterie alpine ricche di fiori. Qui si
+      incontrano animali di origine iraniana, anatolica, caucasica e centroasiatica.
+    wildlife: >-
+      Tra i grandi animali del parco ci sono il leopardo del Caucaso, detto anche persiano, la [capra del
+      bezoar](/especie/capra_aegagrus/), il [muflone armeno](/especie/ovis_gmelini/) e l'[orso
+      bruno](/especie/ursus_arctos/). Nelle acque vive la [lontra](/especie/lutra_lutra/), e tra i rettili
+      spiccano la [testuggine greca](/especie/testudo_graeca/) e la vipera d'Armenia. Nelle zone alte si
+      muovono due uccelli tipicamente montani, il [tetraogallo del Caspio](/especie/tetraogallus_caspius/) e
+      il fagiano di monte del Caucaso. Il WWF cita inoltre la iena striata e il fagiano della Colchide.
+
+
+      Il cielo ha il suo elenco. Sono state registrate più di 180 specie di uccelli, tra cui rapaci come il
+      [gipeto](/especie/gypaetus_barbatus/), il [grifone](/especie/gyps_fulvus/), il
+      [capovaccaio](/especie/neophron_percnopterus/), l'[aquila reale](/especie/aquila_chrysaetos/) e il
+      [falco pellegrino](/especie/falco_peregrinus/), oltre allo sparviere levantino e all'averla capirossa.
+      Le farfalle sono un altro tesoro: più di 150 specie, con l'apollo, la mnemosine, Papilio alexanor o
+      Colias aurorina tra quelle incluse nel Libro rosso dell'Armenia. La zona conta sette aree prioritarie
+      per le farfalle, la maggior parte almeno in parte dentro il parco.
+
+
+      Tra le piante ci sono rarità proprie di Meghri, alcune iscritte nel Libro rosso, e una popolazione di un
+      iris minacciato, Iris grossheimii, che si può seguire e proteggere in modo continuativo.
+    history: >-
+      Arevik fu istituito l'11 ottobre 2009. Nacque per proteggere il paesaggio e la diversità biologica di
+      una regione montuosa molto caratteristica, compresa quella del santuario di Boghakar, insieme alle
+      specie rare, endemiche e minacciate, al patrimonio naturale e alle risorse del territorio. La sua
+      impostazione unisce conservare, ripristinare, consentire la riproduzione delle specie e usare le risorse
+      in modo sostenibile.
+
+
+      La storia del leopardo pesa molto in questo angolo. Secondo il WWF, era ancora abbondante nel Caucaso
+      all'inizio del XX secolo, ma il bracconaggio, le attività militari e la deforestazione ne hanno messo a
+      rischio la sopravvivenza. La regione iraniana confinante con Arevik è oggi considerata la principale
+      area sorgente dei leopardi del Caucaso, e per questo contano i corridoi che collegano le aree protette
+      oltre i confini.
+  pt:
+    intro: >-
+      Arevik é terra de cristas e vales, o sul montanhoso da Arménia. No extremo meridional do país, as suas
+      encostas reúnem animais que precisam de montanha ampla e plantas que dificilmente se encontram noutro
+      lado.
+    landscape: >-
+      O parque nacional ocupa pouco mais de 31.000 hectares na região de Meghri, em Syunik. Assenta nas
+      encostas meridionais da serra de Meghri e nos vales dos rios Meghri, Nyuvadi e Shvanidzor, além de
+      outros cursos de pouco caudal. Os maciços de Meghri e Zangezur desenham o horizonte.
+
+
+      Esta é a região florística de Meghri, um mundo de montanha com personalidade própria. A linha de cumeada
+      separa Arevik da reserva de Shikahogh, a norte, onde dominam carvalhos e faias.
+
+
+      Segundo o WWF, as florestas de carvalho e zimbro cobrem mais de dois terços do parque, com cárpinos,
+      bordos e freixos. O resto reparte-se entre semidesertos, planaltos de montanha e prados alpinos cheios
+      de flores. Aqui encontram-se animais de origem iraniana, anatólia, caucasiana e centro-asiática.
+    wildlife: >-
+      Entre os grandes animais do parque estão o leopardo-do-cáucaso, também chamado persa, a
+      [cabra-bezoar](/especie/capra_aegagrus/), o [muflão-arménio](/especie/ovis_gmelini/) e o
+      [urso-pardo](/especie/ursus_arctos/). Nas águas vive a [lontra](/especie/lutra_lutra/), e entre os
+      répteis destacam-se a [tartaruga-grega](/especie/testudo_graeca/) e a víbora-da-arménia. Nas zonas altas
+      movem-se duas aves bem de montanha, o [perdigão-das-neves-do-cáspio](/especie/tetraogallus_caspius/) e o
+      tetraz-do-cáucaso. O WWF refere ainda a hiena-riscada e o faisão-da-cólquida.
+
+
+      O céu tem a sua própria lista. Registaram-se mais de 180 espécies de aves, entre elas rapinas como o
+      [quebra-ossos](/especie/gypaetus_barbatus/), o [grifo](/especie/gyps_fulvus/), o
+      [britango](/especie/neophron_percnopterus/), a [águia-real](/especie/aquila_chrysaetos/) e o
+      [falcão-peregrino](/especie/falco_peregrinus/), além do gavião-grego e do picanço-barreteiro. As
+      borboletas são outro tesouro: mais de 150 espécies, com a apolo, a apolo-negra, Papilio alexanor ou
+      Colias aurorina entre as incluídas no Livro Vermelho da Arménia. A zona conta com sete áreas
+      prioritárias para borboletas, a maioria pelo menos em parte dentro do parque.
+
+
+      Entre as plantas há raridades próprias de Meghri, algumas inscritas no Livro Vermelho, e uma população
+      de um lírio ameaçado, Iris grossheimii, que pode ser acompanhada e protegida de forma continuada.
+    history: >-
+      Arevik foi criado a 11 de outubro de 2009. Nasceu para proteger a paisagem e a diversidade biológica de
+      uma região montanhosa muito característica, incluindo a do santuário de Boghakar, juntamente com as
+      espécies raras, endémicas e ameaçadas, o património natural e os recursos do território. A sua abordagem
+      une conservar, restaurar, permitir que as espécies se reproduzam e usar os recursos de forma
+      sustentável.
+
+
+      A história do leopardo pesa muito neste recanto. Segundo o WWF, ainda abundava no Cáucaso no início do
+      século XX, mas a caça furtiva, a atividade militar e a desflorestação puseram em risco a sua
+      sobrevivência. A região iraniana que confina com Arevik é hoje considerada a principal área de origem
+      dos leopardos do Cáucaso, e por isso importam os corredores que ligam áreas protegidas através das
+      fronteiras.
+fuentes:
+  - url: https://environment.gov.am/en/national-parks
+    titulo: Ministerio de Medio Ambiente de Armenia
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Arevik_National_Park_and_Meghri_mountains_in_winter.jpg
+    autor: Revolution_Ferg
+    licencia: CC BY 2.0
+    url_licencia: https://creativecommons.org/licenses/by/2.0
+    fecha_descarga: '2026-12-27'

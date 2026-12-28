@@ -1,0 +1,426 @@
+id: az-absheron
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Parque Nacional Abşeron
+  en: Abşeron National Park
+  fr: Parc national Abşeron
+  de: Nationalpark Abşeron
+  it: Parco nazionale Abşeron
+  pt: Parque Nacional Abşeron
+nombre_original: Abşeron
+alias:
+  - Absheron
+  - Apsheron
+paises:
+  - AZ
+region:
+  es: Distrito de Xəzər, Bakú, Azerbaiyán · Cáucaso sur (extensión ecológica)
+  en: Xəzər District, Baku, Azerbaijan · South Caucasus (ecological extension)
+  fr: District de Xəzər, Bakou, Azerbaïdjan · Caucase du Sud (extension écologique)
+  de: Bezirk Xəzər, Baku, Aserbaidschan · Südkaukasus (ökologische Erweiterung)
+  it: Distretto di Xəzər, Baku, Azerbaigian · Caucaso meridionale (estensione ecologica)
+  pt: Distrito de Xəzər, Baku, Azerbaijão · Cáucaso do Sul (extensão ecológica)
+ubicacion:
+  tipo: punto
+  lat: 40.2515977
+  lon: 50.3620686
+  fuente: estimated
+  precision: aproximada
+  calidad: estimada
+contorno:
+  fuente: reis
+  id_externo: OBJECTID_12=14
+  nombre_en_la_fuente: Abşeron Milli Parkı
+  capa: capas/reis/az-absheron.geojson
+habitats:
+  - coast
+  - wetland
+  - steppe
+designaciones:
+  - national_park
+especies:
+  - phoenicopterus_roseus
+  - porphyrio_porphyrio
+  - ardea_purpurea
+  - circus_aeruginosus
+  - pelecanus_crispus
+  - canis_lupus
+  - canis_aureus
+  - felis_silvestris
+  - testudo_graeca
+  - egretta_alba
+enlaces_oficiales:
+  - titulo: Parques Nacionales de Azerbaiyán · Abşeron
+    url: https://nationalparks.az/parklar/abseron-milli-parki
+  - titulo: Ministerio de Ecología · ecoturismo
+    url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/abseron-milli-parki/ekoturizm
+enlaces_referencia:
+  - titulo: Ministerio de Ecología
+    url: https://eco.gov.az/index.php?ln=az&pg=85
+  - titulo: Portal nacional de Azerbaiyán
+    url: https://azerbaijan.az/en/related-information/34
+  - titulo: files.preslib.az
+    url: https://files.preslib.az/projects/eco/en/eco_m2_3.pdf
+resumen:
+  es: Litoral, humedal y semidesierto en la península de Abşeron.
+  en: Coast, wetland and semi-desert on the Absheron Peninsula.
+  fr: Littoral, zone humide et semi-désert sur la péninsule d’Abchéron.
+  de: Küste, Feuchtgebiet und Halbwüste auf der Halbinsel Abşeron.
+  it: Litorale, zona umida e semideserto nella penisola di Abşeron.
+  pt: Litoral, zona húmida e semideserto na península de Abşeron.
+unico:
+  es: Costa y humedal en tierras semidesérticas acogen ánades, cormoranes y flamencos.
+  en: Coast and wetland in semi-desert country host ducks, cormorants and flamingos.
+  fr: Côte et zone humide en terres semi-désertiques accueillent canards, cormorans et flamants.
+  de: Küste und Feuchtgebiet in halbwüstenartigem Land beherbergen Enten, Kormorane und Flamingos.
+  it: Costa e zona umida in terre semidesertiche ospitano anatre, marangoni e fenicotteri.
+  pt: Costa e zona húmida em terras semidesérticas acolhem patos, corvos-marinhos e flamingos.
+observaciones:
+  es: >-
+    Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
+    ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
+    público.
+texto:
+  es:
+    intro: >-
+      En Abşeron, el agua y la aridez no viven separadas. Sus aves ayudan a leer el encuentro entre ambas. El
+      parque ocupa el extremo sudoriental de la península que le da nombre, en el término de Bakú, donde la
+      tierra seca se adentra en el Caspio.
+
+
+      Es un espacio pequeño, de 783 hectáreas, y sin embargo junta orilla marina, humedal y semidesierto.
+    landscape: >-
+      La arena del mar cubre la mayor parte del terreno. El clima es templado y cálido, propio del
+      semidesierto y de la estepa seca, y la vegetación se organiza según la sal y el agua que encuentra.
+
+
+      Sobre la arena litoral viven plantas especializadas. Donde el agua se acumula se levantan praderas de
+      carrizo, y los terrenos salinos se llenan de plantas anuales tolerantes a la sal. Los ajenjos, matas
+      resistentes a la sequía, completan el paisaje seco.
+
+
+      A comienzos de la primavera aparecen las plantas efímeras, que aprovechan una ventana breve para brotar,
+      florecer y dejar semilla antes de que apriete el calor.
+    wildlife: >-
+      El humedal reúne siluetas muy distintas. El [flamenco común](/especie/phoenicopterus_roseus/), el ánade
+      rabudo (Anas acuta) y el cormorán pigmeo (Microcarbo pygmaeus) comparten las aguas con la focha, el
+      cisne vulgar y la garceta grande. Entre los carrizos asoman el [calamón](/especie/porphyrio_porphyrio/),
+      la [garza imperial](/especie/ardea_purpurea/) y el [aguilucho lagunero](/especie/circus_aeruginosus/).
+      También figuran el porrón pardo y el [pelícano ceñudo](/especie/pelecanus_crispus/).
+
+
+      En tierra viven la gacela persa, el [lobo](/especie/canis_lupus/), el [chacal](/especie/canis_aureus/),
+      el [gato montés](/especie/felis_silvestris/), el zorro, el tejón, el mapache y la liebre.
+
+
+      Los reptiles y anfibios encajan bien en este mundo de arena y charcas: la [tortuga
+      mora](/especie/testudo_graeca/), el galápago del Caspio, el agama del Cáucaso, el eslizón dorado, varias
+      culebras, la rana verde de los lagos y el sapo verde.
+
+
+      El mar tiene su propio habitante: la foca del Caspio. Es el único mamífero marino de este mar, no vive
+      en ningún otro y está entre las focas más pequeñas del mundo.
+    visit: >-
+      El parque recibe visitas de ecoturismo, con entrada de 9:00 a 18:00. La entrada cuesta 2 manats por
+      persona. El justificante del pago y un documento de identidad se presentan en los puntos de acceso del
+      parque. El Ministerio publica itinerarios de ecoturismo del parque.
+    history: >-
+      Antes de ser parque, este rincón de la península estaba protegido como santuario estatal de Abşeron.
+      Sobre esa base se creó el parque nacional en febrero de 2005.
+
+
+      Su misión es resguardar la fauna y conservar las plantas y animales raros o amenazados. En una
+      superficie reducida conviven más de 50 especies de aves y otros animales y en torno a 25 especies de
+      plantas, repartidas entre la arena, los carrizos y la sal.
+    before: >-
+      Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
+      ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
+      público.
+  en:
+    intro: >-
+      At Abşeron, water and aridity do not live apart. Its birds help you read where the two meet. The park
+      occupies the south-eastern tip of the peninsula that gives it its name, within Baku, where dry land
+      reaches into the Caspian.
+
+
+      It is a small area of 783 hectares, yet it joins seashore, wetland and semi-desert.
+    landscape: >-
+      Sea sand covers most of the ground. The climate is mild and warm, typical of semi-desert and dry steppe,
+      and the vegetation arranges itself according to the salt and water it finds.
+
+
+      Specialised plants live on the coastal sand. Where water collects, reed meadows rise, and the salty
+      ground fills with annual plants that tolerate salt. Wormwoods, drought-resistant shrublets, complete the
+      dry landscape.
+
+
+      In early spring the ephemeral plants appear, using a brief window to sprout, flower and set seed before
+      the heat bears down.
+    wildlife: >-
+      The wetland brings together very different silhouettes. The [greater
+      flamingo](/especie/phoenicopterus_roseus/), the northern pintail (Anas acuta) and the pygmy cormorant
+      (Microcarbo pygmaeus) share the water with the coot, the mute swan and the great white egret. Among the
+      reeds appear the [purple swamphen](/especie/porphyrio_porphyrio/), the [purple
+      heron](/especie/ardea_purpurea/) and the [marsh harrier](/especie/circus_aeruginosus/). The ferruginous
+      duck and the [Dalmatian pelican](/especie/pelecanus_crispus/) are also listed.
+
+
+      On land live the Persian gazelle, the [wolf](/especie/canis_lupus/), the
+      [jackal](/especie/canis_aureus/), the [wildcat](/especie/felis_silvestris/), the fox, the badger, the
+      raccoon and the hare.
+
+
+      Reptiles and amphibians fit well into this world of sand and pools: the [spur-thighed
+      tortoise](/especie/testudo_graeca/), the Caspian terrapin, the Caucasian agama, the golden skink,
+      several snakes, the marsh frog and the green toad.
+
+
+      The sea has its own inhabitant: the Caspian seal. It is the only marine mammal in this sea, lives
+      nowhere else and is among the smallest seals in the world.
+    visit: >-
+      The park is open to ecotourism visits, with entry from 9:00 to 18:00. Admission costs 2 manats per
+      person. Proof of payment and an identity document are shown at the park's entry points. The Ministry
+      publishes ecotourism routes for the park.
+    history: >-
+      Before it was a park, this corner of the peninsula was protected as the Abşeron State Sanctuary. On that
+      basis the national park was created in February 2005.
+
+
+      Its mission is to safeguard wildlife and conserve rare or threatened plants and animals. In a limited
+      space, more than 50 species of birds and other animals live alongside some 25 plant species, spread
+      across sand, reeds and salt.
+    before: >-
+      Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
+      may not drive or park outside those places and public routes.
+  fr:
+    intro: >-
+      À Abşeron, l'eau et l'aridité ne vivent pas séparées. Ses oiseaux aident à lire leur rencontre. Le parc
+      occupe l'extrémité sud-est de la péninsule qui lui donne son nom, sur le territoire de Bakou, là où la
+      terre sèche s'avance dans la Caspienne.
+
+
+      C'est un espace réduit, de 783 hectares, qui réunit pourtant rivage marin, zone humide et semi-désert.
+    landscape: >-
+      Le sable marin couvre la plus grande partie du terrain. Le climat est doux et chaud, propre au
+      semi-désert et à la steppe sèche, et la végétation s'organise selon le sel et l'eau qu'elle trouve.
+
+
+      Sur le sable du littoral vivent des plantes spécialisées. Là où l'eau s'accumule se dressent des
+      prairies de roseaux, et les terrains salins se couvrent de plantes annuelles tolérantes au sel. Les
+      armoises, touffes résistantes à la sécheresse, complètent le paysage sec.
+
+
+      Au début du printemps apparaissent les plantes éphémères, qui profitent d'une courte fenêtre pour
+      germer, fleurir et grainer avant que la chaleur ne pèse.
+    wildlife: >-
+      La zone humide rassemble des silhouettes très diverses. Le [flamant
+      rose](/especie/phoenicopterus_roseus/), le canard pilet (Anas acuta) et le cormoran pygmée (Microcarbo
+      pygmaeus) partagent les eaux avec la foulque, le cygne tuberculé et la grande aigrette. Dans les roseaux
+      se montrent la [talève sultane](/especie/porphyrio_porphyrio/), le [héron
+      pourpré](/especie/ardea_purpurea/) et le [busard des roseaux](/especie/circus_aeruginosus/). Le fuligule
+      nyroca et le [pélican frisé](/especie/pelecanus_crispus/) figurent aussi sur la liste.
+
+
+      À terre vivent la gazelle à goitre, le [loup](/especie/canis_lupus/), le
+      [chacal](/especie/canis_aureus/), le [chat forestier](/especie/felis_silvestris/), le renard, le
+      blaireau, le raton laveur et le lièvre.
+
+
+      Reptiles et amphibiens trouvent leur place dans ce monde de sable et de mares : la [tortue
+      grecque](/especie/testudo_graeca/), l'émyde de la Caspienne, l'agame du Caucase, le scinque doré,
+      plusieurs serpents, la grenouille rieuse et le crapaud vert.
+
+
+      La mer a son propre habitant : le phoque de la Caspienne. C'est le seul mammifère marin de cette mer, il
+      ne vit nulle part ailleurs et compte parmi les plus petits phoques du monde.
+    visit: >-
+      Le parc accueille les visites d'écotourisme, avec une entrée de 9:00 à 18:00. L'entrée coûte 2 manats
+      par personne. Le justificatif de paiement et une pièce d'identité se présentent aux points d'accès du
+      parc. Le ministère publie des itinéraires d'écotourisme pour le parc.
+    history: >-
+      Avant d'être un parc, ce coin de la péninsule était protégé comme sanctuaire d'État d'Abşeron. C'est sur
+      cette base que le parc national a été créé en février 2005.
+
+
+      Sa mission est de préserver la faune et de conserver les plantes et les animaux rares ou menacés. Sur
+      une surface réduite cohabitent plus de 50 espèces d'oiseaux et d'autres animaux et environ 25 espèces de
+      plantes, réparties entre le sable, les roseaux et le sel.
+    before: >-
+      Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
+      à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+  de:
+    intro: >-
+      In Abşeron leben Wasser und Trockenheit nicht getrennt. Seine Vögel helfen, ihre Begegnung zu lesen. Der
+      Park liegt an der Südostspitze der Halbinsel, die ihm den Namen gibt, auf dem Gebiet von Baku, wo
+      trockenes Land ins Kaspische Meer ragt.
+
+
+      Er ist mit 783 Hektar klein und vereint doch Meeresufer, Feuchtgebiet und Halbwüste.
+    landscape: >-
+      Meeressand bedeckt den größten Teil des Geländes. Das Klima ist mild und warm, typisch für Halbwüste und
+      Trockensteppe, und die Vegetation ordnet sich nach dem Salz und dem Wasser, das sie vorfindet.
+
+
+      Auf dem Küstensand leben spezialisierte Pflanzen. Wo sich Wasser sammelt, erheben sich Schilfwiesen, und
+      die salzigen Flächen füllen sich mit einjährigen salzverträglichen Pflanzen. Beifußarten,
+      trockenheitsfeste Büsche, ergänzen die dürre Landschaft.
+
+
+      Zu Beginn des Frühlings erscheinen die kurzlebigen Pflanzen, die ein knappes Zeitfenster nutzen, um zu
+      keimen, zu blühen und Samen zu bilden, bevor die Hitze drückt.
+    wildlife: >-
+      Das Feuchtgebiet versammelt sehr verschiedene Gestalten.
+      [Rosaflamingo](/especie/phoenicopterus_roseus/), Spießente (Anas acuta) und Zwergscharbe (Microcarbo
+      pygmaeus) teilen sich das Wasser mit Blässhuhn, Höckerschwan und Silberreiher. Im Schilf zeigen sich
+      [Purpurhuhn](/especie/porphyrio_porphyrio/), [Purpurreiher](/especie/ardea_purpurea/) und
+      [Rohrweihe](/especie/circus_aeruginosus/). Verzeichnet sind auch Moorente und
+      [Krauskopfpelikan](/especie/pelecanus_crispus/).
+
+
+      An Land leben Kropfgazelle, [Wolf](/especie/canis_lupus/), [Goldschakal](/especie/canis_aureus/),
+      [Wildkatze](/especie/felis_silvestris/), Fuchs, Dachs, Waschbär und Hase.
+
+
+      Reptilien und Amphibien passen gut in diese Welt aus Sand und Tümpeln: die [Maurische
+      Landschildkröte](/especie/testudo_graeca/), die Kaspische Bachschildkröte, die Kaukasus-Agame, der
+      Goldskink, mehrere Schlangen, der Seefrosch und die Wechselkröte.
+
+
+      Das Meer hat seinen eigenen Bewohner: die Kaspische Robbe. Sie ist das einzige Meeressäugetier dieses
+      Meeres, lebt nirgendwo sonst und zählt zu den kleinsten Robben der Welt.
+    visit: >-
+      Der Park ist für Ökotourismus zugänglich, Einlass ist von 9:00 bis 18:00 Uhr. Der Eintritt kostet 2
+      Manat pro Person. Zahlungsbeleg und Ausweisdokument werden an den Zugangsstellen des Parks vorgelegt.
+      Das Ministerium veröffentlicht Ökotourismus-Routen für den Park.
+    history: >-
+      Bevor er Park wurde, stand dieser Winkel der Halbinsel als staatliches Schutzgebiet Abşeron unter
+      Schutz. Auf dieser Grundlage entstand im Februar 2005 der Nationalpark.
+
+
+      Sein Auftrag ist es, die Tierwelt zu behüten und seltene oder bedrohte Pflanzen und Tiere zu erhalten.
+      Auf begrenzter Fläche leben mehr als 50 Arten von Vögeln und anderen Tieren sowie rund 25 Pflanzenarten,
+      verteilt auf Sand, Schilf und Salz.
+    before: >-
+      Zelten, das Einrichten von Rastplätzen und Feuermachen sind nur an den dafür vorgesehenen Stellen
+      erlaubt. Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch
+      parken.
+  it:
+    intro: >-
+      Ad Abşeron acqua e aridità non vivono separate. I suoi uccelli aiutano a leggere il loro incontro. Il
+      parco occupa l'estremità sud-orientale della penisola che gli dà il nome, nel territorio di Baku, dove
+      la terra asciutta si protende nel Caspio.
+
+
+      È uno spazio piccolo, di 783 ettari, eppure unisce riva marina, zona umida e semideserto.
+    landscape: >-
+      La sabbia marina copre la maggior parte del terreno. Il clima è mite e caldo, tipico del semideserto e
+      della steppa secca, e la vegetazione si dispone secondo il sale e l'acqua che trova.
+
+
+      Sulla sabbia del litorale vivono piante specializzate. Dove l'acqua si raccoglie si alzano prati di
+      cannuccia, e i terreni salati si riempiono di piante annuali tolleranti al sale. Le artemisie, cespugli
+      resistenti alla siccità, completano il paesaggio secco.
+
+
+      All'inizio della primavera compaiono le piante effimere, che approfittano di una breve finestra per
+      germogliare, fiorire e andare a seme prima che il caldo si faccia pesante.
+    wildlife: >-
+      La zona umida riunisce sagome molto diverse. Il [fenicottero rosa](/especie/phoenicopterus_roseus/), il
+      codone (Anas acuta) e il marangone minore (Microcarbo pygmaeus) condividono le acque con la folaga, il
+      cigno reale e l'airone bianco maggiore. Fra le canne si affacciano il [pollo
+      sultano](/especie/porphyrio_porphyrio/), l'[airone rosso](/especie/ardea_purpurea/) e il [falco di
+      palude](/especie/circus_aeruginosus/). Figurano anche la moretta tabaccata e il [pellicano
+      riccio](/especie/pelecanus_crispus/).
+
+
+      A terra vivono la gazzella persiana, il [lupo](/especie/canis_lupus/), lo
+      [sciacallo](/especie/canis_aureus/), il [gatto selvatico](/especie/felis_silvestris/), la volpe, il
+      tasso, il procione e la lepre.
+
+
+      Rettili e anfibi si trovano bene in questo mondo di sabbia e pozze: la [testuggine
+      greca](/especie/testudo_graeca/), la testuggine palustre del Caspio, l'agama del Caucaso, lo scinco
+      dorato, diverse bisce, la rana verde maggiore e il rospo smeraldino.
+
+
+      Il mare ha un suo abitante: la foca del Caspio. È l'unico mammifero marino di questo mare, non vive
+      altrove ed è fra le foche più piccole del mondo.
+    visit: >-
+      Il parco accoglie visite di ecoturismo, con ingresso dalle 9:00 alle 18:00. L'ingresso costa 2 manat a
+      persona. La ricevuta del pagamento e un documento d'identità si presentano ai punti di accesso del
+      parco. Il ministero pubblica itinerari di ecoturismo del parco.
+    history: >-
+      Prima di essere parco, questo angolo della penisola era protetto come santuario statale di Abşeron. Su
+      questa base fu istituito il parco nazionale nel febbraio 2005.
+
+
+      La sua missione è salvaguardare la fauna e conservare piante e animali rari o minacciati. In una
+      superficie ridotta convivono più di 50 specie di uccelli e altri animali e circa 25 specie di piante,
+      distribuite fra sabbia, canne e sale.
+    before: >-
+      Campeggio, soste attrezzate e fuochi sono consentiti solo nei luoghi previsti. I veicoli a motore non
+      possono circolare né sostare al di fuori di questi luoghi e delle vie di uso pubblico.
+  pt:
+    intro: >-
+      Em Abşeron, a água e a aridez não vivem separadas. As suas aves ajudam a ler o encontro entre ambas. O
+      parque ocupa a ponta sudeste da península que lhe dá nome, no território de Baku, onde a terra seca
+      avança pelo Cáspio.
+
+
+      É um espaço pequeno, de 783 hectares, e mesmo assim junta beira-mar, zona húmida e semideserto.
+    landscape: >-
+      A areia do mar cobre a maior parte do terreno. O clima é ameno e quente, próprio do semideserto e da
+      estepe seca, e a vegetação organiza-se conforme o sal e a água que encontra.
+
+
+      Na areia do litoral vivem plantas especializadas. Onde a água se acumula erguem-se prados de caniço, e
+      os terrenos salgados enchem-se de plantas anuais tolerantes ao sal. As artemísias, moitas resistentes à
+      seca, completam a paisagem árida.
+
+
+      No começo da primavera surgem as plantas efémeras, que aproveitam uma janela breve para brotar, florir e
+      deixar semente antes que o calor aperte.
+    wildlife: >-
+      A zona húmida reúne silhuetas muito diferentes. O [flamingo-comum](/especie/phoenicopterus_roseus/), o
+      arrabio (Anas acuta) e o corvo-marinho-pigmeu (Microcarbo pygmaeus) partilham as águas com o galeirão, o
+      cisne-mudo e a garça-branca-grande. Entre os caniços aparecem o [caimão](/especie/porphyrio_porphyrio/),
+      a [garça-vermelha](/especie/ardea_purpurea/) e a [águia-sapeira](/especie/circus_aeruginosus/). Figuram
+      também o zarro-castanho e o [pelicano-crespo](/especie/pelecanus_crispus/).
+
+
+      Em terra vivem a gazela-persa, o [lobo](/especie/canis_lupus/), o [chacal](/especie/canis_aureus/), o
+      [gato-bravo](/especie/felis_silvestris/), a raposa, o texugo, o guaxinim e a lebre.
+
+
+      Répteis e anfíbios encaixam bem neste mundo de areia e charcos: a
+      [tartaruga-grega](/especie/testudo_graeca/), o cágado-do-cáspio, o agama-do-cáucaso, a
+      lagartixa-dourada, várias cobras, a rã-dos-lagos e o sapo-verde.
+
+
+      O mar tem o seu próprio habitante: a foca-do-cáspio. É o único mamífero marinho deste mar, não vive em
+      mais nenhum e está entre as focas mais pequenas do mundo.
+    visit: >-
+      O parque recebe visitas de ecoturismo, com entrada das 9:00 às 18:00. A entrada custa 2 manats por
+      pessoa. O comprovativo de pagamento e um documento de identificação apresentam-se nos pontos de acesso
+      do parque. O ministério publica itinerários de ecoturismo do parque.
+    history: >-
+      Antes de ser parque, este recanto da península estava protegido como santuário estatal de Abşeron. Sobre
+      essa base criou-se o parque nacional em fevereiro de 2005.
+
+
+      A sua missão é resguardar a fauna e conservar as plantas e os animais raros ou ameaçados. Numa
+      superfície reduzida convivem mais de 50 espécies de aves e outros animais e cerca de 25 espécies de
+      plantas, repartidas entre a areia, os caniços e o sal.
+    before: >-
+      Acampar, montar locais de paragem e fazer fogo só é permitido nos sítios designados. Os veículos
+      motorizados não podem circular nem estacionar fora desses sítios e das vias de uso público.
+fuentes:
+  - url: https://eco.gov.az/index.php?ln=az&pg=85
+    titulo: Abşeron Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Absheron_National_Park_17.jpg
+    autor: Interfase
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

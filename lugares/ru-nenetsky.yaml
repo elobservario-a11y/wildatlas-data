@@ -1,0 +1,411 @@
+id: ru-nenetsky
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Reserva Natural de Nenetski
+  en: Nenetsky Nature Reserve
+  fr: Réserve naturelle des Nénètses
+  de: Naturreservat Nenezki
+  it: Riserva naturale di Nenetsky
+  pt: Reserva Natural de Nenetski
+nombre_original: Государственный природный заповедник «Ненецкий»
+alias:
+  - Nenetski
+  - Nenetsky
+paises:
+  - RU
+region:
+  es: Distrito autónomo de Nenetsia, Rusia
+  en: Nenets Autonomous Okrug, Russia
+  fr: District autonome de Nénétsie, Russie
+  de: Autonomer Kreis der Nenzen, Russland
+  it: Circondario autonomo dei Nenec, Russia
+  pt: Distrito Autónomo da Nenétsia, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/7008641
+  nombre_en_la_fuente: Ненецкий заповедник
+  capa: capas/osm/ru-nenetsky.geojson
+habitats:
+  - wetland
+  - coast
+  - marine
+designaciones:
+  - natural_reserve
+especies:
+  - cygnus_columbianus
+  - odobenus_rosmarus
+enlaces_referencia:
+  - titulo: Reserva Nenetski
+    url: https://nenzap.ru/info_zap
+  - titulo: 'Reserva Nenetski: investigación'
+    url: https://nenzap.ru/activity
+resumen:
+  es: Humedales de delta e islas árticas donde se sigue la vida estacional del cisne chico.
+  en: Delta wetlands and Arctic islands where the seasonal life of Bewick's swan is followed.
+  fr: Des zones humides de delta et des îles arctiques où l'on suit la vie saisonnière du cygne de Bewick.
+  de: Feuchtgebiete im Delta und arktische Inseln, wo das Jahr des Zwergschwans verfolgt wird.
+  it: Zone umide di delta e isole artiche dove si segue la vita stagionale del cigno minore.
+  pt: Zonas húmidas de delta e ilhas árticas onde se acompanha a vida sazonal do cisne-pequeno.
+unico:
+  es: Un espacio en tres sectores que reúne partes de deltas e islas.
+  en: A reserve in three sectors that takes in parts of deltas and islands.
+  fr: Une réserve en trois secteurs réunissant des parties de deltas et des îles.
+  de: Ein Schutzgebiet in drei Teilen, das Ausschnitte von Deltas und Inseln vereint.
+  it: Una riserva in tre settori che riunisce parti di delta e isole.
+  pt: Uma reserva em três setores que reúne partes de deltas e ilhas.
+texto:
+  es:
+    intro: >-
+      La primavera llega a Nenetski con aves. Vuelven las acuáticas, por cientos de miles, y entre los
+      humedales y las islas empieza de nuevo un calendario que la reserva sigue de cerca.
+
+
+      Está al norte del círculo polar, en el distrito autónomo de Nenetsia, y nació en diciembre de 1997 para
+      proteger tundras llanas, islas y aguas del mar de Barents. La idea venía de lejos: en 1972 ya se había
+      autorizado reservar terrenos para ella, pero tuvo que esperar un cuarto de siglo. Cuando llegó,
+      respondía a la presión de las prospecciones geológicas y al exceso de pastoreo de renos.
+    landscape: >-
+      Aquí el mar pesa tanto como la tierra. De los 3.620 kilómetros cuadrados protegidos, 1.819 son agua,
+      algo más de la mitad. La nieve cubre el suelo más de 230 días al año, el invierno puede bajar a 46
+      grados bajo cero y el verano, breve, rara vez supera los 15.
+
+
+      El espacio se divide en tres sectores. El central abarca parte del delta del Pechora, con la bahía de
+      Korovinskaya, y varias islas. El de Bolvanski incluye parte del delta del Yachéi, la desembocadura del
+      Neruta y el sur de la bahía que le da nombre. El tercero es insular y reúne, entre otras, las islas
+      Dolgi y Matvéiev. Deltas e islas: un mapa hecho a trozos, con el agua siempre cerca.
+
+
+      Bajo ese paisaje hay suelo helado de forma permanente. Los investigadores estudian cómo evolucionan sus
+      formas, además de los lagos, los ríos y los cambios de la vegetación ártica.
+    wildlife: >-
+      El [cisne chico](/especie/cygnus_columbianus/) euroasiático es protagonista y figura en el emblema de la
+      reserva. Regresa cada primavera a unos humedales donde nidifica y muda las plumas. En 1991 comenzó un
+      proyecto internacional para estudiarlo junto con la entidad británica de Slimbridge dedicada a las aves
+      acuáticas. Se han anillado cerca de 2.000 cisnes, y algunos llevaron emisores de satélite que
+      permitieron reconstruir sus rutas migratorias.
+
+
+      La otra gran imagen es la de la [morsa](/especie/odobenus_rosmarus/). En la isla Matvéiev se forma la
+      mayor concentración en tierra de la subespecie atlántica en la parte rusa del Barents, con momentos de
+      más de 2.000 animales. Las morsas dependen del hielo y solo se echan en la orilla cuando no queda ningún
+      témpano adecuado. En verano son todo machos; hacia el otoño llegan las hembras con crías de distintas
+      edades, incluidas las nacidas ese año. Permanecen hasta que el hielo empieza a cerrar la isla y regresan
+      a comienzos de junio.
+
+
+      En las aguas y los ríos del delta se cuentan también los peces y se investiga dónde encuentran alimento.
+    history: >-
+      Matvéiev está hoy deshabitada, pero guarda una larga memoria. Desde el siglo XIV quedaba en el camino de
+      los pomores, los navegantes rusos del mar Blanco, hacia Vaigach y Nueva Zembla. En 1594 la flotilla de
+      Willem Barents se reagrupó junto a la isla antes de regresar a Holanda.
+
+
+      En 1619 Moscú prohibió la ruta marítima hacia Mangazeya, un puerto comercial de Siberia, y apostó una
+      guardia para vigilar el paso. Un libro de 1692 describe a cincuenta hombres que pasaban allí el verano
+      en fosas cubiertas de madera y pescaban salmón.
+
+
+      Todavía asoman restos de cruces de madera, que servían a los marinos como señales, y los cimientos de
+      antiguas casas. Más tarde hubo un pequeño poblado ligado al faro, abandonado cuando el nuevo faro
+      metálico pasó a funcionar solo.
+  en:
+    intro: >-
+      Spring comes to Nenetsky with birds. Waterfowl return in their hundreds of thousands, and among the
+      wetlands and islands a calendar that the reserve follows closely begins again.
+
+
+      Lying north of the Arctic Circle, in the Nenets Autonomous Okrug, it was born in December 1997 to
+      protect lowland tundra, islands and waters of the Barents Sea. The idea was an old one: in 1972 land had
+      already been authorised for it, but it had to wait a quarter of a century. When it arrived, it answered
+      the pressure of geological prospecting and overgrazing by reindeer.
+    landscape: >-
+      Here the sea counts as much as the land. Of the 3,620 square kilometres protected, 1,819 are water,
+      slightly more than half. Snow covers the ground for more than 230 days a year, winter can drop to 46
+      degrees below zero and the brief summer rarely exceeds 15.
+
+
+      The area is divided into three sectors. The central one takes in part of the Pechora delta, including
+      Korovinskaya Bay, and several islands. The Bolvansky sector includes part of the Yachey delta, the mouth
+      of the Neruta and the south of the bay that gives it its name. The third is made up of islands, among
+      them Dolgiy and Matveyev. Deltas and islands: a map in pieces, with water always close.
+
+
+      Beneath this landscape lies permanently frozen ground. Researchers study how its landforms change, along
+      with the lakes, the rivers and shifts in Arctic vegetation.
+    wildlife: >-
+      The Eurasian [Bewick's swan](/especie/cygnus_columbianus/) takes centre stage and appears on the
+      reserve's emblem. Each spring it returns to wetlands where it nests and moults. In 1991 an international
+      project to study it began with the British wildfowl and wetlands organisation at Slimbridge. About 2,000
+      swans have been ringed, and some carried satellite transmitters that made it possible to trace their
+      migration routes.
+
+
+      The other great image is the [walrus](/especie/odobenus_rosmarus/). On Matveyev Island forms the largest
+      haul-out of the Atlantic subspecies in the Russian part of the Barents Sea, at times with more than
+      2,000 animals. Walruses depend on ice and only come ashore when no suitable floe is left. In summer they
+      are all males; towards autumn the females arrive with young of various ages, including those born that
+      year. They stay until ice begins to close around the island and return in early June.
+
+
+      In the waters and rivers of the delta, fish are also counted and their feeding grounds investigated.
+    history: >-
+      Matveyev is uninhabited today, but it holds a long memory. From the fourteenth century it lay on the
+      route of the Pomors, Russian seafarers from the White Sea, to Vaygach and Novaya Zemlya. In 1594 Willem
+      Barentsz's flotilla regrouped off the island before returning to Holland.
+
+
+      In 1619 Moscow banned the sea route to Mangazeya, a trading port in Siberia, and posted a guard to watch
+      the passage. A book of 1692 describes fifty men who spent the summer there in pits roofed with wood and
+      fished for salmon.
+
+
+      Remains of wooden crosses, which served sailors as navigation marks, still stick out of the ground, as
+      do the foundations of old houses. Later there was a small settlement tied to the lighthouse, abandoned
+      when the new metal light began to work on its own.
+  fr:
+    intro: >-
+      Le printemps arrive à Nenetski avec les oiseaux. Les oiseaux d'eau reviennent par centaines de milliers
+      et, entre les zones humides et les îles, recommence un calendrier que la réserve suit de près.
+
+
+      Située au nord du cercle polaire, dans le district autonome de Nénétsie, elle est née en décembre 1997
+      pour protéger des toundras de plaine, des îles et des eaux de la mer de Barents. L'idée venait de loin :
+      en 1972, on avait déjà autorisé l'attribution de terrains, mais il fallut attendre un quart de siècle.
+      Lorsqu'elle vit le jour, elle répondait à la pression des prospections géologiques et au surpâturage des
+      rennes.
+    landscape: >-
+      Ici, la mer compte autant que la terre. Sur les 3 620 kilomètres carrés protégés, 1 819 sont de l'eau,
+      un peu plus de la moitié. La neige couvre le sol plus de 230 jours par an, l'hiver peut descendre à 46
+      degrés sous zéro et l'été, bref, dépasse rarement 15 degrés.
+
+
+      L'espace est divisé en trois secteurs. Le secteur central comprend une partie du delta de la Petchora,
+      avec la baie Korovinskaïa, et plusieurs îles. Celui de Bolvanski inclut une partie du delta du Iatcheï,
+      l'embouchure de la Neruta et le sud de la baie qui lui donne son nom. Le troisième est insulaire et
+      réunit notamment les îles Dolgui et Matveïev. Deltas et îles : une carte en morceaux, avec l'eau
+      toujours proche.
+
+
+      Sous ce paysage, le sol est gelé en permanence. Les chercheurs étudient l'évolution de ses formes, ainsi
+      que les lacs, les rivières et les changements de la végétation arctique.
+    wildlife: >-
+      Le [cygne de Bewick](/especie/cygnus_columbianus/) eurasien tient le premier rôle et figure sur
+      l'emblème de la réserve. Chaque printemps, il revient dans des zones humides où il niche et mue. En 1991
+      a débuté un projet international pour l'étudier avec l'organisme britannique de Slimbridge consacré aux
+      oiseaux d'eau. Environ 2 000 cygnes ont été bagués, et certains ont porté des émetteurs satellites qui
+      ont permis de reconstituer leurs routes migratoires.
+
+
+      L'autre grande image est le [morse](/especie/odobenus_rosmarus/). Sur l'île Matveïev se forme le plus
+      grand rassemblement à terre de la sous-espèce atlantique dans la partie russe de la mer de Barents, avec
+      parfois plus de 2 000 animaux. Les morses dépendent de la glace et ne s'échouent sur le rivage que
+      lorsqu'il ne reste aucun glaçon convenable. En été, ce ne sont que des mâles ; vers l'automne arrivent
+      les femelles avec des jeunes d'âges divers, dont ceux nés dans l'année. Ils restent jusqu'à ce que la
+      glace commence à enserrer l'île et reviennent début juin.
+
+
+      Dans les eaux et les rivières du delta, on compte aussi les poissons et l'on étudie où ils trouvent leur
+      nourriture.
+    history: >-
+      Matveïev est aujourd'hui inhabitée, mais elle garde une longue mémoire. Dès le XIVe siècle, elle se
+      trouvait sur la route des Pomors, les navigateurs russes de la mer Blanche, vers Vaïgatch et la
+      Nouvelle-Zemble. En 1594, la flottille de Willem Barentsz se regroupa au large de l'île avant de rentrer
+      en Hollande.
+
+
+      En 1619, Moscou interdit la route maritime vers Mangazeïa, un port de commerce de Sibérie, et posta une
+      garde pour surveiller le passage. Un livre de 1692 décrit cinquante hommes qui y passaient l'été dans
+      des fosses couvertes de bois et pêchaient le saumon.
+
+
+      Des restes de croix en bois, qui servaient d'amers aux marins, et les fondations d'anciennes maisons
+      affleurent encore. Plus tard, il y eut un petit hameau lié au phare, abandonné lorsque le nouveau phare
+      métallique se mit à fonctionner seul.
+  de:
+    intro: >-
+      Der Frühling kommt in Nenezki mit den Vögeln. Die Wasservögel kehren zu Hunderttausenden zurück, und
+      zwischen Feuchtgebieten und Inseln beginnt von Neuem ein Kalender, den das Schutzgebiet aufmerksam
+      verfolgt.
+
+
+      Es liegt nördlich des Polarkreises, im Autonomen Kreis der Nenzen, und entstand im Dezember 1997, um
+      flache Tundren, Inseln und Gewässer der Barentssee zu schützen. Die Idee war alt: Schon 1972 war
+      genehmigt worden, Land dafür vorzuhalten, doch es dauerte ein Vierteljahrhundert. Als es so weit war,
+      antwortete die Gründung auf den Druck durch geologische Erkundungen und die Überweidung durch Rentiere.
+    landscape: >-
+      Hier wiegt das Meer so schwer wie das Land. Von den 3.620 geschützten Quadratkilometern sind 1.819
+      Wasser, etwas mehr als die Hälfte. Schnee bedeckt den Boden an mehr als 230 Tagen im Jahr, im Winter
+      kann die Temperatur auf 46 Grad unter null sinken, und der kurze Sommer steigt selten über 15.
+
+
+      Das Gebiet gliedert sich in drei Abschnitte. Der zentrale umfasst einen Teil des Petschora-Deltas mit
+      der Korowinskaja-Bucht sowie mehrere Inseln. Der Abschnitt Bolwanski schließt einen Teil des
+      Jatschei-Deltas, die Mündung der Neruta und den Süden der gleichnamigen Bucht ein. Der dritte besteht
+      aus Inseln, darunter Dolgi und Matwejew. Deltas und Inseln: eine Karte aus Stücken, in der das Wasser
+      immer nah ist.
+
+
+      Unter dieser Landschaft liegt Dauerfrostboden. Die Forschenden untersuchen, wie sich seine Formen
+      entwickeln, außerdem die Seen, die Flüsse und die Veränderungen der arktischen Vegetation.
+    wildlife: >-
+      Der eurasische [Zwergschwan](/especie/cygnus_columbianus/) spielt die Hauptrolle und ist im Emblem des
+      Schutzgebiets abgebildet. Jedes Frühjahr kehrt er in Feuchtgebiete zurück, wo er nistet und mausert.
+      1991 begann ein internationales Projekt, um ihn gemeinsam mit der britischen Wasservogeleinrichtung in
+      Slimbridge zu erforschen. Rund 2.000 Schwäne wurden beringt, und einige trugen Satellitensender, mit
+      denen sich ihre Zugrouten rekonstruieren ließen.
+
+
+      Das andere große Bild ist das des [Walrosses](/especie/odobenus_rosmarus/). Auf der Insel Matwejew
+      bildet sich die größte Ansammlung der atlantischen Unterart an Land im russischen Teil der Barentssee,
+      zeitweise mit mehr als 2.000 Tieren. Walrosse sind auf Eis angewiesen und legen sich nur dann ans Ufer,
+      wenn keine geeignete Scholle mehr da ist. Im Sommer sind es ausschließlich Männchen; gegen Herbst kommen
+      die Weibchen mit Jungen verschiedenen Alters, auch mit den im selben Jahr geborenen. Sie bleiben, bis
+      das Eis die Insel einzuschließen beginnt, und kehren Anfang Juni zurück.
+
+
+      In den Gewässern und Flüssen des Deltas werden auch die Fische gezählt, und es wird erforscht, wo sie
+      Nahrung finden.
+    history: >-
+      Matwejew ist heute unbewohnt, bewahrt aber eine lange Erinnerung. Seit dem vierzehnten Jahrhundert lag
+      die Insel auf dem Weg der Pomoren, russischer Seefahrer vom Weißen Meer, nach Waigatsch und Nowaja
+      Semlja. 1594 sammelte sich die Flottille von Willem Barents bei der Insel, bevor sie nach Holland
+      zurückkehrte.
+
+
+      1619 verbot Moskau den Seeweg nach Mangaseja, einem Handelshafen in Sibirien, und stellte eine Wache
+      auf, um die Durchfahrt zu überwachen. Ein Buch von 1692 beschreibt fünfzig Männer, die dort den Sommer
+      in holzgedeckten Gruben verbrachten und Lachs fischten.
+
+
+      Noch heute ragen Reste hölzerner Kreuze auf, die den Seeleuten als Zeichen dienten, und die Fundamente
+      alter Häuser. Später gab es eine kleine, mit dem Leuchtturm verbundene Siedlung, die aufgegeben wurde,
+      als der neue Metallleuchtturm automatisch zu arbeiten begann.
+  it:
+    intro: >-
+      La primavera arriva a Neneckij con gli uccelli. Gli acquatici tornano a centinaia di migliaia e, tra
+      zone umide e isole, ricomincia un calendario che la riserva segue da vicino.
+
+
+      Si trova a nord del circolo polare, nel Circondario autonomo di Nenec, ed è nata nel dicembre 1997 per
+      proteggere tundre pianeggianti, isole e acque del mare di Barents. L'idea veniva da lontano: nel 1972
+      era già stata autorizzata l'assegnazione dei terreni, ma ci volle un quarto di secolo. Quando arrivò,
+      rispondeva alla pressione delle prospezioni geologiche e al pascolo eccessivo delle renne.
+    landscape: >-
+      Qui il mare conta quanto la terra. Dei 3.620 chilometri quadrati protetti, 1.819 sono acqua, poco più
+      della metà. La neve copre il suolo per più di 230 giorni l'anno, l'inverno può scendere a 46 gradi sotto
+      zero e la breve estate raramente supera i 15.
+
+
+      L'area è divisa in tre settori. Quello centrale comprende parte del delta della Pečora, con la baia
+      Korovinskaja, e diverse isole. Il settore di Bolvanskij include parte del delta dello Jačej, la foce
+      della Neruta e il sud della baia che gli dà il nome. Il terzo è insulare e riunisce, tra le altre, le
+      isole Dolgij e Matveev. Delta e isole: una mappa a pezzi, con l'acqua sempre vicina.
+
+
+      Sotto questo paesaggio il terreno è gelato in modo permanente. I ricercatori studiano come si evolvono
+      le sue forme, oltre ai laghi, ai fiumi e ai cambiamenti della vegetazione artica.
+    wildlife: >-
+      Il [cigno minore](/especie/cygnus_columbianus/) eurasiatico è il protagonista e compare nell'emblema
+      della riserva. Ogni primavera torna in zone umide dove nidifica e compie la muta. Nel 1991 è iniziato un
+      progetto internazionale per studiarlo insieme all'ente britannico di Slimbridge dedicato agli uccelli
+      acquatici. Sono stati inanellati circa 2.000 cigni, e alcuni hanno portato trasmettitori satellitari che
+      hanno permesso di ricostruirne le rotte migratorie.
+
+
+      L'altra grande immagine è il [tricheco](/especie/odobenus_rosmarus/). Sull'isola Matveev si forma il più
+      grande raduno a terra della sottospecie atlantica nella parte russa del mare di Barents, con momenti in
+      cui supera i 2.000 animali. I trichechi dipendono dal ghiaccio e si sdraiano a riva solo quando non
+      resta nessun lastrone adatto. In estate sono tutti maschi; verso l'autunno arrivano le femmine con
+      piccoli di varie età, compresi quelli nati nell'anno. Restano finché il ghiaccio comincia a chiudere
+      l'isola e ritornano all'inizio di giugno.
+
+
+      Nelle acque e nei fiumi del delta si contano anche i pesci e si studia dove trovano nutrimento.
+    history: >-
+      Matveev è oggi disabitata, ma custodisce una lunga memoria. Dal XIV secolo si trovava sulla via dei
+      pomori, i navigatori russi del mar Bianco, verso Vajgač e la Novaja Zemlja. Nel 1594 la flottiglia di
+      Willem Barentsz si ricongiunse presso l'isola prima di rientrare in Olanda.
+
+
+      Nel 1619 Mosca vietò la rotta marittima verso Mangazeja, un porto commerciale della Siberia, e vi pose
+      una guardia per sorvegliare il passaggio. Un libro del 1692 descrive cinquanta uomini che vi passavano
+      l'estate in fosse coperte di legno e pescavano salmoni.
+
+
+      Affiorano ancora resti di croci di legno, che servivano ai marinai come segnali, e le fondamenta di
+      antiche case. Più tardi vi fu un piccolo abitato legato al faro, abbandonato quando il nuovo faro
+      metallico cominciò a funzionare da solo.
+  pt:
+    intro: >-
+      A primavera chega a Nenetski com as aves. As aquáticas regressam às centenas de milhares e, entre as
+      zonas húmidas e as ilhas, recomeça um calendário que a reserva acompanha de perto.
+
+
+      Fica a norte do círculo polar, no distrito autónomo de Nenétsia, e nasceu em dezembro de 1997 para
+      proteger tundras planas, ilhas e águas do mar de Barents. A ideia vinha de longe: em 1972 já se
+      autorizara a cedência de terrenos, mas teve de esperar um quarto de século. Quando chegou, respondia à
+      pressão das prospeções geológicas e ao excesso de pastoreio de renas.
+    landscape: >-
+      Aqui o mar pesa tanto como a terra. Dos 3.620 quilómetros quadrados protegidos, 1.819 são água, um pouco
+      mais de metade. A neve cobre o solo mais de 230 dias por ano, o inverno pode descer a 46 graus negativos
+      e o verão, breve, raramente ultrapassa os 15.
+
+
+      O espaço divide-se em três setores. O central abrange parte do delta do Pechora, com a baía de
+      Korovinskaya, e várias ilhas. O de Bolvanski inclui parte do delta do Yachei, a foz do Neruta e o sul da
+      baía que lhe dá o nome. O terceiro é insular e reúne, entre outras, as ilhas Dolgi e Matveiev. Deltas e
+      ilhas: um mapa feito aos pedaços, com a água sempre perto.
+
+
+      Sob esta paisagem há solo permanentemente gelado. Os investigadores estudam como evoluem as suas formas,
+      além dos lagos, dos rios e das mudanças da vegetação ártica.
+    wildlife: >-
+      O [cisne-pequeno](/especie/cygnus_columbianus/) euroasiático é o protagonista e figura no emblema da
+      reserva. Todas as primaveras regressa a zonas húmidas onde nidifica e muda as penas. Em 1991 começou um
+      projeto internacional para o estudar, com a entidade britânica de Slimbridge dedicada às aves aquáticas.
+      Foram anilhados cerca de 2.000 cisnes, e alguns levaram emissores de satélite que permitiram
+      reconstituir as suas rotas migratórias.
+
+
+      A outra grande imagem é a da [morsa](/especie/odobenus_rosmarus/). Na ilha Matveiev forma-se a maior
+      concentração em terra da subespécie atlântica na parte russa do Barents, com momentos de mais de 2.000
+      animais. As morsas dependem do gelo e só se deitam na margem quando não resta nenhum bloco adequado. No
+      verão são todos machos; por volta do outono chegam as fêmeas com crias de várias idades, incluindo as
+      nascidas nesse ano. Ficam até o gelo começar a fechar a ilha e regressam no início de junho.
+
+
+      Nas águas e rios do delta também se contam os peixes e se investiga onde encontram alimento.
+    history: >-
+      Matveiev está hoje desabitada, mas guarda uma longa memória. Desde o século XIV ficava no caminho dos
+      pomores, os navegadores russos do mar Branco, para Vaigach e Nova Zembla. Em 1594 a frota de Willem
+      Barentsz reagrupou-se junto à ilha antes de regressar à Holanda.
+
+
+      Em 1619 Moscovo proibiu a rota marítima para Mangazeia, um porto comercial da Sibéria, e colocou uma
+      guarda para vigiar a passagem. Um livro de 1692 descreve cinquenta homens que ali passavam o verão em
+      fossas cobertas de madeira e pescavam salmão.
+
+
+      Ainda afloram restos de cruzes de madeira, que serviam de sinais aos marinheiros, e os alicerces de
+      antigas casas. Mais tarde houve um pequeno povoado ligado ao farol, abandonado quando o novo farol
+      metálico passou a funcionar sozinho.
+fuentes:
+  - url: https://en.wikipedia.org/wiki/Nenets_Nature_Reserve
+    titulo: Nenets Nature Reserve
+    fecha_consulta: '2026-12-27'
+  - url: https://nenzap.ru/info_zap
+    titulo: Государственный природный заповедник «Ненецкий»
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Matveev_Island_40.jpg
+    autor: Севпростор
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

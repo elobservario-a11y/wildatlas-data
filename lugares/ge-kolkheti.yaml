@@ -1,0 +1,454 @@
+id: ge-kolkheti
+estado_editorial: valoracion-revisada
+nombre:
+  es: Parque Nacional de Kolkheti
+  en: Kolkheti National Park
+  fr: Parc national de Kolkheti
+  de: Nationalpark Kolcheti
+  it: Parco nazionale di Kolkheti
+  pt: Parque Nacional de Kolkheti
+nombre_original: კოლხეთი
+alias:
+  - Kolkheti
+  - Colchis
+paises:
+  - GE
+region:
+  es: Costa del mar Negro, Georgia
+  en: Black Sea coast, Georgia
+  fr: Côte de la mer Noire, Géorgie
+  de: Schwarzmeerküste, Georgien
+  it: Costa del mar Nero, Georgia
+  pt: Costa do mar Negro, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/10034499
+  nombre_en_la_fuente: კოლხეთის ეროვნული პარკი
+  capa: capas/osm/ge-kolkheti.geojson
+habitats:
+  - wetland
+  - coast
+designaciones:
+  - national_park
+especies:
+  - pernis_apivorus
+  - cygnus_cygnus
+  - pelecanus_onocrotalus
+  - tursiops_truncatus
+  - delphinus_delphis
+  - phocoena_phocoena
+  - canis_aureus
+  - sus_scrofa
+  - capreolus_capreolus
+  - lutra_lutra
+temporada_ideal:
+  - 10
+valoracion: 4
+enlaces_oficiales:
+  - titulo: APA · Kolkheti National Park
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=10
+  - titulo: APA · Kolkheti trails
+    url: https://apa.gov.ge/En/Tourism/TrailList?areaId=10&areaTypeId=2&tourismTypeId=2
+  - titulo: APA · Kolkheti administration
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=63
+enlaces_referencia:
+  - titulo: APA · Kolkheti
+    url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=129
+  - titulo: UNESCO · bosques y humedales de la Cólquide
+    url: https://whc.unesco.org/en/list/1616
+resumen:
+  es: Humedales, dunas costeras y la laguna de Paliastomi.
+  en: Wetlands, coastal dunes and Lake Paliastomi.
+  fr: Zones humides, dunes côtières et lagune de Paliastomi.
+  de: Feuchtgebiete, Küstendünen und die Lagune Paliastomi.
+  it: Zone umide, dune costiere e laguna di Paliastomi.
+  pt: Zonas húmidas, dunas costeiras e a laguna de Paliastomi.
+unico:
+  es: La drosera de hoja redonda crece en humedales de esfagnos.
+  en: Round-leaved sundew grows among the sphagnum of the wetlands.
+  fr: La droséra à feuilles rondes pousse dans les sphaignes des zones humides.
+  de: Im Torfmoos der Feuchtgebiete wächst der Rundblättrige Sonnentau.
+  it: La drosera a foglie rotonde cresce tra gli sfagni delle zone umide.
+  pt: A drosera-de-folhas-redondas cresce entre os esfagnos das zonas húmidas.
+observaciones:
+  es: >-
+    Lleva un documento de identidad y regístrate en el centro de visitantes del parque antes de la visita. El
+    centro de Poti abre todos los días de 9:00 a 18:00.
+texto:
+  es:
+    intro: >-
+      Kolkheti es un encuentro de costa, laguna y turbera junto al mar Negro. El parque nacional, creado en
+      1999 en el oeste de Georgia, abarca la orilla oriental del mar y la cuenca del lago Paliastomi. Supera
+      las 44.000 hectáreas, con una amplia parte de aguas marinas.
+
+
+      Desde 1997 sus humedales figuran en el Convenio de Ramsar, y desde 2021 forman parte del Patrimonio
+      Mundial junto con otros bosques y humedales de la Cólquide.
+    landscape: >-
+      El paisaje reúne turberas vivas de esfagno, bosques relictos, lagos y estanques de agua dulce, praderas
+      húmedas y mar abierto. Durante siglos, las dunas movidas por el oleaje fueron separando una antigua
+      laguna del agua salada. El aporte del río Pichori volvió dulce el Paliastomi, de unos tres metros de
+      profundidad.
+
+
+      Las turberas de la llanura de la Cólquide son una rareza: es la única región templada cálida del mundo
+      donde hay turberas de esfagno alimentadas por la lluvia. Algunas acumulan hasta 12 metros de turba. La
+      de Imnati, al este del lago, es una turbera de percolación, en la que el agua se filtra verticalmente a
+      través de la turba esponjosa.
+
+
+      Allí conviven plantas propias de latitudes frías, como los esfagnos, la drosera de hoja redonda y una
+      juncia boreal, con el rododendro póntico. Alisos, alas de nuez y robles de Imericia forman los bosques
+      encharcados, con un sotobosque siempre verde de hiedra, zarzaparrilla, boj y acebo. En la arena de las
+      dunas crecen el espino amarillo y el paliuro.
+
+
+      El parque tiene además interés para la botánica por sus especies relictas y endémicas. Entre las plantas
+      amenazadas en Georgia figuran el roble de la Cólquide, el ala de nuez, el boj de la Cólquide, la amapola
+      marina y el lirio de mar. En las dunas, entre los humedales y la orilla, se reúnen también lechetreznas,
+      cardos marinos, astrágalos y majuelos.
+    wildlife: >-
+      Se han registrado 194 especies de aves. La costa es una ruta migratoria: en otoño las bandadas viajan de
+      norte a sur, y en primavera regresan a sus lugares de cría. En octubre pasan junto al mar ratoneros,
+      [halcones abejeros](/especie/pernis_apivorus/), milanos, cernícalos, alcotanes, aguiluchos y águilas.
+      Para otras especies, Kolkheti es el final del viaje: aquí invernan zarapitos, fochas, ánsares caretos,
+      [cisnes cantores](/especie/cygnus_cygnus/) y [pelícanos comunes](/especie/pelecanus_onocrotalus/).
+
+
+      El agua es igual de rica, con 88 especies de peces entre migradores, de agua dulce y del mar Negro,
+      incluidos esturiones amenazados. Frente a la costa viven tres cetáceos: el [delfín
+      mular](/especie/tursiops_truncatus/), el [delfín común](/especie/delphinus_delphis/) y la
+      [marsopa](/especie/phocoena_phocoena/). En los bosques y matorrales pantanosos se mueven el [chacal
+      dorado](/especie/canis_aureus/), el [jabalí](/especie/sus_scrofa/), el
+      [corzo](/especie/capreolus_capreolus/) y la [nutria](/especie/lutra_lutra/).
+    visit: >-
+      Aquí el parque se recorre por el agua, en pontón o en lancha, desde la zona de Poti. La salida por el
+      lago Paliastomi suma 12 kilómetros de ida y vuelta: 45 minutos en lancha o 1 hora en pontón. La que
+      continúa por el río Pichori tiene 24 kilómetros y lleva 1 hora en lancha o 2 horas y 12 minutos en
+      pontón. La más larga llega hasta el pequeño Paliastomi: 29 kilómetros, 1 hora y 20 minutos en lancha o 3
+      horas en pontón; este último recorrido solo se hace si el nivel del agua lo permite.
+    history: >-
+      La llanura de la Cólquide conserva restos de un paisaje subtropical de la era cenozoica, que hace unos
+      10 millones de años se extendía por buena parte de Eurasia. En estos pantanos sobreviven juntas plantas
+      de aquel mundo cálido y especies de la tundra y la taiga, una mezcla que explica buena parte del valor
+      científico del lugar.
+    before: >-
+      Lleva un documento de identidad y regístrate en el centro de visitantes del parque antes de la visita.
+      El centro de Poti abre todos los días de 9:00 a 18:00.
+  en:
+    intro: >-
+      Kolkheti is a meeting of coast, lagoon and peatland beside the Black Sea. The national park, established
+      in 1999 in western Georgia, covers the sea’s eastern shore and the basin of Lake Paliastomi. It covers
+      more than 44,000 hectares, including a large area of marine waters.
+
+
+      Its wetlands have been listed under the Ramsar Convention since 1997, and since 2021 they have been part
+      of the World Heritage property together with other Colchic forests and wetlands.
+    landscape: >-
+      The landscape brings together living sphagnum bogs, relict forests, freshwater lakes and ponds, wet
+      meadows and open sea. Over centuries, dunes shifted by the waves gradually cut an old lagoon off from
+      salt water. Inflow from the River Pichori turned the Paliastomi fresh; it is about three metres deep.
+
+
+      The bogs of the Colchic lowland are a rarity: this is the only warm-temperate region in the world with
+      rain-fed sphagnum peatlands. Some hold up to 12 metres of peat. Imnati, east of the lake, is a
+      percolation bog, where water seeps vertically through the spongy peat.
+
+
+      Plants typical of cold latitudes, such as sphagnum mosses, round-leaved sundew and a boreal sedge, live
+      there alongside Pontic rhododendron. Alders, wingnuts and Imeretian oaks form the waterlogged forests,
+      with an evergreen understorey of ivy, smilax, box and holly. Sea buckthorn and Christ’s thorn grow on
+      the sandy dunes.
+
+
+      The park is also of botanical interest for its relict and endemic species. Plants threatened in Georgia
+      include the Colchic oak, the wingnut, Colchic box, the yellow horned poppy and the sea daffodil. On the
+      dunes, between the wetlands and the shore, spurges, sea holly, milk-vetches and hawthorns also gather.
+    wildlife: >-
+      A total of 194 bird species have been recorded. The coast is a migration route: in autumn flocks travel
+      from north to south, and in spring they return to their breeding grounds. In October buzzards, [honey
+      buzzards](/especie/pernis_apivorus/), kites, kestrels, hobbies, harriers and eagles pass along the sea.
+      For other species Kolkheti is the end of the journey: curlews, coots, white-fronted geese, [whooper
+      swans](/especie/cygnus_cygnus/) and [white pelicans](/especie/pelecanus_onocrotalus/) winter here.
+
+
+      The water is just as rich, with 88 species of fish, migratory, freshwater and Black Sea forms, including
+      threatened sturgeons. Three cetaceans live off the coast: the [bottlenose
+      dolphin](/especie/tursiops_truncatus/), the [common dolphin](/especie/delphinus_delphis/) and the
+      [harbour porpoise](/especie/phocoena_phocoena/). The swampy woods and thickets shelter the [golden
+      jackal](/especie/canis_aureus/), [wild boar](/especie/sus_scrofa/), [roe
+      deer](/especie/capreolus_capreolus/) and [otter](/especie/lutra_lutra/).
+    visit: >-
+      Here you explore the park on the water, by pontoon or motorboat, from the Poti area. The Lake Paliastomi
+      trip is a 12-kilometre round trip: 45 minutes by motorboat or 1 hour by pontoon. The one that carries on
+      up the Pichori River covers 24 kilometres and takes 1 hour by motorboat or 2 hours and 12 minutes by
+      pontoon. The longest reaches Little Paliastomi: 29 kilometres, 1 hour and 20 minutes by motorboat or 3
+      hours by pontoon; this last route only runs when the water level allows.
+    history: >-
+      The Colchic lowland preserves remnants of a subtropical Cenozoic landscape that, about 10 million years
+      ago, stretched across much of Eurasia. In these swamps, plants from that warm world survive together
+      with species of the tundra and taiga, a mixture that accounts for much of the scientific value of the
+      place.
+    before: >-
+      Bring an identity document and register at the park's visitor centre before your visit. The centre in
+      Poti opens every day from 9:00 to 18:00.
+  fr:
+    intro: >-
+      Kolkheti est une rencontre entre côte, lagune et tourbière au bord de la mer Noire. Le parc national,
+      créé en 1999 dans l’ouest de la Géorgie, couvre la rive orientale de la mer et le bassin du lac
+      Paliastomi. Il dépasse 44 000 hectares, dont une large part d’eaux marines.
+
+
+      Depuis 1997, ses zones humides sont inscrites au titre de la convention de Ramsar, et depuis 2021 elles
+      font partie du patrimoine mondial avec d’autres forêts et zones humides de Colchide.
+    landscape: >-
+      Le paysage réunit tourbières vivantes à sphaignes, forêts reliques, lacs et étangs d’eau douce, prairies
+      humides et pleine mer. Pendant des siècles, les dunes déplacées par les vagues ont peu à peu isolé une
+      ancienne lagune de l’eau salée. L’apport de la rivière Pichori a adouci le Paliastomi, profond d’environ
+      trois mètres.
+
+
+      Les tourbières de la plaine de Colchide sont une rareté : c’est la seule région tempérée chaude du monde
+      où existent des tourbières à sphaignes alimentées par la pluie. Certaines accumulent jusqu’à 12 mètres
+      de tourbe. Celle d’Imnati, à l’est du lac, est une tourbière de percolation, où l’eau s’infiltre
+      verticalement à travers la tourbe spongieuse.
+
+
+      Des plantes des latitudes froides, comme les sphaignes, le rossolis à feuilles rondes et une laîche
+      boréale, y côtoient le rhododendron pontique. Aulnes, ptérocaryers et chênes d’Iméréthie forment les
+      forêts inondées, avec un sous-bois toujours vert de lierre, de salsepareille, de buis et de houx. Sur le
+      sable des dunes poussent l’argousier et le paliure.
+
+
+      Le parc présente aussi un intérêt botanique par ses espèces reliques et endémiques. Parmi les plantes
+      menacées en Géorgie figurent le chêne de Colchide, le ptérocaryer, le buis de Colchide, le pavot cornu
+      et le lis maritime. Sur les dunes, entre les zones humides et le rivage, se rassemblent également des
+      euphorbes, des panicauts maritimes, des astragales et des aubépines.
+    wildlife: >-
+      On a recensé 194 espèces d’oiseaux. La côte est une voie migratoire : en automne les vols vont du nord
+      au sud, et au printemps ils regagnent leurs sites de reproduction. En octobre passent le long de la mer
+      des buses, des [bondrées apivores](/especie/pernis_apivorus/), des milans, des faucons crécerelles, des
+      hobereaux, des busards et des aigles. Pour d’autres espèces, Kolkheti est le terme du voyage : courlis,
+      foulques, oies rieuses, [cygnes chanteurs](/especie/cygnus_cygnus/) et [pélicans
+      blancs](/especie/pelecanus_onocrotalus/) y hivernent.
+
+
+      L’eau est tout aussi riche, avec 88 espèces de poissons, migrateurs, d’eau douce ou de la mer Noire,
+      dont des esturgeons menacés. Trois cétacés vivent au large : le [grand
+      dauphin](/especie/tursiops_truncatus/), le [dauphin commun](/especie/delphinus_delphis/) et le
+      [marsouin](/especie/phocoena_phocoena/). Les bois et fourrés marécageux abritent le [chacal
+      doré](/especie/canis_aureus/), le [sanglier](/especie/sus_scrofa/), le
+      [chevreuil](/especie/capreolus_capreolus/) et la [loutre](/especie/lutra_lutra/).
+    visit: >-
+      Ici, le parc se découvre sur l'eau, en ponton ou en bateau à moteur, depuis le secteur de Poti. La
+      sortie sur le lac Paliastomi représente 12 kilomètres aller-retour : 45 minutes en bateau à moteur ou 1
+      heure en ponton. Celle qui remonte la rivière Pichori compte 24 kilomètres et demande 1 heure en bateau
+      à moteur ou 2 heures et 12 minutes en ponton. La plus longue atteint le petit Paliastomi : 29
+      kilomètres, 1 heure et 20 minutes en bateau à moteur ou 3 heures en ponton ; ce dernier parcours n'est
+      possible que si le niveau de l'eau le permet.
+    history: >-
+      La plaine de Colchide conserve les restes d’un paysage subtropical de l’ère cénozoïque qui, il y a
+      environ 10 millions d’années, s’étendait sur une grande partie de l’Eurasie. Dans ces marais survivent
+      ensemble des plantes de ce monde chaud et des espèces de la toundra et de la taïga, un mélange qui
+      explique en bonne part l’intérêt scientifique du lieu.
+    before: >-
+      Munissez-vous d'une pièce d'identité et inscrivez-vous au centre d'accueil du parc avant la visite. Le
+      centre de Poti ouvre tous les jours de 9:00 à 18:00.
+  de:
+    intro: >-
+      In Kolkheti treffen Küste, Lagune und Moor am Schwarzen Meer aufeinander. Der 1999 im Westen Georgiens
+      gegründete Nationalpark umfasst das östliche Meeresufer und das Becken des Paliastomi-Sees. Er umfasst
+      mehr als 44.000 Hektar, ein großer Teil davon Meeresfläche.
+
+
+      Seit 1997 stehen seine Feuchtgebiete unter dem Schutz der Ramsar-Konvention, und seit 2021 gehören sie
+      gemeinsam mit weiteren Wäldern und Feuchtgebieten der Kolchis zum Welterbe.
+    landscape: >-
+      Die Landschaft vereint lebende Torfmoosmoore, Reliktwälder, Süßwasserseen und Teiche, Feuchtwiesen und
+      offenes Meer. Über Jahrhunderte trennten vom Wellengang verlagerte Dünen eine alte Lagune allmählich vom
+      Salzwasser. Der Zufluss des Flusses Pichori süßte den etwa drei Meter tiefen Paliastomi aus.
+
+
+      Die Moore der Kolchischen Tiefebene sind eine Seltenheit: Es ist die einzige warmgemäßigte Region der
+      Welt mit regengespeisten Torfmoosmooren. Manche bergen bis zu 12 Meter Torf. Das Imnati-Moor östlich des
+      Sees ist ein Durchströmungsmoor mit Regenspeisung, in dem das Wasser senkrecht durch den schwammigen
+      Torf sickert.
+
+
+      Pflanzen kühler Breiten wie Torfmoose, Rundblättriger Sonnentau und eine boreale Segge wachsen dort
+      neben dem Pontischen Rhododendron. Erlen, Flügelnüsse und Imeretische Eichen bilden die nassen Wälder,
+      mit einem immergrünen Unterwuchs aus Efeu, Stechwinde, Buchsbaum und Stechpalme. Auf dem Dünensand
+      gedeihen Sanddorn und Christusdorn.
+
+
+      Auch botanisch ist der Park wegen seiner Relikt- und endemischen Arten bedeutsam. Zu den in Georgien
+      bedrohten Pflanzen gehören die Kolchische Eiche, die Flügelnuss, der Kolchische Buchsbaum, der Gelbe
+      Hornmohn und die Dünen-Trichternarzisse. Auf den Dünen zwischen Feuchtgebieten und Ufer finden sich
+      außerdem Wolfsmilch, Stranddistel, Tragant und Weißdorn.
+    wildlife: >-
+      Nachgewiesen sind 194 Vogelarten. Die Küste ist eine Zugroute: Im Herbst ziehen die Schwärme von Nord
+      nach Süd, im Frühjahr kehren sie in ihre Brutgebiete zurück. Im Oktober ziehen am Meer Bussarde,
+      [Wespenbussarde](/especie/pernis_apivorus/), Milane, Turmfalken, Baumfalken, Weihen und Adler vorbei.
+      Für andere Arten ist Kolkheti das Ziel der Reise: Brachvögel, Blässhühner, Blässgänse,
+      [Singschwäne](/especie/cygnus_cygnus/) und [Rosapelikane](/especie/pelecanus_onocrotalus/) überwintern
+      hier.
+
+
+      Das Wasser ist ebenso reich, mit 88 Fischarten, Wanderfischen, Süßwasser- und Schwarzmeerformen,
+      darunter bedrohte Störe. Vor der Küste leben drei Wale: der [Große
+      Tümmler](/especie/tursiops_truncatus/), der [Gemeine Delfin](/especie/delphinus_delphis/) und der
+      [Schweinswal](/especie/phocoena_phocoena/). In den sumpfigen Wäldern und Dickichten leben
+      [Goldschakal](/especie/canis_aureus/), [Wildschwein](/especie/sus_scrofa/),
+      [Reh](/especie/capreolus_capreolus/) und [Fischotter](/especie/lutra_lutra/).
+    visit: >-
+      Hier erkundest du den Park vom Wasser aus, mit Ponton oder Motorboot, ab der Gegend um Poti. Die Fahrt
+      auf dem Paliastomi-See ist hin und zurück 12 Kilometer lang: 45 Minuten mit dem Motorboot oder 1 Stunde
+      mit dem Ponton. Die Tour weiter auf dem Fluss Pichori umfasst 24 Kilometer und dauert 1 Stunde mit dem
+      Motorboot oder 2 Stunden und 12 Minuten mit dem Ponton. Die längste führt bis zum Kleinen Paliastomi: 29
+      Kilometer, 1 Stunde und 20 Minuten mit dem Motorboot oder 3 Stunden mit dem Ponton; diese letzte Route
+      ist nur bei ausreichendem Wasserstand möglich.
+    history: >-
+      Die Kolchische Tiefebene bewahrt Reste einer subtropischen Landschaft des Känozoikums, die sich vor rund
+      10 Millionen Jahren über weite Teile Eurasiens erstreckte. In diesen Sümpfen überdauern Pflanzen jener
+      warmen Welt neben Arten der Tundra und Taiga, eine Mischung, die viel vom wissenschaftlichen Wert des
+      Ortes erklärt.
+    before: >-
+      Nimm einen Ausweis mit und registriere dich vor dem Besuch im Besucherzentrum des Parks. Das Zentrum in
+      Poti ist täglich von 9:00 bis 18:00 Uhr geöffnet.
+  it:
+    intro: >-
+      Kolkheti è un incontro di costa, laguna e torbiera sul mar Nero. Il parco nazionale, istituito nel 1999
+      nella Georgia occidentale, comprende la sponda orientale del mare e il bacino del lago Paliastomi.
+      Supera i 44.000 ettari, con un’ampia parte di acque marine.
+
+
+      Dal 1997 le sue zone umide sono tutelate dalla convenzione di Ramsar e dal 2021 fanno parte del
+      Patrimonio mondiale insieme ad altre foreste e zone umide della Colchide.
+    landscape: >-
+      Il paesaggio riunisce torbiere vive a sfagni, foreste relitte, laghi e stagni d’acqua dolce, prati umidi
+      e mare aperto. Per secoli le dune spostate dalle onde hanno separato a poco a poco un’antica laguna
+      dall’acqua salata. L’apporto del fiume Pichori ha reso dolce il Paliastomi, profondo circa tre metri.
+
+
+      Le torbiere della pianura della Colchide sono una rarità: è l’unica regione temperata calda del mondo
+      con torbiere a sfagni alimentate dalla pioggia. Alcune accumulano fino a 12 metri di torba. Quella di
+      Imnati, a est del lago, è una torbiera a percolazione, dove l’acqua filtra verticalmente attraverso la
+      torba spugnosa.
+
+
+      Lì piante delle latitudini fredde, come gli sfagni, la drosera a foglie rotonde e una carice boreale,
+      convivono con il rododendro pontico. Ontani, pterocarie e querce dell’Imerezia formano i boschi
+      allagati, con un sottobosco sempreverde di edera, salsapariglia, bosso e agrifoglio. Sulla sabbia delle
+      dune crescono l’olivello spinoso e il paliuro.
+
+
+      Il parco ha anche un interesse botanico per le sue specie relitte ed endemiche. Tra le piante minacciate
+      in Georgia figurano la quercia della Colchide, la pterocaria, il bosso della Colchide, il papavero
+      cornuto e il giglio di mare. Sulle dune, tra le zone umide e la riva, si ritrovano anche euforbie,
+      eringi marittimi, astragali e biancospini.
+    wildlife: >-
+      Sono state registrate 194 specie di uccelli. La costa è una rotta migratoria: in autunno gli stormi
+      viaggiano da nord a sud e in primavera tornano ai luoghi di nidificazione. In ottobre passano lungo il
+      mare poiane, [falchi pecchiaioli](/especie/pernis_apivorus/), nibbi, gheppi, lodolai, albanelle e
+      aquile. Per altre specie Kolkheti è la meta del viaggio: vi svernano chiurli, folaghe, oche lombardelle,
+      [cigni selvatici](/especie/cygnus_cygnus/) e [pellicani bianchi](/especie/pelecanus_onocrotalus/).
+
+
+      L’acqua è altrettanto ricca, con 88 specie di pesci, migratori, d’acqua dolce e del mar Nero, compresi
+      storioni minacciati. Al largo vivono tre cetacei: il [tursiope](/especie/tursiops_truncatus/), il
+      [delfino comune](/especie/delphinus_delphis/) e la [focena](/especie/phocoena_phocoena/). Nei boschi e
+      cespuglieti paludosi si muovono lo [sciacallo dorato](/especie/canis_aureus/), il
+      [cinghiale](/especie/sus_scrofa/), il [capriolo](/especie/capreolus_capreolus/) e la
+      [lontra](/especie/lutra_lutra/).
+    visit: >-
+      Qui il parco si percorre sull'acqua, in pontone o in motoscafo, dalla zona di Poti. L'uscita sul lago
+      Paliastomi è di 12 chilometri tra andata e ritorno: 45 minuti in motoscafo o 1 ora in pontone. Quella
+      che prosegue lungo il fiume Pichori misura 24 chilometri e richiede 1 ora in motoscafo o 2 ore e 12
+      minuti in pontone. La più lunga arriva al piccolo Paliastomi: 29 chilometri, 1 ora e 20 minuti in
+      motoscafo o 3 ore in pontone; quest'ultimo percorso è possibile solo se il livello dell'acqua lo
+      consente.
+    history: >-
+      La pianura della Colchide conserva i resti di un paesaggio subtropicale dell’era cenozoica che circa 10
+      milioni di anni fa si estendeva su gran parte dell’Eurasia. In queste paludi sopravvivono insieme piante
+      di quel mondo caldo e specie della tundra e della taiga, un miscuglio che spiega buona parte del valore
+      scientifico del luogo.
+    before: >-
+      Porta un documento d'identità e registrati al centro visitatori del parco prima della visita. Il centro
+      di Poti è aperto tutti i giorni dalle 9:00 alle 18:00.
+  pt:
+    intro: >-
+      Kolkheti é um encontro de costa, laguna e turfeira junto ao mar Negro. O parque nacional, criado em 1999
+      no oeste da Geórgia, abrange a margem oriental do mar e a bacia do lago Paliastomi. Ultrapassa os 44.000
+      hectares, com uma ampla parte de águas marinhas.
+
+
+      Desde 1997, as suas zonas húmidas estão abrangidas pela Convenção de Ramsar e, desde 2021, fazem parte
+      do Património Mundial, juntamente com outras florestas e zonas húmidas da Cólquida.
+    landscape: >-
+      A paisagem reúne turfeiras vivas de esfagno, florestas relíquias, lagos e charcos de água doce, prados
+      húmidos e mar aberto. Durante séculos, as dunas deslocadas pela ondulação foram separando uma antiga
+      laguna da água salgada. O caudal do rio Pichori tornou doce o Paliastomi, com cerca de três metros de
+      profundidade.
+
+
+      As turfeiras da planície da Cólquida são uma raridade: é a única região temperada quente do mundo com
+      turfeiras de esfagno alimentadas pela chuva. Algumas acumulam até 12 metros de turfa. A de Imnati, a
+      leste do lago, é uma turfeira de percolação, onde a água se infiltra verticalmente através da turfa
+      esponjosa.
+
+
+      Ali, plantas de latitudes frias, como os esfagnos, a orvalhinha de folhas redondas e um cárice boreal,
+      convivem com o rododendro-pôntico. Amieiros, nogueiras-aladas e carvalhos da Imerícia formam as
+      florestas alagadas, com um sub-bosque sempre verde de hera, salsaparrilha, buxo e azevinho. Na areia das
+      dunas crescem o espinheiro-marítimo e o paliuro.
+
+
+      O parque tem ainda interesse botânico pelas suas espécies relíquias e endémicas. Entre as plantas
+      ameaçadas na Geórgia figuram o carvalho-da-cólquida, a nogueira-alada, o buxo-da-cólquida, a
+      papoila-das-praias e o narciso-das-areias. Nas dunas, entre as zonas húmidas e a margem, reúnem-se
+      também eufórbias, cardos-marítimos, astrágalos e pilriteiros.
+    wildlife: >-
+      Foram registadas 194 espécies de aves. A costa é uma rota migratória: no outono os bandos viajam de
+      norte para sul e na primavera regressam aos locais de reprodução. Em outubro passam junto ao mar
+      águias-de-asa-redonda, [bútios-vespeiros](/especie/pernis_apivorus/), milhafres, peneireiros, ógeas,
+      tartaranhões e águias. Para outras espécies, Kolkheti é o fim da viagem: aqui invernam maçaricos,
+      galeirões, gansos-de-testa-branca, [cisnes-bravos](/especie/cygnus_cygnus/) e
+      [pelicanos-brancos](/especie/pelecanus_onocrotalus/).
+
+
+      A água é igualmente rica, com 88 espécies de peixes, migradores, de água doce e do mar Negro, incluindo
+      esturjões ameaçados. Ao largo vivem três cetáceos: o [roaz](/especie/tursiops_truncatus/), o
+      [golfinho-comum](/especie/delphinus_delphis/) e o [boto](/especie/phocoena_phocoena/). Nos bosques e
+      matagais pantanosos movem-se o [chacal-dourado](/especie/canis_aureus/), o
+      [javali](/especie/sus_scrofa/), o [corço](/especie/capreolus_capreolus/) e a
+      [lontra](/especie/lutra_lutra/).
+    visit: >-
+      Aqui o parque percorre-se pela água, em pontão ou em lancha, a partir da zona de Poti. A saída pelo lago
+      Paliastomi soma 12 quilómetros de ida e volta: 45 minutos de lancha ou 1 hora de pontão. A que segue
+      pelo rio Pichori tem 24 quilómetros e demora 1 hora de lancha ou 2 horas e 12 minutos de pontão. A mais
+      longa chega ao pequeno Paliastomi: 29 quilómetros, 1 hora e 20 minutos de lancha ou 3 horas de pontão;
+      este último percurso só se faz se o nível da água o permitir.
+    history: >-
+      A planície da Cólquida conserva restos de uma paisagem subtropical da era cenozoica que, há cerca de 10
+      milhões de anos, se estendia por grande parte da Eurásia. Nestes pântanos sobrevivem juntas plantas
+      desse mundo quente e espécies da tundra e da taiga, uma mistura que explica boa parte do valor
+      científico do lugar.
+    before: >-
+      Leva um documento de identificação e regista-te no centro de visitantes do parque antes da visita. O
+      centro de Poti abre todos os dias das 9:00 às 18:00.
+fuentes:
+  - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=129
+    titulo: APA · Kolkheti · ProtectedAreaDetails
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Kolkheti_National_Park,_Paliastomi_Lake,_Georgia.jpg
+    autor: Giorgi Balakhadze
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

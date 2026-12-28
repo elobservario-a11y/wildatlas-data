@@ -1,0 +1,402 @@
+id: ru-voronezh
+estado_editorial: valoracion-revisada
+nombre:
+  es: Reserva de Vorónezh
+  en: Voronezhsky Nature Reserve
+  fr: Réserve naturelle de Voronej
+  de: Naturreservat Woronesch
+  it: Riserva naturale di Voronež
+  pt: Reserva Natural de Voronej
+nombre_original: Воронежский заповедник
+alias:
+  - Voronezhskiy
+  - Voronezhsky
+paises:
+  - RU
+region:
+  es: Vorónezh y Lípetsk, Rusia
+  en: Voronezh and Lipetsk, Russia
+  fr: Voronej et Lipetsk, Russie
+  de: Woronesch und Lipezk, Russland
+  it: Voronež e Lipeck, Russia
+  pt: Voronej e Lipetsk, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/2521610
+  nombre_en_la_fuente: Воронежский государственный природный заповедник
+  capa: capas/osm/ru-voronezh.geojson
+habitats:
+  - wetland
+  - river_corridor
+designaciones:
+  - biosphere_reserve
+especies:
+  - castor_fiber
+  - lutra_lutra
+  - alces_alces
+  - cervus_elaphus
+  - capreolus_capreolus
+  - sus_scrofa
+  - canis_lupus
+  - aquila_heliaca
+  - aquila_chrysaetos
+  - haliaeetus_albicilla
+valoracion: 3
+enlaces_referencia:
+  - titulo: UNESCO MAB
+    url: https://www.unesco.org/en/mab/voronezhskiy
+  - titulo: Воронежский государственный природный заповедник
+    url: https://zapovednik-vrn.ru/press-center/news/voronezhskij-zapovednik-99-let-ohranyaya-prirodu/
+resumen:
+  es: Un bosque aislado en la estepa arbolada, con alisedas inundables.
+  en: An isolated forest in wooded steppe, with flooded alder woodland.
+  fr: Une forêt isolée dans la steppe boisée, avec des aulnaies inondables.
+  de: Ein isolierter Wald in der Waldsteppe mit überschwemmten Erlenwäldern.
+  it: Un bosco isolato nella steppa boscosa, con ontanete allagate.
+  pt: Uma floresta isolada na estepe arborizada, com amiais inundáveis.
+unico:
+  es: >-
+    La replantación de sauces en las riberas ayudó a recuperar el bosque y permitió que creciera la población
+    de castor europeo.
+  en: >-
+    Replanting riverbanks with willow helped the forest recover and allowed the European beaver population to
+    grow.
+  fr: >-
+    La replantation de saules sur les berges a aidé la forêt à se rétablir et permis au castor d'Europe de se
+    multiplier.
+  de: >-
+    Die Wiederbepflanzung der Ufer mit Weiden half dem Wald, sich zu erholen, und ließ den Bestand des
+    Europäischen Bibers wachsen.
+  it: >-
+    La ripiantumazione delle rive con salici ha aiutato il bosco a riprendersi e ha permesso al castoro
+    europeo di aumentare.
+  pt: >-
+    A replantação de salgueiros nas margens ajudou a floresta a recuperar e permitiu o aumento do
+    castor-europeu.
+texto:
+  es:
+    intro: >-
+      En plena estepa arbolada se levanta una isla de bosque: el Usman, que toma el nombre del río que lo
+      atraviesa. Bajo sus pinos y robles se decidió buena parte del futuro de un animal que a comienzos del
+      siglo XX casi había desaparecido de Rusia: el castor.
+
+
+      La reserva ocupa algo más de 31.000 hectáreas entre las regiones de Vorónezh y Lípetsk. Desde 1985 es
+      reserva de biosfera.
+    landscape: >-
+      El pino es el árbol más abundante, con un 32 % del arbolado, seguido de cerca por el roble, con un 29 %.
+      El álamo temblón suma un 19 %, el abedul un 6 % y el aliso un 5 %. A ellos se une el tilo de hoja
+      pequeña. Hay pinares, masas mezcladas con roble y también robledales puros.
+
+
+      Junto a los ríos Usman e Ivnitsa el paisaje cambia. Las llanuras que el agua puede cubrir son territorio
+      del aliso, que forma bosques propios, húmedos y muy distintos de los pinares secos de alrededor. Entre
+      unos ambientes y otros se han registrado más de mil especies de plantas, en un lugar donde se encuentran
+      floras del norte y del sur.
+    wildlife: >-
+      El [castor europeo](/especie/castor_fiber/) es el gran protagonista. La recuperación de los sauces de
+      ribera acompañó el aumento de su población, y con él volvió a ponerse en marcha la vida de los cauces.
+
+
+      En el agua viven también la [nutria](/especie/lutra_lutra/) y el desmán ruso (Desmana moschata), un
+      pequeño mamífero nadador que figura en el Libro Rojo de Rusia.
+
+
+      El bosque es casa de grandes herbívoros: [alce](/especie/alces_alces/),
+      [ciervo](/especie/cervus_elaphus/), [corzo](/especie/capreolus_capreolus/) y
+      [jabalí](/especie/sus_scrofa/), a los que sigue el [lobo](/especie/canis_lupus/). Se han citado más de
+      200 especies de aves, entre ellas el águila culebrera, el [águila imperial
+      oriental](/especie/aquila_heliaca/), el [águila real](/especie/aquila_chrysaetos/) y el [pigargo
+      europeo](/especie/haliaeetus_albicilla/).
+    history: >-
+      Ya en tiempos de Pedro I este bosque daba madera para los barcos de la flota rusa. Su fama moderna llegó
+      por otro camino. Entre 1919 y 1922, una expedición de la Universidad de Moscú dirigida por el profesor
+      Serguéi Ogniov confirmó que en el Usman todavía quedaban castores.
+
+
+      El 3 de diciembre de 1923 se creó un reservado para protegerlos: una franja de dos verstas de anchura a
+      lo largo de los ríos Usman, Ivnitsa, Meshcherka y Krivka. En 1927 pasó a ser reserva del Estado.
+
+
+      En 1932 se abrió un criadero experimental de castores, pionero en su género. El primer animal capturado
+      para criar llegó ese mismo año y en 1934 nacieron las primeras crías. Aquel mismo año salió hacia la
+      reserva de Laponia la primera partida de castores destinada a repoblar.
+
+
+      Los ciervos fueron la otra gran línea de trabajo. Su observación científica arrancó en 1925 y, desde
+      finales de los años treinta, los zoólogos de la reserva estudiaron a la vez al ciervo y al lobo. De aquí
+      salieron también métodos para contar, capturar y trasladar animales.
+  en:
+    intro: >-
+      In the middle of the forest-steppe stands an island of woodland: the Usman forest, named after the river
+      that runs through it. Beneath its pines and oaks, much was decided about the future of an animal that
+      had almost vanished from Russia by the early twentieth century: the beaver.
+
+
+      The reserve covers a little over 31,000 hectares across the Voronezh and Lipetsk regions. It has been a
+      biosphere reserve since 1985.
+    landscape: >-
+      Pine is the most abundant tree, making up 32% of the tree cover, followed closely by oak at 29%. Aspen
+      adds 19%, birch 6% and alder 5%. Small-leaved lime grows alongside them. There are pinewoods, stands
+      mixed with oak and pure oak woods too.
+
+
+      Along the Usman and Ivnitsa rivers the landscape changes. The flats that water can cover belong to
+      alder, which forms woods of its own, damp and very different from the dry pinewoods around them. Across
+      these settings more than a thousand plant species have been recorded, in a place where northern and
+      southern floras meet.
+    wildlife: >-
+      The [Eurasian beaver](/especie/castor_fiber/) is the star. The recovery of riverside willows went hand
+      in hand with the growth of its population, and life along the watercourses got going again.
+
+
+      The water is also home to the [otter](/especie/lutra_lutra/) and the Russian desman (Desmana moschata),
+      a small swimming mammal listed in the Red Data Book of Russia.
+
+
+      The forest shelters large plant-eaters: [elk](/especie/alces_alces/), [red
+      deer](/especie/cervus_elaphus/), [roe deer](/especie/capreolus_capreolus/) and [wild
+      boar](/especie/sus_scrofa/), followed by the [wolf](/especie/canis_lupus/). More than 200 bird species
+      have been reported, among them the short-toed snake eagle, the [eastern imperial
+      eagle](/especie/aquila_heliaca/), the [golden eagle](/especie/aquila_chrysaetos/) and the [white-tailed
+      eagle](/especie/haliaeetus_albicilla/).
+    history: >-
+      As early as the time of Peter I this forest supplied timber for the ships of the Russian fleet. Its
+      modern fame came by another route. Between 1919 and 1922, a Moscow University expedition led by
+      Professor Sergei Ognev confirmed that beavers still survived in the Usman forest.
+
+
+      On 3 December 1923 a reserve was set up to protect them: a strip two versts wide along the Usman,
+      Ivnitsa, Meshcherka and Krivka rivers. In 1927 it became a state reserve.
+
+
+      In 1932 an experimental beaver farm opened, a pioneer of its kind. The first animal caught for breeding
+      arrived that same year, and in 1934 the first kits were born. That same year the first batch of beavers
+      for restocking set off for the Lapland reserve.
+
+
+      Red deer were the other great line of work. Scientific observation of them began in 1925 and, from the
+      late thirties, the reserve's zoologists studied deer and wolf together. Methods for counting, catching
+      and moving animals also came out of this place.
+  fr:
+    intro: >-
+      En pleine steppe boisée se dresse une île de forêt : celle de l'Ousman, qui doit son nom à la rivière
+      qui la traverse. Sous ses pins et ses chênes s'est joué en bonne partie l'avenir d'un animal qui, au
+      début du XXe siècle, avait presque disparu de Russie : le castor.
+
+
+      La réserve couvre un peu plus de 31 000 hectares entre les régions de Voronej et de Lipetsk. Depuis
+      1985, c'est une réserve de biosphère.
+    landscape: >-
+      Le pin est l'arbre le plus abondant, avec 32 % du couvert, suivi de près par le chêne, avec 29 %. Le
+      tremble représente 19 %, le bouleau 6 % et l'aulne 5 %. Le tilleul à petites feuilles les accompagne. On
+      y trouve des pinèdes, des peuplements mêlés de chênes et aussi des chênaies pures.
+
+
+      Le long des rivières Ousman et Ivnitsa, le paysage change. Les plaines que l'eau peut recouvrir sont le
+      domaine de l'aulne, qui forme des bois à part, humides et très différents des pinèdes sèches alentour.
+      Dans ces différents milieux, plus de mille espèces de plantes ont été recensées, en un lieu où se
+      rencontrent les flores du nord et du sud.
+    wildlife: >-
+      Le [castor d'Europe](/especie/castor_fiber/) tient le premier rôle. Le retour des saules sur les berges
+      a accompagné la croissance de sa population, et la vie des cours d'eau s'est remise en marche.
+
+
+      L'eau abrite aussi la [loutre](/especie/lutra_lutra/) et le desman de Russie (Desmana moschata), un
+      petit mammifère nageur inscrit au Livre rouge de Russie.
+
+
+      La forêt héberge de grands herbivores : [élan](/especie/alces_alces/), [cerf](/especie/cervus_elaphus/),
+      [chevreuil](/especie/capreolus_capreolus/) et [sanglier](/especie/sus_scrofa/), que suit le
+      [loup](/especie/canis_lupus/). Plus de 200 espèces d'oiseaux ont été signalées, parmi lesquelles le
+      circaète, l'[aigle impérial](/especie/aquila_heliaca/), l'[aigle royal](/especie/aquila_chrysaetos/) et
+      le [pygargue à queue blanche](/especie/haliaeetus_albicilla/).
+    history: >-
+      Dès l'époque de Pierre Ier, cette forêt fournissait du bois aux navires de la flotte russe. Sa renommée
+      moderne est venue par un autre chemin. Entre 1919 et 1922, une expédition de l'université de Moscou
+      dirigée par le professeur Sergueï Ognev a confirmé que des castors vivaient encore dans la forêt de
+      l'Ousman.
+
+
+      Le 3 décembre 1923, une réserve a été créée pour les protéger : une bande large de deux verstes le long
+      des rivières Ousman, Ivnitsa, Mechtcherka et Krivka. En 1927, elle est devenue réserve d'État.
+
+
+      En 1932 a ouvert un élevage expérimental de castors, pionnier en son genre. Le premier animal capturé
+      pour la reproduction est arrivé la même année et, en 1934, les premiers petits sont nés. Cette même
+      année, le premier convoi de castors destinés au repeuplement est parti vers la réserve de Laponie.
+
+
+      Le cerf a été l'autre grand axe de travail. Son observation scientifique a commencé en 1925 et, à partir
+      de la fin des années trente, les zoologistes de la réserve ont étudié ensemble le cerf et le loup. Des
+      méthodes pour compter, capturer et déplacer les animaux sont aussi sorties d'ici.
+  de:
+    intro: >-
+      Mitten in der Waldsteppe erhebt sich eine Waldinsel: der Usman-Wald, benannt nach dem Fluss, der ihn
+      durchzieht. Unter seinen Kiefern und Eichen entschied sich ein gutes Stück der Zukunft eines Tieres, das
+      zu Beginn des zwanzigsten Jahrhunderts aus Russland fast verschwunden war: des Bibers.
+
+
+      Das Schutzgebiet umfasst etwas mehr als 31.000 Hektar in den Gebieten Woronesch und Lipezk. Seit 1985
+      ist es Biosphärenreservat.
+    landscape: >-
+      Die Kiefer ist der häufigste Baum und stellt 32 % des Bestands, dicht gefolgt von der Eiche mit 29 %.
+      Die Zitterpappel kommt auf 19 %, die Birke auf 6 % und die Erle auf 5 %. Dazu gesellt sich die
+      Winterlinde. Es gibt Kiefernwälder, Mischbestände mit Eiche und auch reine Eichenwälder.
+
+
+      An den Flüssen Usman und Iwniza wandelt sich die Landschaft. Die Niederungen, die das Wasser bedecken
+      kann, gehören der Erle. Sie bildet eigene, feuchte Wälder, die sich stark von den trockenen
+      Kiefernforsten ringsum unterscheiden. In all diesen Lebensräumen wurden mehr als tausend Pflanzenarten
+      erfasst, an einem Ort, an dem nördliche und südliche Flora zusammentreffen.
+    wildlife: >-
+      Die Hauptrolle spielt der [Europäische Biber](/especie/castor_fiber/). Die Erholung der Uferweiden ging
+      mit dem Anwachsen seines Bestands einher, und das Leben an den Wasserläufen kam wieder in Gang.
+
+
+      Im Wasser leben auch der [Fischotter](/especie/lutra_lutra/) und der Russische Desman (Desmana
+      moschata), ein kleines schwimmendes Säugetier, das im Roten Buch Russlands steht.
+
+
+      Der Wald ist Heimat großer Pflanzenfresser: [Elch](/especie/alces_alces/),
+      [Rothirsch](/especie/cervus_elaphus/), [Reh](/especie/capreolus_capreolus/) und
+      [Wildschwein](/especie/sus_scrofa/), denen der [Wolf](/especie/canis_lupus/) folgt. Mehr als 200
+      Vogelarten sind nachgewiesen, darunter der Schlangenadler, der [Kaiseradler](/especie/aquila_heliaca/),
+      der [Steinadler](/especie/aquila_chrysaetos/) und der [Seeadler](/especie/haliaeetus_albicilla/).
+    history: >-
+      Schon zur Zeit Peters I. lieferte dieser Wald Holz für die Schiffe der russischen Flotte. Sein moderner
+      Ruf entstand auf anderem Weg. Zwischen 1919 und 1922 bestätigte eine Expedition der Moskauer Universität
+      unter Professor Sergei Ognew, dass im Usman-Wald noch Biber lebten.
+
+
+      Am 3. Dezember 1923 wurde ein Schutzgebiet für sie eingerichtet: ein zwei Werst breiter Streifen entlang
+      der Flüsse Usman, Iwniza, Meschtscherka und Kriwka. 1927 wurde daraus ein staatliches Reservat.
+
+
+      1932 entstand eine Versuchszucht für Biber, eine Pionierleistung ihrer Art. Das erste für die Zucht
+      gefangene Tier kam noch im selben Jahr, und 1934 wurden die ersten Jungen geboren. Im selben Jahr ging
+      die erste Lieferung von Bibern zur Wiederansiedlung in das Lappland-Reservat.
+
+
+      Der Rothirsch war der zweite große Arbeitsschwerpunkt. Seine wissenschaftliche Beobachtung begann 1925,
+      und ab den späten dreißiger Jahren erforschten die Zoologen des Reservats Hirsch und Wolf gemeinsam.
+      Auch Methoden zum Zählen, Fangen und Umsiedeln von Tieren wurden hier entwickelt.
+  it:
+    intro: >-
+      Nel pieno della steppa boscosa si alza un'isola di foresta: il bosco dell'Usman, che prende il nome dal
+      fiume che lo attraversa. Sotto i suoi pini e le sue querce si è deciso buona parte del futuro di un
+      animale che all'inizio del Novecento era quasi scomparso dalla Russia: il castoro.
+
+
+      La riserva occupa poco più di 31.000 ettari tra le regioni di Voronež e Lipeck. Dal 1985 è riserva della
+      biosfera.
+    landscape: >-
+      Il pino è l'albero più diffuso, con il 32 % della copertura, seguito da vicino dalla quercia, con il 29
+      %. Il pioppo tremulo arriva al 19 %, la betulla al 6 % e l'ontano al 5 %. Li accompagna il tiglio
+      selvatico. Ci sono pinete, formazioni miste con la quercia e anche querceti puri.
+
+
+      Lungo i fiumi Usman e Ivnica il paesaggio cambia. Le piane che l'acqua può ricoprire sono il regno
+      dell'ontano, che forma boschi a sé, umidi e molto diversi dalle pinete asciutte dei dintorni. In questi
+      ambienti sono state registrate più di mille specie di piante, in un luogo dove si incontrano le flore
+      del nord e del sud.
+    wildlife: >-
+      Il [castoro europeo](/especie/castor_fiber/) è il grande protagonista. La ripresa dei salici sulle rive
+      ha accompagnato la crescita della sua popolazione, e la vita dei corsi d'acqua si è rimessa in moto.
+
+
+      Nell'acqua vivono anche la [lontra](/especie/lutra_lutra/) e il desman russo (Desmana moschata), un
+      piccolo mammifero nuotatore inserito nel Libro rosso della Russia.
+
+
+      La foresta ospita grandi erbivori: [alce](/especie/alces_alces/), [cervo](/especie/cervus_elaphus/),
+      [capriolo](/especie/capreolus_capreolus/) e [cinghiale](/especie/sus_scrofa/), seguiti dal
+      [lupo](/especie/canis_lupus/). Sono segnalate più di 200 specie di uccelli, tra cui il biancone,
+      l'[aquila imperiale orientale](/especie/aquila_heliaca/), l'[aquila reale](/especie/aquila_chrysaetos/)
+      e l'[aquila di mare](/especie/haliaeetus_albicilla/).
+    history: >-
+      Già ai tempi di Pietro I questo bosco forniva legname per le navi della flotta russa. La fama moderna
+      arrivò per un'altra via. Tra il 1919 e il 1922, una spedizione dell'Università di Mosca guidata dal
+      professor Sergej Ognëv confermò che nel bosco dell'Usman vivevano ancora i castori.
+
+
+      Il 3 dicembre 1923 nacque una riserva per proteggerli: una fascia larga due verste lungo i fiumi Usman,
+      Ivnica, Meščerka e Krivka. Nel 1927 diventò riserva statale.
+
+
+      Nel 1932 aprì un allevamento sperimentale di castori, pioniere nel suo genere. Il primo animale
+      catturato per la riproduzione arrivò quello stesso anno e nel 1934 nacquero i primi piccoli. Quello
+      stesso anno partì per la riserva della Lapponia il primo gruppo di castori destinato al ripopolamento.
+
+
+      Il cervo fu l'altro grande filone di lavoro. L'osservazione scientifica cominciò nel 1925 e, dalla fine
+      degli anni Trenta, gli zoologi della riserva studiarono insieme cervo e lupo. Da qui uscirono anche
+      metodi per contare, catturare e trasferire gli animali.
+  pt:
+    intro: >-
+      Em plena estepe arborizada ergue-se uma ilha de floresta: a do Usman, que toma o nome do rio que a
+      atravessa. Sob os seus pinheiros e carvalhos decidiu-se boa parte do futuro de um animal que no início
+      do século XX quase tinha desaparecido da Rússia: o castor.
+
+
+      A reserva ocupa pouco mais de 31.000 hectares entre as regiões de Voronej e Lipetsk. Desde 1985 é
+      reserva da biosfera.
+    landscape: >-
+      O pinheiro é a árvore mais abundante, com 32 % do arvoredo, seguido de perto pelo carvalho, com 29 %. O
+      choupo-tremedor soma 19 %, a bétula 6 % e o amieiro 5 %. A eles junta-se a tília de folha pequena. Há
+      pinhais, povoamentos misturados com carvalho e também carvalhais puros.
+
+
+      Junto aos rios Usman e Ivnitsa a paisagem muda. As planícies que a água pode cobrir são território do
+      amieiro, que forma bosques próprios, húmidos e muito diferentes dos pinhais secos em redor. Entre estes
+      ambientes foram registadas mais de mil espécies de plantas, num lugar onde se encontram floras do norte
+      e do sul.
+    wildlife: >-
+      O [castor-europeu](/especie/castor_fiber/) é o grande protagonista. A recuperação dos salgueiros das
+      margens acompanhou o aumento da sua população, e a vida dos cursos de água voltou a pôr-se em marcha.
+
+
+      Na água vivem também a [lontra](/especie/lutra_lutra/) e o desmã-russo (Desmana moschata), um pequeno
+      mamífero nadador que figura no Livro Vermelho da Rússia.
+
+
+      A floresta é casa de grandes herbívoros: [alce](/especie/alces_alces/),
+      [veado](/especie/cervus_elaphus/), [corço](/especie/capreolus_capreolus/) e
+      [javali](/especie/sus_scrofa/), a que se segue o [lobo](/especie/canis_lupus/). Foram citadas mais de
+      200 espécies de aves, entre elas a águia-cobreira, a
+      [águia-imperial-oriental](/especie/aquila_heliaca/), a [águia-real](/especie/aquila_chrysaetos/) e o
+      [pigargo](/especie/haliaeetus_albicilla/).
+    history: >-
+      Já no tempo de Pedro I esta floresta dava madeira para os navios da frota russa. A fama moderna chegou
+      por outro caminho. Entre 1919 e 1922, uma expedição da Universidade de Moscovo dirigida pelo professor
+      Serguei Ognev confirmou que no Usman ainda restavam castores.
+
+
+      A 3 de dezembro de 1923 foi criada uma reserva para os proteger: uma faixa com duas verstas de largura
+      ao longo dos rios Usman, Ivnitsa, Meshcherka e Krivka. Em 1927 passou a reserva do Estado.
+
+
+      Em 1932 abriu um criadouro experimental de castores, pioneiro no seu género. O primeiro animal capturado
+      para reprodução chegou nesse mesmo ano e em 1934 nasceram as primeiras crias. Nesse mesmo ano partiu
+      para a reserva da Lapónia o primeiro grupo de castores destinado ao repovoamento.
+
+
+      Os veados foram a outra grande linha de trabalho. A observação científica começou em 1925 e, a partir do
+      final dos anos trinta, os zoólogos da reserva estudaram em conjunto o veado e o lobo. Daqui saíram
+      também métodos para contar, capturar e transferir animais.
+fuentes:
+  - url: https://www.unesco.org/en/mab/voronezhskiy
+    titulo: Voronezhskiy — UNESCO
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Usmanka_River,_Voronezh_Nature_Reserve.jpg
+    autor: Natalia Filatova, on Panoramio
+    licencia: CC BY 3.0
+    url_licencia: https://creativecommons.org/licenses/by/3.0
+    fecha_descarga: '2026-12-27'

@@ -1,0 +1,424 @@
+id: ge-kintrishi
+estado_editorial: valoracion-revisada
+nombre:
+  es: Áreas protegidas de Kintrishi
+  en: Kintrishi Protected Areas
+  fr: Aires protégées de Kintrishi
+  de: Schutzgebiete von Kintrischi
+  it: Aree protette di Kintrishi
+  pt: Áreas protegidas de Kintrishi
+nombre_original: კინტრიში
+alias:
+  - Kintrishi
+paises:
+  - GE
+region:
+  es: Adjaria, Georgia
+  en: Adjara, Georgia
+  fr: Adjarie, Géorgie
+  de: Adscharien, Georgien
+  it: Agiara, Georgia
+  pt: Adjara, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/7623675,relation/7623676
+  nombre_en_la_fuente: კინტრიშის დაცული ტერიტორიები
+  capa: capas/osm/ge-kintrishi.geojson
+habitats:
+  - river_corridor
+  - alpine_meadow
+  - gorge_canyon
+especies:
+  - ursus_arctos
+  - lutra_lutra
+  - rupicapra_rupicapra
+  - canis_lupus
+  - lynx_lynx
+  - capreolus_capreolus
+  - felis_silvestris
+  - falco_peregrinus
+  - falco_tinnunculus
+  - bubo_bubo
+  - tetraogallus_caspius
+  - aquila_heliaca
+valoracion: 4
+enlaces_oficiales:
+  - titulo: APA · Kintrishi National Park
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=9
+enlaces_referencia:
+  - titulo: APA · Kintrishi
+    url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
+  - titulo: UNESCO · bosques y humedales de la Cólquide
+    url: https://whc.unesco.org/en/list/1616
+  - titulo: კინტრიშის დაცული ტერიტორიები
+    url: https://apa.gov.ge/ge/Home/DownloadFile?fileId=92#page=84
+resumen:
+  es: Río, bosque húmedo, bojes y rocas cubiertas de musgo.
+  en: River, humid forest, boxwoods and moss-covered rocks.
+  fr: Rivière, forêt humide, buis et rochers couverts de mousse.
+  de: Fluss, feuchter Wald, Buchsbäume und moosbedeckte Felsen.
+  it: Fiume, foresta umida, bossi e rocce coperte di muschio.
+  pt: Rio, floresta húmida, buxos e rochas cobertas de musgo.
+unico:
+  es: El bosque da paso hacia los pastizales subalpinos.
+  en: The forest gives way towards subalpine grassland.
+  fr: La forêt cède progressivement la place aux prairies subalpines.
+  de: Der Wald geht allmählich in subalpine Wiesen über.
+  it: Il bosco lascia gradualmente spazio ai pascoli subalpini.
+  pt: A floresta dá passagem aos prados subalpinos.
+observaciones:
+  es: >-
+    Lleva un documento de identidad válido y regístrate en el centro de visitantes del Parque Nacional de
+    Kintrishi.
+texto:
+  es:
+    intro: >-
+      En el valle del Kintrishi, el agua y el musgo acompañan un bosque que cambia al subir. El área protegida
+      de Adjaria está entre el mar Negro y el sistema montañoso de Adjara-Imericia. Las montañas retienen el
+      aire húmedo del mar y crean un clima que explica una diversidad vegetal singular.
+
+
+      Alrededor del 80 % del territorio está cubierto de bosque. Sus selvas forman parte del Patrimonio
+      Mundial de la Cólquide.
+    landscape: >-
+      El relieve es de montaña: valles del río Kintrishi, pequeños arroyos y barrancos estrechos. Junto al
+      agua crecen bojes muy viejos entre piedras tapizadas de musgo, y en el área sobreviven tejos cuya edad
+      supera los 1.000 años.
+
+
+      Las hayas ocupan la mayor parte del arbolado. Los castaños forman bosques más reducidos, y hay además
+      manchas de carpe, roble, abeto y pícea, tilo, nogal, aliso, laurel y rododendro. En las partes altas,
+      las hayas se hacen enanas. Más arriba, el paisaje hace la transición hacia pastizales subalpinos y
+      alpinos.
+
+
+      El sotobosque conserva rododendros pónticos y caucásicos, arándanos, laurel cerezo y azaleas. Se han
+      citado 102 especies leñosas, entre ellas el roble póntico, el abedul de Medvédev, el rododendro de
+      Ungern y el caqui del Cáucaso, algunas endémicas o relictas.
+    wildlife: >-
+      El [oso pardo](/especie/ursus_arctos/) mantiene aquí una población considerada bastante estable; el
+      [lobo](/especie/canis_lupus/) y el [lince](/especie/lynx_lynx/) se ven rara vez. El
+      [corzo](/especie/capreolus_capreolus/) recorre el bosque, y el [rebeco](/especie/rupicapra_rupicapra/)
+      aparece en la franja entre los pisos subalpino y alpino. Hay además zorros, tejones, comadrejas, [gatos
+      monteses](/especie/felis_silvestris/), ardillas del Cáucaso y [nutrias](/especie/lutra_lutra/), estas
+      últimas todavía poco estudiadas.
+
+
+      Los ríos son ricos en truchas, y algún salmón del mar Negro llega a remontarlos para desovar. En los
+      lugares húmedos viven la salamandra del Cáucaso, tritones, sapos y ranitas; entre los reptiles,
+      lagartos, culebras y la víbora del Cáucaso.
+
+
+      Las rapaces son variadas: águilas calzadas e imperiales, ratoneros, azores, [halcones
+      peregrinos](/especie/falco_peregrinus/), alcotanes y [cernícalos](/especie/falco_tinnunculus/). De noche
+      cazan autillos y [búhos reales](/especie/bubo_bubo/). En las alturas se han registrado el gallo lira del
+      Cáucaso y el [perdigallo del Caspio](/especie/tetraogallus_caspius/).
+
+
+      Otras aves que anidan en el área son la abubilla, el cuervo, los pájaros carpinteros, el mirlo y la
+      oropéndola. En el curso bajo del río, además de las especies de montaña, viven peces como el alburno del
+      Cáucaso y la carpa. Entre los insectos destacan varios escarabajos carábidos endémicos del Cáucaso y de
+      Georgia. Muchos grupos de invertebrados siguen todavía muy poco estudiados, de modo que la lista de
+      habitantes del valle está lejos de cerrarse.
+    visit: El parque nacional admite visitas, que pasan por su centro de visitantes.
+    history: >-
+      La naturaleza de Kintrishi es, ante todo, una herencia antigua: plantas y animales endémicos y relictos
+      del Cáucaso, de Georgia y de Adjaria. Incluso entre los insectos hay ejemplos locales, con un escarabajo
+      cuya subespecie lleva el nombre del propio valle. El conocimiento de este pequeño mundo sigue siendo
+      incompleto.
+    before: >-
+      Lleva un documento de identidad válido y regístrate en el centro de visitantes del Parque Nacional de
+      Kintrishi.
+  en:
+    intro: >-
+      In the Kintrishi valley, water and moss accompany a forest that changes as it climbs. This protected
+      area in Adjara lies between the Black Sea and the Adjara-Imereti mountain system. The mountains hold
+      back the sea’s humid air and create a climate that explains a remarkable plant diversity.
+
+
+      About 80% of the territory is covered by forest. Its rainforests form part of the Colchic World
+      Heritage.
+    landscape: >-
+      The relief is mountainous: valleys of the River Kintrishi, small streams and narrow ravines. Very old
+      box trees grow by the water among moss-covered stones, and the area harbours yews more than 1,000 years
+      old.
+
+
+      Beech makes up most of the woodland. Chestnut forests are less extensive, and there are also patches of
+      hornbeam, oak, fir and spruce, lime, walnut, alder, laurel and rhododendron. In the higher parts the
+      beeches become dwarfed. Further up, the landscape gives way to subalpine and alpine grasslands.
+
+
+      The understorey keeps Pontic and Caucasian rhododendrons, bilberries, cherry laurel and azaleas. A total
+      of 102 woody species have been listed, including Pontic oak, Medvedev’s birch, Ungern’s rhododendron and
+      the Caucasian persimmon, some endemic or relict.
+    wildlife: >-
+      The [brown bear](/especie/ursus_arctos/) has a population here regarded as fairly stable; the
+      [wolf](/especie/canis_lupus/) and [lynx](/especie/lynx_lynx/) are rarely seen. [Roe
+      deer](/especie/capreolus_capreolus/) roam the forest, and [chamois](/especie/rupicapra_rupicapra/)
+      appear in the zone between the subalpine and alpine belts. There are also foxes, badgers, weasels,
+      [wildcats](/especie/felis_silvestris/), Caucasian squirrels and [otters](/especie/lutra_lutra/), the
+      last still little studied.
+
+
+      The rivers are rich in trout, and an occasional salmon from the Black Sea comes up to spawn. Damp places
+      are home to the Caucasian salamander, newts, toads and tree frogs; reptiles include lizards, grass
+      snakes and the Caucasus viper.
+
+
+      Birds of prey are varied: booted and imperial eagles, buzzards, goshawks, [peregrine
+      falcons](/especie/falco_peregrinus/), hobbies and [kestrels](/especie/falco_tinnunculus/). Scops owls
+      and [eagle owls](/especie/bubo_bubo/) hunt by night. The Caucasian black grouse and the [Caspian
+      snowcock](/especie/tetraogallus_caspius/) have been recorded on the heights.
+
+
+      Other birds nesting in the area are the hoopoe, raven, woodpeckers, blackbird and golden oriole. In the
+      lower reaches of the river, besides the mountain species, live fish such as the Caucasian shemaya and
+      carp. Among insects, several ground beetles endemic to the Caucasus and Georgia stand out. Many groups
+      of invertebrates are still very little studied, so the list of the valley’s inhabitants is far from
+      complete.
+    visit: The national park receives visitors, who check in through its visitor centre.
+    history: >-
+      The nature of Kintrishi is above all an ancient inheritance: endemic and relict plants and animals of
+      the Caucasus, Georgia and Adjara. Even among the insects there are local examples, with a beetle whose
+      subspecies bears the name of the valley itself. Knowledge of this small world is still incomplete.
+    before: Bring a valid identity document and register at the Kintrishi National Park visitor centre.
+  fr:
+    intro: >-
+      Dans la vallée du Kintrishi, l’eau et la mousse accompagnent une forêt qui change avec l’altitude. Cette
+      aire protégée d’Adjarie s’étend entre la mer Noire et le système montagneux d’Adjarie-Iméréthie. Les
+      montagnes retiennent l’air humide de la mer et créent un climat qui explique une diversité végétale
+      singulière.
+
+
+      Environ 80 % du territoire est couvert de forêt. Ses forêts pluviales font partie du patrimoine mondial
+      de Colchide.
+    landscape: >-
+      Le relief est montagneux : vallées de la rivière Kintrishi, petits ruisseaux et ravins étroits. De très
+      vieux buis poussent au bord de l’eau parmi des pierres tapissées de mousse, et l’aire abrite des ifs de
+      plus de 1 000 ans.
+
+
+      Les hêtres forment la plus grande partie des bois. Les châtaigneraies sont plus réduites, et l’on trouve
+      aussi des îlots de charme, de chêne, de sapin et d’épicéa, de tilleul, de noyer, d’aulne, de laurier et
+      de rhododendron. En altitude, les hêtres deviennent nains. Plus haut, le paysage passe aux pelouses
+      subalpines et alpines.
+
+
+      Le sous-bois conserve des rhododendrons pontiques et du Caucase, des myrtilles, du laurier-cerise et des
+      azalées. On a recensé 102 espèces ligneuses, dont le chêne pontique, le bouleau de Medvedev, le
+      rhododendron d’Ungern et le plaqueminier du Caucase, certaines endémiques ou reliques.
+    wildlife: >-
+      L’[ours brun](/especie/ursus_arctos/) forme ici une population jugée assez stable ; le
+      [loup](/especie/canis_lupus/) et le [lynx](/especie/lynx_lynx/) sont rarement vus. Le
+      [chevreuil](/especie/capreolus_capreolus/) parcourt la forêt, et le
+      [chamois](/especie/rupicapra_rupicapra/) apparaît à la limite entre les étages subalpin et alpin. On
+      trouve aussi des renards, des blaireaux, des belettes, des [chats
+      forestiers](/especie/felis_silvestris/), des écureuils du Caucase et des
+      [loutres](/especie/lutra_lutra/), ces dernières encore peu étudiées.
+
+
+      Les rivières sont riches en truites, et un saumon de la mer Noire les remonte parfois pour frayer. Les
+      lieux humides abritent la salamandre du Caucase, des tritons, des crapauds et des rainettes ; parmi les
+      reptiles, des lézards, des couleuvres et la vipère du Caucase.
+
+
+      Les rapaces sont variés : aigles bottés et impériaux, buses, autours, [faucons
+      pèlerins](/especie/falco_peregrinus/), hobereaux et [crécerelles](/especie/falco_tinnunculus/). La nuit
+      chassent petits-ducs et [grands-ducs](/especie/bubo_bubo/). Sur les hauteurs ont été signalés le tétras
+      du Caucase et le [tétraogalle de la Caspienne](/especie/tetraogallus_caspius/).
+
+
+      D’autres oiseaux nichent dans l’aire : la huppe, le corbeau, les pics, le merle et le loriot. Dans le
+      cours inférieur de la rivière, outre les espèces de montagne, vivent des poissons comme l’ablette du
+      Caucase et la carpe. Parmi les insectes se distinguent plusieurs carabes endémiques du Caucase et de
+      Géorgie. De nombreux groupes d’invertébrés restent très peu étudiés, si bien que la liste des habitants
+      de la vallée est loin d’être close.
+    visit: Le parc national accueille les visiteurs, qui passent par son centre d'accueil.
+    history: >-
+      La nature du Kintrishi est avant tout un héritage ancien : plantes et animaux endémiques et reliques du
+      Caucase, de Géorgie et d’Adjarie. Même chez les insectes existent des exemples locaux, avec un carabe
+      dont la sous-espèce porte le nom de la vallée. La connaissance de ce petit monde reste incomplète.
+    before: >-
+      Munissez-vous d'une pièce d'identité valide et inscrivez-vous au centre d'accueil du parc national de
+      Kintrishi.
+  de:
+    intro: >-
+      Im Kintrishi-Tal begleiten Wasser und Moos einen Wald, der sich mit der Höhe wandelt. Das Schutzgebiet
+      in Adscharien liegt zwischen dem Schwarzen Meer und dem Adscharisch-Imeretischen Gebirge. Die Berge
+      halten die feuchte Meeresluft zurück und schaffen ein Klima, das eine außergewöhnliche Pflanzenvielfalt
+      erklärt.
+
+
+      Rund 80 % der Fläche sind bewaldet. Seine Regenwälder gehören zum Welterbe der Kolchis.
+    landscape: >-
+      Das Relief ist gebirgig: Täler des Flusses Kintrishi, kleine Bäche und enge Schluchten. Am Wasser
+      wachsen zwischen bemoosten Steinen sehr alte Buchsbäume, und im Gebiet stehen Eiben, die über 1.000
+      Jahre alt sind.
+
+
+      Buchen bilden den größten Teil des Waldes. Kastanienwälder sind kleiner, außerdem gibt es Bestände von
+      Hainbuche, Eiche, Tanne und Fichte, Linde, Walnuss, Erle, Lorbeer und Rhododendron. In den höheren Lagen
+      werden die Buchen zwergwüchsig. Weiter oben geht die Landschaft in subalpine und alpine Matten über.
+
+
+      Im Unterwuchs finden sich Pontischer und Kaukasischer Rhododendron, Heidelbeeren, Kirschlorbeer und
+      Azaleen. Erfasst sind 102 Gehölzarten, darunter die Pontische Eiche, Medwedews Birke, Ungerns
+      Rhododendron und die Kaukasische Dattelpflaume, einige davon endemisch oder reliktär.
+    wildlife: >-
+      Der [Braunbär](/especie/ursus_arctos/) hat hier einen als recht stabil geltenden Bestand;
+      [Wolf](/especie/canis_lupus/) und [Luchs](/especie/lynx_lynx/) werden selten gesehen.
+      [Rehe](/especie/capreolus_capreolus/) durchstreifen den Wald, und die
+      [Gämse](/especie/rupicapra_rupicapra/) erscheint im Grenzbereich zwischen subalpiner und alpiner Stufe.
+      Dazu kommen Füchse, Dachse, Wiesel, [Wildkatzen](/especie/felis_silvestris/), Kaukasische Eichhörnchen
+      und [Fischotter](/especie/lutra_lutra/), die noch wenig erforscht sind.
+
+
+      Die Flüsse sind reich an Forellen, und gelegentlich steigt ein Lachs aus dem Schwarzen Meer zum Laichen
+      auf. Feuchte Orte beherbergen den Kaukasischen Salamander, Molche, Kröten und Laubfrösche; zu den
+      Reptilien zählen Eidechsen, Nattern und die Kaukasusotter.
+
+
+      Die Greifvögel sind vielfältig: Zwerg- und Kaiseradler, Bussarde, Habichte,
+      [Wanderfalken](/especie/falco_peregrinus/), Baumfalken und [Turmfalken](/especie/falco_tinnunculus/).
+      Nachts jagen Zwergohreulen und [Uhus](/especie/bubo_bubo/). In den Höhen wurden das Kaukasus-Birkhuhn
+      und das [Kaspische Königshuhn](/especie/tetraogallus_caspius/) nachgewiesen.
+
+
+      Weitere Brutvögel des Gebiets sind Wiedehopf, Kolkrabe, Spechte, Amsel und Pirol. Im Unterlauf des
+      Flusses leben neben den Gebirgsarten Fische wie die Kaukasische Schemaja und der Karpfen. Unter den
+      Insekten fallen mehrere im Kaukasus und in Georgien endemische Laufkäfer auf. Viele Gruppen wirbelloser
+      Tiere sind noch sehr wenig erforscht, sodass die Liste der Talbewohner längst nicht abgeschlossen ist.
+    visit: Der Nationalpark kann besucht werden; der Besuch läuft über sein Besucherzentrum.
+    history: >-
+      Die Natur von Kintrishi ist vor allem ein altes Erbe: endemische und reliktäre Pflanzen und Tiere des
+      Kaukasus, Georgiens und Adschariens. Selbst unter den Insekten gibt es örtliche Beispiele, etwa einen
+      Laufkäfer, dessen Unterart den Namen des Tals trägt. Das Wissen über diese kleine Welt ist noch
+      lückenhaft.
+    before: Nimm einen gültigen Ausweis mit und registriere dich im Besucherzentrum des Nationalparks Kintrishi.
+  it:
+    intro: >-
+      Nella valle del Kintrishi l’acqua e il muschio accompagnano un bosco che cambia salendo. Quest’area
+      protetta dell’Agiaria si trova tra il mar Nero e il sistema montuoso Agiaria-Imerezia. Le montagne
+      trattengono l’aria umida del mare e creano un clima che spiega una diversità vegetale singolare.
+
+
+      Circa l’80 % del territorio è coperto da foresta. Le sue foreste pluviali fanno parte del Patrimonio
+      mondiale della Colchide.
+    landscape: >-
+      Il rilievo è montuoso: valli del fiume Kintrishi, piccoli ruscelli e forre strette. Presso l’acqua
+      crescono bossi molto vecchi tra pietre coperte di muschio, e nell’area sopravvivono tassi di oltre 1.000
+      anni.
+
+
+      I faggi formano la maggior parte del bosco. I castagneti sono più ridotti, e ci sono anche nuclei di
+      carpino, quercia, abete e peccio, tiglio, noce, ontano, alloro e rododendro. Nelle parti alte i faggi
+      diventano nani. Più in su il paesaggio passa alle praterie subalpine e alpine.
+
+
+      Il sottobosco conserva rododendri pontici e caucasici, mirtilli, lauroceraso e azalee. Sono state
+      censite 102 specie legnose, tra cui la quercia pontica, la betulla di Medvedev, il rododendro di Ungern
+      e il loto del Caucaso, alcune endemiche o relitte.
+    wildlife: >-
+      L’[orso bruno](/especie/ursus_arctos/) ha qui una popolazione ritenuta piuttosto stabile; il
+      [lupo](/especie/canis_lupus/) e la [lince](/especie/lynx_lynx/) si vedono di rado. Il
+      [capriolo](/especie/capreolus_capreolus/) percorre il bosco e il
+      [camoscio](/especie/rupicapra_rupicapra/) compare al confine tra il piano subalpino e quello alpino. Ci
+      sono inoltre volpi, tassi, donnole, [gatti selvatici](/especie/felis_silvestris/), scoiattoli del
+      Caucaso e [lontre](/especie/lutra_lutra/), queste ultime ancora poco studiate.
+
+
+      I fiumi sono ricchi di trote, e qualche salmone del mar Nero li risale per deporre le uova. Nei luoghi
+      umidi vivono la salamandra del Caucaso, tritoni, rospi e raganelle; tra i rettili, lucertole, bisce e la
+      vipera del Caucaso.
+
+
+      I rapaci sono vari: aquile minori e imperiali, poiane, astori, [falchi
+      pellegrini](/especie/falco_peregrinus/), lodolai e [gheppi](/especie/falco_tinnunculus/). Di notte
+      cacciano assioli e [gufi reali](/especie/bubo_bubo/). Sulle alture sono stati registrati il fagiano di
+      monte del Caucaso e il [tetraogallo del Caspio](/especie/tetraogallus_caspius/).
+
+
+      Altri uccelli che nidificano nell’area sono l’upupa, il corvo imperiale, i picchi, il merlo e il
+      rigogolo. Nel corso inferiore del fiume, oltre alle specie di montagna, vivono pesci come l’alburno del
+      Caucaso e la carpa. Tra gli insetti spiccano diversi carabi endemici del Caucaso e della Georgia. Molti
+      gruppi di invertebrati sono ancora pochissimo studiati, perciò l’elenco degli abitanti della valle è
+      lontano dall’essere completo.
+    visit: Il parco nazionale accoglie visitatori, che passano dal suo centro visitatori.
+    history: >-
+      La natura del Kintrishi è soprattutto un’eredità antica: piante e animali endemici e relitti del
+      Caucaso, della Georgia e dell’Agiaria. Persino tra gli insetti ci sono esempi locali, con un carabo la
+      cui sottospecie porta il nome della valle. La conoscenza di questo piccolo mondo è ancora incompleta.
+    before: Porta un documento d'identità valido e registrati al centro visitatori del Parco nazionale di Kintrishi.
+  pt:
+    intro: >-
+      No vale do Kintrishi, a água e o musgo acompanham uma floresta que muda à medida que se sobe. Esta área
+      protegida da Adjária situa-se entre o mar Negro e o sistema montanhoso de Adjara-Imerícia. As montanhas
+      retêm o ar húmido do mar e criam um clima que explica uma diversidade vegetal singular.
+
+
+      Cerca de 80 % do território está coberto por floresta. As suas florestas pluviais fazem parte do
+      Património Mundial da Cólquida.
+    landscape: >-
+      O relevo é montanhoso: vales do rio Kintrishi, pequenos ribeiros e barrancos estreitos. Junto à água
+      crescem buxos muito velhos entre pedras forradas de musgo, e na área sobrevivem teixos com mais de 1.000
+      anos.
+
+
+      As faias formam a maior parte do arvoredo. Os soutos são mais reduzidos, e há ainda manchas de carpa,
+      carvalho, abeto e espruce, tília, nogueira, amieiro, loureiro e rododendro. Nas partes altas, as faias
+      tornam-se anãs. Mais acima, a paisagem passa aos prados subalpinos e alpinos.
+
+
+      O sub-bosque conserva rododendros pônticos e do Cáucaso, mirtilos, loureiro-cerejo e azáleas. Estão
+      registadas 102 espécies lenhosas, entre elas o carvalho-pôntico, a bétula de Medvedev, o rododendro de
+      Ungern e o diospireiro do Cáucaso, algumas endémicas ou relíquias.
+    wildlife: >-
+      O [urso-pardo](/especie/ursus_arctos/) tem aqui uma população considerada bastante estável; o
+      [lobo](/especie/canis_lupus/) e o [lince](/especie/lynx_lynx/) raramente se veem. O
+      [corço](/especie/capreolus_capreolus/) percorre a floresta e a [camurça](/especie/rupicapra_rupicapra/)
+      surge no limite entre os andares subalpino e alpino. Há ainda raposas, texugos, doninhas,
+      [gatos-bravos](/especie/felis_silvestris/), esquilos do Cáucaso e [lontras](/especie/lutra_lutra/),
+      estas últimas ainda pouco estudadas.
+
+
+      Os rios são ricos em trutas, e algum salmão do mar Negro chega a subi-los para desovar. Nos locais
+      húmidos vivem a salamandra-do-cáucaso, tritões, sapos e relas; entre os répteis, lagartos, cobras e a
+      víbora do Cáucaso.
+
+
+      As aves de rapina são variadas: águias-calçadas e imperiais, águias-de-asa-redonda, açores,
+      [falcões-peregrinos](/especie/falco_peregrinus/), ógeas e [peneireiros](/especie/falco_tinnunculus/). De
+      noite caçam mochos-d’orelhas e [bufos-reais](/especie/bubo_bubo/). Nas alturas registaram-se o
+      galo-lira-do-cáucaso e o [perdigão-das-neves-do-cáspio](/especie/tetraogallus_caspius/).
+
+
+      Outras aves que nidificam na área são a poupa, o corvo, os pica-paus, o melro e o papa-figos. No curso
+      inferior do rio, além das espécies de montanha, vivem peixes como a shemaya do Cáucaso e a carpa. Entre
+      os insetos destacam-se vários carabídeos endémicos do Cáucaso e da Geórgia. Muitos grupos de
+      invertebrados continuam muito pouco estudados, pelo que a lista dos habitantes do vale está longe de
+      estar completa.
+    visit: O parque nacional admite visitas, que passam pelo seu centro de visitantes.
+    history: >-
+      A natureza de Kintrishi é, acima de tudo, uma herança antiga: plantas e animais endémicos e relíquias do
+      Cáucaso, da Geórgia e da Adjária. Até entre os insetos há exemplos locais, com um escaravelho cuja
+      subespécie tem o nome do próprio vale. O conhecimento deste pequeno mundo continua incompleto.
+    before: >-
+      Leva um documento de identificação válido e regista-te no centro de visitantes do Parque Nacional de
+      Kintrishi.
+fuentes:
+  - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
+    titulo: APA · Kintrishi · ProtectedAreaDetails
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:268A2505.jpg
+    autor: Paata vardanashvili
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

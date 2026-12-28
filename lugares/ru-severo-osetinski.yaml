@@ -1,0 +1,393 @@
+id: ru-severo-osetinski
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Reserva de Osetia del Norte
+  en: North Ossetian Nature Reserve
+  fr: Réserve naturelle d'Ossétie du Nord
+  de: Nordossetisches Naturreservat
+  it: Riserva naturale dell'Ossezia Settentrionale
+  pt: Reserva Natural da Ossétia do Norte
+nombre_original: Северо-Осетинский заповедник
+alias:
+  - Severo-Osetinski
+  - Reserva de Osetia del Norte
+paises:
+  - RU
+region:
+  es: Osetia del Norte-Alania, Rusia
+  en: North Ossetia-Alania, Russia
+  fr: Ossétie du Nord-Alanie, Russie
+  de: Nordossetien-Alanien, Russland
+  it: Ossezia Settentrionale-Alania, Russia
+  pt: Ossétia do Norte-Alânia, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/7376988
+  nombre_en_la_fuente: Северо-Осетинский заповедник
+  capa: capas/osm/ru-severo-osetinski.geojson
+habitats:
+  - glacial
+  - lake
+  - high_mountain
+designaciones:
+  - natural_reserve
+especies:
+  - rupicapra_rupicapra
+  - tichodroma_muraria
+  - prunella_collaris
+  - martes_martes
+  - felis_silvestris
+  - sus_scrofa
+  - capreolus_capreolus
+  - cervus_elaphus
+  - bison_bonasus
+  - ursus_arctos
+  - lynx_lynx
+  - canis_lupus
+  - gypaetus_barbatus
+  - aquila_chrysaetos
+  - falco_peregrinus
+  - neophron_percnopterus
+  - salmo_trutta
+enlaces_referencia:
+  - titulo: Reserva de Osetia del Norte · paisaje
+    url: https://www.alaniazapoved.ru/node/19293
+  - titulo: Reserva de Osetia del Norte · fauna
+    url: https://www.alaniazapoved.ru/node/19420
+resumen:
+  es: Pinares, abedulares, praderas y lagos glaciares en la montaña.
+  en: Pine and birch woods, meadows and glacial lakes in the mountains.
+  fr: Pinèdes, boulaies, prairies et lacs glaciaires en montagne.
+  de: Kiefern- und Birkenwälder, Wiesen und Gletscherseen im Gebirge.
+  it: Pinete, betulleti, praterie e laghi glaciali in montagna.
+  pt: Pinhais, bosques de bétulas, prados e lagos glaciários na montanha.
+unico:
+  es: De sus glaciares nacen aguas que alimentan afluentes del río Ardón.
+  en: Water from its glaciers feeds tributaries of the Ardon River.
+  fr: Les eaux de ses glaciers alimentent des affluents de l'Ardon.
+  de: Wasser aus seinen Gletschern speist Nebenflüsse des Ardon.
+  it: Le acque dei suoi ghiacciai alimentano affluenti del fiume Ardon.
+  pt: A água dos seus glaciares alimenta afluentes do rio Ardon.
+texto:
+  es:
+    intro: >-
+      El agua enlaza las alturas con los valles en la Reserva de Osetia del Norte, donde hielo, bosque y roca
+      componen un marcado paisaje de montaña. En pocas líneas del mapa caben casi todos los pisos de vida del
+      Cáucaso central, desde el bosque de frondosas hasta las pedreras y los glaciares.
+    landscape: >-
+      Todo se ordena por la altura. Abajo, en las cordilleras Pastbishchny y Skalisty, crecen bosques de
+      frondosas. Más arriba aparecen pinares, abedulares y masas mixtas, y después las praderas subalpinas y
+      alpinas. Arriba del todo quedan los roquedos, las pedreras y el hielo de las cordilleras Lateral y
+      Principal del Cáucaso. Entre las reservas del Cáucaso Norte, esta es la única que conserva, aunque sea
+      en fragmentos, los ecosistemas de las dos primeras cordilleras.
+
+
+      El paisaje alpino es de crestas, cumbres empinadas y valles profundos tallados por los glaciares. De ese
+      hielo nacen afluentes del río Ardón. También hay lagos de origen glaciar, cascadas, cuevas y manantiales
+      minerales. La variedad de ambientes responde a una larga historia geológica y a las condiciones físicas
+      actuales.
+    wildlife: >-
+      La fauna cuenta con 58 especies de mamíferos y 207 de aves. En los bosques de frondosas viven la
+      [marta](/especie/martes_martes/), el [gato montés](/especie/felis_silvestris/), el
+      [jabalí](/especie/sus_scrofa/), el [corzo](/especie/capreolus_capreolus/) y el [ciervo
+      rojo](/especie/cervus_elaphus/), devuelto a estas montañas. Lo mismo ocurre con el [bisonte
+      europeo](/especie/bison_bonasus/): una manada de unos 50 animales reparte su vida entre la reserva y el
+      vecino refugio de Tseiski. El [oso pardo](/especie/ursus_arctos/), el [lince](/especie/lynx_lynx/), el
+      [lobo](/especie/canis_lupus/) y el zorro recorren todas las alturas, desde las estribaciones hasta las
+      praderas y los canchales.
+
+
+      Arriba mandan el tur del Cáucaso oriental y el [rebeco](/especie/rupicapra_rupicapra/), junto al armiño
+      y varios topillos propios del Cáucaso, como el de Prometeo. Entre las aves de altura están el perdigallo
+      del Cáucaso, el camachuelo grande, el [treparriscos](/especie/tichodroma_muraria/), que se mueve por las
+      paredes de roca, y el [acentor alpino](/especie/prunella_collaris/). También crían el
+      [quebrantahuesos](/especie/gypaetus_barbatus/), el [águila real](/especie/aquila_chrysaetos/), el
+      [halcón peregrino](/especie/falco_peregrinus/) y el [alimoche](/especie/neophron_percnopterus/).
+
+
+      Los anfibios llegan muy alto. La rana de bosque de Asia Menor sube hasta los 2.500 metros y el sapo
+      verde alcanza los circos glaciares, a 3.000. La víbora de Dinnik y la lagartija caucásica viven incluso
+      en el piso alpino. En los ríos nada la [trucha común](/especie/salmo_trutta/), y entre las mariposas
+      destacan el macaón, el apolo y la mnemosina.
+    history: >-
+      Las personas habitan estas montañas desde muy antiguo. En la reserva, su zona de protección y el refugio
+      de Tseiski quedan yacimientos, necrópolis, poblados y construcciones defensivas, viviendas y lugares de
+      culto, casi todos de piedra, y por eso han llegado hasta hoy. Los primeros abrigos fueron cuevas y
+      viseras de roca, con una estación mesolítica entre las más conocidas. En la Edad Media algunas cuevas se
+      cerraron con gruesos muros y se convirtieron en fortalezas colgadas de la roca.
+
+
+      La fauna también cuenta su propia historia. El leopardo, llegado en su día desde tierras de Asia, acabó
+      exterminado aquí, mientras el ciervo y el bisonte regresaron mediante reintroducciones.
+  en:
+    intro: >-
+      Water links the heights with the valleys in the North Ossetia Reserve, where ice, forest and rock make
+      up a bold mountain landscape. Within a small stretch of map you find almost every layer of life in the
+      Central Caucasus, from broadleaf forest to scree and glaciers.
+    landscape: >-
+      Altitude sets the order of everything. Low down, on the Pastbishchny and Skalisty ranges, grow broadleaf
+      forests. Higher up come pinewoods, birchwoods and mixed stands, followed by subalpine and alpine
+      meadows. At the very top lie the crags, screes and ice of the Lateral and Main Caucasus ranges. Among
+      the reserves of the North Caucasus, this is the only one that preserves, even if only in fragments, the
+      ecosystems of the first two ranges.
+
+
+      The alpine scenery is one of ridges, steep summits and deep valleys carved by glaciers. Tributaries of
+      the Ardon River are born from that ice. There are also lakes of glacial origin, waterfalls, caves and
+      mineral springs. This variety of habitats reflects a long geological history as well as present-day
+      physical conditions.
+    wildlife: >-
+      The fauna includes 58 mammal species and 207 birds. The broadleaf forests are home to the [pine
+      marten](/especie/martes_martes/), the [wildcat](/especie/felis_silvestris/), the [wild
+      boar](/especie/sus_scrofa/), the [roe deer](/especie/capreolus_capreolus/) and the [red
+      deer](/especie/cervus_elaphus/), brought back to these mountains. The same is true of the [European
+      bison](/especie/bison_bonasus/): a herd of about 50 animals shares its life between the reserve and the
+      neighbouring Tseysky sanctuary. The [brown bear](/especie/ursus_arctos/), the
+      [lynx](/especie/lynx_lynx/), the [wolf](/especie/canis_lupus/) and the fox range across every altitude,
+      from the foothills to the meadows and boulder fields.
+
+
+      High up, the East Caucasian tur and the [chamois](/especie/rupicapra_rupicapra/) rule, alongside the
+      stoat and several voles typical of the Caucasus, such as the Prometheus vole. Birds of the heights
+      include the Caucasian snowcock, the great rosefinch, the [wallcreeper](/especie/tichodroma_muraria/),
+      which moves across the rock faces, and the [alpine accentor](/especie/prunella_collaris/). The [bearded
+      vulture](/especie/gypaetus_barbatus/), the [golden eagle](/especie/aquila_chrysaetos/), the [peregrine
+      falcon](/especie/falco_peregrinus/) and the [Egyptian vulture](/especie/neophron_percnopterus/) also
+      breed here.
+
+
+      Amphibians climb very high. The Asia Minor wood frog reaches 2,500 metres and the green toad gets as far
+      as the glacial cirques, at 3,000. Dinnik's viper and the Caucasian rock lizard live even in the alpine
+      belt. The [brown trout](/especie/salmo_trutta/) swims in the rivers, and notable butterflies include the
+      swallowtail, the Apollo and the clouded Apollo.
+    history: >-
+      People have lived in these mountains since very early times. Across the reserve, its buffer zone and the
+      Tseysky sanctuary there remain archaeological sites, cemeteries, settlements and defensive buildings,
+      dwellings and places of worship, almost all made of stone, which is why they have survived. The first
+      shelters were caves and rock overhangs, with a Mesolithic site among the best known. In the Middle Ages
+      some caves were closed off with thick walls and turned into fortresses clinging to the rock.
+
+
+      The wildlife has its own story too. The leopard, which once arrived from Asian lands, was eventually
+      wiped out here, while red deer and bison returned through reintroductions.
+  fr:
+    intro: >-
+      L'eau relie les hauteurs aux vallées dans la réserve d'Ossétie du Nord, où la glace, la forêt et la
+      roche composent un paysage de montagne très marqué. Sur un petit coin de carte tiennent presque tous les
+      étages de vie du Caucase central, de la forêt de feuillus aux éboulis et aux glaciers.
+    landscape: >-
+      Tout s'ordonne selon l'altitude. En bas, sur les chaînes Pastbichtchny et Skalisty, poussent des forêts
+      de feuillus. Plus haut viennent les pinèdes, les boulaies et les peuplements mixtes, puis les prairies
+      subalpines et alpines. Tout en haut se trouvent les rochers, les éboulis et la glace des chaînes
+      Latérale et Principale du Caucase. Parmi les réserves du Caucase du Nord, c'est la seule qui conserve,
+      même par fragments, les écosystèmes des deux premières chaînes.
+
+
+      Le paysage alpin est fait de crêtes, de sommets escarpés et de vallées profondes creusées par les
+      glaciers. Des affluents de la rivière Ardon naissent de cette glace. On y trouve aussi des lacs
+      d'origine glaciaire, des cascades, des grottes et des sources minérales. Cette variété de milieux
+      s'explique par une longue histoire géologique et par les conditions physiques actuelles.
+    wildlife: >-
+      La faune compte 58 espèces de mammifères et 207 d'oiseaux. Les forêts de feuillus abritent la
+      [martre](/especie/martes_martes/), le [chat forestier](/especie/felis_silvestris/), le
+      [sanglier](/especie/sus_scrofa/), le [chevreuil](/especie/capreolus_capreolus/) et le [cerf
+      élaphe](/especie/cervus_elaphus/), ramené dans ces montagnes. Il en va de même pour le [bison
+      d'Europe](/especie/bison_bonasus/) : un troupeau d'environ 50 animaux partage sa vie entre la réserve et
+      le refuge voisin de Tseïski. L'[ours brun](/especie/ursus_arctos/), le [lynx](/especie/lynx_lynx/), le
+      [loup](/especie/canis_lupus/) et le renard parcourent toutes les altitudes, des contreforts aux prairies
+      et aux pierriers.
+
+
+      En altitude règnent le tur du Caucase oriental et le [chamois](/especie/rupicapra_rupicapra/), aux côtés
+      de l'hermine et de plusieurs campagnols propres au Caucase, comme celui de Prométhée. Parmi les oiseaux
+      des hauteurs figurent le tétraogalle du Caucase, le grand roselin, le [tichodrome
+      échelette](/especie/tichodroma_muraria/), qui évolue sur les parois rocheuses, et l'[accenteur
+      alpin](/especie/prunella_collaris/). Le [gypaète barbu](/especie/gypaetus_barbatus/), l'[aigle
+      royal](/especie/aquila_chrysaetos/), le [faucon pèlerin](/especie/falco_peregrinus/) et le
+      [percnoptère](/especie/neophron_percnopterus/) y nichent également.
+
+
+      Les amphibiens montent très haut. La grenouille d'Asie Mineure atteint 2 500 mètres et le crapaud vert
+      gagne les cirques glaciaires, à 3 000. La vipère de Dinnik et le lézard du Caucase vivent même à l'étage
+      alpin. La [truite commune](/especie/salmo_trutta/) nage dans les rivières, et parmi les papillons se
+      distinguent le machaon, l'apollon et le semi-apollon.
+    history: >-
+      Les hommes habitent ces montagnes depuis des temps très anciens. Dans la réserve, sa zone de protection
+      et le refuge de Tseïski subsistent des gisements, des nécropoles, des villages et des ouvrages
+      défensifs, des habitations et des lieux de culte, presque tous en pierre, ce qui explique qu'ils soient
+      parvenus jusqu'à nous. Les premiers abris furent des grottes et des auvents rocheux, avec une station
+      mésolithique parmi les plus connues. Au Moyen Âge, certaines grottes furent fermées par des murs épais
+      et transformées en forteresses accrochées à la roche.
+
+
+      La faune a elle aussi son histoire. Le léopard, venu jadis des terres d'Asie, a fini par être exterminé
+      ici, tandis que le cerf et le bison sont revenus grâce à des réintroductions.
+  de:
+    intro: >-
+      Wasser verbindet im Reservat Nordossetien die Höhen mit den Tälern, wo Eis, Wald und Fels eine markante
+      Berglandschaft bilden. Auf einem kleinen Stück Karte finden fast alle Lebensstufen des Zentralkaukasus
+      Platz, vom Laubwald bis zu den Schutthalden und Gletschern.
+    landscape: >-
+      Alles ordnet sich nach der Höhe. Unten, auf den Ketten Pastbischtschny und Skalisty, wachsen Laubwälder.
+      Weiter oben folgen Kiefernwälder, Birkenwälder und Mischbestände, dann die subalpinen und alpinen
+      Wiesen. Ganz oben liegen die Felsen, Schutthalden und das Eis des Seitenkamms und des Hauptkamms des
+      Kaukasus. Unter den Reservaten des Nordkaukasus ist dies das einzige, das die Ökosysteme der beiden
+      erstgenannten Ketten wenigstens in Resten bewahrt.
+
+
+      Die Hochgebirgslandschaft besteht aus Graten, steilen Gipfeln und tiefen, von Gletschern ausgeschürften
+      Tälern. Aus diesem Eis entspringen Zuflüsse des Flusses Ardon. Dazu kommen Seen glazialen Ursprungs,
+      Wasserfälle, Höhlen und Mineralquellen. Diese Vielfalt der Lebensräume geht auf eine lange Erdgeschichte
+      und die heutigen Naturbedingungen zurück.
+    wildlife: >-
+      Zur Tierwelt gehören 58 Säugetierarten und 207 Vogelarten. In den Laubwäldern leben
+      [Baummarder](/especie/martes_martes/), [Wildkatze](/especie/felis_silvestris/),
+      [Wildschwein](/especie/sus_scrofa/), [Reh](/especie/capreolus_capreolus/) und der in diese Berge
+      zurückgebrachte [Rothirsch](/especie/cervus_elaphus/). Ebenso erging es dem
+      [Wisent](/especie/bison_bonasus/): Eine Herde von rund 50 Tieren lebt teils im Reservat, teils im
+      benachbarten Zejski-Schutzgebiet. [Braunbär](/especie/ursus_arctos/), [Luchs](/especie/lynx_lynx/),
+      [Wolf](/especie/canis_lupus/) und Fuchs streifen durch alle Höhenlagen, vom Vorgebirge bis zu den Wiesen
+      und Blockfeldern.
+
+
+      In der Höhe herrschen der Ostkaukasische Tur und die [Gämse](/especie/rupicapra_rupicapra/), dazu
+      Hermelin und mehrere für den Kaukasus typische Wühlmäuse wie die Prometheusmaus. Zu den Vögeln der
+      Gipfelregion zählen das Kaukasus-Königshuhn, der Berggimpel, der
+      [Mauerläufer](/especie/tichodroma_muraria/), der sich an den Felswänden bewegt, und die
+      [Alpenbraunelle](/especie/prunella_collaris/). Auch [Bartgeier](/especie/gypaetus_barbatus/),
+      [Steinadler](/especie/aquila_chrysaetos/), [Wanderfalke](/especie/falco_peregrinus/) und
+      [Schmutzgeier](/especie/neophron_percnopterus/) brüten hier.
+
+
+      Amphibien steigen sehr hoch. Der Kleinasiatische Braunfrosch erreicht 2.500 Meter, und die Wechselkröte
+      dringt bis in die Gletscherkare auf 3.000 Metern vor. Die Dinnik-Viper und die Kaukasische Felseidechse
+      leben sogar in der alpinen Stufe. In den Flüssen schwimmt die [Bachforelle](/especie/salmo_trutta/), und
+      unter den Schmetterlingen fallen Schwalbenschwanz, Apollofalter und Schwarzer Apollo auf.
+    history: >-
+      Menschen bewohnen diese Berge seit sehr langer Zeit. Im Reservat, in seiner Schutzzone und im
+      Zejski-Schutzgebiet haben sich Fundstätten, Gräberfelder, Siedlungen und Wehrbauten, Wohnhäuser und
+      Kultstätten erhalten, fast alle aus Stein, weshalb sie bis heute überdauert haben. Die ersten
+      Unterschlüpfe waren Höhlen und Felsdächer, wobei eine mesolithische Station zu den bekanntesten gehört.
+      Im Mittelalter wurden manche Höhlen mit dicken Mauern verschlossen und zu Felsenburgen ausgebaut.
+
+
+      Auch die Tierwelt hat ihre Geschichte. Der Leopard, der einst aus asiatischen Regionen eingewandert war,
+      wurde hier ausgerottet, während Rothirsch und Wisent durch Wiederansiedlung zurückkehrten.
+  it:
+    intro: >-
+      L'acqua collega le alture alle valli nella Riserva dell'Ossezia Settentrionale, dove ghiaccio, bosco e
+      roccia compongono un deciso paesaggio di montagna. In un piccolo tratto di carta stanno quasi tutti i
+      piani di vita del Caucaso centrale, dal bosco di latifoglie ai ghiaioni e ai ghiacciai.
+    landscape: >-
+      Tutto si ordina secondo la quota. In basso, sulle catene Pastbiščnyj e Skalistyj, crescono boschi di
+      latifoglie. Più in alto compaiono pinete, betulleti e boschi misti, poi le praterie subalpine e alpine.
+      In cima restano le rupi, i ghiaioni e il ghiaccio delle catene Laterale e Principale del Caucaso. Tra le
+      riserve del Caucaso settentrionale, è l'unica che conserva, sia pure a frammenti, gli ecosistemi delle
+      prime due catene.
+
+
+      Il paesaggio alpino è fatto di creste, vette ripide e valli profonde scavate dai ghiacciai. Da quel
+      ghiaccio nascono affluenti del fiume Ardon. Ci sono anche laghi di origine glaciale, cascate, grotte e
+      sorgenti minerali. La varietà degli ambienti deriva da una lunga storia geologica e dalle condizioni
+      fisiche attuali.
+    wildlife: >-
+      La fauna conta 58 specie di mammiferi e 207 di uccelli. Nei boschi di latifoglie vivono la
+      [martora](/especie/martes_martes/), il [gatto selvatico](/especie/felis_silvestris/), il
+      [cinghiale](/especie/sus_scrofa/), il [capriolo](/especie/capreolus_capreolus/) e il [cervo
+      nobile](/especie/cervus_elaphus/), riportato su queste montagne. Lo stesso vale per il [bisonte
+      europeo](/especie/bison_bonasus/): una mandria di circa 50 animali divide la sua vita tra la riserva e
+      il vicino santuario di Cejskij. L'[orso bruno](/especie/ursus_arctos/), la [lince](/especie/lynx_lynx/),
+      il [lupo](/especie/canis_lupus/) e la volpe percorrono tutte le quote, dai contrafforti alle praterie e
+      alle pietraie.
+
+
+      In alto dominano il tur del Caucaso orientale e il [camoscio](/especie/rupicapra_rupicapra/), insieme
+      all'ermellino e a diverse arvicole tipiche del Caucaso, come quella di Prometeo. Tra gli uccelli d'alta
+      quota figurano il tetraogallo del Caucaso, il ciuffolotto scarlatto maggiore, il [picchio
+      muraiolo](/especie/tichodroma_muraria/), che si muove sulle pareti di roccia, e il
+      [sordone](/especie/prunella_collaris/). Nidificano anche il [gipeto](/especie/gypaetus_barbatus/),
+      l'[aquila reale](/especie/aquila_chrysaetos/), il [falco pellegrino](/especie/falco_peregrinus/) e il
+      [capovaccaio](/especie/neophron_percnopterus/).
+
+
+      Gli anfibi salgono molto in alto. La rana dell'Asia Minore arriva a 2.500 metri e il rospo smeraldino
+      raggiunge i circhi glaciali, a 3.000. La vipera di Dinnik e la lucertola del Caucaso vivono perfino nel
+      piano alpino. Nei fiumi nuota la [trota fario](/especie/salmo_trutta/), e tra le farfalle spiccano il
+      macaone, l'apollo e la mnemosine.
+    history: >-
+      Le persone abitano queste montagne da tempi remoti. Nella riserva, nella sua zona di protezione e nel
+      santuario di Cejskij restano siti archeologici, necropoli, villaggi e opere difensive, abitazioni e
+      luoghi di culto, quasi tutti di pietra, ed è per questo che sono giunti fino a oggi. I primi ripari
+      furono grotte e tettoie di roccia, con una stazione mesolitica tra le più note. Nel Medioevo alcune
+      grotte vennero chiuse con spesse mura e trasformate in fortezze aggrappate alla roccia.
+
+
+      Anche la fauna ha la sua storia. Il leopardo, giunto un tempo da terre asiatiche, finì per essere
+      sterminato qui, mentre il cervo e il bisonte sono tornati grazie alle reintroduzioni.
+  pt:
+    intro: >-
+      A água liga as alturas aos vales na Reserva da Ossétia do Norte, onde gelo, floresta e rocha compõem uma
+      paisagem de montanha marcante. Num pequeno pedaço do mapa cabem quase todos os andares de vida do
+      Cáucaso central, da floresta de folhosas às cascalheiras e aos glaciares.
+    landscape: >-
+      Tudo se organiza pela altitude. Em baixo, nas cordilheiras Pastbishchny e Skalisty, crescem florestas de
+      folhosas. Mais acima surgem pinhais, bétulas e matas mistas, e depois os prados subalpinos e alpinos. No
+      topo ficam os rochedos, as cascalheiras e o gelo das cordilheiras Lateral e Principal do Cáucaso. Entre
+      as reservas do Cáucaso do Norte, esta é a única que conserva, mesmo que em fragmentos, os ecossistemas
+      das duas primeiras cordilheiras.
+
+
+      A paisagem alpina é feita de cristas, cumes íngremes e vales profundos talhados pelos glaciares. Desse
+      gelo nascem afluentes do rio Ardon. Há também lagos de origem glaciar, cascatas, grutas e nascentes
+      minerais. A variedade de ambientes resulta de uma longa história geológica e das condições físicas
+      atuais.
+    wildlife: >-
+      A fauna conta com 58 espécies de mamíferos e 207 de aves. Nas florestas de folhosas vivem a
+      [marta](/especie/martes_martes/), o [gato-bravo](/especie/felis_silvestris/), o
+      [javali](/especie/sus_scrofa/), o [corço](/especie/capreolus_capreolus/) e o
+      [veado-vermelho](/especie/cervus_elaphus/), devolvido a estas montanhas. O mesmo acontece com o
+      [bisonte-europeu](/especie/bison_bonasus/): uma manada de cerca de 50 animais reparte a vida entre a
+      reserva e o vizinho refúgio de Tseisky. O [urso-pardo](/especie/ursus_arctos/), o
+      [lince](/especie/lynx_lynx/), o [lobo](/especie/canis_lupus/) e a raposa percorrem todas as altitudes,
+      dos contrafortes aos prados e aos caos de blocos.
+
+
+      Nas alturas mandam o tur do Cáucaso oriental e a [camurça](/especie/rupicapra_rupicapra/), juntamente
+      com o arminho e vários ratos-dos-campos próprios do Cáucaso, como o de Prometeu. Entre as aves de
+      altitude estão a perdiz-das-neves do Cáucaso, o dom-fafe-grande, a
+      [trepadeira-dos-muros](/especie/tichodroma_muraria/), que se move pelas paredes de rocha, e a
+      [ferreirinha-alpina](/especie/prunella_collaris/). Também nidificam o
+      [quebra-ossos](/especie/gypaetus_barbatus/), a [águia-real](/especie/aquila_chrysaetos/), o
+      [falcão-peregrino](/especie/falco_peregrinus/) e o [britango](/especie/neophron_percnopterus/).
+
+
+      Os anfíbios sobem muito alto. A rã da Ásia Menor chega aos 2.500 metros e o sapo-verde alcança os circos
+      glaciares, a 3.000. A víbora de Dinnik e a lagartixa caucasiana vivem até no andar alpino. Nos rios nada
+      a [truta-comum](/especie/salmo_trutta/), e entre as borboletas destacam-se a cauda-de-andorinha, a apolo
+      e a apolo-negra.
+    history: >-
+      As pessoas habitam estas montanhas desde tempos muito antigos. Na reserva, na sua zona de proteção e no
+      refúgio de Tseisky restam sítios arqueológicos, necrópoles, povoados e construções defensivas,
+      habitações e lugares de culto, quase todos de pedra, e por isso chegaram até hoje. Os primeiros abrigos
+      foram grutas e abrigos sob rocha, com uma estação mesolítica entre as mais conhecidas. Na Idade Média,
+      algumas grutas foram fechadas com muros espessos e transformadas em fortalezas agarradas à rocha.
+
+
+      A fauna também tem a sua história. O leopardo, chegado outrora de terras da Ásia, acabou exterminado
+      aqui, enquanto o veado e o bisonte regressaram através de reintroduções.
+fuentes:
+  - url: https://www.alaniazapoved.ru/node/19293
+    titulo: Reserva de Osetia del Norte
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D0%BD%D1%8B%D0%B5_%D1%86%D0%B2%D0%B5%D1%82%D1%8B.jpg
+    autor: S.a.n.d.r-petr
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

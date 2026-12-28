@@ -1,0 +1,402 @@
+id: ru-astrakhan
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Reserva de Astracán
+  en: Astrakhan Nature Reserve
+  fr: Réserve naturelle d'Astrakhan
+  de: Naturreservat Astrachan
+  it: Riserva naturale di Astrachan'
+  pt: Reserva Natural de Astracã
+nombre_original: Астраханский заповедник
+alias:
+  - Astrakhanskiy
+  - Astrakhan
+paises:
+  - RU
+region:
+  es: Delta del Volga, Rusia
+  en: Volga Delta, Russia
+  fr: Delta de la Volga, Russie
+  de: Wolgadelta, Russland
+  it: Delta del Volga, Russia
+  pt: Delta do Volga, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/2816273
+  nombre_en_la_fuente: Астраханский государственный природный заповедник
+  capa: capas/osm/ru-astrakhan.geojson
+habitats:
+  - wetland
+  - river_corridor
+  - lake
+designaciones:
+  - biosphere_reserve
+especies:
+  - pelecanus_crispus
+  - platalea_leucorodia
+  - sus_scrofa
+  - lutra_lutra
+  - canis_lupus
+  - plegadis_falcinellus
+  - esox_lucius
+enlaces_referencia:
+  - titulo: UNESCO MAB
+    url: https://www.unesco.org/en/mab/astrakhanskiy
+  - titulo: astrakhanzapoved.ru
+    url: https://astrakhanzapoved.ru/%D0%BA%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%B9%D0%BA%D0%B0-pegadis-falcinellus/
+  - titulo: astrakhanzapoved.ru
+    url: https://astrakhanzapoved.ru/about-us/%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0/%D1%84%D0%B0%D1%83%D0%BD%D0%B0/
+  - titulo: Астраханский государственный природный заповедник
+    url: https://astrakhanzapoved.ru/about-us/природа/о-заповеднике/
+resumen:
+  es: Canales, islas y aguas someras en el delta inferior del Volga.
+  en: Channels, islands and shallow waters in the lower Volga Delta.
+  fr: Chenaux, îles et eaux peu profondes dans le delta inférieur de la Volga.
+  de: Kanäle, Inseln und flache Gewässer im unteren Wolgadelta.
+  it: Canali, isole e acque basse nel delta inferiore del Volga.
+  pt: Canais, ilhas e águas pouco profundas no delta inferior do Volga.
+unico:
+  es: En la transición al frente del delta, las bahías poco profundas reciben el nombre local de kultuks.
+  en: Towards the delta front, the shallow bays are known locally as kultuks.
+  fr: Vers le front du delta, les baies peu profondes portent le nom local de kultuks.
+  de: Zur Deltafront hin heißen die flachen Buchten vor Ort Kultuks.
+  it: Verso il fronte del delta, le baie poco profonde sono chiamate localmente kultuk.
+  pt: Na transição para a frente do delta, as baías baixas recebem o nome local de kultuks.
+texto:
+  es:
+    intro: >-
+      Aquí el Volga se reparte en una trama de agua y tierra donde los canales cambian el ritmo del paisaje.
+      Antes de perderse en el Caspio, el río se abre en brazos, caños e islas de sedimento, y forma el mayor
+      delta interior de Europa. La reserva protege su parte baja, un mundo de agua dulce que la UNESCO
+      reconoce como reserva de biosfera desde 1984.
+    landscape: >-
+      Las islas están separadas por multitud de cursos de agua. Dentro de ellas, pese a lo llanas que parecen,
+      se distinguen los diques naturales de las orillas, los antiguos brazos abandonados y las cubetas someras
+      que aquí llaman ilmeni. Hay lagos que duran todo el año y otros que aparecen por temporadas. Hacia el
+      mar están los kultuks, bahías de poco fondo que hacen de transición entre el delta y el frente deltaico,
+      y más allá las aguas bajas del Caspio.
+
+
+      La vegetación dibuja franjas. Los bosques de ribera son de sauce blanco, Salix alba, y de Salix
+      triandra. Entre los matorrales crecen el taray, la zarza azul y los cárices. En las extensiones abiertas
+      mandan el carrizo y la espadaña de hoja estrecha, y en las aguas siempre inundadas asoman las plantas
+      que enraízan en el fondo.
+
+
+      El loto, Nelumbo nucifera, es la gran sorpresa: una planta propia de climas cálidos que encuentra en
+      este delta el límite norte de su distribución. En los años treinta ocupaba 3,5 hectáreas; en los ochenta
+      cubría varios miles de hectáreas dentro de la reserva de biosfera.
+    wildlife: >-
+      El agua somera y la vegetación abundante sostienen decenas de especies de peces. Viven aquí la carpa
+      salvaje, la brema, la vobla, el lucio, el lucioperca y la perca, y también esturiones como la beluga.
+
+
+      Las aves son la gran riqueza del delta. Se han registrado 283 especies, de las que 99 anidan en la
+      reserva. En los inviernos suaves, sus humedales acogen hasta 750.000 aves acuáticas. Crían el [pelícano
+      ceñudo](/especie/pelecanus_crispus/) y la [espátula](/especie/platalea_leucorodia/), y la temporada de
+      las migratorias se alarga de marzo a noviembre.
+
+
+      Los mamíferos son menos numerosos, pero están bien presentes: [jabalíes](/especie/sus_scrofa/),
+      [nutrias](/especie/lutra_lutra/), armiños, comadrejas, erizos y ratas almizcleras. Los
+      [lobos](/especie/canis_lupus/) viven de forma permanente en los tres sectores de la reserva. A finales
+      de la primavera y principios del otoño pasan además grandes migraciones de murciélagos.
+    history: >-
+      A comienzos del siglo XX la moda de las plumas y las pieles de ave vació el delta. Entre 1903 y 1910
+      salieron de Astracán más de 100.000 pieles de aves, entre ellas miles de parejas de cisnes y pelícanos.
+      Las garzas blancas, la espátula, el morito y el cisne vulgar estuvieron muy cerca de desaparecer de la
+      zona.
+
+
+      El ornitólogo Vladímir Jlébnikov propuso en 1913 crear una reserva. Ese mismo año se localizó en una
+      laguna del delta una de las últimas manchas de loto. En 1919 una comisión científica de la universidad
+      de Astracán puso en marcha la reserva, con Jlébnikov como primer director, y en 1927 recibió rango
+      estatal.
+
+
+      Desde entonces el territorio ha crecido con el propio delta. El descenso del nivel del Caspio y el
+      avance de la tierra firme hacia el mar casi han triplicado las 23.000 hectáreas iniciales de la reserva,
+      hoy repartida en tres sectores.
+  en:
+    intro: >-
+      Here the Volga spreads into a weave of water and land where the channels change the rhythm of the
+      landscape. Before it disappears into the Caspian, the river opens into arms, creeks and islands of
+      sediment, forming the largest inland delta in Europe. The reserve protects its lower part, a freshwater
+      world that UNESCO has recognised as a biosphere reserve since 1984.
+    landscape: >-
+      The islands are separated by a multitude of watercourses. Flat as they seem, they hold natural levees
+      along the banks, old abandoned arms and shallow basins known locally as ilmens. Some lakes last all year
+      and others appear only in season. Towards the sea lie the kultuks, shallow bays that form a transition
+      between the delta and the fore-delta, and beyond them the low waters of the Caspian.
+
+
+      The vegetation draws bands. The riverside forests are made of white willow, Salix alba, and Salix
+      triandra. Among the shrubs grow tamarisk, dewberry and sedges. The open expanses belong to common reed
+      and narrow-leaved cattail, and in permanently flooded waters plants rooted in the bed rise above the
+      surface.
+
+
+      The lotus, Nelumbo nucifera, is the great surprise: a plant of warm climates that reaches the northern
+      limit of its range in this delta. In the thirties it covered 3.5 hectares; by the eighties it spread
+      over several thousand hectares within the biosphere reserve.
+    wildlife: >-
+      Shallow water and plentiful vegetation support dozens of fish species. Wild carp, bream, vobla, pike,
+      zander and perch live here, as do sturgeons such as the beluga.
+
+
+      Birds are the delta's great wealth. A total of 283 species have been recorded, 99 of which nest in the
+      reserve. In mild winters its wetlands hold up to 750,000 waterfowl. The [Dalmatian
+      pelican](/especie/pelecanus_crispus/) and the [spoonbill](/especie/platalea_leucorodia/) breed here, and
+      the season of the migrants runs from March to November.
+
+
+      Mammals are fewer, but very much present: [wild boar](/especie/sus_scrofa/),
+      [otters](/especie/lutra_lutra/), stoats, weasels, hedgehogs and muskrats.
+      [Wolves](/especie/canis_lupus/) live permanently in all three sectors of the reserve. In late spring and
+      early autumn large migrations of bats pass through as well.
+    history: >-
+      In the early twentieth century the fashion for feathers and bird skins emptied the delta. Between 1903
+      and 1910 more than 100,000 bird skins left Astrakhan, among them thousands of pairs of swans and
+      pelicans. White egrets, the spoonbill, the glossy ibis and the mute swan came very close to vanishing
+      from the area.
+
+
+      The ornithologist Vladimir Khlebnikov proposed creating a reserve in 1913. That same year one of the
+      last patches of lotus was located in a lagoon of the delta. In 1919 a scientific commission of the
+      university of Astrakhan set the reserve in motion, with Khlebnikov as its first director, and in 1927 it
+      received state status.
+
+
+      Since then the territory has grown along with the delta itself. The fall in the level of the Caspian and
+      the advance of dry land towards the sea have almost tripled the reserve's original 23,000 hectares, now
+      divided into three sectors.
+  fr:
+    intro: >-
+      Ici la Volga se répartit en un réseau d'eau et de terre où les chenaux changent le rythme du paysage.
+      Avant de se perdre dans la Caspienne, le fleuve s'ouvre en bras, en canaux et en îles de sédiments, et
+      forme le plus grand delta intérieur d'Europe. La réserve protège sa partie basse, un monde d'eau douce
+      que l'UNESCO reconnaît comme réserve de biosphère depuis 1984.
+    landscape: >-
+      Les îles sont séparées par une multitude de cours d'eau. Aussi plates qu'elles paraissent, on y
+      distingue les bourrelets naturels des rives, d'anciens bras abandonnés et des cuvettes peu profondes
+      appelées ici ilmens. Certains lacs durent toute l'année, d'autres n'apparaissent que par saisons. Vers
+      la mer se trouvent les koultouks, des baies de faible profondeur qui font la transition entre le delta
+      et le front deltaïque, puis les hauts-fonds de la Caspienne.
+
+
+      La végétation dessine des bandes. Les forêts riveraines sont faites de saule blanc, Salix alba, et de
+      Salix triandra. Parmi les fourrés poussent le tamaris, la ronce bleuâtre et les laîches. Les étendues
+      ouvertes sont le domaine du roseau et de la massette à feuilles étroites, et dans les eaux toujours
+      inondées émergent des plantes enracinées au fond.
+
+
+      Le lotus, Nelumbo nucifera, est la grande surprise : une plante des climats chauds qui atteint dans ce
+      delta la limite nord de son aire. Dans les années trente il occupait 3,5 hectares ; dans les années
+      quatre-vingt il couvrait plusieurs milliers d'hectares au sein de la réserve de biosphère.
+    wildlife: >-
+      L'eau peu profonde et la végétation abondante font vivre des dizaines d'espèces de poissons. On y trouve
+      la carpe sauvage, la brème, la vobla, le brochet, le sandre et la perche, ainsi que des esturgeons comme
+      le béluga.
+
+
+      Les oiseaux sont la grande richesse du delta. On a recensé 283 espèces, dont 99 nichent dans la réserve.
+      Lors des hivers doux, ses zones humides accueillent jusqu'à 750 000 oiseaux d'eau. Le [pélican
+      frisé](/especie/pelecanus_crispus/) et la [spatule](/especie/platalea_leucorodia/) s'y reproduisent, et
+      la saison des migrateurs s'étend de mars à novembre.
+
+
+      Les mammifères sont moins nombreux, mais bien présents : [sangliers](/especie/sus_scrofa/),
+      [loutres](/especie/lutra_lutra/), hermines, belettes, hérissons et rats musqués. Les
+      [loups](/especie/canis_lupus/) vivent en permanence dans les trois secteurs de la réserve. À la fin du
+      printemps et au début de l'automne passent aussi de grandes migrations de chauves-souris.
+    history: >-
+      Au début du XXe siècle, la mode des plumes et des peaux d'oiseaux a vidé le delta. Entre 1903 et 1910,
+      plus de 100 000 peaux d'oiseaux ont quitté Astrakhan, dont des milliers de couples de cygnes et de
+      pélicans. Les aigrettes blanches, la spatule, l'ibis falcinelle et le cygne tuberculé ont été tout près
+      de disparaître de la région.
+
+
+      L'ornithologue Vladimir Khlebnikov proposa en 1913 de créer une réserve. La même année, l'une des
+      dernières stations de lotus fut repérée dans une lagune du delta. En 1919, une commission scientifique
+      de l'université d'Astrakhan lança la réserve, avec Khlebnikov pour premier directeur, et en 1927 elle
+      reçut un statut d'État.
+
+
+      Depuis, le territoire a grandi avec le delta lui-même. La baisse du niveau de la Caspienne et l'avancée
+      de la terre ferme vers la mer ont presque triplé les 23 000 hectares initiaux de la réserve, aujourd'hui
+      répartie en trois secteurs.
+  de:
+    intro: >-
+      Hier verzweigt sich die Wolga zu einem Geflecht aus Wasser und Land, in dem die Kanäle den Rhythmus der
+      Landschaft verändern. Bevor er im Kaspischen Meer aufgeht, öffnet sich der Fluss in Arme, Rinnen und
+      Sedimentinseln und bildet das größte Binnendelta Europas. Das Schutzgebiet bewahrt seinen unteren Teil,
+      eine Süßwasserwelt, die seit 1984 von der UNESCO als Biosphärenreservat anerkannt ist.
+    landscape: >-
+      Zahlreiche Wasserläufe trennen die Inseln voneinander. So flach sie wirken, erkennt man auf ihnen
+      natürliche Uferwälle, alte verlassene Flussarme und seichte Becken, die hier Ilmen heißen. Manche Seen
+      bestehen das ganze Jahr, andere nur zu bestimmten Jahreszeiten. Zum Meer hin liegen die Kultuks, flache
+      Buchten im Übergang zwischen Delta und Deltafront, und dahinter die Flachwasser des Kaspischen Meeres.
+
+
+      Die Vegetation zeichnet Streifen. Die Auwälder bestehen aus Silberweide, Salix alba, und Mandelweide,
+      Salix triandra. Im Gebüsch wachsen Tamariske, Kratzbeere und Seggen. Die offenen Flächen gehören dem
+      Schilf und dem Schmalblättrigen Rohrkolben, und in den dauernd überfluteten Gewässern ragen im Grund
+      wurzelnde Pflanzen aus dem Wasser.
+
+
+      Die Lotosblume, Nelumbo nucifera, ist die große Überraschung: eine Pflanze warmer Klimate, die in diesem
+      Delta die Nordgrenze ihrer Verbreitung erreicht. In den dreißiger Jahren bedeckte sie 3,5 Hektar, in den
+      achtziger Jahren mehrere tausend Hektar innerhalb des Biosphärenreservats.
+    wildlife: >-
+      Flaches Wasser und üppige Vegetation tragen Dutzende Fischarten. Hier leben Wildkarpfen, Brachse, Wobla,
+      Hecht, Zander und Barsch sowie Störe wie der Beluga.
+
+
+      Die Vögel sind der große Reichtum des Deltas. Nachgewiesen sind 283 Arten, von denen 99 im Schutzgebiet
+      brüten. In milden Wintern beherbergen die Feuchtgebiete bis zu 750.000 Wasservögel.
+      [Krauskopfpelikan](/especie/pelecanus_crispus/) und [Löffler](/especie/platalea_leucorodia/) brüten
+      hier, und die Zeit der Zugvögel reicht von März bis November.
+
+
+      Säugetiere sind weniger zahlreich, aber durchaus vertreten: [Wildschweine](/especie/sus_scrofa/),
+      [Fischotter](/especie/lutra_lutra/), Hermeline, Mauswiesel, Igel und Bisamratten.
+      [Wölfe](/especie/canis_lupus/) leben dauerhaft in allen drei Teilgebieten. Ende des Frühjahrs und Anfang
+      des Herbstes ziehen zudem große Schwärme von Fledermäusen durch.
+    history: >-
+      Anfang des zwanzigsten Jahrhunderts leerte die Mode der Federn und Vogelbälge das Delta. Zwischen 1903
+      und 1910 verließen mehr als 100.000 Vogelbälge Astrachan, darunter Tausende Paare von Schwänen und
+      Pelikanen. Weiße Reiher, Löffler, Sichler und Höckerschwan wären beinahe aus der Gegend verschwunden.
+
+
+      Der Ornithologe Wladimir Chlebnikow schlug 1913 die Gründung eines Schutzgebiets vor. Im selben Jahr
+      wurde in einer Lagune des Deltas einer der letzten Lotosbestände entdeckt. 1919 brachte eine
+      wissenschaftliche Kommission der Universität Astrachan das Reservat auf den Weg, mit Chlebnikow als
+      erstem Direktor, und 1927 erhielt es staatlichen Rang.
+
+
+      Seither ist das Gebiet mit dem Delta selbst gewachsen. Der sinkende Spiegel des Kaspischen Meeres und
+      das Vorrücken des Landes haben die anfänglichen 23.000 Hektar fast verdreifacht. Heute ist das Reservat
+      in drei Teilgebiete gegliedert.
+  it:
+    intro: >-
+      Qui il Volga si divide in una trama d'acqua e di terra dove i canali cambiano il ritmo del paesaggio.
+      Prima di perdersi nel Caspio, il fiume si apre in rami, canali e isole di sedimento e forma il più
+      grande delta interno d'Europa. La riserva ne protegge la parte bassa, un mondo d'acqua dolce che
+      l'UNESCO riconosce come riserva della biosfera dal 1984.
+    landscape: >-
+      Le isole sono separate da una moltitudine di corsi d'acqua. Per quanto sembrino piatte, vi si
+      distinguono gli argini naturali delle rive, antichi rami abbandonati e conche poco profonde che qui
+      chiamano ilmen. Alcuni laghi durano tutto l'anno, altri compaiono solo in certe stagioni. Verso il mare
+      si trovano i kultuk, baie di basso fondale che fanno da transizione tra il delta e il fronte deltizio, e
+      oltre le acque basse del Caspio.
+
+
+      La vegetazione disegna fasce. I boschi ripariali sono di salice bianco, Salix alba, e di Salix triandra.
+      Tra gli arbusti crescono la tamerice, il rovo bluastro e le carici. Le distese aperte sono il regno
+      della cannuccia di palude e della tifa a foglie strette, e nelle acque sempre sommerse emergono piante
+      radicate sul fondo.
+
+
+      Il loto, Nelumbo nucifera, è la grande sorpresa: una pianta dei climi caldi che in questo delta
+      raggiunge il limite settentrionale del suo areale. Negli anni Trenta occupava 3,5 ettari; negli anni
+      Ottanta copriva diverse migliaia di ettari all'interno della riserva della biosfera.
+    wildlife: >-
+      L'acqua bassa e la vegetazione abbondante sostengono decine di specie di pesci. Vi vivono la carpa
+      selvatica, l'abramide, la vobla, il luccio, la sandra e il persico, oltre a storioni come il beluga.
+
+
+      Gli uccelli sono la grande ricchezza del delta. Ne sono state registrate 283 specie, 99 delle quali
+      nidificano nella riserva. Negli inverni miti le sue zone umide ospitano fino a 750.000 uccelli
+      acquatici. Vi si riproducono il [pellicano riccio](/especie/pelecanus_crispus/) e la
+      [spatola](/especie/platalea_leucorodia/), e la stagione dei migratori va da marzo a novembre.
+
+
+      I mammiferi sono meno numerosi, ma ben presenti: [cinghiali](/especie/sus_scrofa/),
+      [lontre](/especie/lutra_lutra/), ermellini, donnole, ricci e topi muschiati. I
+      [lupi](/especie/canis_lupus/) vivono stabilmente in tutti e tre i settori della riserva. A fine
+      primavera e all'inizio dell'autunno passano inoltre grandi migrazioni di pipistrelli.
+    history: >-
+      All'inizio del Novecento la moda delle piume e delle pelli d'uccello svuotò il delta. Tra il 1903 e il
+      1910 uscirono da Astrachan' più di 100.000 pelli di uccelli, tra cui migliaia di coppie di cigni e
+      pellicani. Aironi bianchi, spatola, mignattaio e cigno reale arrivarono a un passo dalla scomparsa nella
+      zona.
+
+
+      L'ornitologo Vladimir Chlebnikov propose nel 1913 di creare una riserva. Quello stesso anno in una
+      laguna del delta fu individuata una delle ultime stazioni di loto. Nel 1919 una commissione scientifica
+      dell'università di Astrachan' avviò la riserva, con Chlebnikov come primo direttore, e nel 1927 essa
+      ottenne il rango statale.
+
+
+      Da allora il territorio è cresciuto insieme al delta stesso. L'abbassamento del livello del Caspio e
+      l'avanzata della terraferma verso il mare hanno quasi triplicato i 23.000 ettari iniziali della riserva,
+      oggi divisa in tre settori.
+  pt:
+    intro: >-
+      Aqui o Volga reparte-se numa trama de água e terra onde os canais mudam o ritmo da paisagem. Antes de se
+      perder no Cáspio, o rio abre-se em braços, canais e ilhas de sedimento e forma o maior delta interior da
+      Europa. A reserva protege a sua parte baixa, um mundo de água doce que a UNESCO reconhece como reserva
+      da biosfera desde 1984.
+    landscape: >-
+      As ilhas estão separadas por uma multidão de cursos de água. Por muito planas que pareçam, distinguem-se
+      nelas os diques naturais das margens, antigos braços abandonados e depressões pouco profundas a que aqui
+      chamam ilmeni. Há lagos que duram todo o ano e outros que surgem por temporadas. Do lado do mar ficam os
+      kultuks, baías de pouco fundo que fazem a transição entre o delta e a frente deltaica, e mais além as
+      águas baixas do Cáspio.
+
+
+      A vegetação desenha faixas. As matas ribeirinhas são de salgueiro-branco, Salix alba, e de Salix
+      triandra. Entre os matos crescem a tamargueira, a silva-azulada e os cárices. Nas extensões abertas
+      dominam o caniço e a tabua de folha estreita, e nas águas sempre inundadas emergem plantas enraizadas no
+      fundo.
+
+
+      O lótus, Nelumbo nucifera, é a grande surpresa: uma planta de climas quentes que atinge neste delta o
+      limite norte da sua distribuição. Nos anos trinta ocupava 3,5 hectares; nos anos oitenta cobria vários
+      milhares de hectares dentro da reserva da biosfera.
+    wildlife: >-
+      A água pouco profunda e a vegetação abundante sustentam dezenas de espécies de peixes. Vivem aqui a
+      carpa selvagem, a brema, a vobla, o lúcio, a lucioperca e a perca, e também esturjões como o beluga.
+
+
+      As aves são a grande riqueza do delta. Registaram-se 283 espécies, das quais 99 nidificam na reserva.
+      Nos invernos suaves, as suas zonas húmidas acolhem até 750.000 aves aquáticas. Criam aqui o
+      [pelicano-crespo](/especie/pelecanus_crispus/) e o [colhereiro](/especie/platalea_leucorodia/), e a
+      época das migradoras estende-se de março a novembro.
+
+
+      Os mamíferos são menos numerosos, mas estão bem presentes: [javalis](/especie/sus_scrofa/),
+      [lontras](/especie/lutra_lutra/), arminhos, doninhas, ouriços e ratos-almiscarados. Os
+      [lobos](/especie/canis_lupus/) vivem em permanência nos três setores da reserva. No final da primavera e
+      no início do outono passam ainda grandes migrações de morcegos.
+    history: >-
+      No início do século XX a moda das penas e das peles de ave esvaziou o delta. Entre 1903 e 1910 saíram de
+      Astracã mais de 100.000 peles de aves, entre elas milhares de casais de cisnes e pelicanos. As garças
+      brancas, o colhereiro, o íbis-preto e o cisne-mudo estiveram muito perto de desaparecer da zona.
+
+
+      O ornitólogo Vladimir Khlebnikov propôs em 1913 criar uma reserva. Nesse mesmo ano localizou-se numa
+      lagoa do delta uma das últimas manchas de lótus. Em 1919 uma comissão científica da universidade de
+      Astracã pôs a reserva em marcha, com Khlebnikov como primeiro diretor, e em 1927 recebeu estatuto
+      estatal.
+
+
+      Desde então o território cresceu com o próprio delta. A descida do nível do Cáspio e o avanço da terra
+      firme para o mar quase triplicaram os 23.000 hectares iniciais da reserva, hoje repartida em três
+      setores.
+fuentes:
+  - url: https://www.unesco.org/en/mab/astrakhanskiy?hub=66369
+    titulo: Astrakhanskiy — UNESCO
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:%D0%90%D0%B2%D0%B0%D0%BD%D0%B4%D0%B5%D0%BB%D1%8C%D1%82%D0%B0_%D0%92%D0%BE%D0%BB%D0%B3%D0%B8.jpg
+    autor: Wladimir1470
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

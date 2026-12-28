@@ -1,0 +1,394 @@
+id: schwabbrunnen-ascher
+estado_editorial: valoracion-revisada
+nombre:
+  es: Schwabbrünnen-Äscher
+  en: Schwabbrünnen-Äscher
+  fr: Schwabbrünnen-Äscher
+  de: Schwabbrünnen-Äscher
+  it: Schwabbrünnen-Äscher
+  pt: Schwabbrünnen-Äscher
+nombre_original: Schwabbrünnen/Äscher
+alias:
+  - Schwabbrünnen-Äscher
+  - Schwabbruennen-Aescher
+paises:
+  - LI
+region:
+  es: Eschen, Planken y Schaan, Liechtenstein
+  en: Eschen, Planken and Schaan, Liechtenstein
+  fr: Eschen, Planken et Schaan, Liechtenstein
+  de: Eschen, Planken und Schaan, Liechtenstein
+  it: Eschen, Planken e Schaan, Liechtenstein
+  pt: Eschen, Planken e Schaan, Listenstaine
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: way/543644903
+  nombre_en_la_fuente: Naturschutzgebiet Schwabbrünnen/Äscher
+  capa: capas/osm/schwabbrunnen-ascher.geojson
+habitats:
+  - wetland
+designaciones:
+  - natural_reserve
+especies:
+  - triturus_alpestris
+valoracion: 3
+enlaces_referencia:
+  - titulo: Amt für Umwelt
+    url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/wald-natur-landschaft/schutzgebiete/naturschutzgebiete_in_liechtenstein.pdf
+  - titulo: 'Amt für Umwelt: seguimiento'
+    url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/publikationen/natur-und-landschaft/arten_monitoringkonzept-liechtenstein-schlussfassung-2020.pdf#page=14
+  - titulo: llv.li · 2002
+    url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/publikationen/naturkindliche-forschung/b20-amphibien_2002.pdf#page=87
+resumen:
+  es: Reserva de turbera baja con manantiales, estanques, arroyos, zanjas y bosque.
+  en: A fen reserve with springs, ponds, streams, ditches and woodland.
+  fr: Réserve de bas-marais avec sources, étangs, ruisseaux, fossés et bois.
+  de: Flachmoor-Schutzgebiet mit Quellen, Teichen, Bächen, Gräben und Wald.
+  it: Riserva di torbiera bassa con sorgenti, stagni, ruscelli, fossi e bosco.
+  pt: Reserva de turfeira baixa com nascentes, lagoas, ribeiros, valas e bosque.
+unico:
+  es: Sus surgencias reúnen en una turbera baja aguas, superficies minerales y bosque.
+  en: Its springs bring water, mineral surfaces and woodland together in one fen.
+  fr: Ses sources réunissent dans un même bas-marais eaux, surfaces minérales et forêt.
+  de: Seine Quellen vereinen Wasser, Mineralflächen und Wald in einem Flachmoor.
+  it: Le sue sorgenti riuniscono in un'unica torbiera bassa acque, superfici minerali e bosco.
+  pt: As suas nascentes reúnem numa turfeira baixa águas, superfícies minerais e bosque.
+texto:
+  es:
+    intro: >-
+      Schwabbrünnen-Äscher empieza donde brota el agua y se entiende siguiendo sus caminos. El agua que baja
+      por la ladera empapa el terreno, asoma en manantiales y sigue por arroyos y zanjas. A su alrededor, una
+      turbera baja de Liechtenstein reúne en poco espacio ambientes muy distintos. Lo que queda es el resto de
+      un paisaje de humedales que en otro tiempo se extendía entre Schaan y Feldkirch.
+    landscape: >-
+      La reserva ocupa 56 hectáreas y es una turbera de ladera atravesada por el agua. El nivel freático está
+      alto y se alimenta sobre todo de la que llega desde la pendiente. Eso la separa del Ruggeller Riet, el
+      otro gran humedal protegido del país, donde dominan los prados de Molinia.
+
+
+      En el mapa de 1977 predominaban las praderas de Schoenus, unas ciperáceas de matas apretadas, seguidas
+      de los prados de Molinia; en 2009 parte de las primeras había dado paso a los segundos. Hay además
+      estanques, arroyos, zanjas y bosque.
+
+
+      El rasgo más singular está en los puntos donde el agua sale cargada de cal. Al aflorar, parte de esa cal
+      se deposita y forma superficies de piedra porosa, la toba. Son una rareza en Liechtenstein y muestran a
+      simple vista de dónde viene el agua que mantiene viva la turbera.
+    wildlife: >-
+      En la reserva se ha registrado Coenagrion mercuriale, un pequeño caballito del diablo ligado a
+      corrientes lentas, según una cita publicada en 1987. Sus larvas se desarrollan, entre otros lugares, en
+      las filtraciones de las turberas calcáreas. La Unión Europea lo protege en su Directiva de Hábitats y en
+      los países vecinos se considera en peligro crítico.
+
+
+      Los prados húmedos acogen una buena población de Coenonympha oedippus, una mariposa que depende de
+      determinadas comunidades de plantas de turbera. Viven aquí también la lagartija de turbera, en una
+      población aislada fuera de la montaña, y pequeños caracoles de pocos milímetros que necesitan terreno
+      siempre húmedo.
+
+
+      Entre las plantas figura Schoenus ferrugineus. El Utricularia minor, una pequeña planta acuática que
+      captura diminutos animales, y la orquídea de pantano Orchis palustris solo se conocían aquí en todo
+      Liechtenstein según un inventario botánico de 2003. Las acompañan el lirio de Siberia, el trébol de agua
+      y las droseras, también carnívoras.
+    history: >-
+      En 1961, Schwabbrünnen-Äscher se convirtió en la primera reserva natural de Liechtenstein. En 1977 se
+      cartografiaron sus comunidades vegetales, y repetir el trabajo entre 2009 y 2011 permitió ver qué había
+      cambiado. La superficie de turbera baja había pasado de 36,5 a 33,2 hectáreas: los márgenes se habían
+      cubierto de árboles y arbustos, se habían excavado estanques y una antigua pradera se había repoblado
+      con árboles.
+
+
+      También habían avanzado las varas de oro, plantas americanas que forman masas densas y dejan sin luz a
+      las demás. En parcelas de seguimiento, su cobertura media subió del 10 al 70 % entre 1994 y 2002. La
+      falta de siega y las alteraciones del agua les abren paso.
+
+
+      Por eso un humedal como este necesita cuidados: segar, contener el avance del bosque y mantener el agua
+      en su sitio. A finales de 2024 la reserva se incorporó a la red Esmeralda del Convenio de Berna, pensada
+      para proteger especies y hábitats amenazados y unir espacios en toda Europa.
+  en:
+    intro: >-
+      Schwabbrünnen-Äscher begins where water wells up, and you understand it by following its paths. Water
+      coming down the slope soaks the ground, surfaces in springs and runs on through streams and ditches.
+      Around it, a Liechtenstein fen packs very different habitats into a small space. What remains is a
+      remnant of a wetland landscape that once stretched between Schaan and Feldkirch.
+    landscape: >-
+      The reserve covers 56 hectares and is a slope fen with water flowing through it. The water table is high
+      and fed mainly by what arrives from the hillside. That sets it apart from Ruggeller Riet, the country's
+      other large protected wetland, where Molinia meadows dominate.
+
+
+      On the 1977 map, Schoenus swards, made of tight tufts of sedge-family plants, predominated, followed by
+      Molinia meadows; by 2009 part of the former had given way to the latter. There are also ponds, streams,
+      ditches and woodland.
+
+
+      The most singular feature lies where the water emerges loaded with lime. As it surfaces, some of that
+      lime settles and forms sheets of porous stone, known as tufa. They are a rarity in Liechtenstein and
+      show at a glance where the water that keeps the fen alive comes from.
+    wildlife: >-
+      Coenagrion mercuriale, a small damselfly tied to slow currents, has been recorded in the reserve,
+      according to a record published in 1987. Its larvae develop, among other places, in the seepages of
+      lime-rich fens. The European Union protects it under its Habitats Directive, and it is considered
+      critically endangered in neighbouring countries.
+
+
+      The wet meadows hold a good population of Coenonympha oedippus, a butterfly that depends on particular
+      fen plant communities. The viviparous lizard lives here too, in an isolated population away from the
+      mountains, as do tiny snails only a few millimetres long that need permanently moist ground.
+
+
+      The plants include Schoenus ferrugineus. According to a 2003 botanical inventory, Utricularia minor, a
+      small water plant that traps minute animals, and the marsh orchid Orchis palustris were known nowhere
+      else in Liechtenstein. With them grow Siberian iris, bogbean and sundews, which are carnivorous too.
+    history: >-
+      In 1961 Schwabbrünnen-Äscher became Liechtenstein's first nature reserve. Its plant communities were
+      mapped in 1977, and repeating the work between 2009 and 2011 showed what had changed. The fen area had
+      shrunk from 36.5 to 33.2 hectares: trees and shrubs had spread over the margins, ponds had been dug and
+      a former meadow had been planted with trees.
+
+
+      Goldenrods had also advanced, American plants that form dense stands and rob others of light. On
+      monitoring plots their average cover rose from 10 to 70% between 1994 and 2002. Lack of mowing and
+      disturbance to the water open the way for them.
+
+
+      That is why a wetland like this needs care: mowing, holding back the advance of woodland and keeping the
+      water where it belongs. At the end of 2024 the reserve joined the Emerald Network of the Bern
+      Convention, designed to protect threatened species and habitats and to link sites across Europe.
+  fr:
+    intro: >-
+      Schwabbrünnen-Äscher commence là où l'eau jaillit et se comprend en suivant ses chemins. L'eau qui
+      descend du versant imbibe le terrain, affleure en sources puis file par des ruisseaux et des fossés.
+      Autour d'elle, un bas-marais du Liechtenstein rassemble sur peu d'espace des milieux très différents.
+      C'est le reste d'un paysage de marais qui s'étendait autrefois entre Schaan et Feldkirch.
+    landscape: >-
+      La réserve couvre 56 hectares et forme un marais de pente traversé par l'eau. La nappe est haute et
+      alimentée surtout par ce qui arrive du versant. C'est ce qui la distingue du Ruggeller Riet, l'autre
+      grande zone humide protégée du pays, où dominent les prairies à molinie.
+
+
+      Sur la carte de 1977 prédominaient les pelouses à Schoenus, des cypéracées en touffes serrées, devant
+      les prairies à molinie ; en 2009, une partie des premières avait cédé la place aux secondes. On trouve
+      aussi des étangs, des ruisseaux, des fossés et des bois.
+
+
+      Le trait le plus singulier se voit là où l'eau sort chargée de calcaire. En affleurant, une partie de ce
+      calcaire se dépose et forme des surfaces de pierre poreuse, le tuf. Rares au Liechtenstein, elles
+      montrent d'un coup d'œil d'où vient l'eau qui fait vivre le marais.
+    wildlife: >-
+      Coenagrion mercuriale, une petite demoiselle liée aux courants lents, a été signalé dans la réserve,
+      d'après une mention publiée en 1987. Ses larves se développent notamment dans les suintements des marais
+      calcaires. L'Union européenne le protège par sa directive Habitats, et il est considéré en danger
+      critique dans les pays voisins.
+
+
+      Les prés humides abritent une belle population de Coenonympha oedippus, un papillon qui dépend de
+      certaines communautés végétales de marais. Le lézard vivipare vit aussi ici, en une population isolée
+      hors de la montagne, de même que de minuscules escargots de quelques millimètres qui ont besoin d'un sol
+      toujours humide.
+
+
+      Parmi les plantes figure Schoenus ferrugineus. Selon un inventaire botanique de 2003, Utricularia minor,
+      une petite plante aquatique qui capture des animaux minuscules, et l'orchis des marais Orchis palustris
+      n'étaient connus nulle part ailleurs au Liechtenstein. Ils côtoient l'iris de Sibérie, le trèfle d'eau
+      et les droséras, carnivores elles aussi.
+    history: >-
+      En 1961, Schwabbrünnen-Äscher est devenue la première réserve naturelle du Liechtenstein. Ses
+      communautés végétales ont été cartographiées en 1977, et la reprise du travail entre 2009 et 2011 a
+      montré ce qui avait changé. La surface du bas-marais était passée de 36,5 à 33,2 hectares : arbres et
+      buissons avaient gagné les bordures, des étangs avaient été creusés et une ancienne prairie avait été
+      boisée.
+
+
+      Les verges d'or avaient aussi progressé, des plantes américaines qui forment des massifs denses et
+      privent les autres de lumière. Sur des placettes de suivi, leur recouvrement moyen est passé de 10 à 70
+      % entre 1994 et 2002. L'absence de fauche et les perturbations de l'eau leur ouvrent la voie.
+
+
+      Voilà pourquoi un tel marais demande des soins : faucher, contenir l'avancée de la forêt et maintenir
+      l'eau à sa place. Fin 2024, la réserve a rejoint le réseau Émeraude de la Convention de Berne, conçu
+      pour protéger les espèces et les habitats menacés et relier des sites à travers l'Europe.
+  de:
+    intro: >-
+      Schwabbrünnen-Äscher beginnt dort, wo Wasser hervorquillt, und erschließt sich, wenn man seinen Wegen
+      folgt. Das Wasser vom Hang durchtränkt den Boden, tritt in Quellen zutage und fließt in Bächen und
+      Gräben weiter. Um es herum vereint ein Liechtensteiner Flachmoor auf kleinem Raum sehr unterschiedliche
+      Lebensräume. Es ist der Rest einer Riedlandschaft, die sich einst zwischen Schaan und Feldkirch
+      ausdehnte.
+    landscape: >-
+      Das Schutzgebiet umfasst 56 Hektar und ist ein durchströmtes Hangmoor. Der Grundwasserspiegel liegt hoch
+      und wird vor allem von Hangwasser gespeist. Das unterscheidet es vom Ruggeller Riet, dem anderen großen
+      geschützten Feuchtgebiet des Landes, in dem die Pfeifengraswiesen vorherrschen.
+
+
+      Auf der Karte von 1977 herrschten die Kopfbinsenrieder mit ihren dichten Horsten von Riedgrasgewächsen
+      vor, gefolgt von den Pfeifengraswiesen; bis 2009 war ein Teil der ersteren in letztere übergegangen.
+      Dazu kommen Weiher, Bäche, Gräben und Wald.
+
+
+      Die größte Besonderheit zeigt sich dort, wo das Wasser kalkreich austritt. Beim Austritt setzt sich ein
+      Teil des Kalks ab und bildet Flächen aus porösem Gestein, den Kalksinter. Sie sind in Liechtenstein eine
+      Seltenheit und zeigen auf einen Blick, woher das Wasser kommt, das das Moor am Leben hält.
+    wildlife: >-
+      Im Gebiet wurde die Helm-Azurjungfer, Coenagrion mercuriale, nachgewiesen, eine kleine Libelle langsam
+      fließender Gewässer; der Nachweis wurde 1987 veröffentlicht. Ihre Larven entwickeln sich unter anderem
+      in den Sickerstellen der Kalkmoore. Die Europäische Union schützt sie durch die FFH-Richtlinie, und in
+      den Nachbarländern gilt sie als vom Aussterben bedroht.
+
+
+      Die Feuchtwiesen beherbergen ein gutes Vorkommen des Moorwiesenvögelchens, Coenonympha oedippus, eines
+      Falters, der auf bestimmte Pflanzengesellschaften des Flachmoors angewiesen ist. Auch die Bergeidechse
+      lebt hier, in einem isolierten Vorkommen abseits des Berggebiets, ebenso winzige Schnecken von wenigen
+      Millimetern, die stets feuchten Boden brauchen.
+
+
+      Zu den Pflanzen zählt Schoenus ferrugineus. Laut einer botanischen Bestandsaufnahme von 2003 waren der
+      Kleine Wasserschlauch, Utricularia minor, eine kleine Wasserpflanze, die winzige Tiere fängt, und das
+      Sumpf-Knabenkraut, Orchis palustris, in Liechtenstein nur von hier bekannt. Daneben wachsen Sibirische
+      Schwertlilie, Fieberklee und Sonnentau, ebenfalls ein Tierfänger.
+    history: >-
+      1961 wurde Schwabbrünnen-Äscher zum ersten Naturschutzgebiet Liechtensteins. 1977 wurden seine
+      Pflanzengesellschaften kartiert, und die Wiederholung zwischen 2009 und 2011 zeigte, was sich verändert
+      hatte. Die Flachmoorfläche war von 36,5 auf 33,2 Hektar geschrumpft: Gehölze hatten sich an den Rändern
+      ausgebreitet, Weiher waren ausgehoben und eine ehemalige Wiese aufgeforstet worden.
+
+
+      Auch die Goldruten waren vorgerückt, amerikanische Pflanzen, die dichte Bestände bilden und anderen das
+      Licht nehmen. Auf Probeflächen stieg ihr mittlerer Deckungsgrad zwischen 1994 und 2002 von 10 auf 70 %.
+      Fehlende Mahd und ein gestörter Wasserhaushalt ebnen ihnen den Weg.
+
+
+      Darum braucht ein solches Moor Pflege: mähen, den vordringenden Wald zurückhalten und das Wasser dort
+      halten, wo es hingehört. Ende 2024 wurde das Gebiet in das Smaragd-Netzwerk der Berner Konvention
+      aufgenommen, das bedrohte Arten und Lebensräume schützen und Gebiete in ganz Europa verbinden soll.
+  it:
+    intro: >-
+      Schwabbrünnen-Äscher comincia dove sgorga l'acqua e si capisce seguendone le vie. L'acqua che scende dal
+      versante impregna il terreno, affiora nelle sorgenti e prosegue in ruscelli e fossi. Attorno a essa una
+      torbiera bassa del Liechtenstein riunisce in poco spazio ambienti molto diversi. È ciò che resta di un
+      paesaggio di zone umide che un tempo si estendeva tra Schaan e Feldkirch.
+    landscape: >-
+      La riserva occupa 56 ettari ed è una torbiera di versante attraversata dall'acqua. La falda è alta e
+      alimentata soprattutto da ciò che arriva dal pendio. Questo la distingue dal Ruggeller Riet, l'altra
+      grande zona umida protetta del paese, dove dominano i prati a Molinia.
+
+
+      Nella carta del 1977 prevalevano le cotiche a Schoenus, ciperacee in cespi fitti, seguite dai prati a
+      Molinia; nel 2009 una parte delle prime aveva lasciato il posto ai secondi. Ci sono anche stagni,
+      ruscelli, fossi e bosco.
+
+
+      Il tratto più singolare si trova dove l'acqua esce carica di calcare. Affiorando, parte di quel calcare
+      si deposita e forma superfici di pietra porosa, il travertino. Sono una rarità nel Liechtenstein e
+      mostrano a colpo d'occhio da dove viene l'acqua che tiene viva la torbiera.
+    wildlife: >-
+      Nella riserva è stata registrata Coenagrion mercuriale, una piccola damigella legata alle correnti
+      lente, secondo una segnalazione pubblicata nel 1987. Le sue larve si sviluppano, tra l'altro, negli
+      stillicidi delle torbiere calcaree. L'Unione Europea la protegge con la direttiva Habitat ed è
+      considerata in pericolo critico nei paesi vicini.
+
+
+      I prati umidi ospitano una buona popolazione di Coenonympha oedippus, una farfalla che dipende da
+      determinate comunità vegetali di torbiera. Vive qui anche la lucertola vivipara, in una popolazione
+      isolata fuori dalla montagna, insieme a minuscole chiocciole di pochi millimetri che hanno bisogno di
+      terreno sempre umido.
+
+
+      Tra le piante figura Schoenus ferrugineus. Secondo un inventario botanico del 2003, Utricularia minor,
+      una piccola pianta acquatica che cattura animali minutissimi, e l'orchidea di palude Orchis palustris
+      non erano note altrove nel Liechtenstein. Crescono con loro l'iris siberiano, il trifoglio fibrino e le
+      drosere, anch'esse carnivore.
+    history: >-
+      Nel 1961 Schwabbrünnen-Äscher divenne la prima riserva naturale del Liechtenstein. Le sue comunità
+      vegetali furono cartografate nel 1977, e ripetere il lavoro tra il 2009 e il 2011 mostrò che cosa era
+      cambiato. La superficie di torbiera bassa era passata da 36,5 a 33,2 ettari: alberi e arbusti avevano
+      invaso i margini, erano stati scavati stagni e un vecchio prato era stato rimboschito.
+
+
+      Erano avanzate anche le verghe d'oro, piante americane che formano popolamenti fitti e tolgono luce alle
+      altre. Nelle parcelle di monitoraggio la loro copertura media salì dal 10 al 70% tra il 1994 e il 2002.
+      La mancanza di sfalcio e le alterazioni dell'acqua aprono loro la strada.
+
+
+      Per questo una torbiera così richiede cure: falciare, contenere l'avanzata del bosco e tenere l'acqua al
+      suo posto. Alla fine del 2024 la riserva è entrata nella rete Smeraldo della Convenzione di Berna,
+      pensata per proteggere specie e habitat minacciati e collegare aree in tutta Europa.
+  pt:
+    intro: >-
+      Schwabbrünnen-Äscher começa onde a água brota e entende-se seguindo os seus caminhos. A água que desce a
+      encosta ensopa o terreno, surge em nascentes e continua por ribeiros e valas. À sua volta, uma turfeira
+      baixa do Listenstaine reúne em pouco espaço ambientes muito diferentes. É o que resta de uma paisagem de
+      zonas húmidas que outrora se estendia entre Schaan e Feldkirch.
+    landscape: >-
+      A reserva ocupa 56 hectares e é uma turfeira de encosta atravessada pela água. O lençol freático está
+      alto e é alimentado sobretudo pelo que chega da vertente. Isso distingue-a do Ruggeller Riet, a outra
+      grande zona húmida protegida do país, onde dominam os prados de Molinia.
+
+
+      No mapa de 1977 predominavam os relvados de Schoenus, ciperáceas em tufos apertados, seguidos dos prados
+      de Molinia; em 2009 parte dos primeiros tinha dado lugar aos segundos. Há também charcos, ribeiros,
+      valas e bosque.
+
+
+      O traço mais singular está onde a água sai carregada de calcário. Ao aflorar, parte desse calcário
+      deposita-se e forma superfícies de pedra porosa, o tufo calcário. São uma raridade no Listenstaine e
+      mostram à vista desarmada de onde vem a água que mantém viva a turfeira.
+    wildlife: >-
+      Na reserva foi registada Coenagrion mercuriale, uma pequena libelinha ligada às correntes lentas,
+      segundo um registo publicado em 1987. As suas larvas desenvolvem-se, entre outros locais, nas
+      ressurgências das turfeiras calcárias. A União Europeia protege-a pela Diretiva Habitats e nos países
+      vizinhos é considerada criticamente em perigo.
+
+
+      Os prados húmidos acolhem uma boa população de Coenonympha oedippus, uma borboleta que depende de
+      determinadas comunidades vegetais de turfeira. Vive aqui também o lagarto-vivíparo, numa população
+      isolada fora da montanha, além de minúsculos caracóis de poucos milímetros que precisam de terreno
+      sempre húmido.
+
+
+      Entre as plantas figura Schoenus ferrugineus. Segundo um inventário botânico de 2003, Utricularia minor,
+      uma pequena planta aquática que captura animais diminutos, e a orquídea-dos-pântanos Orchis palustris
+      não eram conhecidas em mais nenhum sítio do Listenstaine. Acompanham-nas o lírio-da-sibéria, o
+      trevo-de-água e as dróseras, também carnívoras.
+    history: >-
+      Em 1961, Schwabbrünnen-Äscher tornou-se a primeira reserva natural do Listenstaine. As suas comunidades
+      vegetais foram cartografadas em 1977, e repetir o trabalho entre 2009 e 2011 mostrou o que tinha mudado.
+      A área de turfeira baixa passara de 36,5 para 33,2 hectares: árvores e arbustos tinham ocupado as
+      margens, tinham sido escavados charcos e um antigo prado fora arborizado.
+
+
+      Também tinham avançado as varas-de-ouro, plantas americanas que formam manchas densas e roubam a luz às
+      outras. Em parcelas de monitorização, a sua cobertura média subiu de 10 para 70 % entre 1994 e 2002. A
+      falta de ceifa e as alterações da água abrem-lhes caminho.
+
+
+      Por isso uma turfeira assim precisa de cuidados: ceifar, conter o avanço do bosque e manter a água no
+      seu lugar. No final de 2024 a reserva passou a integrar a rede Esmeralda da Convenção de Berna, pensada
+      para proteger espécies e habitats ameaçados e ligar áreas em toda a Europa.
+fuentes:
+  - url: https://www.llv.li/de/medienmitteilungen/schwabbruennen-ascher-und-ruggeller-riet-offiziell-als-smaragdgebiete-anerkannt
+    titulo: Smaragdgebiete Liechtensteins
+    fecha_consulta: '2026-12-27'
+  - url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/publikationen/naturkindliche-forschung/sonderband_magerstandorte_band29.pdf#page=67
+    titulo: Magerstandorte Liechtensteins
+    fecha_consulta: '2026-12-27'
+  - url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/wald-natur-landschaft/schutzgebiete/naturschutzgebiete_in_liechtenstein.pdf#page=2
+    titulo: Amt für Umwelt · naturschutzgebiete_in_liechtenstein.pdf
+    fecha_consulta: '2026-12-27'
+  - url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/publikationen/naturkindliche-forschung/sonderband_magerstandorte_band29.pdf#page=66
+    titulo: llv.li · sonderband_magerstandorte_band29.pdf
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Schaan_-_Swisstopo_colour_aerial_photograph_295872.tif
+    autor: Federal Office of Topography swisstopo
+    licencia: Attribution-Swisstopo
+    url_licencia: https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices
+    fecha_descarga: '2026-12-27'

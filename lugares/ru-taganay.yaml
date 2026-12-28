@@ -1,0 +1,421 @@
+id: ru-taganay
+estado_editorial: valoracion-revisada
+nombre:
+  es: Parque Nacional Taganay
+  en: Taganay National Park
+  fr: Parc national Taganaï
+  de: Nationalpark Taganai
+  it: Parco nazionale Taganaj
+  pt: Parque Nacional Taganay
+nombre_original: Таганай
+alias:
+  - Taganay
+paises:
+  - RU
+region:
+  es: Cheliábinsk, Rusia
+  en: Chelyabinsk, Russia
+  fr: Tcheliabinsk, Russie
+  de: Oblast Tscheljabinsk, Russland
+  it: Čeljabinsk, Russia
+  pt: Cheliabinsk, Rússia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/6774976
+  nombre_en_la_fuente: Национальный парк «Таганай»
+  capa: capas/osm/ru-taganay.geojson
+habitats:
+  - river_corridor
+  - wetland
+  - mature_forest
+designaciones:
+  - national_park
+especies:
+  - martes_martes
+  - tetrao_urogallus
+  - ursus_arctos
+  - alces_alces
+  - canis_lupus
+  - lynx_lynx
+  - lutra_lutra
+  - pteromys_volans
+  - ciconia_nigra
+  - pandion_haliaetus
+  - haliaeetus_albicilla
+  - bubo_bubo
+  - salmo_trutta
+  - aquila_chrysaetos
+  - falco_peregrinus
+  - sciurus_vulgaris
+  - sus_scrofa
+  - tetrao_tetrix
+  - bubo_scandiacus
+valoracion: 3
+enlaces_referencia:
+  - titulo: 'Parque Taganay: hidrología'
+    url: https://www.taganay.org/node/12855?language=ru
+  - titulo: 'Parque Taganay: fauna'
+    url: https://taganay.org/animals
+resumen:
+  es: >-
+    Parque nacional atravesado por la divisoria entre las cuencas del Volga y del Obi, con fauna europea y
+    siberiana.
+  en: >-
+    A national park crossed by the watershed between the Volga and Ob basins, with European and Siberian
+    wildlife.
+  fr: >-
+    Un parc national traversé par la ligne de partage des eaux entre les bassins de la Volga et de l'Ob, à la
+    faune européenne et sibérienne.
+  de: >-
+    Nationalpark, den die Wasserscheide zwischen Wolga- und Ob-Einzugsgebiet durchquert, mit europäischer und
+    sibirischer Tierwelt.
+  it: >-
+    Parco nazionale attraversato dallo spartiacque tra i bacini del Volga e dell'Ob, con fauna europea e
+    siberiana.
+  pt: >-
+    Parque nacional atravessado pela linha de separação das águas entre as bacias do Volga e do Ob, com fauna
+    europeia e siberiana.
+unico:
+  es: La divisoria cruza el parque y reparte sus aguas entre el mar Caspio y el Ártico.
+  en: The watershed crosses the park, sending its waters to the Caspian Sea or the Arctic.
+  fr: La ligne de partage des eaux traverse le parc et répartit l'eau entre la Caspienne et l'Arctique.
+  de: Die Wasserscheide durchquert den Park und lenkt das Wasser ins Kaspische Meer oder in die Arktis.
+  it: Lo spartiacque attraversa il parco e divide le acque tra il Caspio e l'Artico.
+  pt: A linha de separação das águas atravessa o parque e reparte a água entre o Cáspio e o Ártico.
+texto:
+  es:
+    intro: >-
+      En Taganay, dos gotas que caen muy cerca pueden acabar en mares distintos. Una viaja por el sistema del
+      Volga y el Kama hasta el Caspio; la otra entra en la cuenca del Obi y el Irtish y sigue hacia el Ártico.
+      La línea que las separa recorre los cordales de este parque de los Urales meridionales, entre bosque,
+      roca y turbera.
+    landscape: >-
+      Nueve cordales se suceden en dirección norte-sur. El mayor, Bolshoi Taganay, mide 26 kilómetros y
+      culmina en la Kruglitsa, a 1.177,8 metros, el punto más alto del parque. Las cimas principales están
+      hechas de cuarcitas y esquistos cristalinos, nacidos de sedimentos de un mar muy antiguo que el calor y
+      la presión transformaron y que los movimientos de la Tierra plegaron y levantaron.
+
+
+      Donde la roca se rompe aparecen los campos de bloques. El Gran Río de Piedra, como se llama el mayor, se
+      extiende 6 kilómetros, con entre 100 y 200 metros de ancho.
+
+
+      El bosque cubre cerca del 93 % del parque. En las laderas crece la taiga oscura, con viburno, serbal y
+      madreselva en el sotobosque. Más arriba los árboles se achaparran: abedules retorcidos, matas de enebro,
+      pequeños abetos y alerces entre las piedras, y después tundra.
+
+
+      El paso del agua entre las dos cuencas puede ser muy discreto. En algunos tramos la divisoria es un
+      collado granítico tan suave, de hasta 2,5 kilómetros, que apenas se nota. Cuando llueve se convierte en
+      una ciénaga y los regueros escapan hacia lados opuestos. El Bolshoi Kialim, de 46 kilómetros, lleva su
+      agua hacia el norte; el Kusa y los dos Tesma, hacia el sur y el Caspio. Los ríos corren fríos, con
+      lechos de piedra y fuertes pendientes, y ni en julio superan los 14 a 16 grados. En una depresión del
+      noreste se extiende el Gran pantano de musgo, de 36 kilómetros cuadrados.
+    wildlife: >-
+      Aquí se cruzan Europa y Siberia. De un lado llegan la [marta europea](/especie/martes_martes/), el visón
+      europeo, el cárabo común y el pito verde; del otro, la comadreja siberiana, la ardilla listada siberiana
+      y el zorzal dorado. La mezcla no acaba ahí: a los animales de bosque, como el
+      [urogallo](/especie/tetrao_urogallus/) y el [oso pardo](/especie/ursus_arctos/), se suman habitantes de
+      espacios abiertos, como el hámster y la perdiz pardilla.
+
+
+      Entre los mamíferos están el [alce](/especie/alces_alces/), el [lobo](/especie/canis_lupus/), el [lince
+      boreal](/especie/lynx_lynx/), la [nutria](/especie/lutra_lutra/) y la [ardilla voladora
+      siberiana](/especie/pteromys_volans/). Entre las aves escasas figuran la [cigüeña
+      negra](/especie/ciconia_nigra/), el [águila pescadora](/especie/pandion_haliaetus/), el [pigargo
+      europeo](/especie/haliaeetus_albicilla/) y el [búho real](/especie/bubo_bubo/). En las cabeceras vive la
+      [trucha común](/especie/salmo_trutta/).
+
+
+      El invierno trae visitantes del norte. En sus correrías llegan el búho nival, el escribano nival, el
+      camachuelo y el piquituerto, mientras resisten en el lugar el ampelis, el urogallo, los carboneros y los
+      pícidos. La temperatura puede bajar hasta 50 grados bajo cero y la primavera desata crecidas desde
+      mediados de abril hasta finales de mayo.
+    history: >-
+      El parque nacional se creó el 5 de marzo de 1991 y protege 568 kilómetros cuadrados. Su geología atrajo
+      mucho antes la atención: la variedad de cuarcita con destellos llamada aventurina se usó como piedra
+      ornamental en los siglos XVIII y XIX. El inventario del parque reúne 127 minerales y 749 especies de
+      plantas vasculares, con endemismos de los Urales y supervivientes de otras épocas.
+  en:
+    intro: >-
+      In Taganay, two drops that fall very close together can end up in different seas. One travels through
+      the Volga and Kama system to the Caspian; the other enters the Ob and Irtysh basin and carries on
+      towards the Arctic. The line that separates them runs along the ridges of this park in the Southern
+      Urals, between forest, rock and peat bog.
+    landscape: >-
+      Nine ridges follow one another from north to south. The largest, Bolshoy Taganay, is 26 kilometres long
+      and peaks at Kruglitsa, at 1,177.8 metres, the highest point of the park. The main summits are made of
+      quartzites and crystalline schists, born of the sediments of a very ancient sea that heat and pressure
+      transformed and that movements of the Earth folded and raised.
+
+
+      Where rock breaks apart, block fields appear. The Great Stone River, as the largest is called, extends
+      for 6 kilometres and is between 100 and 200 metres wide.
+
+
+      Forest covers about 93 % of the park. On the slopes grows dark taiga, with guelder rose, rowan and
+      honeysuckle in the understorey. Higher up the trees become stunted: twisted birches, juniper cushions,
+      small firs and larches among the stones, and then tundra.
+
+
+      The passage from one basin to the other can be very discreet. In places the divide is a granite saddle
+      so gentle, up to 2.5 kilometres long, that it is barely noticeable. When it rains it turns into a bog
+      and the trickles escape in opposite directions. The Bolshoy Kialim, 46 kilometres long, takes its water
+      north; the Kusa and the two Tesma rivers, south towards the Caspian. The rivers run cold, over stony
+      beds with steep gradients, and even in July stay below 14 to 16 degrees. In a hollow in the north-east
+      lies the Great Moss Bog, covering 36 square kilometres.
+    wildlife: >-
+      Europe and Siberia meet here. From one side come the [European pine marten](/especie/martes_martes/),
+      the European mink, the tawny owl and the green woodpecker; from the other, the Siberian weasel, the
+      Siberian chipmunk and White's thrush. The mixture does not end there: forest animals such as the
+      [capercaillie](/especie/tetrao_urogallus/) and the [brown bear](/especie/ursus_arctos/) are joined by
+      open-country dwellers such as the hamster and the grey partridge.
+
+
+      The mammals include [elk](/especie/alces_alces/), [wolf](/especie/canis_lupus/), [Eurasian
+      lynx](/especie/lynx_lynx/), [otter](/especie/lutra_lutra/) and the [Siberian flying
+      squirrel](/especie/pteromys_volans/). Among the scarce birds are the [black
+      stork](/especie/ciconia_nigra/), [osprey](/especie/pandion_haliaetus/), [white-tailed
+      eagle](/especie/haliaeetus_albicilla/) and [eagle owl](/especie/bubo_bubo/). [Brown
+      trout](/especie/salmo_trutta/) live in the headwaters.
+
+
+      Winter brings visitors from the north. Wandering snowy owls, snow buntings, bullfinches and crossbills
+      arrive, while waxwings, capercaillie, tits and woodpeckers winter here. Temperatures can fall to 50
+      degrees below zero, and spring floods run from mid-April to late May.
+    history: >-
+      The national park was created on 5 March 1991 and protects 568 square kilometres. Its geology drew
+      attention long before: a glittering variety of quartzite called aventurine was used as an ornamental
+      stone in the eighteenth and nineteenth centuries. The park inventory lists 127 minerals and 749 species
+      of vascular plants, with Ural endemics and survivors from other ages.
+  fr:
+    intro: >-
+      À Taganay, deux gouttes tombées tout près l'une de l'autre peuvent finir dans des mers différentes.
+      L'une voyage par le système de la Volga et de la Kama jusqu'à la Caspienne ; l'autre entre dans le
+      bassin de l'Ob et de l'Irtych et poursuit vers l'Arctique. La ligne qui les sépare court sur les crêtes
+      de ce parc de l'Oural méridional, entre forêt, roche et tourbière.
+    landscape: >-
+      Neuf crêtes se succèdent du nord au sud. La plus grande, le Bolchoï Taganay, mesure 26 kilomètres et
+      culmine à la Kruglitsa, à 1 177,8 mètres, point le plus haut du parc. Les principaux sommets sont faits
+      de quartzites et de schistes cristallins, nés des sédiments d'une mer très ancienne, transformés par la
+      chaleur et la pression, puis plissés et soulevés par les mouvements de la Terre.
+
+
+      Là où la roche se brise apparaissent les champs de blocs. La Grande Rivière de pierres, comme on appelle
+      le plus vaste, s'étire sur 6 kilomètres, avec une largeur de 100 à 200 mètres.
+
+
+      La forêt couvre près de 93 % du parc. Sur les pentes pousse la taïga sombre, avec viorne, sorbier et
+      chèvrefeuille en sous-bois. Plus haut, les arbres se rabougrissent : bouleaux tordus, coussins de
+      genévrier, petits sapins et mélèzes parmi les pierres, puis la toundra.
+
+
+      Le passage d'un bassin à l'autre peut être très discret. Par endroits, la ligne de partage est un col
+      granitique si doux, long de 2,5 kilomètres au plus, qu'on le remarque à peine. Quand il pleut, il
+      devient un marécage et les filets d'eau s'échappent dans des directions opposées. Le Bolchoï Kialim,
+      long de 46 kilomètres, emporte son eau vers le nord ; la Kusa et les deux Tesma vers le sud et la
+      Caspienne. Les rivières coulent froides, sur des lits de pierres en forte pente, et même en juillet
+      restent sous 14 à 16 degrés. Dans une dépression du nord-est s'étend le Grand marais à mousses, de 36
+      kilomètres carrés.
+    wildlife: >-
+      L'Europe et la Sibérie se croisent ici. D'un côté arrivent la [martre des
+      pins](/especie/martes_martes/), le vison d'Europe, la chouette hulotte et le pic vert ; de l'autre, le
+      vison de Sibérie, le tamia de Sibérie et la grive dorée. Le mélange ne s'arrête pas là : aux animaux de
+      forêt, comme le [grand tétras](/especie/tetrao_urogallus/) et l'[ours brun](/especie/ursus_arctos/),
+      s'ajoutent des habitants des milieux ouverts, comme le hamster et la perdrix grise.
+
+
+      Parmi les mammifères figurent l'[élan](/especie/alces_alces/), le [loup](/especie/canis_lupus/), le
+      [lynx boréal](/especie/lynx_lynx/), la [loutre](/especie/lutra_lutra/) et l'[écureuil volant de
+      Sibérie](/especie/pteromys_volans/). Parmi les oiseaux rares, la [cigogne
+      noire](/especie/ciconia_nigra/), le [balbuzard pêcheur](/especie/pandion_haliaetus/), le [pygargue à
+      queue blanche](/especie/haliaeetus_albicilla/) et le [grand-duc](/especie/bubo_bubo/). La [truite
+      commune](/especie/salmo_trutta/) vit dans les têtes de rivière.
+
+
+      L'hiver amène des visiteurs du nord. Au gré de leurs errances arrivent le harfang, le bruant des neiges,
+      le bouvreuil et le bec-croisé, tandis que le jaseur, le grand tétras, les mésanges et les pics hivernent
+      sur place. La température peut descendre à 50 degrés sous zéro, et les crues de printemps durent de la
+      mi-avril à la fin mai.
+    history: >-
+      Le parc national a été créé le 5 mars 1991 et protège 568 kilomètres carrés. Sa géologie avait attiré
+      l'attention bien avant : une variété de quartzite scintillante, l'aventurine, servit de pierre
+      d'ornement aux XVIIIe et XIXe siècles. L'inventaire du parc réunit 127 minéraux et 749 espèces de
+      plantes vasculaires, avec des endémiques de l'Oural et des rescapées d'autres époques.
+  de:
+    intro: >-
+      In Taganay können zwei Tropfen, die dicht nebeneinander fallen, in verschiedenen Meeren enden. Der eine
+      wandert durch das System von Wolga und Kama ins Kaspische Meer, der andere gelangt ins Einzugsgebiet von
+      Ob und Irtysch und zieht weiter zur Arktis. Die Linie, die sie trennt, verläuft über die Bergketten
+      dieses Parks im Südural, zwischen Wald, Fels und Moor.
+    landscape: >-
+      Neun Bergketten folgen einander in Nord-Süd-Richtung. Die größte, der Bolschoi Taganay, ist 26 Kilometer
+      lang und gipfelt in der Kruglitsa auf 1.177,8 Metern, dem höchsten Punkt des Parks. Die wichtigsten
+      Gipfel bestehen aus Quarziten und kristallinen Schiefern. Sie entstanden aus Ablagerungen eines sehr
+      alten Meeres, die Hitze und Druck umwandelten und Erdbewegungen falteten und hoben.
+
+
+      Wo der Fels zerbricht, entstehen Blockfelder. Der Große Steinfluss, wie das größte heißt, zieht sich 6
+      Kilometer weit und ist 100 bis 200 Meter breit.
+
+
+      Wald bedeckt rund 93 % des Parks. An den Hängen wächst dunkle Taiga mit Schneeball, Vogelbeere und
+      Heckenkirsche im Unterwuchs. Weiter oben werden die Bäume niedrig: krumme Birken, Wacholderpolster,
+      kleine Tannen und Lärchen zwischen den Steinen, danach Tundra.
+
+
+      Der Übergang von einem Einzugsgebiet ins andere kann sehr unauffällig sein. Stellenweise ist die
+      Wasserscheide ein so sanfter Granitsattel, bis zu 2,5 Kilometer lang, dass man sie kaum bemerkt. Bei
+      Regen wird er zum Sumpf, und die Rinnsale entweichen in entgegengesetzte Richtungen. Der 46 Kilometer
+      lange Bolschoi Kialim führt sein Wasser nach Norden, die Kusa und die beiden Tesma nach Süden zum
+      Kaspischen Meer. Die Flüsse fließen kalt über steinige, steile Betten und bleiben selbst im Juli unter
+      14 bis 16 Grad. In einer Senke im Nordosten liegt das Große Moosmoor mit 36 Quadratkilometern.
+    wildlife: >-
+      Hier treffen sich Europa und Sibirien. Von der einen Seite kommen [Baummarder](/especie/martes_martes/),
+      Europäischer Nerz, Waldkauz und Grünspecht, von der anderen Feuerwiesel, Sibirisches Streifenhörnchen
+      und Erddrossel. Die Mischung geht weiter: Zu Waldtieren wie [Auerhuhn](/especie/tetrao_urogallus/) und
+      [Braunbär](/especie/ursus_arctos/) kommen Bewohner offener Flächen wie Hamster und Rebhuhn.
+
+
+      Zu den Säugetieren gehören [Elch](/especie/alces_alces/), [Wolf](/especie/canis_lupus/),
+      [Luchs](/especie/lynx_lynx/), [Fischotter](/especie/lutra_lutra/) und das
+      [Gleithörnchen](/especie/pteromys_volans/). Zu den seltenen Vögeln zählen
+      [Schwarzstorch](/especie/ciconia_nigra/), [Fischadler](/especie/pandion_haliaetus/),
+      [Seeadler](/especie/haliaeetus_albicilla/) und [Uhu](/especie/bubo_bubo/). In den Oberläufen lebt die
+      [Bachforelle](/especie/salmo_trutta/).
+
+
+      Der Winter bringt Gäste aus dem Norden. Auf ihren Wanderungen erscheinen Schnee-Eule, Schneeammer,
+      Gimpel und Kreuzschnabel, während Seidenschwanz, Auerhuhn, Meisen und Spechte hier überwintern. Die
+      Temperatur kann auf 50 Grad unter null sinken, und das Frühjahrshochwasser dauert von Mitte April bis
+      Ende Mai.
+    history: >-
+      Der Nationalpark wurde am 5. März 1991 gegründet und schützt 568 Quadratkilometer. Seine Geologie weckte
+      schon viel früher Interesse: Eine glitzernde Quarzitvarietät namens Aventurin diente im achtzehnten und
+      neunzehnten Jahrhundert als Schmuckstein. Das Verzeichnis des Parks umfasst 127 Minerale und 749 Arten
+      von Gefäßpflanzen, darunter Endemiten des Urals und Überlebende anderer Zeitalter.
+  it:
+    intro: >-
+      A Taganay due gocce cadute a brevissima distanza possono finire in mari diversi. Una viaggia nel sistema
+      del Volga e del Kama fino al Caspio; l'altra entra nel bacino dell'Ob e dell'Irtysh e prosegue verso
+      l'Artico. La linea che le separa corre sulle dorsali di questo parco degli Urali meridionali, tra bosco,
+      roccia e torbiera.
+    landscape: >-
+      Nove dorsali si succedono in direzione nord-sud. La maggiore, il Bolshoy Taganay, è lunga 26 chilometri
+      e culmina nella Kruglitsa, a 1.177,8 metri, il punto più alto del parco. Le cime principali sono fatte
+      di quarziti e scisti cristallini, nati dai sedimenti di un mare antichissimo, trasformati da calore e
+      pressione e poi piegati e sollevati dai movimenti della Terra.
+
+
+      Dove la roccia si rompe compaiono le pietraie. Il Grande Fiume di pietra, come si chiama la più vasta,
+      si estende per 6 chilometri, con una larghezza tra 100 e 200 metri.
+
+
+      Il bosco copre circa il 93 % del parco. Sui pendii cresce la taiga scura, con viburno, sorbo e
+      caprifoglio nel sottobosco. Più in alto gli alberi diventano nani: betulle contorte, cuscini di ginepro,
+      piccoli abeti e larici tra le pietre, e poi la tundra.
+
+
+      Il passaggio da un bacino all'altro può essere molto discreto. In alcuni tratti lo spartiacque è una
+      sella granitica così dolce, lunga fino a 2,5 chilometri, che si nota appena. Quando piove diventa un
+      acquitrino e i rivoli scappano in direzioni opposte. Il Bolshoy Kialim, lungo 46 chilometri, porta la
+      sua acqua a nord; il Kusa e i due Tesma a sud, verso il Caspio. I fiumi scorrono freddi, su letti
+      sassosi e ripidi, e neppure in luglio superano i 14-16 gradi. In una depressione a nord-est si estende
+      la Grande torbiera di muschio, di 36 chilometri quadrati.
+    wildlife: >-
+      Qui si incrociano Europa e Siberia. Da un lato arrivano la [martora](/especie/martes_martes/), il visone
+      europeo, l'allocco e il picchio verde; dall'altro la donnola siberiana, il tamia siberiano e il tordo
+      dorato. La mescolanza non finisce qui: agli animali di bosco, come il [gallo
+      cedrone](/especie/tetrao_urogallus/) e l'[orso bruno](/especie/ursus_arctos/), si aggiungono abitanti
+      degli spazi aperti, come il criceto e la starna.
+
+
+      Tra i mammiferi ci sono l'[alce](/especie/alces_alces/), il [lupo](/especie/canis_lupus/), la [lince
+      eurasiatica](/especie/lynx_lynx/), la [lontra](/especie/lutra_lutra/) e lo [scoiattolo volante
+      siberiano](/especie/pteromys_volans/). Tra gli uccelli scarsi figurano la [cicogna
+      nera](/especie/ciconia_nigra/), il [falco pescatore](/especie/pandion_haliaetus/), l'[aquila di
+      mare](/especie/haliaeetus_albicilla/) e il [gufo reale](/especie/bubo_bubo/). Nelle sorgenti dei fiumi
+      vive la [trota fario](/especie/salmo_trutta/).
+
+
+      L'inverno porta visitatori dal nord. Nei loro vagabondaggi arrivano il gufo delle nevi, lo zigolo delle
+      nevi, il ciuffolotto e il crociere, mentre beccofrusone, gallo cedrone, cince e picchi svernano sul
+      posto. La temperatura può scendere a 50 gradi sotto zero, e le piene di primavera durano da metà aprile
+      alla fine di maggio.
+    history: >-
+      Il parco nazionale fu istituito il 5 marzo 1991 e protegge 568 chilometri quadrati. La sua geologia
+      aveva attirato l'attenzione molto prima: una varietà scintillante di quarzite, l'avventurina, fu usata
+      come pietra ornamentale nei secoli XVIII e XIX. L'inventario del parco conta 127 minerali e 749 specie
+      di piante vascolari, con endemismi degli Urali e superstiti di altre epoche.
+  pt:
+    intro: >-
+      Em Taganay, duas gotas que caem muito perto uma da outra podem acabar em mares diferentes. Uma viaja
+      pelo sistema do Volga e do Kama até ao Cáspio; a outra entra na bacia do Ob e do Irtysh e segue para o
+      Ártico. A linha que as separa percorre as serras deste parque dos Urais Meridionais, entre floresta,
+      rocha e turfeira.
+    landscape: >-
+      Nove serras sucedem-se na direção norte-sul. A maior, o Bolshoi Taganay, mede 26 quilómetros e culmina
+      na Kruglitsa, a 1.177,8 metros, o ponto mais alto do parque. Os cumes principais são feitos de
+      quartzitos e xistos cristalinos, nascidos de sedimentos de um mar muito antigo, transformados pelo calor
+      e pela pressão e depois dobrados e erguidos pelos movimentos da Terra.
+
+
+      Onde a rocha se parte surgem os campos de blocos. O Grande Rio de Pedra, como se chama o maior,
+      estende-se por 6 quilómetros, com 100 a 200 metros de largura.
+
+
+      A floresta cobre cerca de 93 % do parque. Nas encostas cresce a taiga escura, com viburno, sorveira e
+      madressilva no sub-bosque. Mais acima as árvores ficam anãs: bétulas retorcidas, maciços de zimbro,
+      pequenos abetos e lariços entre as pedras, e depois tundra.
+
+
+      A passagem de uma bacia para a outra pode ser muito discreta. Em alguns troços a divisória é um colo
+      granítico tão suave, com até 2,5 quilómetros, que mal se nota. Quando chove transforma-se num pântano e
+      os fios de água escapam para lados opostos. O Bolshoi Kialim, com 46 quilómetros, leva a água para
+      norte; o Kusa e os dois Tesma, para sul e para o Cáspio. Os rios correm frios, sobre leitos pedregosos e
+      inclinados, e nem em julho ultrapassam os 14 a 16 graus. Numa depressão a nordeste estende-se o Grande
+      pântano de musgo, com 36 quilómetros quadrados.
+    wildlife: >-
+      Aqui cruzam-se a Europa e a Sibéria. De um lado chegam a [marta](/especie/martes_martes/), o
+      visão-europeu, a coruja-do-mato e o peto-verde; do outro, a doninha-siberiana, o esquilo-listado
+      siberiano e o tordo-dourado. A mistura não acaba aí: aos animais de floresta, como o
+      [tetraz-grande](/especie/tetrao_urogallus/) e o [urso-pardo](/especie/ursus_arctos/), juntam-se
+      habitantes de espaços abertos, como o hamster e a perdiz-cinzenta.
+
+
+      Entre os mamíferos estão o [alce](/especie/alces_alces/), o [lobo](/especie/canis_lupus/), o
+      [lince-euroasiático](/especie/lynx_lynx/), a [lontra](/especie/lutra_lutra/) e o
+      [esquilo-voador-siberiano](/especie/pteromys_volans/). Entre as aves escassas contam-se a
+      [cegonha-preta](/especie/ciconia_nigra/), a [águia-pesqueira](/especie/pandion_haliaetus/), o
+      [pigargo-europeu](/especie/haliaeetus_albicilla/) e o [bufo-real](/especie/bubo_bubo/). Nas cabeceiras
+      vive a [truta-comum](/especie/salmo_trutta/).
+
+
+      O inverno traz visitantes do norte. Nas suas deambulações chegam a coruja-das-neves, a
+      escrevedeira-das-neves, o dom-fafe e o cruza-bico, enquanto o tagarela, o tetraz, os chapins e os
+      pica-paus passam ali o inverno. A temperatura pode descer aos 50 graus negativos e as cheias da
+      primavera duram de meados de abril ao fim de maio.
+    history: >-
+      O parque nacional foi criado a 5 de março de 1991 e protege 568 quilómetros quadrados. A sua geologia já
+      tinha chamado a atenção muito antes: uma variedade cintilante de quartzito, a aventurina, foi usada como
+      pedra ornamental nos séculos XVIII e XIX. O inventário do parque reúne 127 minerais e 749 espécies de
+      plantas vasculares, com endemismos dos Urais e sobreviventes de outras épocas.
+fuentes:
+  - url: https://www.taganay.org/about
+    titulo: 'Parque Nacional Taganay: información general'
+    fecha_consulta: '2026-12-27'
+  - url: https://www.taganay.org/node/12855
+    titulo: 'Parque Nacional Taganay: hidrología'
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:TAGANAY_KAMENNAYA_REKA.JPG
+    autor: Иван Антонов
+    licencia: Public domain
+    url_licencia: https://creativecommons.org/publicdomain/mark/1.0/
+    fecha_descarga: '2026-12-27'

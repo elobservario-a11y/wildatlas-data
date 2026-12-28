@@ -1,0 +1,407 @@
+id: ge-tusheti
+estado_editorial: pendiente-de-revision
+nombre:
+  es: Áreas protegidas de Tusheti
+  en: Tusheti Protected Areas
+  fr: Aires protégées de Touchétie
+  de: Schutzgebiete Tuschetiens
+  it: Aree protette della Tushezia
+  pt: Áreas protegidas de Tusheti
+nombre_original: თუშეთი
+alias:
+  - Tusheti
+  - Tushetia
+paises:
+  - GE
+region:
+  es: Tusheti, Georgia
+  en: Tusheti, Georgia
+  fr: Touchétie, Géorgie
+  de: Tuschetien, Georgien
+  it: Tushezia, Georgia
+  pt: Tusheti, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/10034500,relation/10034501,relation/10034502
+  nombre_en_la_fuente: თუშეთის დაცული ტერიტორიები
+  capa: capas/osm/ge-tusheti.geojson
+habitats:
+  - high_mountain
+especies:
+  - rupicapra_rupicapra
+  - capra_aegagrus
+  - capreolus_capreolus
+  - cervus_elaphus
+  - sus_scrofa
+  - ursus_arctos
+  - lynx_lynx
+  - canis_lupus
+  - lutra_lutra
+  - gypaetus_barbatus
+  - aquila_chrysaetos
+  - gyps_fulvus
+  - tichodroma_muraria
+enlaces_referencia:
+  - titulo: APA · Tusheti
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=126
+  - titulo: Caucasus Nature Fund · 2024
+    url: https://www.caucasus-naturefund.org/wp-content/uploads/2025/05/Annual-Report_CNF_2024.pdf#page=10
+  - titulo: თუშეთის დაცული ტერიტორიები
+    url: https://www.georgianencyclopedia.ge/en/form_eng/960
+resumen:
+  es: Pinares, abedulares y rododendros en el Cáucaso georgiano.
+  en: Pine and birch woods with rhododendrons in the Georgian Caucasus.
+  fr: Pinèdes, boulaies et rhododendrons dans le Caucase géorgien.
+  de: Kiefern- und Birkenwälder mit Rhododendren im georgischen Kaukasus.
+  it: Pinete, betulle e rododendri nel Caucaso georgiano.
+  pt: Pinhais, bétulas e rododendros no Cáucaso georgiano.
+unico:
+  es: Laderas, roquedos y matorrales de montaña acogen especies propias del Cáucaso.
+  en: Slopes, crags and mountain shrubland shelter species characteristic of the Caucasus.
+  fr: Versants, rochers et fourrés d'altitude abritent des espèces caractéristiques du Caucase.
+  de: Hänge, Felsen und Gebirgsgebüsch bieten typischen Arten des Kaukasus Lebensraum.
+  it: Versanti, rocce e arbusteti di montagna ospitano specie tipiche del Caucaso.
+  pt: Encostas, rochedos e matos de montanha abrigam espécies características do Cáucaso.
+texto:
+  es:
+    intro: >-
+      Tusheti es una montaña de bosques y roca, donde cada ambiente tiene sus propios habitantes. Entre las
+      crestas del Gran Cáucaso se abre una depresión recorrida por dos ríos, el Alazani de Pirikita y el
+      Alazani de Gometsari, y en torno a ellos se reparten pinares, abedulares, praderas y roquedos.
+
+
+      El conjunto protegido reúne una reserva natural estricta, un parque nacional y un paisaje protegido que
+      abarca los pueblos y las viviendas de verano de los pastores.
+    landscape: >-
+      La altitud ordena el paisaje. Los pinares de pino caucásico suben desde el fondo de los valles hasta
+      unos 2.000 o 2.200 metros. Después toman el relevo los abedulares, con abedules de Litvinov, de Radde y
+      verrugosos, algunos de troncos retorcidos. Por encima de los 2.300 metros aparecen densos matorrales de
+      rododendro caucásico, y el bosque termina hacia los 2.600.
+
+
+      Más arriba quedan las praderas subalpinas y alpinas, los canchales y las paredes de roca. Cumbres como
+      Danosmta, Komito y Diklosmta superan los 4.000 metros y conservan nieve todo el año. En la zona
+      subalpina hay lagos de origen glaciar.
+
+
+      La flora es muy rica: se han citado más de un millar de especies de plantas, y unas 230 son endémicas
+      del Cáucaso. Algunas solo se conocen en Georgia, como el acónito de Tusheti, el rosal silvestre de
+      Tusheti o el ranúnculo de Tebulo. En el sotobosque de los pinares vive también la linnea, una pequeña
+      planta más propia de latitudes del norte.
+    wildlife: >-
+      El tur oriental, una cabra montés propia del Cáucaso, se mueve por las pendientes rocosas, sobre todo
+      por encima de los 3.000 metros. El [rebeco](/especie/rupicapra_rupicapra/) frecuenta el límite entre las
+      praderas y los rododendros, y la [cabra bezoar](/especie/capra_aegagrus/) encuentra refugio en los
+      roquedos. En el bosque vive el [corzo](/especie/capreolus_capreolus/), mientras el [ciervo
+      rojo](/especie/cervus_elaphus/) es más escaso. El [jabalí](/especie/sus_scrofa/) llega con regularidad
+      desde el vecino Daguestán.
+
+
+      Entre los carnívoros figuran el [oso pardo](/especie/ursus_arctos/), el [lince](/especie/lynx_lynx/), el
+      [lobo](/especie/canis_lupus/), el zorro y las martas. La [nutria](/especie/lutra_lutra/) también está
+      registrada, ligada a unos ríos ricos en trucha, un pez que además se somete a seguimiento en el conjunto
+      protegido.
+
+
+      El gallo lira del Cáucaso vive entre rododendrales y abedulares, y el perdigallo del Cáucaso ocupa las
+      laderas altas. En los cortados inaccesibles hay [quebrantahuesos](/especie/gypaetus_barbatus/), [águila
+      real](/especie/aquila_chrysaetos/) y [buitre leonado](/especie/gyps_fulvus/). El
+      [treparriscos](/especie/tichodroma_muraria/), el piquituerto y el mirlo acuático completan una comunidad
+      de aves muy variada.
+    history: >-
+      Estas montañas tienen habitantes desde finales de la Edad del Bronce. Sus torres de piedra pizarrosa
+      recuerdan que la región fue durante siglos un puesto avanzado en la frontera nororiental de Georgia.
+
+
+      La otra gran herencia es el pastoreo. Los tush han alternado los pastos altos en verano con las tierras
+      cálidas y bajas en invierno. A mediados del siglo XVI, el rey Levan de Kajetia les entregó el valle de
+      Alvani como pasto invernal, y desde comienzos del siglo XIX surgieron allí sus aldeas de residencia
+      estable. De las ovejas salen el queso guda y la lana con la que las mujeres tush tejen calcetines,
+      alfombras y fieltros, decorados con motivos propios y teñidos con tintes naturales.
+  en:
+    intro: >-
+      Tusheti is a mountain land of forest and rock, where each habitat has its own residents. Between the
+      ridges of the Greater Caucasus lies a depression drained by two rivers, the Pirikita Alazani and the
+      Gometsari Alazani, and around them spread pine woods, birch woods, meadows and crags.
+
+
+      The protected complex brings together a strict nature reserve, a national park and a protected landscape
+      that takes in the villages and the shepherds' summer dwellings.
+    landscape: >-
+      Altitude arranges the scenery. Forests of Caucasian pine climb from the valley floors to about 2,000 or
+      2,200 metres. Birch woods then take over, with Litvinov's, Radde's and silver birch, some with twisted
+      trunks. Above 2,300 metres come dense thickets of Caucasian rhododendron, and the forest ends at around
+      2,600.
+
+
+      Higher still are subalpine and alpine meadows, scree and rock walls. Summits such as Danosmta, Komito
+      and Diklosmta rise above 4,000 metres and keep their snow all year. The subalpine zone holds lakes of
+      glacial origin.
+
+
+      The flora is very rich: more than a thousand plant species have been recorded, and about 230 are endemic
+      to the Caucasus. Some are known only from Georgia, such as the Tushetian monkshood, the Tushetian
+      sweetbriar or the Tebulo buttercup. The undergrowth of the pine woods also shelters twinflower, a small
+      plant more typical of northern latitudes.
+    wildlife: >-
+      The East Caucasian tur, a mountain goat of the Caucasus, moves across the rocky slopes, above all over
+      3,000 metres. The [chamois](/especie/rupicapra_rupicapra/) frequents the edge between meadows and
+      rhododendrons, and the [wild goat](/especie/capra_aegagrus/) finds refuge among the crags. The forest is
+      home to the [roe deer](/especie/capreolus_capreolus/), while the [red deer](/especie/cervus_elaphus/) is
+      scarcer. [Wild boar](/especie/sus_scrofa/) regularly arrive from neighbouring Dagestan.
+
+
+      Among the carnivores are the [brown bear](/especie/ursus_arctos/), the [lynx](/especie/lynx_lynx/), the
+      [wolf](/especie/canis_lupus/), the fox and martens. The [otter](/especie/lutra_lutra/) is also recorded,
+      tied to rivers rich in trout, a fish that is also monitored within the protected complex.
+
+
+      The Caucasian black grouse lives among rhododendrons and birches, and the Caucasian snowcock occupies
+      the high slopes. The inaccessible cliffs hold the [bearded vulture](/especie/gypaetus_barbatus/), the
+      [golden eagle](/especie/aquila_chrysaetos/) and the [griffon vulture](/especie/gyps_fulvus/). The
+      [wallcreeper](/especie/tichodroma_muraria/), the crossbill and the dipper round off a very varied bird
+      community.
+    history: >-
+      People have lived in these mountains since the late Bronze Age. Their towers of slate stone recall that
+      for centuries the region was an outpost on Georgia's north-eastern frontier.
+
+
+      The other great legacy is herding. The Tush have alternated high pastures in summer with warm lowlands
+      in winter. In the mid-sixteenth century King Levan of Kakheti granted them the Alvani valley as winter
+      grazing, and from the early nineteenth century their permanent villages grew up there. The sheep give
+      guda cheese and the wool with which Tush women make socks, carpets and felt, decorated with their own
+      motifs and coloured with natural dyes.
+  fr:
+    intro: >-
+      La Touchétie est une montagne de forêts et de rochers, où chaque milieu a ses propres habitants. Entre
+      les crêtes du Grand Caucase s'ouvre une dépression parcourue par deux rivières, l'Alazani de Pirikita et
+      l'Alazani de Gometsari, autour desquelles se répartissent pinèdes, boulaies, prairies et escarpements.
+
+
+      L'ensemble protégé réunit une réserve naturelle intégrale, un parc national et un paysage protégé qui
+      englobe les villages et les habitations d'été des bergers.
+    landscape: >-
+      L'altitude ordonne le paysage. Les forêts de pin du Caucase montent du fond des vallées jusqu'à environ
+      2 000 ou 2 200 mètres. Les boulaies prennent ensuite le relais, avec des bouleaux de Litvinov, de Radde
+      et verruqueux, certains aux troncs tortueux. Au-dessus de 2 300 mètres apparaissent d'épais fourrés de
+      rhododendron du Caucase, et la forêt s'arrête vers 2 600.
+
+
+      Plus haut viennent les prairies subalpines et alpines, les éboulis et les parois rocheuses. Des sommets
+      comme le Danosmta, le Komito et le Diklosmta dépassent 4 000 mètres et gardent leur neige toute l'année.
+      L'étage subalpin abrite des lacs d'origine glaciaire.
+
+
+      La flore est très riche : plus d'un millier d'espèces de plantes ont été recensées, dont quelque 230
+      endémiques du Caucase. Certaines ne sont connues qu'en Géorgie, comme l'aconit de Touchétie, l'églantier
+      de Touchétie ou la renoncule du Tébulo. Le sous-bois des pinèdes abrite aussi la linnée, petite plante
+      plutôt propre aux latitudes septentrionales.
+    wildlife: >-
+      Le tur du Caucase oriental, un bouquetin propre au Caucase, parcourt les pentes rocheuses, surtout
+      au-dessus de 3 000 mètres. Le [chamois](/especie/rupicapra_rupicapra/) fréquente la limite entre
+      prairies et rhododendrons, et la [chèvre égagre](/especie/capra_aegagrus/) trouve refuge dans les
+      rochers. La forêt abrite le [chevreuil](/especie/capreolus_capreolus/), tandis que le [cerf
+      élaphe](/especie/cervus_elaphus/) est plus rare. Le [sanglier](/especie/sus_scrofa/) arrive
+      régulièrement du Daghestan voisin.
+
+
+      Parmi les carnivores figurent l'[ours brun](/especie/ursus_arctos/), le [lynx](/especie/lynx_lynx/), le
+      [loup](/especie/canis_lupus/), le renard et les martes. La [loutre](/especie/lutra_lutra/) est également
+      signalée, liée à des rivières riches en truites, un poisson qui fait en outre l'objet d'un suivi dans
+      l'ensemble protégé.
+
+
+      Le tétras du Caucase vit parmi les rhododendrons et les bouleaux, et le tétraogalle du Caucase occupe
+      les hauts versants. Les falaises inaccessibles accueillent le [gypaète
+      barbu](/especie/gypaetus_barbatus/), l'[aigle royal](/especie/aquila_chrysaetos/) et le [vautour
+      fauve](/especie/gyps_fulvus/). Le [tichodrome échelette](/especie/tichodroma_muraria/), le bec-croisé et
+      le cincle plongeur complètent une communauté d'oiseaux très variée.
+    history: >-
+      Ces montagnes sont habitées depuis la fin de l'âge du bronze. Leurs tours de pierre schisteuse
+      rappellent que la région fut pendant des siècles un avant-poste à la frontière nord-est de la Géorgie.
+
+
+      L'autre grand héritage est le pastoralisme. Les Touches ont alterné les hauts pâturages en été et les
+      basses terres chaudes en hiver. Au milieu du XVIe siècle, le roi Levan de Kakhétie leur accorda la
+      vallée d'Alvani comme pâturage d'hiver, et à partir du début du XIXe siècle leurs villages permanents
+      s'y sont formés. Les brebis donnent le fromage guda et la laine avec laquelle les femmes touches
+      confectionnent chaussettes, tapis et feutres, ornés de motifs propres et colorés de teintures
+      naturelles.
+  de:
+    intro: >-
+      Tuschetien ist ein Bergland aus Wald und Fels, in dem jeder Lebensraum seine eigenen Bewohner hat.
+      Zwischen den Kämmen des Großen Kaukasus öffnet sich eine Senke mit zwei Flüssen, dem Pirikita-Alasani
+      und dem Gomezari-Alasani, um die sich Kiefernwälder, Birkenwälder, Wiesen und Felswände verteilen.
+
+
+      Der Schutzgebietskomplex vereint ein strenges Naturreservat, einen Nationalpark und eine geschützte
+      Landschaft, die die Dörfer und die Sommerbehausungen der Hirten umfasst.
+    landscape: >-
+      Die Höhe ordnet die Landschaft. Wälder aus Kaukasus-Kiefern steigen von den Talböden bis auf etwa 2.000
+      oder 2.200 Meter. Dann übernehmen Birkenwälder mit Litwinow-, Radde- und Hängebirken, manche mit krummen
+      Stämmen. Über 2.300 Metern folgen dichte Gebüsche des Kaukasus-Rhododendrons, und gegen 2.600 Meter
+      endet der Wald.
+
+
+      Noch höher liegen subalpine und alpine Wiesen, Schutthalden und Felswände. Gipfel wie Danosmta, Komito
+      und Diklosmta überragen 4.000 Meter und tragen das ganze Jahr Schnee. In der subalpinen Zone gibt es
+      Seen glazialen Ursprungs.
+
+
+      Die Flora ist sehr reich: Mehr als tausend Pflanzenarten wurden nachgewiesen, rund 230 davon sind im
+      Kaukasus endemisch. Manche kennt man nur aus Georgien, etwa den Tuschetischen Eisenhut, die Tuschetische
+      Wildrose oder den Tebulo-Hahnenfuß. Im Unterwuchs der Kiefernwälder wächst auch das Moosglöckchen, eine
+      kleine Pflanze, die eher für nördliche Breiten typisch ist.
+    wildlife: >-
+      Der Ostkaukasische Tur, ein Steinbock des Kaukasus, bewegt sich über die felsigen Hänge, vor allem
+      oberhalb von 3.000 Metern. Die [Gämse](/especie/rupicapra_rupicapra/) hält sich an der Grenze zwischen
+      Wiesen und Rhododendren auf, und die [Bezoarziege](/especie/capra_aegagrus/) findet Zuflucht in den
+      Felsen. Im Wald lebt das [Reh](/especie/capreolus_capreolus/), während der
+      [Rothirsch](/especie/cervus_elaphus/) seltener ist. [Wildschweine](/especie/sus_scrofa/) kommen
+      regelmäßig aus dem benachbarten Dagestan herüber.
+
+
+      Zu den Raubtieren gehören [Braunbär](/especie/ursus_arctos/), [Luchs](/especie/lynx_lynx/),
+      [Wolf](/especie/canis_lupus/), Fuchs und Marder. Auch der [Fischotter](/especie/lutra_lutra/) ist
+      nachgewiesen, gebunden an forellenreiche Flüsse; die Forelle wird im Schutzgebietskomplex zudem
+      überwacht.
+
+
+      Das Kaukasus-Birkhuhn lebt zwischen Rhododendren und Birken, das Kaukasus-Königshuhn besiedelt die hohen
+      Hänge. In den unzugänglichen Felswänden leben [Bartgeier](/especie/gypaetus_barbatus/),
+      [Steinadler](/especie/aquila_chrysaetos/) und [Gänsegeier](/especie/gyps_fulvus/).
+      [Mauerläufer](/especie/tichodroma_muraria/), Fichtenkreuzschnabel und Wasseramsel runden eine sehr
+      vielfältige Vogelwelt ab.
+    history: >-
+      Seit der späten Bronzezeit leben Menschen in diesen Bergen. Ihre Türme aus Schiefergestein erinnern
+      daran, dass die Region jahrhundertelang ein Vorposten an der Nordostgrenze Georgiens war.
+
+
+      Das zweite große Erbe ist die Weidewirtschaft. Die Tuschen wechselten zwischen hohen Weiden im Sommer
+      und warmem Tiefland im Winter. Mitte des sechzehnten Jahrhunderts überließ ihnen König Lewan von
+      Kachetien das Alwani-Tal als Winterweide, und seit dem frühen neunzehnten Jahrhundert entstanden dort
+      ihre festen Dörfer. Die Schafe liefern den Guda-Käse und die Wolle, aus der tuschische Frauen Socken,
+      Teppiche und Filzarbeiten fertigen, mit eigenen Mustern verziert und mit Naturfarben gefärbt.
+  it:
+    intro: >-
+      La Tuscezia è una montagna di boschi e roccia, dove ogni ambiente ha i propri abitanti. Tra le creste
+      del Grande Caucaso si apre una depressione percorsa da due fiumi, l'Alazani di Pirikita e l'Alazani di
+      Gometsari, attorno ai quali si distribuiscono pinete, betulleti, praterie e dirupi.
+
+
+      Il complesso protetto riunisce una riserva naturale integrale, un parco nazionale e un paesaggio
+      protetto che comprende i villaggi e le dimore estive dei pastori.
+    landscape: >-
+      L'altitudine ordina il paesaggio. Le foreste di pino del Caucaso salgono dal fondo delle valli fino a
+      circa 2.000 o 2.200 metri. Poi subentrano i betulleti, con betulle di Litvinov, di Radde e verrucose,
+      alcune dal tronco contorto. Oltre i 2.300 metri compaiono fitti arbusteti di rododendro del Caucaso, e
+      il bosco finisce intorno ai 2.600.
+
+
+      Più in alto restano le praterie subalpine e alpine, i ghiaioni e le pareti di roccia. Cime come
+      Danosmta, Komito e Diklosmta superano i 4.000 metri e conservano la neve tutto l'anno. Nella fascia
+      subalpina si trovano laghi di origine glaciale.
+
+
+      La flora è molto ricca: sono state segnalate più di mille specie di piante, e circa 230 sono endemiche
+      del Caucaso. Alcune si conoscono solo in Georgia, come l'aconito di Tuscezia, la rosa selvatica di
+      Tuscezia o il ranuncolo del Tebulo. Nel sottobosco delle pinete vive anche la linnea, una piccola pianta
+      più tipica delle latitudini settentrionali.
+    wildlife: >-
+      Il tur orientale, uno stambecco tipico del Caucaso, si muove sui pendii rocciosi, soprattutto oltre i
+      3.000 metri. Il [camoscio](/especie/rupicapra_rupicapra/) frequenta il limite tra praterie e rododendri,
+      e la [capra del bezoar](/especie/capra_aegagrus/) trova rifugio tra le rocce. Nel bosco vive il
+      [capriolo](/especie/capreolus_capreolus/), mentre il [cervo rosso](/especie/cervus_elaphus/) è più
+      scarso. Il [cinghiale](/especie/sus_scrofa/) arriva regolarmente dal vicino Daghestan.
+
+
+      Tra i carnivori figurano l'[orso bruno](/especie/ursus_arctos/), la [lince](/especie/lynx_lynx/), il
+      [lupo](/especie/canis_lupus/), la volpe e le martore. È segnalata anche la
+      [lontra](/especie/lutra_lutra/), legata a fiumi ricchi di trote, un pesce che inoltre è oggetto di
+      monitoraggio nel complesso protetto.
+
+
+      Il fagiano di monte del Caucaso vive tra rododendri e betulle, e il tetraogallo del Caucaso occupa i
+      versanti alti. Sulle pareti inaccessibili vivono il [gipeto](/especie/gypaetus_barbatus/), l'[aquila
+      reale](/especie/aquila_chrysaetos/) e il [grifone](/especie/gyps_fulvus/). Il [picchio
+      muraiolo](/especie/tichodroma_muraria/), il crociere e il merlo acquaiolo completano una comunità di
+      uccelli molto varia.
+    history: >-
+      Queste montagne sono abitate dalla fine dell'Età del bronzo. Le torri di pietra scistosa ricordano che
+      per secoli la regione fu un avamposto sulla frontiera nord-orientale della Georgia.
+
+
+      L'altra grande eredità è la pastorizia. I tush hanno alternato i pascoli alti d'estate con le pianure
+      calde d'inverno. A metà del XVI secolo il re Levan di Cachezia concesse loro la valle di Alvani come
+      pascolo invernale, e dall'inizio del XIX secolo vi sorsero i loro villaggi stabili. Dalle pecore vengono
+      il formaggio guda e la lana con cui le donne tush realizzano calze, tappeti e feltri, decorati con
+      motivi propri e tinti con colori naturali.
+  pt:
+    intro: >-
+      A Tushétia é uma montanha de florestas e rocha, onde cada ambiente tem os seus próprios habitantes.
+      Entre as cristas do Grande Cáucaso abre-se uma depressão percorrida por dois rios, o Alazani de Pirikita
+      e o Alazani de Gometsari, e à sua volta repartem-se pinhais, bosques de bétulas, prados e fragas.
+
+
+      O conjunto protegido reúne uma reserva natural integral, um parque nacional e uma paisagem protegida que
+      abrange as aldeias e as casas de verão dos pastores.
+    landscape: >-
+      A altitude ordena a paisagem. Os pinhais de pinheiro-do-cáucaso sobem desde o fundo dos vales até cerca
+      de 2.000 ou 2.200 metros. Depois sucedem-lhes os bosques de bétulas, com bétulas de Litvinov, de Radde e
+      verrucosas, algumas de troncos retorcidos. Acima dos 2.300 metros surgem densos matagais de
+      rododendro-do-cáucaso, e a floresta termina por volta dos 2.600.
+
+
+      Mais acima ficam os prados subalpinos e alpinos, as cascalheiras e as paredes de rocha. Cumes como o
+      Danosmta, o Komito e o Diklosmta ultrapassam os 4.000 metros e conservam neve todo o ano. Na zona
+      subalpina há lagos de origem glaciar.
+
+
+      A flora é muito rica: foram citadas mais de um milhar de espécies de plantas, e cerca de 230 são
+      endémicas do Cáucaso. Algumas só se conhecem na Geórgia, como o acónito da Tushétia, a roseira-brava da
+      Tushétia ou o ranúnculo de Tebulo. No sub-bosque dos pinhais vive também a linéia, uma pequena planta
+      mais própria das latitudes do norte.
+    wildlife: >-
+      O tur oriental, uma cabra-montês própria do Cáucaso, move-se pelas encostas rochosas, sobretudo acima
+      dos 3.000 metros. A [camurça](/especie/rupicapra_rupicapra/) frequenta o limite entre os prados e os
+      rododendros, e a [cabra-bezoar](/especie/capra_aegagrus/) encontra refúgio nas fragas. Na floresta vive
+      o [corço](/especie/capreolus_capreolus/), enquanto o [veado-vermelho](/especie/cervus_elaphus/) é mais
+      escasso. O [javali](/especie/sus_scrofa/) chega com regularidade do vizinho Daguestão.
+
+
+      Entre os carnívoros figuram o [urso-pardo](/especie/ursus_arctos/), o [lince](/especie/lynx_lynx/), o
+      [lobo](/especie/canis_lupus/), a raposa e as martas. A [lontra](/especie/lutra_lutra/) também está
+      registada, ligada a rios ricos em trutas, um peixe que além disso é acompanhado no conjunto protegido.
+
+
+      O galo-lira-do-cáucaso vive entre rododendros e bétulas, e o galo-da-neve-do-cáucaso ocupa as encostas
+      altas. Nas escarpas inacessíveis há [quebra-ossos](/especie/gypaetus_barbatus/),
+      [águia-real](/especie/aquila_chrysaetos/) e [grifo](/especie/gyps_fulvus/). A
+      [trepadeira-dos-muros](/especie/tichodroma_muraria/), o cruza-bico e o melro-d'água completam uma
+      comunidade de aves muito variada.
+    history: >-
+      Estas montanhas têm habitantes desde o final da Idade do Bronze. As suas torres de pedra xistosa
+      recordam que a região foi durante séculos um posto avançado na fronteira nordeste da Geórgia.
+
+
+      A outra grande herança é o pastoreio. Os tush alternaram as pastagens altas no verão com as terras
+      baixas e quentes no inverno. Em meados do século XVI, o rei Levan de Caquécia entregou-lhes o vale de
+      Alvani como pastagem de inverno, e desde o início do século XIX surgiram ali as suas aldeias
+      permanentes. Das ovelhas saem o queijo guda e a lã com que as mulheres tush fazem meias, tapetes e
+      feltros, decorados com motivos próprios e tingidos com corantes naturais.
+fuentes:
+  - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=126
+    titulo: Agencia de Áreas Protegidas de Georgia
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:268A5435.jpg
+    autor: Paata vardanashvili
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'

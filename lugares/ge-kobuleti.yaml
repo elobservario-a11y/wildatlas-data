@@ -1,0 +1,412 @@
+id: ge-kobuleti
+estado_editorial: valoracion-revisada
+nombre:
+  es: Áreas protegidas de Kobuleti
+  en: Kobuleti Protected Areas
+  fr: Aires protégées de Kobouléti
+  de: Schutzgebiete von Kobuleti
+  it: Aree protette di Kobuleti
+  pt: Áreas protegidas de Kobuleti
+nombre_original: ქობულეთი
+alias:
+  - Kobuleti
+paises:
+  - GE
+region:
+  es: Adjaria, Georgia
+  en: Adjara, Georgia
+  fr: Adjarie, Géorgie
+  de: Adscharien, Georgien
+  it: Agiara, Georgia
+  pt: Adjara, Geórgia
+ubicacion:
+  tipo: punto
+  fuente: osm
+  precision: aproximada
+  calidad: estimada
+  capa: capas/osm/puntos-osm.geojson
+contorno:
+  fuente: osm
+  id_externo: relation/17800957,relation/17800958
+  nombre_en_la_fuente: Kobuleti Protected Areas
+  capa: capas/osm/ge-kobuleti.geojson
+habitats:
+  - wetland
+especies:
+  - ciconia_nigra
+  - crex_crex
+  - alcedo_atthis
+  - circus_pygargus
+  - falco_naumanni
+  - lutra_lutra
+  - canis_aureus
+  - emys_orbicularis
+valoracion: 4
+enlaces_oficiales:
+  - titulo: APA · Kobuleti Managed Reserve
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=30
+  - titulo: APA · Kobuleti trails
+    url: https://apa.gov.ge/En/Tourism/TrailList?areaId=30&areaTypeId=2&tourismTypeId=2
+  - titulo: APA · Kobuleti and Kintrishi administration
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=62
+enlaces_referencia:
+  - titulo: APA · Kobuleti
+    url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
+  - titulo: UNESCO · bosques y humedales de la Cólquide
+    url: https://whc.unesco.org/en/list/1616
+resumen:
+  es: Turbera de lluvia y aves migratorias en la región de Kobuleti.
+  en: Rain-fed peatland and migratory birds in the Kobuleti area.
+  fr: Tourbière alimentée par la pluie et oiseaux migrateurs à Kobouléti.
+  de: Regenmoor und Zugvögel im Raum Kobuleti.
+  it: Torbiera alimentata dalla pioggia e uccelli migratori a Kobuleti.
+  pt: Turfeira de chuva e aves migratórias na região de Kobuleti.
+unico:
+  es: Ispani II es una turbera abombada alimentada por agua de lluvia.
+  en: Ispani II is a raised bog fed by rainwater.
+  fr: Ispani II est une tourbière bombée alimentée par les précipitations.
+  de: Ispani II ist ein aufgewölbtes Hochmoor, das vom Regen gespeist wird.
+  it: Ispani II è una torbiera bombata alimentata dall'acqua piovana.
+  pt: Ispani II é uma turfeira elevada alimentada pela água da chuva.
+observaciones:
+  es: El centro de visitantes, en Kobuleti, abre todos los días de 9:00 a 18:00.
+texto:
+  es:
+    intro: >-
+      Kobuleti invita a mirar de cerca un humedal poco común, donde la lluvia tiene un papel esencial. Sus
+      áreas protegidas, creadas en 1998, suman 782,7 hectáreas a solo 2 km del mar Negro y protegen las
+      turberas de esfagno Ispani I e Ispani II.
+
+
+      Figuran en el Convenio de Ramsar desde 1996 y forman parte del Patrimonio Mundial desde 2021.
+    landscape: >-
+      Ispani II es una turbera abombada de unas 250 hectáreas, con una amplia zona abierta rodeada por un
+      cinturón de alisos. Recibe el agua y los nutrientes solo de la lluvia, por lo que es ácida y pobre en
+      alimento.
+
+
+      Su rasgo excepcional es la percolación: el agua no escurre por la superficie, sino que atraviesa
+      verticalmente todo el cuerpo de turba. Por eso carece de los montículos y charcas habituales en otras
+      turberas. Fue la primera de este tipo identificada en el mundo.
+
+
+      La vegetación tiene pocas especies, pero muy singulares. Dominan los esfagnos, entre ellos uno que casi
+      ha desaparecido de las turberas del noroeste de Europa. Les acompañan la drosera de hoja redonda,
+      carices, el junco de pico blanco, el rododendro póntico, la azalea amarilla y un arándano del Cáucaso.
+
+
+      Muchas de estas plantas son de origen boreal y llegaron a la Cólquide durante las glaciaciones del
+      Cuaternario. En el clima templado y lluvioso de la costa comparten terreno con relictos mucho más
+      antiguos, como el rododendro póntico. La vecina Ispani I está muy degradada, aunque los especialistas
+      sospechan que también fue una turbera de percolación. El contraste entre ambas muestra hasta qué punto
+      este ecosistema depende de conservar su agua y su cubierta de musgos.
+    wildlife: >-
+      Las turberas y sus márgenes son importantes para las aves migratorias, sedentarias e invernantes. Se han
+      citado abejarucos, [martines pescadores](/especie/alcedo_atthis/), garcillas, ibis, [cigüeñas
+      negras](/especie/ciconia_nigra/), [aguiluchos cenizos](/especie/circus_pygargus/), [cernícalos
+      primilla](/especie/falco_naumanni/), avefrías, agachadizas reales y [guiones de
+      codornices](/especie/crex_crex/).
+
+
+      Entre los mamíferos están la [nutria](/especie/lutra_lutra/), considerada amenazada, el [chacal
+      dorado](/especie/canis_aureus/), el gato de la jungla y el tejón. El agua y la orilla acogen también al
+      [galápago europeo](/especie/emys_orbicularis/), sapos, ranas arborícolas, culebras de agua y lagartos.
+    visit: >-
+      La reserva gestionada tiene dos senderos fáciles de 1 kilómetro cada uno. El de Ispani 2 lleva hacia una
+      torre de observación junto a un canal, en 1 hora y 30 minutos. El circular del musgo blanco y la drosera
+      atraviesa la turbera en unas 2 horas.
+    history: >-
+      La turba guarda una crónica de varios milenios. Hace más de 5.400 años, la cuenca de Ispani era la
+      llanura de inundación de un río. Después fue un lago o laguna donde se extendieron los carrizos,
+      seguidos por alisedas abiertas y por carrizales que ardían con regularidad. La turbera de percolación
+      comenzó hace unos 1.000 años y desde entonces acumuló 4 metros de turba de esfagno, a un ritmo
+      excepcional de hasta 4 milímetros al año.
+
+
+      En el siglo 20, los canales de drenaje, la agricultura y el pastoreo dañaron parte del humedal. Tras
+      excluir el ganado en 2006, los bordes recuperaron con fuerza su cubierta de musgo.
+    before: El centro de visitantes, en Kobuleti, abre todos los días de 9:00 a 18:00.
+  en:
+    intro: >-
+      Kobuleti invites a close look at an unusual wetland where rain plays an essential part. Its protected
+      areas, established in 1998, cover 782.7 hectares only 2 km from the Black Sea and protect the sphagnum
+      bogs Ispani I and Ispani II.
+
+
+      They have been listed under the Ramsar Convention since 1996 and have been part of the World Heritage
+      since 2021.
+    landscape: >-
+      Ispani II is a domed bog of about 250 hectares, with a broad open area ringed by a belt of alders. It
+      receives water and nutrients from rain alone, so it is acidic and nutrient-poor.
+
+
+      Its exceptional feature is percolation: water does not run off across the surface but passes vertically
+      through the whole body of peat. It therefore lacks the hummocks and hollows common in other bogs. It was
+      the first of this type identified in the world.
+
+
+      The vegetation has few species, but very distinctive ones. Sphagnum mosses dominate, among them one that
+      has almost vanished from bogs in north-western Europe. With them grow round-leaved sundew, sedges, white
+      beak-sedge, Pontic rhododendron, yellow azalea and a Caucasian bilberry.
+
+
+      Many of these plants are of boreal origin and reached Colchis during the Quaternary glaciations. In the
+      mild, rainy climate of the coast they share the ground with far older relicts, such as Pontic
+      rhododendron. Neighbouring Ispani I is badly degraded, although specialists suspect that it too was once
+      a percolation bog. The contrast between the two shows how far this ecosystem depends on keeping its
+      water and its cover of mosses.
+    wildlife: >-
+      The bogs and their margins matter to migratory, resident and wintering birds. Records include
+      bee-eaters, [kingfishers](/especie/alcedo_atthis/), herons, ibises, [black
+      storks](/especie/ciconia_nigra/), [Montagu’s harriers](/especie/circus_pygargus/), [lesser
+      kestrels](/especie/falco_naumanni/), lapwings, great snipes and [corncrakes](/especie/crex_crex/).
+
+
+      Mammals include the [otter](/especie/lutra_lutra/), regarded as threatened, the [golden
+      jackal](/especie/canis_aureus/), the jungle cat and the badger. The water and banks also support the
+      [European pond turtle](/especie/emys_orbicularis/), toads, tree frogs, water snakes and lizards.
+    visit: >-
+      The managed reserve has two easy trails of 1 kilometre each. The Ispani 2 trail heads towards an
+      observation tower beside a canal and takes 1 hour and 30 minutes. The circular White Moss and Drosera
+      trail crosses the peatland in about 2 hours.
+    history: >-
+      The peat holds a chronicle several millennia long. More than 5,400 years ago, the Ispani basin was the
+      floodplain of a river. It then became a lake or lagoon where reeds spread, followed by open alder woods
+      and by reedbeds that burned regularly. The percolation bog began about 1,000 years ago and has since
+      built up 4 metres of sphagnum peat, at an exceptional rate of up to 4 millimetres a year.
+
+
+      In the 20th century, drainage channels, farming and grazing damaged part of the wetland. After cattle
+      were excluded in 2006, the margins strongly recovered their moss cover.
+    before: The visitor centre, in Kobuleti, opens every day from 9:00 to 18:00.
+  fr:
+    intro: >-
+      Kobuleti invite à observer de près une zone humide peu commune, où la pluie joue un rôle essentiel. Ses
+      aires protégées, créées en 1998, couvrent 782,7 hectares à seulement 2 km de la mer Noire et protègent
+      les tourbières à sphaignes Ispani I et Ispani II.
+
+
+      Elles sont inscrites à la convention de Ramsar depuis 1996 et font partie du patrimoine mondial depuis
+      2021.
+    landscape: >-
+      Ispani II est une tourbière bombée d’environ 250 hectares, avec une vaste partie ouverte entourée d’une
+      ceinture d’aulnes. Elle ne reçoit eau et nutriments que de la pluie, ce qui la rend acide et pauvre.
+
+
+      Son trait exceptionnel est la percolation : l’eau ne ruisselle pas en surface, mais traverse
+      verticalement tout le corps de tourbe. Elle n’a donc pas les buttes et les creux habituels des autres
+      tourbières. Ce fut la première de ce type identifiée au monde.
+
+
+      La végétation compte peu d’espèces, mais très singulières. Les sphaignes dominent, dont une qui a
+      presque disparu des tourbières du nord-ouest de l’Europe. Elles sont accompagnées du rossolis à feuilles
+      rondes, de laîches, du rhynchospore blanc, du rhododendron pontique, de l’azalée jaune et d’une myrtille
+      du Caucase.
+
+
+      Beaucoup de ces plantes sont d’origine boréale et sont arrivées en Colchide pendant les glaciations du
+      Quaternaire. Dans le climat doux et pluvieux de la côte, elles partagent le terrain avec des reliques
+      bien plus anciennes, comme le rhododendron pontique. La tourbière voisine d’Ispani I est très dégradée,
+      bien que les spécialistes soupçonnent qu’elle fut elle aussi une tourbière de percolation. Le contraste
+      entre les deux montre à quel point cet écosystème dépend du maintien de son eau et de son tapis de
+      mousses.
+    wildlife: >-
+      Les tourbières et leurs lisières sont importantes pour les oiseaux migrateurs, sédentaires et
+      hivernants. On y a signalé des guêpiers, des [martins-pêcheurs](/especie/alcedo_atthis/), des hérons,
+      des ibis, des [cigognes noires](/especie/ciconia_nigra/), des [busards
+      cendrés](/especie/circus_pygargus/), des [faucons crécerellettes](/especie/falco_naumanni/), des
+      vanneaux, des bécassines doubles et des [râles des genêts](/especie/crex_crex/).
+
+
+      Parmi les mammifères figurent la [loutre](/especie/lutra_lutra/), considérée comme menacée, le [chacal
+      doré](/especie/canis_aureus/), le chat des marais et le blaireau. L’eau et les berges accueillent aussi
+      la [cistude d’Europe](/especie/emys_orbicularis/), des crapauds, des rainettes, des couleuvres
+      aquatiques et des lézards.
+    visit: >-
+      La réserve gérée compte deux sentiers faciles de 1 kilomètre chacun. Celui d'Ispani 2 mène vers une tour
+      d'observation le long d'un canal, en 1 heure et 30 minutes. La boucle de la mousse blanche et de la
+      drosera traverse la tourbière en 2 heures environ.
+    history: >-
+      La tourbe conserve une chronique de plusieurs millénaires. Il y a plus de 5 400 ans, le bassin d’Ispani
+      était la plaine inondable d’une rivière. Il devint ensuite un lac ou une lagune où s’étendirent les
+      roseaux, suivis d’aulnaies claires puis de roselières qui brûlaient régulièrement. La tourbière de
+      percolation a commencé il y a environ 1 000 ans et a depuis accumulé 4 mètres de tourbe de sphaigne, à
+      un rythme exceptionnel atteignant 4 millimètres par an.
+
+
+      Au 20e siècle, les canaux de drainage, l’agriculture et le pâturage ont abîmé une partie de la zone
+      humide. Après l’exclusion du bétail en 2006, les bords ont vigoureusement retrouvé leur couverture de
+      mousse.
+    before: Le centre d'accueil, à Kobuleti, ouvre tous les jours de 9:00 à 18:00.
+  de:
+    intro: >-
+      Kobuleti lädt dazu ein, ein ungewöhnliches Feuchtgebiet aus der Nähe zu betrachten, in dem der Regen die
+      entscheidende Rolle spielt. Die 1998 eingerichteten Schutzgebiete umfassen 782,7 Hektar, nur 2 km vom
+      Schwarzen Meer entfernt, und bewahren die Torfmoosmoore Ispani I und Ispani II.
+
+
+      Sie stehen seit 1996 unter dem Schutz der Ramsar-Konvention und gehören seit 2021 zum Welterbe.
+    landscape: >-
+      Ispani II ist ein gewölbtes Moor von rund 250 Hektar mit einer weiten offenen Fläche, die von einem
+      Erlengürtel umgeben ist. Wasser und Nährstoffe erhält es allein aus dem Regen, weshalb es sauer und
+      nährstoffarm ist.
+
+
+      Seine Besonderheit ist die Durchströmung: Das Wasser fließt nicht oberflächlich ab, sondern sickert
+      senkrecht durch den gesamten Torfkörper. Deshalb fehlen die Bulten und Schlenken anderer Moore. Es war
+      das erste Moor dieses Typs, das weltweit erkannt wurde.
+
+
+      Die Vegetation ist artenarm, aber sehr eigentümlich. Torfmoose herrschen vor, darunter eines, das aus
+      den Mooren Nordwesteuropas fast verschwunden ist. Dazu kommen Rundblättriger Sonnentau, Seggen, Weißes
+      Schnabelried, Pontischer Rhododendron, Gelbe Azalee und eine kaukasische Heidelbeere.
+
+
+      Viele dieser Pflanzen sind borealen Ursprungs und gelangten während der Eiszeiten des Quartärs in die
+      Kolchis. Im milden, regenreichen Küstenklima teilen sie sich den Boden mit weit älteren Relikten wie dem
+      Pontischen Rhododendron. Das benachbarte Ispani I ist stark geschädigt, obwohl Fachleute vermuten, dass
+      es ebenfalls ein Durchströmungsmoor war. Der Gegensatz zwischen beiden zeigt, wie sehr dieses Ökosystem
+      davon abhängt, sein Wasser und seine Moosdecke zu bewahren.
+    wildlife: >-
+      Die Moore und ihre Ränder sind wichtig für ziehende, ansässige und überwinternde Vögel. Nachgewiesen
+      sind Bienenfresser, [Eisvögel](/especie/alcedo_atthis/), Reiher, Ibisse,
+      [Schwarzstörche](/especie/ciconia_nigra/), [Wiesenweihen](/especie/circus_pygargus/),
+      [Rötelfalken](/especie/falco_naumanni/), Kiebitze, Doppelschnepfen und
+      [Wachtelkönige](/especie/crex_crex/).
+
+
+      Zu den Säugetieren gehören der als bedroht geltende [Fischotter](/especie/lutra_lutra/), der
+      [Goldschakal](/especie/canis_aureus/), die Rohrkatze und der Dachs. Wasser und Ufer bieten außerdem der
+      [Europäischen Sumpfschildkröte](/especie/emys_orbicularis/), Kröten, Laubfröschen, Wassernattern und
+      Eidechsen Lebensraum.
+    visit: >-
+      Im bewirtschafteten Schutzgebiet gibt es zwei leichte Wege von je 1 Kilometer. Der Weg Ispani 2 führt an
+      einem Kanal entlang zu einem Beobachtungsturm und dauert 1 Stunde und 30 Minuten. Der Rundweg zu
+      Weißmoos und Sonnentau quert das Moor in etwa 2 Stunden.
+    history: >-
+      Der Torf bewahrt eine Chronik mehrerer Jahrtausende. Vor mehr als 5.400 Jahren war das Ispani-Becken die
+      Überschwemmungsebene eines Flusses. Danach entstand ein See oder eine Lagune, in der sich Schilf
+      ausbreitete, gefolgt von lichten Erlenbrüchen und von Röhrichten, die regelmäßig brannten. Das
+      Durchströmungsmoor begann vor etwa 1.000 Jahren und hat seither 4 Meter Torfmoostorf aufgebaut, mit
+      einem außergewöhnlichen Zuwachs von bis zu 4 Millimetern im Jahr.
+
+
+      Im 20. Jahrhundert schädigten Entwässerungskanäle, Landwirtschaft und Beweidung einen Teil des Gebiets.
+      Nachdem das Vieh 2006 ausgeschlossen worden war, erholte sich die Moosdecke der Ränder kräftig.
+    before: Das Besucherzentrum in Kobuleti ist täglich von 9:00 bis 18:00 Uhr geöffnet.
+  it:
+    intro: >-
+      Kobuleti invita a osservare da vicino una zona umida poco comune, dove la pioggia ha un ruolo
+      essenziale. Le sue aree protette, istituite nel 1998, coprono 782,7 ettari ad appena 2 km dal mar Nero e
+      tutelano le torbiere a sfagni Ispani I e Ispani II.
+
+
+      Sono inserite nella convenzione di Ramsar dal 1996 e fanno parte del Patrimonio mondiale dal 2021.
+    landscape: >-
+      Ispani II è una torbiera bombata di circa 250 ettari, con un’ampia parte aperta circondata da una fascia
+      di ontani. Riceve acqua e nutrienti soltanto dalla pioggia, perciò è acida e povera.
+
+
+      Il suo tratto eccezionale è la percolazione: l’acqua non scorre in superficie, ma attraversa
+      verticalmente tutto il corpo di torba. Per questo mancano i cumuli e le depressioni tipici di altre
+      torbiere. È stata la prima di questo tipo identificata al mondo.
+
+
+      La vegetazione ha poche specie, ma molto particolari. Dominano gli sfagni, tra cui uno quasi scomparso
+      dalle torbiere dell’Europa nord-occidentale. Li accompagnano la drosera a foglie rotonde, carici, la
+      rincospora bianca, il rododendro pontico, l’azalea gialla e un mirtillo del Caucaso.
+
+
+      Molte di queste piante sono di origine boreale e giunsero nella Colchide durante le glaciazioni del
+      Quaternario. Nel clima mite e piovoso della costa condividono il terreno con relitti molto più antichi,
+      come il rododendro pontico. La vicina Ispani I è molto degradata, anche se gli specialisti sospettano
+      che fosse anch’essa una torbiera a percolazione. Il contrasto tra le due mostra quanto questo ecosistema
+      dipenda dal conservare la sua acqua e la sua copertura di muschi.
+    wildlife: >-
+      Le torbiere e i loro margini sono importanti per gli uccelli migratori, stanziali e svernanti. Sono
+      segnalati gruccioni, [martin pescatori](/especie/alcedo_atthis/), aironi, ibis, [cicogne
+      nere](/especie/ciconia_nigra/), [albanelle minori](/especie/circus_pygargus/),
+      [grillai](/especie/falco_naumanni/), pavoncelle, croccoloni e [re di quaglie](/especie/crex_crex/).
+
+
+      Tra i mammiferi ci sono la [lontra](/especie/lutra_lutra/), considerata minacciata, lo [sciacallo
+      dorato](/especie/canis_aureus/), il gatto della giungla e il tasso. L’acqua e le rive ospitano anche la
+      [testuggine palustre europea](/especie/emys_orbicularis/), rospi, raganelle, bisce d’acqua e lucertole.
+    visit: >-
+      La riserva gestita ha due sentieri facili di 1 chilometro ciascuno. Quello di Ispani 2 porta verso una
+      torre di osservazione lungo un canale, in 1 ora e 30 minuti. L'anello del muschio bianco e della drosera
+      attraversa la torbiera in circa 2 ore.
+    history: >-
+      La torba custodisce una cronaca di diversi millenni. Oltre 5.400 anni fa il bacino di Ispani era la
+      pianura alluvionale di un fiume. Divenne poi un lago o una laguna dove si estesero le canne, seguite da
+      ontanete aperte e da canneti che bruciavano regolarmente. La torbiera a percolazione iniziò circa 1.000
+      anni fa e da allora ha accumulato 4 metri di torba di sfagno, a un ritmo eccezionale che arriva a 4
+      millimetri l’anno.
+
+
+      Nel 20° secolo canali di drenaggio, agricoltura e pascolo danneggiarono parte della zona umida. Dopo
+      l’esclusione del bestiame nel 2006, i margini hanno recuperato con forza la copertura di muschio.
+    before: Il centro visitatori, a Kobuleti, è aperto tutti i giorni dalle 9:00 alle 18:00.
+  pt:
+    intro: >-
+      Kobuleti convida a observar de perto uma zona húmida pouco comum, onde a chuva tem um papel essencial.
+      As suas áreas protegidas, criadas em 1998, somam 782,7 hectares a apenas 2 km do mar Negro e protegem as
+      turfeiras de esfagno Ispani I e Ispani II.
+
+
+      Estão abrangidas pela Convenção de Ramsar desde 1996 e fazem parte do Património Mundial desde 2021.
+    landscape: >-
+      Ispani II é uma turfeira abaulada com cerca de 250 hectares, com uma ampla zona aberta rodeada por uma
+      cintura de amieiros. Recebe água e nutrientes apenas da chuva, pelo que é ácida e pobre.
+
+
+      O seu traço excecional é a percolação: a água não escorre à superfície, mas atravessa verticalmente todo
+      o corpo de turfa. Por isso não tem os montículos e as depressões habituais noutras turfeiras. Foi a
+      primeira deste tipo identificada no mundo.
+
+
+      A vegetação tem poucas espécies, mas muito singulares. Dominam os esfagnos, entre eles um que quase
+      desapareceu das turfeiras do noroeste da Europa. Acompanham-nos a orvalhinha de folhas redondas,
+      cárices, a rincóspora branca, o rododendro-pôntico, a azálea amarela e um mirtilo do Cáucaso.
+
+
+      Muitas destas plantas são de origem boreal e chegaram à Cólquida durante as glaciações do Quaternário.
+      No clima ameno e chuvoso da costa partilham o terreno com relíquias muito mais antigas, como o
+      rododendro-pôntico. A vizinha Ispani I está muito degradada, embora os especialistas suspeitem que
+      também foi uma turfeira de percolação. O contraste entre ambas mostra até que ponto este ecossistema
+      depende de conservar a sua água e a sua cobertura de musgos.
+    wildlife: >-
+      As turfeiras e as suas margens são importantes para aves migradoras, residentes e invernantes. Estão
+      registados abelharucos, [guarda-rios](/especie/alcedo_atthis/), garças, íbis,
+      [cegonhas-pretas](/especie/ciconia_nigra/), [águias-caçadeiras](/especie/circus_pygargus/),
+      [francelhos](/especie/falco_naumanni/), abibes, narcejas-reais e [codornizões](/especie/crex_crex/).
+
+
+      Entre os mamíferos estão a [lontra](/especie/lutra_lutra/), considerada ameaçada, o
+      [chacal-dourado](/especie/canis_aureus/), o gato-da-selva e o texugo. A água e as margens acolhem também
+      o [cágado-de-carapaça-estriada](/especie/emys_orbicularis/), sapos, relas, cobras-de-água e lagartos.
+    visit: >-
+      A reserva gerida tem dois trilhos fáceis de 1 quilómetro cada. O de Ispani 2 segue junto a um canal em
+      direção a uma torre de observação, em 1 hora e 30 minutos. O circular do musgo branco e da drósera
+      atravessa a turfeira em cerca de 2 horas.
+    history: >-
+      A turfa guarda uma crónica de vários milénios. Há mais de 5.400 anos, a bacia de Ispani era a planície
+      de inundação de um rio. Depois foi um lago ou laguna onde se expandiram os caniços, seguidos de amiais
+      abertos e de caniçais que ardiam com regularidade. A turfeira de percolação começou há cerca de 1.000
+      anos e desde então acumulou 4 metros de turfa de esfagno, a um ritmo excecional que chega a 4 milímetros
+      por ano.
+
+
+      No século 20, os canais de drenagem, a agricultura e o pastoreio danificaram parte da zona húmida.
+      Depois da exclusão do gado em 2006, as margens recuperaram com vigor a sua cobertura de musgo.
+    before: O centro de visitantes, em Kobuleti, abre todos os dias das 9:00 às 18:00.
+fuentes:
+  - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
+    titulo: APA · Kobuleti · ProtectedAreaDetails
+    fecha_consulta: '2026-12-27'
+fotos:
+  - pagina_commons: https://commons.wikimedia.org/wiki/File:Kobuleti_strict_nature_reserve_03.jpg
+    autor: Jaba1977
+    licencia: CC BY-SA 4.0
+    url_licencia: https://creativecommons.org/licenses/by-sa/4.0
+    fecha_descarga: '2026-12-27'
