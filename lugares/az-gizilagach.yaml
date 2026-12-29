@@ -37,13 +37,46 @@ especies:
   - ciconia_nigra
   - sus_scrofa
   - canis_lupus
+temporada_ideal:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 9
+  - 10
+  - 11
+  - 12
+temporada_nota:
+  es: >-
+    El invierno y los pasos migratorios son el periodo de mayor interés para las aves del humedal. Las
+    especies presentes cambian según el agua y el año, sin garantía de avistamiento.
+  en: >-
+    Winter and the migration passages are the most rewarding time for the wetland birds. Which species are
+    present varies with water levels and from year to year, and sightings are not guaranteed.
+  fr: >-
+    L'hiver et les passages migratoires sont la période la plus intéressante pour les oiseaux de la zone
+    humide. Les espèces présentes varient selon l'eau et les années, sans garantie d'observation.
+  de: >-
+    Winter und Vogelzug sind die lohnendste Zeit für die Vogelwelt des Feuchtgebiets. Welche Arten anwesend
+    sind, hängt vom Wasser und vom Jahr ab; Beobachtungen sind nicht garantiert.
+  it: >-
+    L'inverno e i passi migratori sono il periodo più interessante per gli uccelli della zona umida. Le specie
+    presenti cambiano secondo l'acqua e l'annata, senza garanzia di avvistamento.
+  pt: >-
+    O inverno e as passagens migratórias são o período de maior interesse para as aves da zona húmida. As
+    espécies presentes variam consoante a água e o ano, sem garantia de observação.
 valoracion: 2
+dias_visita:
+  min: 1
+  max: 1
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Qızılağac
     url: https://nationalparks.az/parklar/qizilagac-milli-parki
   - titulo: Ministerio de Ecología · ecoturismo
     url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/qizilagac-milli-parki/ekoturizm
 enlaces_referencia:
+  - titulo: Turismo de Azerbaiyán · aves en Qizilaghaj
+    url: https://azerbaijan.travel/birdwatching-in-gizil-aghaj-national-park
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/qizilagac-milli-parki
   - titulo: Reglamento de Qızılağac
@@ -111,6 +144,12 @@ texto:
       El parque recibe visitas de ecoturismo, con entrada de 9:00 a 18:00. La entrada cuesta 2 manats por
       persona. El justificante del pago y un documento de identidad se presentan en los puntos de acceso del
       parque. El Ministerio publica itinerarios de ecoturismo del parque.
+
+
+      La actividad más clara es observar aves. Turismo de Azerbaiyán propone dedicar una jornada al tramo
+      entre la carretera de llegada y el centro de visitantes, con lagunas y carrizales donde buscar aves
+      acuáticas y limícolas. El espacio es enorme y en parte inaccesible: lleva prismáticos, quédate en las
+      zonas permitidas y pregunta si hace falta guía.
     history: >-
       La protección de este rincón es antigua. El 3 de julio de 1929 se creó la reserva estatal de Qızılağac,
       en la bahía del mismo nombre, para dar refugio a las aves que invernaban y criaban en sus aguas. Con los
@@ -125,6 +164,9 @@ texto:
       Encender fuego solo está permitido en los lugares señalados, y las paradas organizadas y las tiendas, en
       esos lugares o en las zonas de turismo y recreo. Los vehículos a motor no pueden circular ni aparcar
       fuera de los lugares destinados a ello y de las vías de uso público.
+    around: >-
+      La bahía de Qızılağac, abierta al Caspio, completa la lectura del parque: fue el refugio de aves que dio
+      origen a la antigua reserva y muestra la unión entre mar, carrizal y suelos salinos.
   en:
     intro: >-
       In Qızılağac water shapes the story: plants that lean on it and birds that make it their territory. The
@@ -169,6 +211,12 @@ texto:
       The park is open to ecotourism visits, with entry from 9:00 to 18:00. Admission costs 2 manats per
       person. Proof of payment and an identity document are shown at the park's entry points. The Ministry
       publishes ecotourism routes for the park.
+
+
+      The clearest activity is birdwatching. Azerbaijan Tourism suggests spending a day on the stretch between
+      the approach road and the visitor centre, with lagoons and reedbeds where you can look for waterbirds
+      and waders. The area is vast and partly inaccessible: bring binoculars, stay where access is allowed and
+      ask whether a guide is required.
     history: >-
       Protection of this corner goes back a long way. On 3 July 1929 the Qızılağac State Reserve was created
       on the bay of the same name, to give refuge to the birds that wintered and bred on its waters. Over
@@ -183,6 +231,9 @@ texto:
       Fires are allowed only in designated places, and rest stops and tents only there or in the tourism and
       recreation zones. Motor vehicles may not drive or park outside the places set aside for them and public
       routes.
+    around: >-
+      Qizilaghaj Bay, opening onto the Caspian, completes the picture of the park: it was the bird refuge
+      behind the original reserve and shows how sea, reed beds and salty ground meet.
   fr:
     intro: >-
       À Qızılağac, l’eau mène le récit : des plantes qui s’appuient sur elle et des oiseaux qui en font leur
@@ -228,6 +279,12 @@ texto:
       Le parc accueille les visites d'écotourisme, avec une entrée de 9:00 à 18:00. L'entrée coûte 2 manats
       par personne. Le justificatif de paiement et une pièce d'identité se présentent aux points d'accès du
       parc. Le ministère publie des itinéraires d'écotourisme pour le parc.
+
+
+      L’activité la plus évidente est l’observation des oiseaux. L’office du tourisme d’Azerbaïdjan propose de
+      consacrer une journée au secteur situé entre la route d’accès et le centre d’accueil, avec des lagunes
+      et des roselières où chercher oiseaux d’eau et limicoles. L’espace est immense et en partie inaccessible
+      : prenez des jumelles, restez dans les zones autorisées et demandez si un guide est nécessaire.
     history: >-
       La protection de ce coin est ancienne. Le 3 juillet 1929 fut créée la réserve d’État de Qızılağac, sur
       la baie du même nom, pour offrir un refuge aux oiseaux qui hivernaient et se reproduisaient sur ses
@@ -244,6 +301,10 @@ texto:
       Les feux ne sont autorisés qu'aux emplacements prévus, et les haltes et les tentes à ces emplacements ou
       dans les zones de tourisme et de loisirs. Les véhicules à moteur ne peuvent ni circuler ni stationner en
       dehors des emplacements prévus et des voies publiques.
+    around: >-
+      La baie de Qizilaghadj, ouverte sur la Caspienne, complète la lecture du parc : refuge d'oiseaux à
+      l'origine de l'ancienne réserve, elle montre la rencontre entre la mer, les roselières et les sols
+      salés.
   de:
     intro: >-
       In Qızılağac bestimmt das Wasser die Erzählung: Pflanzen, die sich darauf stützen, und Vögel, die es zu
@@ -289,6 +350,13 @@ texto:
       Der Park ist für Ökotourismus zugänglich, Einlass ist von 9:00 bis 18:00 Uhr. Der Eintritt kostet 2
       Manat pro Person. Zahlungsbeleg und Ausweisdokument werden an den Zugangsstellen des Parks vorgelegt.
       Das Ministerium veröffentlicht Ökotourismus-Routen für den Park.
+
+
+      Am naheliegendsten ist die Vogelbeobachtung. Das aserbaidschanische Tourismusportal schlägt vor, einen
+      Tag dem Abschnitt zwischen der Zufahrtsstraße und dem Besucherzentrum zu widmen, mit Lagunen und
+      Schilfflächen, wo man nach Wasser- und Watvögeln Ausschau halten kann. Das Gebiet ist riesig und teils
+      unzugänglich: Nehmen Sie ein Fernglas mit, bleiben Sie in den erlaubten Bereichen und fragen Sie, ob ein
+      Guide nötig ist.
     history: >-
       Der Schutz dieser Gegend ist alt. Am 3. Juli 1929 entstand an der gleichnamigen Bucht das staatliche
       Reservat Qızılağac, um den Vögeln, die auf seinen Gewässern überwinterten und brüteten, Zuflucht zu
@@ -305,6 +373,9 @@ texto:
       Feuer ist nur an den vorgesehenen Stellen erlaubt, Rastplätze und Zelte nur dort oder in den Tourismus-
       und Erholungszonen. Kraftfahrzeuge dürfen außerhalb der dafür bestimmten Stellen und der öffentlichen
       Wege weder fahren noch parken.
+    around: >-
+      Die Qizilagac-Bucht am Kaspischen Meer rundet das Bild des Parks ab: Sie war das Vogelrefugium, aus dem
+      das frühere Schutzgebiet hervorging, und zeigt, wie Meer, Schilf und Salzböden ineinandergreifen.
   it:
     intro: >-
       A Qızılağac è l’acqua a guidare il racconto: piante che a lei si appoggiano e uccelli che ne fanno il
@@ -349,6 +420,12 @@ texto:
       Il parco accoglie visite di ecoturismo, con ingresso dalle 9:00 alle 18:00. L'ingresso costa 2 manat a
       persona. La ricevuta del pagamento e un documento d'identità si presentano ai punti di accesso del
       parco. Il ministero pubblica itinerari di ecoturismo del parco.
+
+
+      L’attività più evidente è l’osservazione degli uccelli. Il turismo dell’Azerbaigian propone di dedicare
+      una giornata al tratto tra la strada di arrivo e il centro visitatori, con lagune e canneti dove cercare
+      uccelli acquatici e limicoli. L’area è enorme e in parte inaccessibile: porta un binocolo, resta nelle
+      zone consentite e chiedi se serve una guida.
     history: >-
       La protezione di questo angolo è antica. Il 3 luglio 1929 nacque la riserva statale di Qızılağac, sulla
       baia omonima, per offrire rifugio agli uccelli che svernavano e nidificavano sulle sue acque. Con il
@@ -364,6 +441,9 @@ texto:
       I fuochi sono consentiti solo nei luoghi previsti; soste attrezzate e tende solo in quei luoghi o nelle
       zone turistico-ricreative. I veicoli a motore non possono circolare né sostare al di fuori dei luoghi
       destinati e delle vie di uso pubblico.
+    around: >-
+      La baia di Qizilagac, aperta sul Caspio, completa la lettura del parco: fu il rifugio per gli uccelli da
+      cui nacque l'antica riserva e mostra l'incontro tra mare, canneti e suoli salati.
   pt:
     intro: >-
       Em Qızılağac é a água que conduz a história: plantas que nela se apoiam e aves que fazem dela o seu
@@ -407,6 +487,12 @@ texto:
       O parque recebe visitas de ecoturismo, com entrada das 9:00 às 18:00. A entrada custa 2 manats por
       pessoa. O comprovativo de pagamento e um documento de identificação apresentam-se nos pontos de acesso
       do parque. O ministério publica itinerários de ecoturismo do parque.
+
+
+      A atividade mais clara é a observação de aves. O turismo do Azerbaijão propõe dedicar um dia ao troço
+      entre a estrada de chegada e o centro de visitantes, com lagoas e caniçais onde procurar aves aquáticas
+      e limícolas. A área é enorme e em parte inacessível: leve binóculos, fique nas zonas permitidas e
+      pergunte se é necessário um guia.
     history: >-
       A proteção deste recanto é antiga. A 3 de julho de 1929 foi criada a reserva estatal de Qızılağac, na
       baía do mesmo nome, para dar refúgio às aves que invernavam e se reproduziam nas suas águas. Com o
@@ -422,6 +508,9 @@ texto:
       Fazer fogo só é permitido nos sítios designados, e montar locais de paragem e tendas apenas nesses
       sítios ou nas zonas de turismo e recreio. Os veículos motorizados não podem circular nem estacionar fora
       dos sítios destinados e das vias de uso público.
+    around: >-
+      A baía de Qizilagac, aberta ao Cáspio, completa a leitura do parque: foi o refúgio de aves que deu
+      origem à antiga reserva e mostra o encontro entre mar, caniçais e solos salinos.
 fuentes:
   - url: https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/qizilagac-milli-parki
     titulo: Fuente oficial sobre el parque

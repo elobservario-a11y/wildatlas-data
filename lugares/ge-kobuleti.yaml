@@ -41,7 +41,54 @@ especies:
   - lutra_lutra
   - canis_aureus
   - emys_orbicularis
+temporada_ideal:
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    A finales de primavera la turbera está en plena vida vegetal y en otoño se suma el movimiento de aves
+    migratorias; las especies citadas no están aseguradas en cada visita.
+  en: >-
+    In late spring the bog is full of plant life and in autumn migrating birds add movement; the species
+    mentioned are not guaranteed on every visit.
+  fr: >-
+    À la fin du printemps la tourbière déborde de vie végétale et en automne les oiseaux migrateurs y ajoutent
+    du mouvement ; les espèces citées ne sont pas garanties à chaque visite.
+  de: >-
+    Im späten Frühling ist das Moor voller Pflanzenleben, im Herbst kommen die Zugvögel hinzu; die genannten
+    Arten lassen sich nicht bei jedem Besuch beobachten.
+  it: >-
+    A fine primavera la torbiera è in piena vita vegetale e in autunno si aggiunge il movimento degli uccelli
+    migratori; le specie citate non sono garantite a ogni visita.
+  pt: >-
+    No fim da primavera a turfeira está cheia de vida vegetal e no outono junta-se o movimento das aves
+    migratórias; as espécies citadas não são garantidas em cada visita.
+masificacion_nota:
+  es: >-
+    Es un lugar popular entre quienes observan aves, atraídos por las migratorias de primavera y otoño. No hay
+    recuentos de visitantes ni datos sobre los meses de mayor ocupación.
+  en: >-
+    The site is popular with birdwatchers, drawn by the migrants of spring and autumn. There are no visitor
+    counts or data on the busiest months.
+  fr: >-
+    Le site est apprécié des observateurs d’oiseaux, attirés par les migrateurs du printemps et de l’automne.
+    Il n’existe ni comptage des visiteurs ni données sur les mois les plus fréquentés.
+  de: >-
+    Das Gebiet ist bei Vogelbeobachtern beliebt, die wegen der Zugvögel im Frühling und Herbst kommen. Es gibt
+    weder Besucherzahlen noch Angaben zu den vollsten Monaten.
+  it: >-
+    È un luogo popolare tra chi osserva gli uccelli, attirato dai migratori di primavera e autunno. Non ci
+    sono conteggi dei visitatori né dati sui mesi più affollati.
+  pt: >-
+    É um local popular entre observadores de aves, atraídos pelas migradoras da primavera e do outono. Não há
+    contagens de visitantes nem dados sobre os meses de maior afluência.
 valoracion: 4
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
 enlaces_oficiales:
   - titulo: APA · Kobuleti Managed Reserve
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=30
@@ -50,6 +97,8 @@ enlaces_oficiales:
   - titulo: APA · Kobuleti and Kintrishi administration
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=62
 enlaces_referencia:
+  - titulo: APA Georgia, folleto
+    url: https://apa.gov.ge/en/Home/DownloadFile?fileId=128#page=2
   - titulo: APA · Kobuleti
     url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
   - titulo: UNESCO · bosques y humedales de la Cólquide
@@ -126,6 +175,9 @@ texto:
       En el siglo 20, los canales de drenaje, la agricultura y el pastoreo dañaron parte del humedal. Tras
       excluir el ganado en 2006, los bordes recuperaron con fuerza su cubierta de musgo.
     before: El centro de visitantes, en Kobuleti, abre todos los días de 9:00 a 18:00.
+    around: >-
+      La turbera de Ispani, una cúpula de esfagno que se alimenta solo de la lluvia y queda rodeada de alisos,
+      es el elemento natural que da sentido a todo el entorno de Kobuleti.
   en:
     intro: >-
       Kobuleti invites a close look at an unusual wetland where rain plays an essential part. Its protected
@@ -179,6 +231,9 @@ texto:
       In the 20th century, drainage channels, farming and grazing damaged part of the wetland. After cattle
       were excluded in 2006, the margins strongly recovered their moss cover.
     before: The visitor centre, in Kobuleti, opens every day from 9:00 to 18:00.
+    around: >-
+      The Ispani bog, a dome of sphagnum fed only by rain and ringed by alders, is the natural feature that
+      gives meaning to the whole Kobuleti area.
   fr:
     intro: >-
       Kobuleti invite à observer de près une zone humide peu commune, où la pluie joue un rôle essentiel. Ses
@@ -238,6 +293,9 @@ texto:
       humide. Après l’exclusion du bétail en 2006, les bords ont vigoureusement retrouvé leur couverture de
       mousse.
     before: Le centre d'accueil, à Kobuleti, ouvre tous les jours de 9:00 à 18:00.
+    around: >-
+      La tourbière d’Ispani, un dôme de sphaignes nourri uniquement par la pluie et entouré d’aulnes, est
+      l’élément naturel qui donne son sens à tout le secteur de Kobuleti.
   de:
     intro: >-
       Kobuleti lädt dazu ein, ein ungewöhnliches Feuchtgebiet aus der Nähe zu betrachten, in dem der Regen die
@@ -294,6 +352,9 @@ texto:
       Im 20. Jahrhundert schädigten Entwässerungskanäle, Landwirtschaft und Beweidung einen Teil des Gebiets.
       Nachdem das Vieh 2006 ausgeschlossen worden war, erholte sich die Moosdecke der Ränder kräftig.
     before: Das Besucherzentrum in Kobuleti ist täglich von 9:00 bis 18:00 Uhr geöffnet.
+    around: >-
+      Das Ispani-Moor, eine nur vom Regen gespeiste, von Erlen umgebene Torfmooskuppel, ist das Naturelement,
+      das der ganzen Gegend von Kobuleti ihren Sinn gibt.
   it:
     intro: >-
       Kobuleti invita a osservare da vicino una zona umida poco comune, dove la pioggia ha un ruolo
@@ -347,6 +408,9 @@ texto:
       Nel 20° secolo canali di drenaggio, agricoltura e pascolo danneggiarono parte della zona umida. Dopo
       l’esclusione del bestiame nel 2006, i margini hanno recuperato con forza la copertura di muschio.
     before: Il centro visitatori, a Kobuleti, è aperto tutti i giorni dalle 9:00 alle 18:00.
+    around: >-
+      La torbiera di Ispani, una cupola di sfagni alimentata solo dalla pioggia e circondata da ontani, è
+      l’elemento naturale che dà senso a tutta la zona di Kobuleti.
   pt:
     intro: >-
       Kobuleti convida a observar de perto uma zona húmida pouco comum, onde a chuva tem um papel essencial.
@@ -400,6 +464,9 @@ texto:
       No século 20, os canais de drenagem, a agricultura e o pastoreio danificaram parte da zona húmida.
       Depois da exclusão do gado em 2006, as margens recuperaram com vigor a sua cobertura de musgo.
     before: O centro de visitantes, em Kobuleti, abre todos os dias das 9:00 às 18:00.
+    around: >-
+      A turfeira de Ispani, uma cúpula de esfagno alimentada apenas pela chuva e rodeada de amieiros, é o
+      elemento natural que dá sentido a toda a zona de Kobuleti.
 fuentes:
   - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
     titulo: APA · Kobuleti · ProtectedAreaDetails

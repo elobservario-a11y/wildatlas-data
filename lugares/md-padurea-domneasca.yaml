@@ -36,7 +36,65 @@ designaciones:
   - natural_reserve
 especies:
   - haliaeetus_albicilla
+temporada_ideal:
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera avanzada y el comienzo del otoño son buenos momentos para apreciar el bosque de ribera. La
+    visita al recinto de bisontes no incluye la colonia de garzas ni da permiso de acceso, que hay que
+    confirmar.
+  en: >-
+    Late spring and early autumn are good times to appreciate the riverside forest. Visiting the bison
+    enclosure does not include the heron colony or grant access, which must be confirmed.
+  fr: >-
+    La fin du printemps et le début de l'automne sont de bons moments pour apprécier la forêt riveraine. La
+    visite de l'enclos des bisons n'inclut pas la colonie de hérons et ne vaut pas autorisation d'accès, à
+    confirmer.
+  de: >-
+    Spätfrühling und Frühherbst eignen sich gut, um den Auwald zu erleben. Der Besuch des Wisentgeheges
+    schließt die Reiherkolonie nicht ein und ist keine Zugangsgenehmigung; diese muss vorab geklärt werden.
+  it: >-
+    La tarda primavera e l'inizio dell'autunno sono buoni momenti per apprezzare il bosco ripariale. La visita
+    al recinto dei bisonti non comprende la colonia di aironi né concede l'accesso, da confermare.
+  pt: >-
+    O fim da primavera e o início do outono são boas alturas para apreciar a floresta ribeirinha. A visita ao
+    cercado dos bisontes não inclui a colónia de garças nem dá acesso, que deve ser confirmado.
+masificacion_nota:
+  es: >-
+    En 2017, unas 10000 personas visitaron en conjunto Codrii, Plaiul Fagului, Pădurea Domnească y Prutul de
+    Jos, sobre todo grupos de niños y jóvenes. No hay cifra para cada reserva ni el dato refleja la situación
+    actual. En 2018 se presentaba la instalación de bisontes como la principal atracción de Pădurea Domnească.
+  en: >-
+    In 2017, about 10000 people visited Codrii, Plaiul Fagului, Pădurea Domnească and Prutul de Jos combined,
+    mostly groups of children and young people. There is no figure for each reserve, and this does not reflect
+    the current situation. In 2018 the bison enclosure was presented as the main attraction of Pădurea
+    Domnească.
+  fr: >-
+    En 2017, environ 10000 personnes ont visité au total Codrii, Plaiul Fagului, Pădurea Domnească et Prutul
+    de Jos, surtout des groupes d’enfants et de jeunes. Il n’existe pas de chiffre par réserve, et cette
+    donnée ne reflète pas la situation actuelle. En 2018, l’enclos des bisons était présenté comme la
+    principale attraction de Pădurea Domnească.
+  de: >-
+    2017 besuchten rund 10000 Menschen Codrii, Plaiul Fagului, Pădurea Domnească und Prutul de Jos zusammen,
+    vor allem Kinder- und Jugendgruppen. Für die einzelnen Reservate gibt es keine Zahl, und der Wert zeigt
+    nicht den heutigen Stand. 2018 galt die Wisentanlage als Hauptattraktion von Pădurea Domnească.
+  it: >-
+    Nel 2017 circa 10000 persone hanno visitato complessivamente Codrii, Plaiul Fagului, Pădurea Domnească e
+    Prutul de Jos, soprattutto gruppi di bambini e ragazzi. Non esiste un dato per singola riserva, né
+    rispecchia la situazione attuale. Nel 2018 il recinto dei bisonti era presentato come l’attrazione
+    principale di Pădurea Domnească.
+  pt: >-
+    Em 2017, cerca de 10000 pessoas visitaram no conjunto Codrii, Plaiul Fagului, Pădurea Domnească e Prutul
+    de Jos, sobretudo grupos de crianças e jovens. Não há um número para cada reserva, e o dado não reflete a
+    situação atual. Em 2018, o recinto dos bisontes era apresentado como a principal atração de Pădurea
+    Domnească.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 0.5
 enlaces_oficiales:
   - titulo: 'Reserva de Pădurea Domnească: zimbrería'
     url: https://padureadomneasca.silvicultura.md/pageview.php?l=ro&idc=167
@@ -45,6 +103,8 @@ enlaces_oficiales:
   - titulo: Ley 1538 de áreas protegidas de Moldavia
     url: https://faolex.fao.org/docs/pdf/mol75126.pdf
 enlaces_referencia:
+  - titulo: Moldsilva, 2018
+    url: https://moldsilva.gov.md/libview.php?id=1201&idc=143&l=ro&t=%2FComunicare%2FComunicate-de-presa%2FPromovarea-turismului-in-rezervatiile-naturale-din-fondul-forestier%2F
   - titulo: Ley 1538/1998 · arts. 26–27 (Legix)
     url: https://legix.md/lege/1998/1538
   - titulo: HG 785/2000 · anexo 4, apartados 12–13 (Legix)
@@ -168,6 +228,9 @@ texto:
       con animales domésticos, la caza y la pesca. Tampoco se pueden recoger plantas, flores, frutos ni setas,
       encender fuego, circular con vehículos fuera de las vías de uso común ni aparcar fuera de los lugares
       habilitados. La zona de protección integral se destina solo a la investigación.
+    around: >-
+      Las Cien Colinas forman un paisaje de montículos próximo al bosque de ribera: su relieve contrasta con
+      la llanura del Prut y añade interés geológico a la reserva.
   en:
     intro: >-
       In Pădurea Domnească, old oaks share the horizon with the wetlands of the Prut. Beneath their crowns
@@ -242,6 +305,9 @@ texto:
       hunting and fishing are prohibited. You also may not pick plants, flowers, fruit or mushrooms, light
       fires, drive vehicles off public routes or park outside designated places. The strictly protected zone
       is for research only.
+    around: >-
+      The Hundred Mounds form a landscape of small hills close to the riverside forest: their relief contrasts
+      with the Prut floodplain and adds geological interest to the reserve.
   fr:
     intro: >-
       À Pădurea Domnească, les vieux chênes partagent l'horizon avec les zones humides du Prut. Sous leurs
@@ -320,6 +386,9 @@ texto:
       plantes, des fleurs, des fruits ou des champignons, d’allumer du feu, de circuler en véhicule hors des
       voies ouvertes à tous et de se garer hors des emplacements prévus. La zone de protection intégrale est
       réservée à la recherche.
+    around: >-
+      Les Cent Collines forment un paysage de buttes proche de la forêt riveraine : leur relief contraste avec
+      la plaine inondable du Prout et ajoute un intérêt géologique à la réserve.
   de:
     intro: >-
       In Pădurea Domnească teilen sich alte Eichen den Horizont mit den Feuchtgebieten des Prut. Unter ihren
@@ -396,6 +465,9 @@ texto:
       Blumen, Früchte und Pilze dürfen nicht gesammelt werden. Feuer machen ist nicht erlaubt. Fahrzeuge
       dürfen die öffentlichen Wege nicht verlassen. Parken ist nur an den dafür vorgesehenen Stellen erlaubt.
       Die Zone mit vollständigem Schutz ist allein der Forschung vorbehalten.
+    around: >-
+      Die Hundert Hügel bilden eine Landschaft kleiner Kuppen nahe dem Auwald: Ihr Relief kontrastiert mit der
+      Aue des Pruth und verleiht dem Reservat geologischen Reiz.
   it:
     intro: >-
       A Pădurea Domnească le vecchie querce condividono l'orizzonte con le zone umide del Prut. Sotto le loro
@@ -470,6 +542,9 @@ texto:
       l’introduzione di animali domestici, la caccia e la pesca. È inoltre vietato raccogliere piante, fiori,
       frutti o funghi, accendere fuochi, circolare con veicoli fuori dalle vie di uso comune e parcheggiare
       fuori dagli spazi previsti. La zona di protezione integrale è riservata alla ricerca.
+    around: >-
+      Le Cento Colline formano un paesaggio di piccoli rilievi vicino al bosco ripariale: le loro forme
+      contrastano con la piana alluvionale del Prut e aggiungono interesse geologico alla riserva.
   pt:
     intro: >-
       Em Pădurea Domnească, os carvalhos velhos partilham o horizonte com as zonas húmidas do Prut. Sob as
@@ -546,6 +621,9 @@ texto:
       com animais domésticos, a caça e a pesca. Também não é permitido colher plantas, flores, frutos ou
       cogumelos, fazer fogo, circular com veículos fora das vias de uso comum nem estacionar fora dos locais
       previstos. A zona de proteção integral destina-se apenas à investigação.
+    around: >-
+      As Cem Colinas formam uma paisagem de pequenos montes junto à floresta ribeirinha: o seu relevo
+      contrasta com a planície aluvial do Prut e acrescenta interesse geológico à reserva.
 fuentes:
   - url: https://msuir.usm.md/server/api/core/bitstreams/0ece6213-b2bb-427f-8386-de556e5c0fbd/content#page=34
     titulo: Universitatea de Stat din Moldova · content

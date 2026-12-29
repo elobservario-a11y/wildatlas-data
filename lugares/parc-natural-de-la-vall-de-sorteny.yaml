@@ -53,7 +53,62 @@ especies:
   - gyps_fulvus
   - buteo_buteo
   - saxicola_rubetra
+temporada_ideal:
+  - 6
+  - 7
+  - 8
+temporada_nota:
+  es: >-
+    El verano concentra el interés de los prados en flor y sus mariposas, aunque las fechas cambian con la
+    altitud y con lo que tarde en irse la nieve.
+  en: >-
+    Summer is when the flowering meadows and their butterflies are most rewarding, although timing shifts with
+    altitude and with how late the snow lingers.
+  fr: >-
+    L’été est la période la plus intéressante pour les prairies en fleurs et leurs papillons, avec des dates
+    qui varient selon l’altitude et la fonte des neiges.
+  de: >-
+    Im Sommer sind die blühenden Wiesen und ihre Schmetterlinge am reizvollsten, der genaue Zeitpunkt hängt
+    aber von der Höhe und der Schneeschmelze ab.
+  it: >-
+    L’estate è il periodo più interessante per i prati in fiore e le loro farfalle, ma i tempi cambiano con la
+    quota e con lo scioglimento della neve.
+  pt: >-
+    O verão concentra o interesse dos prados em flor e das suas borboletas, embora as datas mudem com a
+    altitude e com o degelo.
+masificacion: 3
+masificacion_nota:
+  es: >-
+    En 2023 se contaron 42033 frecuentaciones: 29282 de mayo a noviembre y 12751 de diciembre a abril, que no
+    equivalen a personas distintas. En 2025, el balance comunal recogido por la prensa indica 22000 visitantes
+    del 1 de mayo a finales de agosto, con el Estanyó y el refugio como rutas más solicitadas.
+  en: >-
+    In 2023 there were 42033 recorded visits: 29282 from May to November and 12751 from December to April,
+    which do not equal different people. For 2025, the municipal report cited by the press gives 22000
+    visitors from 1 May to the end of August, with Estanyó and the refuge as the most sought-after routes.
+  fr: >-
+    En 2023, on a recensé 42033 passages : 29282 de mai à novembre et 12751 de décembre à avril, ce qui ne
+    correspond pas à autant de personnes différentes. Pour 2025, le bilan communal repris par la presse
+    indique 22000 visiteurs du 1 mai à fin août, l’Estanyó et le refuge étant les itinéraires les plus
+    demandés.
+  de: >-
+    2023 wurden 42033 Besuche gezählt: 29282 von Mai bis November und 12751 von Dezember bis April, was nicht
+    ebenso vielen verschiedenen Personen entspricht. Für 2025 nennt die von der Presse zitierte Gemeindebilanz
+    22000 Besucher vom 1. Mai bis Ende August; am gefragtesten waren die Routen zum Estanyó und zur
+    Schutzhütte.
+  it: >-
+    Nel 2023 si sono contate 42033 frequentazioni: 29282 da maggio a novembre e 12751 da dicembre ad aprile,
+    che non equivalgono a persone diverse. Per il 2025, il bilancio comunale ripreso dalla stampa indica 22000
+    visitatori dal 1 maggio a fine agosto, con Estanyó e il rifugio come percorsi più richiesti.
+  pt: >-
+    Em 2023 contaram-se 42033 frequências: 29282 de maio a novembro e 12751 de dezembro a abril, que não
+    equivalem a pessoas diferentes. Em 2025, o balanço municipal citado pela imprensa indica 22000 visitantes
+    de 1 de maio ao fim de agosto, com o Estanyó e o refúgio como percursos mais procurados.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 1
+dificultad_acceso: 1
 enlaces_oficiales:
   - titulo: 'Parc natural de la vall de Sorteny: equipamientos'
     url: https://sorteny.ad/equipaments
@@ -64,6 +119,12 @@ enlaces_oficiales:
   - titulo: 'Comú d’Ordino: plan rector'
     url: https://sorteny.ad/pagines/media/Pla-rector-del-25-2-2026-del-parc-natural-de-la-vall-de-Sorteny.pdf
 enlaces_referencia:
+  - titulo: Visit Andorra · Pla de Sorteny
+    url: https://visitandorra.com/en/nature--sports/hiking-route-canya-de-la-rabassa-pla-de-sorteny/
+  - titulo: Sorteny, balance 2023
+    url: https://www.sorteny.ad/pagines/media/Balans-de-gestio-2023.pdf
+  - titulo: Altaveu, balance comunal 2025
+    url: https://www.altaveu.com/actualitat/parroquies/estiu-record-ordino-22000-visitants-parc-natural-sorteny-41000-ruta-ferro_69738_102.html
   - titulo: Comú d’Ordino
     url: https://www.ordino.ad/comu/agricultura-medi-ambient/medi-ambient/in-naturam-esp
   - titulo: Ramsar
@@ -190,6 +251,9 @@ texto:
       La acampada libre no está permitida, salvo en el cercado situado detrás del refugio Borda de Sorteny
       cuando no hay ganado. El vivac se admite por encima de 2.200 m, fuera de las zonas de reserva, de 18 a 8
       h y una sola noche. No enciendas fuego de campamento.
+    around: >-
+      El parque es el corazón de la reserva de la biosfera de Ordino, un territorio donde bosques, prados de
+      siega y pueblos de montaña ayudan a entender el valle.
   en:
     intro: >-
       In Sorteny, you understand the Pyrenees by following the water. It rises high up, rushes down ice-cold,
@@ -267,6 +331,9 @@ texto:
       Wild camping is not allowed, except in the enclosure behind the Borda de Sorteny refuge when there is no
       livestock. Bivouacking is allowed above 2,200 m, outside reserve zones, from 18 to 8 and for one night
       only. Do not light campfires.
+    around: >-
+      The park is the core of the Ordino Biosphere Reserve, where forests, hay meadows and mountain villages
+      help to make sense of the valley.
   fr:
     intro: >-
       À Sorteny, on comprend les Pyrénées en suivant l'eau. Elle naît là-haut, dévale très froide, imbibe les
@@ -350,6 +417,9 @@ texto:
       Le camping sauvage est interdit, sauf dans l’enclos situé derrière le refuge Borda de Sorteny en
       l’absence de bétail. Le bivouac est admis au-dessus de 2 200 m, hors des zones de réserve, de 18 h à 8 h
       et pour une seule nuit. N’allumez pas de feu de camp.
+    around: >-
+      Le parc est le cœur de la réserve de biosphère d’Ordino, dont les forêts, les prés de fauche et les
+      villages de montagne aident à comprendre la vallée.
   de:
     intro: >-
       In Sorteny versteht man die Pyrenäen, wenn man dem Wasser folgt. Es entspringt hoch oben, stürzt eiskalt
@@ -430,6 +500,9 @@ texto:
       Wildes Zelten ist nicht erlaubt, außer in der Einzäunung hinter der Schutzhütte Borda de Sorteny, wenn
       dort kein Vieh ist. Biwakieren ist oberhalb von 2.200 m außerhalb der Reservatszonen erlaubt, von 18 bis
       8 Uhr und nur für eine Nacht. Entzünde kein Lagerfeuer.
+    around: >-
+      Der Park ist die Kernzone des Biosphärenreservats Ordino, dessen Wälder, Mähwiesen und Bergdörfer
+      helfen, das Tal zu verstehen.
   it:
     intro: >-
       A Sorteny i Pirenei si capiscono seguendo l'acqua. Nasce in alto, scende rapida e freddissima, impregna
@@ -509,6 +582,9 @@ texto:
       Il campeggio libero è vietato, tranne nel recinto dietro il rifugio Borda de Sorteny quando non c’è
       bestiame. Il bivacco è ammesso oltre i 2.200 m, fuori dalle zone di riserva, dalle 18 alle 8 e per una
       sola notte. Non accendere fuochi da campo.
+    around: >-
+      Il parco è il cuore della riserva della biosfera di Ordino, dove boschi, prati da sfalcio e paesi di
+      montagna aiutano a capire la valle.
   pt:
     intro: >-
       Em Sorteny, os Pirenéus percebem-se seguindo a água. Nasce no alto, desce depressa e muito fria, ensopa
@@ -587,6 +663,9 @@ texto:
       O campismo selvagem não é permitido, salvo no cercado atrás do refúgio Borda de Sorteny quando não há
       gado. O bivaque é admitido acima dos 2.200 m, fora das zonas de reserva, das 18h às 8h e por uma só
       noite. Não acendas fogueiras.
+    around: >-
+      O parque é o coração da reserva da biosfera de Ordino, onde florestas, prados de feno e aldeias de
+      montanha ajudam a compreender o vale.
 fuentes:
   - url: https://www.sorteny.ad/presentacio
     titulo: Parc natural de la vall de Sorteny

@@ -49,7 +49,54 @@ especies:
   - aquila_heliaca
   - tichodroma_muraria
   - felis_silvestris
+temporada_ideal:
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    A finales de primavera brota el bosque y en otoño las hojas anchas cambian de color; en las cotas altas la
+    nieve puede alargar el invierno.
+  en: >-
+    In late spring the forest comes into leaf and in autumn the broadleaved trees change colour; at higher
+    altitudes snow may prolong the winter.
+  fr: >-
+    À la fin du printemps la forêt se couvre de feuilles et en automne les feuillus changent de couleur ; en
+    altitude, la neige peut prolonger l’hiver.
+  de: >-
+    Im späten Frühling treibt der Wald aus, im Herbst verfärbt sich das Laub; in den höheren Lagen kann der
+    Schnee den Winter verlängern.
+  it: >-
+    A fine primavera il bosco mette le foglie e in autunno le latifoglie cambiano colore; alle quote alte la
+    neve può prolungare l’inverno.
+  pt: >-
+    No fim da primavera a floresta ganha folhas e no outono as folhosas mudam de cor; nas zonas altas a neve
+    pode prolongar o inverno.
+masificacion_nota:
+  es: >-
+    La agencia georgiana de áreas protegidas registra 9282 visitantes en 2024 y 11764 en 2023 en las áreas
+    protegidas de Lagodekhi. Son totales anuales, sin reparto por sendero ni por mes.
+  en: >-
+    Georgia’s Agency of Protected Areas recorded 9282 visitors in 2024 and 11764 in 2023 for the Lagodekhi
+    protected areas. These are annual totals, with no breakdown by trail or month.
+  fr: >-
+    L’Agence géorgienne des aires protégées a enregistré 9282 visiteurs en 2024 et 11764 en 2023 dans les
+    aires protégées de Lagodekhi. Ce sont des totaux annuels, sans répartition par sentier ni par mois.
+  de: >-
+    Georgiens Agentur für Schutzgebiete verzeichnete in den Schutzgebieten von Lagodekhi 9282 Besucher im Jahr
+    2024 und 11764 im Jahr 2023. Es sind Jahreswerte ohne Aufschlüsselung nach Weg oder Monat.
+  it: >-
+    L’agenzia georgiana delle aree protette ha registrato 9282 visitatori nel 2024 e 11764 nel 2023 nelle aree
+    protette di Lagodekhi. Sono totali annui, senza ripartizione per sentiero o per mese.
+  pt: >-
+    A agência georgiana de áreas protegidas registou 9282 visitantes em 2024 e 11764 em 2023 nas áreas
+    protegidas de Lagodekhi. São totais anuais, sem repartição por trilho nem por mês.
 valoracion: 4
+dias_visita:
+  min: 0.5
+  max: 1
+dificultad_acceso: 2
 enlaces_oficiales:
   - titulo: APA · Lagodekhi Managed Reserve
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=3
@@ -58,6 +105,8 @@ enlaces_oficiales:
   - titulo: APA · Lagodekhi administration
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=64
 enlaces_referencia:
+  - titulo: APA Georgia, informe 2024
+    url: https://www.apa.gov.ge/Ge/Home/DownloadDocPDF?fileId=40#page=79
   - titulo: APA · áreas protegidas de Lagodekhi
     url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=130
   - titulo: APA · reserva estatal de Lagodekhi
@@ -148,6 +197,9 @@ texto:
       El centro de visitantes, en la entrada principal, abre todos los días de 9:00 a 18:00 e informa de
       tarifas, normas y rutas. Para entrar en la zona fronteriza necesitas un permiso previo de la Policía de
       Fronteras.
+    around: >-
+      El río Lagodekhistskali baja de la montaña entre terrazas de ribera donde crecen alisos, un buen
+      contrapunto de agua y luz al hayedo de las laderas.
   en:
     intro: >-
       At Lagodekhi altitude arranges a world of forests with room for large mammals. In the far north-east of
@@ -213,6 +265,9 @@ texto:
     before: >-
       The visitor centre, at the main entrance, opens every day from 9:00 to 18:00 and gives information on
       fees, rules and routes. To enter the border zone you need a permit from the Border Police in advance.
+    around: >-
+      The Lagodekhistskali River comes down from the mountains between riverside terraces where alders grow, a
+      fine counterpoint of water and light to the beech forest on the slopes.
   fr:
     intro: >-
       À Lagodekhi, l'altitude ordonne un monde de forêts où de grands mammifères trouvent place. À l'extrême
@@ -281,6 +336,9 @@ texto:
       Le centre d'accueil, à l'entrée principale, ouvre tous les jours de 9:00 à 18:00 et renseigne sur les
       tarifs, les règles et les itinéraires. Pour entrer dans la zone frontalière, il faut un permis préalable
       de la police des frontières.
+    around: >-
+      La rivière Lagodekhistskali descend de la montagne entre des terrasses riveraines où poussent des
+      aulnes, un beau contrepoint d’eau et de lumière à la hêtraie des versants.
   de:
     intro: >-
       In Lagodechi ordnet die Höhe eine Waldwelt, in der große Säugetiere Platz finden. Im äußersten Nordosten
@@ -346,6 +404,9 @@ texto:
     before: >-
       Das Besucherzentrum am Haupteingang ist täglich von 9:00 bis 18:00 Uhr geöffnet und informiert über
       Gebühren, Regeln und Routen. Für die Grenzzone brauchst du vorab eine Genehmigung der Grenzpolizei.
+    around: >-
+      Der Fluss Lagodekhistskali kommt aus den Bergen zwischen Uferterrassen herab, auf denen Erlen wachsen,
+      ein schöner Kontrast aus Wasser und Licht zum Buchenwald an den Hängen.
   it:
     intro: >-
       A Lagodekhi l'altitudine ordina un mondo di foreste dove trovano posto i grandi mammiferi. All'estremo
@@ -411,6 +472,9 @@ texto:
       Il centro visitatori, all'ingresso principale, apre tutti i giorni dalle 9:00 alle 18:00 e informa su
       tariffe, regole e percorsi. Per entrare nella zona di confine serve un permesso preventivo della Polizia
       di frontiera.
+    around: >-
+      Il fiume Lagodekhistskali scende dalla montagna tra terrazze ripariali dove crescono gli ontani, un bel
+      contrappunto di acqua e luce alla faggeta dei versanti.
   pt:
     intro: >-
       Em Lagodekhi a altitude ordena um mundo de florestas onde cabem grandes mamíferos. No extremo nordeste
@@ -477,6 +541,9 @@ texto:
       O centro de visitantes, na entrada principal, abre todos os dias das 9:00 às 18:00 e informa sobre
       tarifas, normas e percursos. Para entrar na zona fronteiriça precisas de uma autorização prévia da
       Polícia de Fronteiras.
+    around: >-
+      O rio Lagodekhistskali desce da montanha entre terraços ribeirinhos onde crescem amieiros, um belo
+      contraponto de água e luz ao faial das encostas.
 fuentes:
   - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=47
     titulo: apa.gov.ge · ProtectedAreaDetails

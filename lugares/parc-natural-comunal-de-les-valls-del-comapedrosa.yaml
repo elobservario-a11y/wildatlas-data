@@ -48,13 +48,70 @@ especies:
   - aquila_chrysaetos
   - dryocopus_martius
   - capreolus_capreolus
+temporada_ideal:
+  - 7
+  - 8
+  - 9
+temporada_nota:
+  es: >-
+    Del centro del verano al comienzo del otoño se aprecian mejor los lagos, torrentes y pastos, aunque puede
+    quedar nieve y el tiempo de montaña cambia deprisa.
+  en: >-
+    From midsummer to early autumn the lakes, streams and pastures are easiest to appreciate, though snow may
+    remain and mountain weather changes quickly.
+  fr: >-
+    Du cœur de l’été au début de l’automne, lacs, torrents et pâturages se découvrent au mieux, même si la
+    neige peut persister et le temps changer vite.
+  de: >-
+    Vom Hochsommer bis zum Frühherbst lassen sich Seen, Bäche und Weiden am besten erleben, doch Schneereste
+    sind möglich und das Bergwetter schlägt rasch um.
+  it: >-
+    Dal pieno dell’estate all’inizio dell’autunno si apprezzano meglio laghi, torrenti e pascoli, anche se può
+    restare neve e il tempo cambia in fretta.
+  pt: >-
+    Do pico do verão ao início do outono apreciam-se melhor os lagos, as torrentes e os pastos, embora possa
+    haver neve e o tempo mude depressa.
+masificacion: 3
+masificacion_nota:
+  es: >-
+    El gestor sitúa el camino al refugio entre los más visitados de Andorra. En julio de 2026, un responsable
+    comunal citaba unos 45000 visitantes anuales según contadores, sin precisar el periodo medido ni los
+    posibles pasos repetidos.
+  en: >-
+    The park manager ranks the path to the refuge among the most visited in Andorra. In July 2026 a municipal
+    official cited about 45000 visitors a year based on trail counters, without specifying the period measured
+    or possible repeat passes.
+  fr: >-
+    Le gestionnaire classe le chemin du refuge parmi les plus fréquentés d’Andorre. En juillet 2026, un
+    responsable communal évoquait environ 45000 visiteurs par an d’après des compteurs, sans préciser la
+    période mesurée ni les éventuels passages répétés.
+  de: >-
+    Laut Parkverwaltung gehört der Weg zur Schutzhütte zu den meistbegangenen Andorras. Im Juli 2026 nannte
+    ein Gemeindevertreter rund 45000 Besucher pro Jahr laut Zählgeräten, ohne Messzeitraum oder mögliche
+    Doppelzählungen anzugeben.
+  it: >-
+    Il gestore colloca il sentiero per il rifugio tra i più frequentati di Andorra. Nel luglio 2026 un
+    responsabile comunale citava circa 45000 visitatori l’anno secondo i contapersone, senza precisare il
+    periodo misurato né gli eventuali passaggi ripetuti.
+  pt: >-
+    O gestor coloca o caminho para o refúgio entre os mais visitados de Andorra. Em julho de 2026, um
+    responsável municipal referia cerca de 45000 visitantes anuais segundo contadores, sem precisar o período
+    medido nem eventuais passagens repetidas.
 valoracion: 3
+dias_visita:
+  min: 1
+  max: 1
+dificultad_acceso: 2
 enlaces_oficiales:
   - titulo: 'Parc Natural del Comapedrosa: mapa y normas'
     url: https://www.comapedrosa.ad/continguts/multimedia/gestio_documental/AF_MAPA_A3_COMAPEDROSA_DES_2024.pdf
   - titulo: 'Comú de la Massana: plan rector'
     url: https://www.comapedrosa.ad/continguts/multimedia/gestio_documental/Nou-Pla-Rector-2022.pdf
 enlaces_referencia:
+  - titulo: Parque del Comapedrosa
+    url: https://comapedrosa.ad/es/itinerarios/
+  - titulo: Diari d’Andorra, 2026
+    url: https://www.diariandorra.ad/parroquies/260707/refugi-tambe-per-l-hivern_200040.html
   - titulo: Parc del Comapedrosa
     url: https://www.comapedrosa.ad/es/localizacion/
   - titulo: Comú de la Massana
@@ -162,6 +219,9 @@ texto:
 
       El pícnic se hace en las áreas habilitadas y el fuego solo en sus parrillas, cuando su uso no está
       limitado. Llévate la basura o déjala en los puntos autorizados.
+    around: >-
+      Al otro lado de la frontera, el Parque Natural del Alt Pirineu prolonga este paisaje de cumbres, bosques
+      y pastos por las montañas catalanas.
   en:
     intro: >-
       In the Comapedrosa, water appears in many forms: it springs up, runs, leaps, pauses in lakes and soaks
@@ -231,6 +291,9 @@ texto:
 
       Picnics belong in the designated areas and fire only in their grills, when their use is not restricted.
       Take your rubbish with you or leave it at authorised points.
+    around: >-
+      Across the border, the Alt Pirineu Natural Park carries this landscape of peaks, forests and pastures on
+      into the Catalan mountains.
   fr:
     intro: >-
       Au Comapedrosa, l'eau prend bien des formes : elle jaillit, court, bondit, s'arrête dans des lacs et
@@ -302,6 +365,9 @@ texto:
 
       Le pique-nique se fait dans les aires aménagées et le feu uniquement sur leurs grils, quand leur usage
       n’est pas limité. Emportez vos déchets ou déposez-les aux endroits autorisés.
+    around: >-
+      De l’autre côté de la frontière, le parc naturel de l’Alt Pirineu prolonge ce paysage de sommets, de
+      forêts et de pâturages dans les montagnes catalanes.
   de:
     intro: >-
       Im Comapedrosa zeigt sich das Wasser in vielen Formen: Es quillt hervor, fließt, stürzt, ruht in Seen
@@ -373,6 +439,9 @@ texto:
       Gepicknickt wird an den dafür eingerichteten Plätzen, und Feuer ist nur auf ihren Grills erlaubt,
       solange deren Nutzung nicht eingeschränkt ist. Nimm deinen Müll mit oder gib ihn an den zugelassenen
       Stellen ab.
+    around: >-
+      Jenseits der Grenze setzt der Naturpark Alt Pirineu diese Landschaft aus Gipfeln, Wäldern und Weiden in
+      den katalanischen Bergen fort.
   it:
     intro: >-
       Nel Comapedrosa l'acqua si presenta in molti modi: sgorga, corre, salta, si ferma nei laghi e impregna
@@ -444,6 +513,9 @@ texto:
 
       Il picnic si fa nelle aree attrezzate e il fuoco solo nelle loro griglie, quando l’uso non è limitato.
       Porta via i rifiuti o lasciali nei punti autorizzati.
+    around: >-
+      Oltre il confine, il Parco naturale dell’Alt Pirineu prolunga questo paesaggio di cime, boschi e pascoli
+      sulle montagne catalane.
   pt:
     intro: >-
       No Comapedrosa, a água surge de muitas maneiras: brota, corre, salta, detém-se em lagos e ensopa o solo.
@@ -512,6 +584,9 @@ texto:
 
       O piquenique faz-se nas áreas preparadas e o fogo apenas nas respetivas grelhas, quando o uso não está
       limitado. Leva o lixo contigo ou deixa-o nos pontos autorizados.
+    around: >-
+      Do outro lado da fronteira, o Parque Natural do Alt Pirineu prolonga esta paisagem de cumes, florestas e
+      pastos pelas montanhas catalãs.
 fuentes:
   - url: https://www.comapedrosa.ad/es/
     titulo: Parque Natural del Comapedrosa

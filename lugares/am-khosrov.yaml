@@ -50,7 +50,45 @@ especies:
   - gyps_fulvus
   - falco_peregrinus
   - tetraogallus_caspius
+temporada_ideal:
+  - 4
+  - 5
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera trae agua al Azat y verdor a las laderas bajas, y el otoño suele ser más suave que el verano
+    seco. Incluso en fechas en que se autoriza la visita, la reserva puede cerrar por riesgo de incendio.
+  en: >-
+    Spring brings water to the Azat and green to the lower slopes, and autumn is usually gentler than the dry
+    summer; the reserve may close because of fire risk even at times when visits are normally authorised.
+  fr: >-
+    Le printemps apporte de l’eau à l’Azat et de la verdure aux bas versants, et l’automne est souvent plus
+    doux que l’été sec ; la réserve peut fermer pour risque d’incendie même en période habituellement
+    autorisée.
+  de: >-
+    Im Frühling führt der Azat Wasser und die unteren Hänge werden grün, der Herbst ist meist milder als der
+    trockene Sommer; das Schutzgebiet kann auch in sonst genehmigten Zeiten wegen Brandgefahr gesperrt werden.
+  it: >-
+    La primavera porta acqua all’Azat e verde ai pendii bassi, e l’autunno è di solito più mite dell’estate
+    secca; la riserva può chiudere per pericolo d’incendio anche in periodi normalmente autorizzati.
+  pt: >-
+    A primavera traz água ao Azat e verde às encostas baixas, e o outono costuma ser mais ameno do que o verão
+    seco; a reserva pode encerrar por perigo de incêndio mesmo em períodos habitualmente autorizados.
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
+enlaces_oficiales:
+  - titulo: Khosrov Forest State Reserve
+    url: https://environment.gov.am/en/khosrov-forest-state-reserve-snco
+  - titulo: Khosrov · Garni
+    url: https://cms.environment.gov.am/assets/d97ff21e-7159-473e-984d-b3652492cd62#page=1
 enlaces_referencia:
+  - titulo: ARLIS · ՀՕ-299-Ն
+    url: https://www.arlis.am/hy/acts/227930
+  - titulo: FCDO · Armenia
+    url: https://www.gov.uk/foreign-travel-advice/armenia
   - titulo: Ministerio de Medio Ambiente
     url: https://environment.gov.am/en/%D5%A1%D6%80%D5%A3%D5%A5%D5%AC%D5%B8%D6%81%D5%B6%D5%A5%D6%80
 resumen:
@@ -67,6 +105,18 @@ unico:
   de: Wald und Halbwüste bilden einen starken Kontrast auf engem Raum.
   it: Foresta e semideserto creano un netto contrasto nello stesso territorio.
   pt: Floresta e semideserto criam um forte contraste no mesmo território.
+observaciones:
+  es: >-
+    Para entrar necesitas un pase de la organización que gestiona la reserva, y solo se admite ecoturismo
+    organizado por recorridos de su plan de gestión. Consulta antes de desplazarte si se admite la visita, qué
+    recorrido está autorizado ese día, cómo obtener el pase, si hay plazas y cuánto tiempo puedes estar. La
+    ley prevé una tasa de entrada con pago electrónico, sin efectivo: pregunta cómo abonarla.
+
+
+    La reserva puede cerrar por peligro de incendio. Confirma las restricciones vigentes y respétalas.
+
+
+    El marcador del mapa representa la reserva: no señala el centro de visitantes ni una entrada.
 texto:
   es:
     intro: >-
@@ -113,6 +163,13 @@ texto:
       Entre las grietas de las rocas y los enebrales se refugia la culebra ratonera de Transcaucasia. Sale de
       la hibernación en la primera mitad de abril, pone los huevos a mediados de junio y las crías nacen a
       principios de septiembre.
+    visit: >-
+      Desde el centro de visitantes de Garni, la oferta de ecoturismo de la reserva de Khosrov incluye un
+      paseo de ida y vuelta al conjunto monástico de Havuts Tar, con vistas desde la ladera al valle del Azat.
+
+
+      Antes de contar con él, pregunta a la administración de la reserva si sigue autorizado. Haz solo el
+      paseo que te confirmen: el pase no da por hecho el acceso a otras zonas de la reserva.
     history: >-
       Este bosque tiene una biografía larga. La tradición sitúa su origen en el siglo IV, cuando el rey
       armenio Khosrov Kotak ordenó crear un bosque protegido que le dio su nombre. El historiador Fausto de
@@ -128,6 +185,20 @@ texto:
       La reserva estatal actual nació el 13 de septiembre de 1958. La caza y la tala han sido presiones
       constantes, con un episodio de furtivismo y cortas ilegales entre finales de los años ochenta y
       principios de los noventa. Las enfermedades también han dañado enebros y otros árboles de ambiente seco.
+    before: >-
+      Para entrar necesitas un pase de la organización que gestiona la reserva, y solo se admite ecoturismo
+      organizado por recorridos de su plan de gestión. Consulta antes de desplazarte si se admite la visita,
+      qué recorrido está autorizado ese día, cómo obtener el pase, si hay plazas y cuánto tiempo puedes estar.
+      La ley prevé una tasa de entrada con pago electrónico, sin efectivo: pregunta cómo abonarla.
+
+
+      La reserva puede cerrar por peligro de incendio. Confirma las restricciones vigentes y respétalas.
+
+
+      El marcador del mapa representa la reserva: no señala el centro de visitantes ni una entrada.
+    around: >-
+      El río Azat, que baja crecido en primavera, dibuja el valle que se contempla desde la ladera y recuerda
+      cuánto depende este paisaje árido del agua.
   en:
     intro: >-
       In Khosrov, trees meet dryness. Just an ecological step from semi-desert grow junipers and oaks which,
@@ -173,6 +244,13 @@ texto:
 
       The Transcaucasian ratsnake shelters in rock crevices and juniper woodland. It leaves hibernation in the
       first half of April, lays its eggs in mid-June, and the young hatch in early September.
+    visit: >-
+      From the visitor centre in Garni, the Khosrov reserve’s ecotourism offer includes a there-and-back walk
+      to the Havuts Tar monastic complex, with views from the hillside over the Azat valley.
+
+
+      Before you count on it, ask the reserve administration whether it is still authorised. Do only the walk
+      they confirm: a pass should not be taken to open any other part of the reserve.
     history: >-
       This forest has a long biography. Tradition places its origin in the fourth century, when the Armenian
       king Khosrov Kotak ordered the creation of a protected forest that took his name. The historian Faustus
@@ -188,6 +266,20 @@ texto:
       Today's state reserve was born on 13 September 1958. Hunting and tree felling have been constant
       pressures, with a spell of poaching and illegal logging from the late eighties to the early nineties.
       Disease has also damaged junipers and other dry-climate trees.
+    before: >-
+      You need a pass from the organisation that manages the reserve to go in, and only organised ecotourism
+      on routes in its management plan is allowed. Before you travel, check whether visits are being accepted,
+      which walk is authorised that day, how to get the pass, whether there are places and how long you may
+      stay. The law provides for an entrance fee paid electronically, not in cash: ask how to pay it.
+
+
+      The reserve may close because of fire risk. Check the restrictions in force and respect them.
+
+
+      The map marker stands for the reserve: it does not show the visitor centre or an entrance.
+    around: >-
+      The Azat River, running high in spring, shapes the valley you look down on from the hillside and shows
+      how much this arid landscape depends on water.
   fr:
     intro: >-
       À Khosrov, l'arbre rencontre la sécheresse. À un pas écologique du semi-désert poussent des genévriers
@@ -235,6 +327,15 @@ texto:
       La couleuvre ratière de Transcaucasie s'abrite dans les fissures des rochers et les bois de genévriers.
       Elle sort d'hibernation dans la première moitié d'avril, pond à la mi-juin et les petits naissent début
       septembre.
+    visit: >-
+      Depuis le centre des visiteurs de Garni, l’offre d’écotourisme de la réserve de Khosrov comprend une
+      promenade aller-retour jusqu’à l’ensemble monastique de Havuts Tar, avec des vues depuis le versant sur
+      la vallée de l’Azat.
+
+
+      Avant de compter dessus, demande à l’administration de la réserve si elle est toujours autorisée. Fais
+      uniquement la promenade qui t’est confirmée : le laissez-passer n’ouvre pas pour autant d’autres
+      secteurs de la réserve.
     history: >-
       Cette forêt a une longue biographie. La tradition situe son origine au IVe siècle, lorsque le roi
       arménien Khosrov Kotak ordonna de créer une forêt protégée qui prit son nom. L'historien Fauste de
@@ -251,6 +352,22 @@ texto:
       pressions constantes, avec un épisode de braconnage et de coupes illégales de la fin des années
       quatre-vingt au début des années quatre-vingt-dix. Des maladies ont aussi abîmé les genévriers et
       d'autres arbres des milieux secs.
+    before: >-
+      Pour entrer, il te faut un laissez-passer de l’organisme qui gère la réserve, et seul l’écotourisme
+      organisé sur les itinéraires de son plan de gestion est admis. Avant de te déplacer, vérifie si la
+      visite est acceptée, quel parcours est autorisé ce jour-là, comment obtenir le laissez-passer, s’il
+      reste des places et combien de temps tu peux rester. La loi prévoit un droit d’entrée à régler par
+      paiement électronique, sans espèces : demande comment le payer.
+
+
+      La réserve peut fermer en raison du risque d’incendie. Vérifie les restrictions en vigueur et
+      respecte-les.
+
+
+      Le repère sur la carte représente la réserve : il n’indique ni le centre des visiteurs ni une entrée.
+    around: >-
+      La rivière Azat, haute au printemps, dessine la vallée que l’on contemple depuis le versant et rappelle
+      combien ce paysage aride dépend de l’eau.
   de:
     intro: >-
       In Khosrov trifft der Baum auf die Trockenheit. Ökologisch nur einen Schritt von der Halbwüste entfernt
@@ -296,6 +413,14 @@ texto:
       In Felsspalten und Wacholderbeständen findet die Transkaukasische Kletternatter Schutz. Sie erwacht in
       der ersten Aprilhälfte aus der Winterruhe, legt Mitte Juni ihre Eier, und Anfang September schlüpfen die
       Jungen.
+    visit: >-
+      Zum Ökotourismus-Angebot des Schutzgebiets Khosrov gehört ein Spaziergang vom Besucherzentrum in Garni
+      zur Klosteranlage Havuts Tar und zurück, mit Blicken vom Hang ins Azat-Tal.
+
+
+      Frag bei der Verwaltung des Schutzgebiets, ob er noch genehmigt ist, bevor du ihn einplanst. Geh nur den
+      Weg, der dir bestätigt wird: Der Passierschein bedeutet nicht, dass auch andere Teile des Schutzgebiets
+      offenstehen.
     history: >-
       Dieser Wald hat eine lange Biografie. Die Überlieferung verlegt seinen Ursprung ins vierte Jahrhundert,
       als der armenische König Khosrov Kotak einen geschützten Wald anlegen ließ, der seinen Namen erhielt.
@@ -312,6 +437,23 @@ texto:
       Belastungen, mit einer Phase von Wilderei und illegalen Fällungen von den späten Achtziger- bis zu den
       frühen Neunzigerjahren. Auch Krankheiten haben Wacholder und andere Bäume trockener Standorte
       geschädigt.
+    before: >-
+      Für den Zutritt brauchst du einen Passierschein der Organisation, die das Schutzgebiet verwaltet.
+      Erlaubt ist nur organisierter Ökotourismus auf Routen ihres Managementplans. Kläre vor der Anreise, ob
+      Besuche zugelassen sind, welcher Weg an dem Tag genehmigt ist, wie du den Passierschein bekommst, ob es
+      freie Plätze gibt und wie lange du bleiben darfst. Das Gesetz sieht eine Eintrittsgebühr vor, die
+      elektronisch und nicht bar bezahlt wird: Frag, wie du sie entrichten kannst.
+
+
+      Das Schutzgebiet kann wegen Brandgefahr geschlossen werden. Informiere dich über die geltenden
+      Einschränkungen und halte sie ein.
+
+
+      Die Markierung auf der Karte steht für das Schutzgebiet: Sie zeigt weder das Besucherzentrum noch einen
+      Eingang.
+    around: >-
+      Der Fluss Azat, im Frühling stark angeschwollen, prägt das Tal, auf das man vom Hang blickt, und zeigt,
+      wie sehr diese trockene Landschaft vom Wasser abhängt.
   it:
     intro: >-
       A Khosrov l'albero incontra l'aridità. A un passo ecologico dal semideserto crescono ginepri e querce
@@ -355,6 +497,14 @@ texto:
 
       Tra le fessure delle rocce e nei ginepreti si rifugia il colubro della Transcaucasia. Esce dal letargo
       nella prima metà di aprile, depone le uova a metà giugno e i piccoli nascono ai primi di settembre.
+    visit: >-
+      Dal centro visitatori di Garni, l’offerta di ecoturismo della riserva di Khosrov comprende una
+      passeggiata di andata e ritorno al complesso monastico di Havuts Tar, con vedute dal pendio sulla valle
+      dell’Azat.
+
+
+      Prima di contarci, chiedi all’amministrazione della riserva se è ancora autorizzata. Fai solo la
+      passeggiata che ti confermano: il pass non significa che siano accessibili altre zone della riserva.
     history: >-
       Questo bosco ha una lunga biografia. La tradizione ne colloca l'origine nel IV secolo, quando il re
       armeno Khosrov Kotak ordinò di creare un bosco protetto che prese il suo nome. Lo storico Fausto di
@@ -371,6 +521,21 @@ texto:
       pressioni costanti, con un periodo di bracconaggio e disboscamento illegale tra la fine degli anni
       Ottanta e l'inizio dei Novanta. Anche le malattie hanno danneggiato ginepri e altri alberi degli
       ambienti secchi.
+    before: >-
+      Per entrare ti serve un pass dell’organizzazione che gestisce la riserva, ed è ammesso solo l’ecoturismo
+      organizzato lungo i percorsi del suo piano di gestione. Prima di metterti in viaggio, verifica se la
+      visita è ammessa, quale percorso è autorizzato quel giorno, come ottenere il pass, se ci sono posti e
+      quanto tempo puoi restare. La legge prevede una tassa d’ingresso con pagamento elettronico, senza
+      contanti: chiedi come pagarla.
+
+
+      La riserva può chiudere per pericolo d’incendio. Verifica le restrizioni in vigore e rispettale.
+
+
+      Il segnaposto sulla mappa rappresenta la riserva: non indica il centro visitatori né un ingresso.
+    around: >-
+      Il fiume Azat, in piena in primavera, disegna la valle che si contempla dal pendio e ricorda quanto
+      questo paesaggio arido dipenda dall’acqua.
   pt:
     intro: >-
       Em Khosrov, a árvore encontra a secura. A um passo ecológico do semideserto crescem zimbros e carvalhos
@@ -414,6 +579,14 @@ texto:
 
       A cobra-rateira da Transcaucásia abriga-se nas fendas das rochas e nos zimbrais. Sai da hibernação na
       primeira metade de abril, põe os ovos em meados de junho e as crias nascem no início de setembro.
+    visit: >-
+      A partir do centro de visitantes de Garni, a oferta de ecoturismo da reserva de Khosrov inclui um
+      passeio de ida e volta até ao conjunto monástico de Havuts Tar, com vistas da encosta sobre o vale do
+      Azat.
+
+
+      Antes de contares com ele, pergunta à administração da reserva se continua autorizado. Faz apenas o
+      passeio que te confirmarem: o passe não significa que outras zonas da reserva estejam acessíveis.
     history: >-
       Esta floresta tem uma biografia longa. A tradição situa a sua origem no século IV, quando o rei arménio
       Khosrov Kotak mandou criar uma floresta protegida que ficou com o seu nome. O historiador Fausto de
@@ -429,6 +602,20 @@ texto:
       A atual reserva estatal nasceu a 13 de setembro de 1958. A caça e o abate de árvores foram pressões
       constantes, com um período de caça furtiva e cortes ilegais entre o fim dos anos oitenta e o início dos
       noventa. Também as doenças danificaram zimbros e outras árvores de ambientes secos.
+    before: >-
+      Para entrar precisas de um passe da organização que gere a reserva, e só é admitido ecoturismo
+      organizado nos percursos do seu plano de gestão. Antes de te deslocares, confirma se a visita é aceite,
+      que percurso está autorizado nesse dia, como obter o passe, se há vagas e quanto tempo podes ficar. A
+      lei prevê uma taxa de entrada com pagamento eletrónico, sem dinheiro: pergunta como pagá-la.
+
+
+      A reserva pode encerrar por perigo de incêndio. Confirma as restrições em vigor e respeita-as.
+
+
+      O marcador no mapa representa a reserva: não indica o centro de visitantes nem uma entrada.
+    around: >-
+      O rio Azat, caudaloso na primavera, desenha o vale que se contempla da encosta e lembra o quanto esta
+      paisagem árida depende da água.
 fuentes:
   - url: https://environment.gov.am/en/%D5%A1%D6%80%D5%A3%D5%A5%D5%AC%D5%B8%D6%81%D5%B6%D5%A5%D6%80
     titulo: Ministerio de Medio Ambiente de Armenia

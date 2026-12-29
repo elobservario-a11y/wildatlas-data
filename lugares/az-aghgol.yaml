@@ -1,5 +1,5 @@
 id: az-aghgol
-estado_editorial: pendiente-de-revision
+estado_editorial: valoracion-revisada
 nombre:
   es: Parque Nacional Ağgöl
   en: Ağgöl National Park
@@ -51,12 +51,44 @@ especies:
   - sus_scrofa
   - canis_lupus
   - canis_aureus
+temporada_ideal:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 11
+  - 12
+temporada_nota:
+  es: >-
+    El invierno y los pasos migratorios concentran el interés por las aves del lago. Algunos inviernos las
+    heladas cubren el agua y la presencia de especies cambia, sin garantía de verlas.
+  en: >-
+    Winter and the migration periods are the most rewarding for the lake's birds. In some winters frost covers
+    the water and the species present change, so sightings are not guaranteed.
+  fr: >-
+    L'hiver et les migrations sont les moments les plus intéressants pour les oiseaux du lac. Certains hivers,
+    le gel couvre l'eau et les espèces présentes changent, sans garantie d'observation.
+  de: >-
+    Winter und Vogelzug sind die spannendste Zeit für die Vögel des Sees. In manchen Wintern bedeckt Frost das
+    Wasser und das Artenbild ändert sich; Beobachtungen sind nicht garantiert.
+  it: >-
+    L'inverno e i periodi di migrazione sono i più interessanti per gli uccelli del lago. In certi inverni il
+    gelo copre l'acqua e le specie presenti cambiano, senza garanzia di avvistamento.
+  pt: >-
+    O inverno e as migrações são os períodos de maior interesse para as aves do lago. Em alguns invernos a
+    geada cobre a água e as espécies presentes mudam, sem garantia de observação.
+valoracion: 2
+dias_visita:
+  min: 0.5
+  max: 1
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Ağgöl
     url: https://nationalparks.az/parklar/aggol-milli-parki
   - titulo: Ministerio de Ecología · billetes
     url: https://eco.gov.az/az/melumat-merkezi/faq
 enlaces_referencia:
+  - titulo: Turismo de Azerbaiyán · aves en Ağgöl
+    url: https://azerbaijan.travel/birdwatching-in-aggol-national-park
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/aggol-milli-parki
   - titulo: Portal nacional de Azerbaiyán
@@ -133,6 +165,12 @@ texto:
       El parque admite visitas con billete, que se compra por internet en la web del Ministerio de Ecología o
       en el punto de acceso. Cuesta 2 manats por persona y día. El portal oficial de parques nacionales
       publica sus rutas.
+
+
+      Aquí el plan es observar aves en torno al gran lago de estepa que da nombre al parque, sobre todo en las
+      aguas someras y los carrizales. Lleva prismáticos y pregunta en el punto de acceso desde qué zonas se
+      puede mirar. Mantén la distancia y no entres en los carrizos; las aves presentes cambian con la estación
+      y el nivel del agua.
     history: >-
       La importancia del lago se reconoció antes incluso de que existiera el parque. En mayo de 2001, Ağgöl
       entró en la lista del Convenio de Ramsar como humedal de importancia internacional, sobre todo por sus
@@ -151,6 +189,9 @@ texto:
       Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
       ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
       público.
+    around: >-
+      La estepa de Mill rodea el lago con una planicie apenas ondulada de matas tolerantes a la sal: su aridez
+      hace más evidente el valor de Ağgöl como oasis para las aves.
   en:
     intro: >-
       At Ağgöl, water and semi-desert meet on a single plain. That contrast is the key to the place. The name
@@ -204,6 +245,12 @@ texto:
     visit: >-
       The park admits visits with a ticket, bought online on the Ministry of Ecology website or at the entry
       point. It costs 2 manats per person per day. The official national parks portal publishes its routes.
+
+
+      The thing to do here is watch birds around the large steppe lake that gives the park its name,
+      especially in the shallows and reedbeds. Bring binoculars and ask at the access point which areas you
+      may watch from. Keep your distance and do not go into the reeds; the birds present change with the
+      season and the water level.
     history: >-
       The lake's importance was recognised even before the park existed. In May 2001, Ağgöl was added to the
       Ramsar Convention list as a wetland of international importance, above all for its waterbirds.
@@ -220,6 +267,9 @@ texto:
     before: >-
       Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
       may not drive or park outside those places and public routes.
+    around: >-
+      The Mil steppe surrounds the lake with a gently undulating plain of salt-tolerant shrubs: its dryness
+      makes the value of Aghgol as an oasis for birds all the clearer.
   fr:
     intro: >-
       À Ağgöl, l'eau et le semi-désert se rencontrent sur une même plaine. Ce contraste est la clé du lieu. Le
@@ -274,6 +324,12 @@ texto:
       Le parc se visite avec un billet, acheté en ligne sur le site du ministère de l'Écologie ou au point
       d'accès. Il coûte 2 manats par personne et par jour. Le portail officiel des parcs nationaux publie ses
       itinéraires.
+
+
+      Ici, l’activité consiste à observer les oiseaux autour du grand lac de steppe qui donne son nom au parc,
+      surtout dans les eaux peu profondes et les roselières. Prenez des jumelles et demandez au point d’accès
+      depuis quelles zones on peut observer. Gardez vos distances et n’entrez pas dans les roseaux ; les
+      oiseaux présents varient selon la saison et le niveau de l’eau.
     history: >-
       L'importance du lac fut reconnue avant même l'existence du parc. En mai 2001, Ağgöl a été inscrit sur la
       liste de la Convention de Ramsar comme zone humide d'importance internationale, surtout pour ses oiseaux
@@ -291,6 +347,9 @@ texto:
     before: >-
       Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
       à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+    around: >-
+      La steppe de Mil entoure le lac d'une plaine à peine ondulée, couverte d'arbustes tolérant le sel : son
+      aridité souligne la valeur d'Aggöl comme oasis pour les oiseaux.
   de:
     intro: >-
       In Ağgöl treffen Wasser und Halbwüste auf ein und derselben Ebene aufeinander. Dieser Gegensatz ist der
@@ -344,6 +403,12 @@ texto:
       Der Park kann mit einem Ticket besucht werden, das online auf der Website des Ökologieministeriums oder
       am Zugangspunkt erhältlich ist. Es kostet 2 Manat pro Person und Tag. Das offizielle Nationalparkportal
       veröffentlicht seine Routen.
+
+
+      Hier geht es um Vogelbeobachtung am großen Steppensee, der dem Park den Namen gibt, vor allem im
+      Flachwasser und im Schilf. Nehmen Sie ein Fernglas mit und fragen Sie am Zugangspunkt, von welchen
+      Bereichen aus man beobachten darf. Halten Sie Abstand und gehen Sie nicht ins Schilf; welche Vögel da
+      sind, hängt von Jahreszeit und Wasserstand ab.
     history: >-
       Die Bedeutung des Sees wurde schon anerkannt, bevor es den Park gab. Im Mai 2001 wurde Ağgöl als
       Feuchtgebiet von internationaler Bedeutung in die Liste der Ramsar-Konvention aufgenommen, vor allem
@@ -361,6 +426,9 @@ texto:
     before: >-
       Zelten, Rastplätze einrichten und Feuer machen ist nur an den dafür ausgewiesenen Stellen erlaubt.
       Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch parken.
+    around: >-
+      Die Mil-Steppe umgibt den See als sanft gewellte Ebene mit salzverträglichen Sträuchern: Ihre
+      Trockenheit macht den Wert des Aggöl als Oase für Vögel besonders deutlich.
   it:
     intro: >-
       Ad Ağgöl acqua e semideserto si incontrano su una stessa pianura. Questo contrasto è la chiave del
@@ -415,6 +483,12 @@ texto:
       Il parco si visita con un biglietto, acquistabile online sul sito del Ministero dell'Ecologia o al punto
       di accesso. Costa 2 manat a persona al giorno. Il portale ufficiale dei parchi nazionali ne pubblica gli
       itinerari.
+
+
+      Qui il programma è osservare gli uccelli attorno al grande lago di steppa che dà nome al parco,
+      soprattutto nelle acque basse e nei canneti. Porta un binocolo e chiedi al punto di accesso da quali
+      zone si può osservare. Mantieni le distanze e non entrare nel canneto; gli uccelli presenti cambiano con
+      la stagione e il livello dell’acqua.
     history: >-
       L'importanza del lago fu riconosciuta ancor prima che esistesse il parco. Nel maggio 2001 Ağgöl entrò
       nella lista della Convenzione di Ramsar come zona umida di importanza internazionale, soprattutto per i
@@ -432,6 +506,9 @@ texto:
     before: >-
       Campeggiare, allestire soste e accendere fuochi è consentito solo nei luoghi indicati. I veicoli a
       motore non possono circolare né parcheggiare fuori da quei luoghi e dalle vie pubbliche.
+    around: >-
+      La steppa di Mil circonda il lago con una pianura appena ondulata di arbusti tolleranti al sale: la sua
+      aridità rende ancora più evidente il valore di Aggöl come oasi per gli uccelli.
   pt:
     intro: >-
       Em Ağgöl, água e semideserto encontram-se numa mesma planície. Esse contraste é a chave do lugar. O nome
@@ -485,6 +562,12 @@ texto:
       O parque admite visitas com bilhete, comprado pela internet no site do Ministério da Ecologia ou no
       ponto de acesso. Custa 2 manats por pessoa e por dia. O portal oficial dos parques nacionais publica os
       seus percursos.
+
+
+      Aqui o programa é observar aves em torno do grande lago de estepe que dá nome ao parque, sobretudo nas
+      águas pouco profundas e nos caniçais. Leve binóculos e pergunte no ponto de acesso a partir de que zonas
+      se pode observar. Mantenha a distância e não entre nos caniços; as aves presentes mudam com a estação e
+      o nível da água.
     history: >-
       A importância do lago foi reconhecida ainda antes de existir o parque. Em maio de 2001, Ağgöl entrou na
       lista da Convenção de Ramsar como zona húmida de importância internacional, sobretudo pelas suas aves
@@ -502,6 +585,9 @@ texto:
     before: >-
       Acampar, fazer paragens organizadas e acender fogo só é permitido nos locais assinalados para o efeito.
       Os veículos a motor não podem circular nem estacionar fora desses locais e das vias de uso público.
+    around: >-
+      A estepe de Mil envolve o lago com uma planície quase plana de arbustos tolerantes ao sal: a sua aridez
+      torna mais evidente o valor de Aggöl como oásis para as aves.
 fuentes:
   - url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/aggol-milli-parki
     titulo: Ağgöl Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

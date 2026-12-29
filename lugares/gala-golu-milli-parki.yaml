@@ -44,13 +44,47 @@ especies:
   - anguilla_anguilla
   - esox_lucius
   - emys_orbicularis
+temporada_ideal:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 9
+  - 10
+  - 11
+  - 12
+temporada_nota:
+  es: >-
+    Las migraciones y el invierno concentran el interés por las aves, pero su presencia depende del tiempo,
+    del nivel del agua y del estado del humedal cada año.
+  en: >-
+    Migration and winter are the most rewarding times for birds, but their presence depends on the weather,
+    water levels and the state of the wetland each year.
+  fr: >-
+    Les migrations et l’hiver sont les moments les plus intéressants pour les oiseaux, dont la présence dépend
+    de la météo, du niveau d’eau et de l’état de la zone humide.
+  de: >-
+    Vogelzug und Winter sind für die Vogelwelt am spannendsten, doch ihr Vorkommen hängt jedes Jahr von
+    Wetter, Wasserstand und Zustand des Feuchtgebiets ab.
+  it: >-
+    Le migrazioni e l’inverno sono i momenti più interessanti per gli uccelli, ma la loro presenza dipende dal
+    meteo, dal livello dell’acqua e dalle condizioni della zona umida.
+  pt: >-
+    As migrações e o inverno concentram o interesse pelas aves, mas a sua presença depende do tempo, do nível
+    da água e do estado da zona húmida em cada ano.
 valoracion: 2
+dias_visita:
+  min: 0.5
+  max: 1
+dificultad_acceso: 2
 enlaces_oficiales:
   - titulo: 'Gobierno del distrito de Enez: lago Gala'
     url: https://www.enez.gov.tr/enez-gala-golu
   - titulo: Ley turca 2873 de parques nacionales
     url: https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2873.pdf
 enlaces_referencia:
+  - titulo: Trakya · Doğa rotaları
+    url: https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/dog-rota.pdf#page=10
   - titulo: DKMP
     url: https://bolge1.tarimorman.gov.tr/BelgelerArsiv/ilanlar/%C4%B0hale/Gala%20G%C3%B6l%C3%BC%20Milli%20Park%C4%B1/gala_ilan.pdf
   - titulo: MORECARE
@@ -135,6 +169,9 @@ texto:
     before: >-
       En los espacios que protege la ley turca de parques nacionales no se puede alterar el equilibrio
       ecológico, dañar la fauna ni contaminar el suelo, el agua o el aire.
+    around: >-
+      El río Meriç, llamado Evros al otro lado de la frontera, explica con sus aportes la formación de los
+      lagos y carrizales de todo este delta.
   en:
     intro: >-
       Lake Gala is the Turkish gateway to a great water system: that of the Meriç, or Evros. The river's
@@ -192,6 +229,9 @@ texto:
     before: >-
       In the areas protected under Turkey's national parks law you may not disturb the ecological balance,
       harm wildlife or pollute soil, water or air.
+    around: >-
+      The Meriç river, known as the Evros across the border, and the sediment it carries explain how the lakes
+      and reedbeds of this whole delta were formed.
   fr:
     intro: >-
       Le lac Gala ouvre la porte turque d'un grand système d'eau : celui du Meriç, ou Évros. Les alluvions du
@@ -250,6 +290,9 @@ texto:
     before: >-
       Dans les espaces protégés par la loi turque sur les parcs nationaux, il est interdit de perturber
       l’équilibre écologique, de nuire à la faune ou de polluer le sol, l’eau ou l’air.
+    around: >-
+      Le fleuve Meriç, appelé Évros de l’autre côté de la frontière, explique par ses alluvions la formation
+      des lacs et des roselières de tout ce delta.
   de:
     intro: >-
       Der Gala-See ist das türkische Tor zu einem großen Gewässersystem: dem des Meriç oder Evros. Die
@@ -307,6 +350,9 @@ texto:
     before: >-
       In den Gebieten, die das türkische Nationalparkgesetz schützt, darf man weder das ökologische
       Gleichgewicht stören noch Wildtiere schädigen oder Boden, Wasser oder Luft verschmutzen.
+    around: >-
+      Der Fluss Meriç, jenseits der Grenze Evros genannt, erklärt mit seinen Ablagerungen, wie die Seen und
+      Schilfgürtel des gesamten Deltas entstanden sind.
   it:
     intro: >-
       Il lago Gala apre la porta turca di un grande sistema d'acqua: quello del Meriç, o Evros. I sedimenti
@@ -364,6 +410,9 @@ texto:
     before: >-
       Nelle aree protette dalla legge turca sui parchi nazionali è vietato alterare l’equilibrio ecologico,
       danneggiare la fauna e inquinare il suolo, l’acqua o l’aria.
+    around: >-
+      Il fiume Meriç, chiamato Evros oltre il confine, spiega con i suoi sedimenti la formazione dei laghi e
+      dei canneti di tutto il delta.
   pt:
     intro: >-
       O lago Gala abre a porta turca de um grande sistema de água: o do Meriç, ou Evros. Os aluviões do rio
@@ -423,6 +472,9 @@ texto:
     before: >-
       Nas áreas protegidas pela lei turca dos parques nacionais não é permitido alterar o equilíbrio
       ecológico, prejudicar a fauna nem poluir o solo, a água ou o ar.
+    around: >-
+      O rio Meriç, chamado Evros do outro lado da fronteira, explica com os seus sedimentos a formação dos
+      lagos e caniçais de todo este delta.
 fuentes:
   - url: https://bolge1.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=2
     titulo: DKMP · Gala Gölü

@@ -48,8 +48,57 @@ especies:
   - capreolus_capreolus
   - lutra_lutra
 temporada_ideal:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 9
   - 10
+  - 11
+  - 12
+temporada_nota:
+  es: >-
+    En invierno interesan las aves acuáticas y en primavera y otoño las migraciones. El mal tiempo puede
+    cancelar las salidas en barca y no hay avistamientos asegurados.
+  en: >-
+    Winter is of interest for waterbirds, spring and autumn for migration. Bad weather can cancel boat trips,
+    and sightings are not guaranteed.
+  fr: >-
+    L'hiver est intéressant pour les oiseaux d'eau, le printemps et l'automne pour les migrations. Le mauvais
+    temps peut annuler les sorties en bateau et aucune observation n'est garantie.
+  de: >-
+    Im Winter sind die Wasservögel interessant, im Frühling und Herbst der Vogelzug. Schlechtes Wetter kann
+    Bootsfahrten verhindern, Beobachtungen sind nicht garantiert.
+  it: >-
+    L'inverno è interessante per gli uccelli acquatici, primavera e autunno per le migrazioni. Il maltempo può
+    annullare le uscite in barca e l'avvistamento non è garantito.
+  pt: >-
+    No inverno interessam as aves aquáticas e, na primavera e no outono, as migrações. O mau tempo pode
+    cancelar os passeios de barco e não há observações garantidas.
+masificacion_nota:
+  es: >-
+    El Parque Nacional de Kolkheti contabilizó 16900 visitantes en 2024 y 14700 en 2023. La fuente no los
+    reparte por río ni por mes.
+  en: >-
+    Kolkheti National Park counted 16900 visitors in 2024 and 14700 in 2023. The source does not break them
+    down by river or month.
+  fr: >-
+    Le parc national de Kolkheti a compté 16900 visiteurs en 2024 et 14700 en 2023. La source ne les répartit
+    ni par rivière ni par mois.
+  de: >-
+    Der Nationalpark Kolkheti zählte 16900 Besucher im Jahr 2024 und 14700 im Jahr 2023. Die Quelle schlüsselt
+    sie weder nach Fluss noch nach Monat auf.
+  it: >-
+    Il Parco nazionale di Kolkheti ha contato 16900 visitatori nel 2024 e 14700 nel 2023. La fonte non li
+    ripartisce per fiume né per mese.
+  pt: >-
+    O Parque Nacional de Kolkheti contabilizou 16900 visitantes em 2024 e 14700 em 2023. A fonte não os
+    reparte por rio nem por mês.
 valoracion: 4
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
 enlaces_oficiales:
   - titulo: APA · Kolkheti National Park
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=10
@@ -58,6 +107,10 @@ enlaces_oficiales:
   - titulo: APA · Kolkheti administration
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=63
 enlaces_referencia:
+  - titulo: APA · ficha de Kolkheti
+    url: https://apa.gov.ge/en/Home/DownloadFile?fileId=121#page=2
+  - titulo: APA Georgia, informe 2024
+    url: https://www.apa.gov.ge/Ge/Home/DownloadDocPDF?fileId=40#page=79
   - titulo: APA · Kolkheti
     url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=129
   - titulo: UNESCO · bosques y humedales de la Cólquide
@@ -141,6 +194,9 @@ texto:
     before: >-
       Lleva un documento de identidad y regístrate en el centro de visitantes del parque antes de la visita.
       El centro de Poti abre todos los días de 9:00 a 18:00.
+    around: >-
+      La laguna de Paliastomi, separada del mar Negro por antiguas dunas y endulzada por el río Pichori, ayuda
+      a entender cómo el agua ha dibujado todo este humedal.
   en:
     intro: >-
       Kolkheti is a meeting of coast, lagoon and peatland beside the Black Sea. The national park, established
@@ -198,6 +254,9 @@ texto:
     before: >-
       Bring an identity document and register at the park's visitor centre before your visit. The centre in
       Poti opens every day from 9:00 to 18:00.
+    around: >-
+      Lake Paliastomi, separated from the Black Sea by old dunes and freshened by the Pichori River, helps you
+      understand how water has shaped this whole wetland.
   fr:
     intro: >-
       Kolkheti est une rencontre entre côte, lagune et tourbière au bord de la mer Noire. Le parc national,
@@ -260,6 +319,9 @@ texto:
     before: >-
       Munissez-vous d'une pièce d'identité et inscrivez-vous au centre d'accueil du parc avant la visite. Le
       centre de Poti ouvre tous les jours de 9:00 à 18:00.
+    around: >-
+      Le lac Paliastomi, séparé de la mer Noire par d’anciennes dunes et adouci par la rivière Pichori, aide à
+      comprendre comment l’eau a dessiné toute cette zone humide.
   de:
     intro: >-
       In Kolkheti treffen Küste, Lagune und Moor am Schwarzen Meer aufeinander. Der 1999 im Westen Georgiens
@@ -321,6 +383,9 @@ texto:
     before: >-
       Nimm einen Ausweis mit und registriere dich vor dem Besuch im Besucherzentrum des Parks. Das Zentrum in
       Poti ist täglich von 9:00 bis 18:00 Uhr geöffnet.
+    around: >-
+      Der Paliastomi-See, durch alte Dünen vom Schwarzen Meer getrennt und vom Fluss Pichori ausgesüßt, zeigt,
+      wie das Wasser dieses ganze Feuchtgebiet geformt hat.
   it:
     intro: >-
       Kolkheti è un incontro di costa, laguna e torbiera sul mar Nero. Il parco nazionale, istituito nel 1999
@@ -381,6 +446,9 @@ texto:
     before: >-
       Porta un documento d'identità e registrati al centro visitatori del parco prima della visita. Il centro
       di Poti è aperto tutti i giorni dalle 9:00 alle 18:00.
+    around: >-
+      Il lago Paliastomi, separato dal mar Nero da antiche dune e reso dolce dal fiume Pichori, aiuta a capire
+      come l’acqua abbia disegnato tutta questa zona umida.
   pt:
     intro: >-
       Kolkheti é um encontro de costa, laguna e turfeira junto ao mar Negro. O parque nacional, criado em 1999
@@ -442,6 +510,9 @@ texto:
     before: >-
       Leva um documento de identificação e regista-te no centro de visitantes do parque antes da visita. O
       centro de Poti abre todos os dias das 9:00 às 18:00.
+    around: >-
+      A lagoa de Paliastomi, separada do mar Negro por antigas dunas e adoçada pelo rio Pichori, ajuda a
+      perceber como a água desenhou toda esta zona húmida.
 fuentes:
   - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=129
     titulo: APA · Kolkheti · ProtectedAreaDetails

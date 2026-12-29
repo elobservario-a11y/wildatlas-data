@@ -37,8 +37,66 @@ designaciones:
 especies:
   - ursus_arctos
   - lynx_lynx
+temporada_ideal:
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    A finales de primavera el bosque está recién brotado y en otoño hayas y robles cambian de color; la lluvia
+    puede embarrar los senderos y el desnivel varía según el recorrido.
+  en: >-
+    In late spring the forest has just come into leaf and in autumn the beeches and oaks change colour; rain
+    can make the trails muddy and the gradient varies from route to route.
+  fr: >-
+    À la fin du printemps la forêt vient de se couvrir de feuilles et en automne hêtres et chênes changent de
+    couleur ; la pluie peut rendre les sentiers boueux et le dénivelé varie selon le parcours.
+  de: >-
+    Im späten Frühling ist der Wald frisch belaubt, im Herbst verfärben sich Buchen und Eichen; Regen kann die
+    Wege schlammig machen, und die Steigung ist je nach Weg verschieden.
+  it: >-
+    A fine primavera il bosco ha appena messo le foglie e in autunno faggi e querce cambiano colore; la
+    pioggia può rendere fangosi i sentieri e il dislivello varia da un percorso all’altro.
+  pt: >-
+    No fim da primavera a floresta acaba de ganhar folhas e no outono as faias e os carvalhos mudam de cor; a
+    chuva pode enlamear os trilhos e o desnível varia conforme o percurso.
+masificacion_nota:
+  es: >-
+    El turismo armenio señala como populares Parz, Gosh y el llamado Bosque Borracho. No hay recuentos, y la
+    popularidad de esos puntos no dice cómo están los demás senderos.
+  en: >-
+    Armenian tourism names Parz, Gosh and the so-called Drunken Forest as popular spots. There are no visitor
+    counts, and their popularity says nothing about the other trails.
+  fr: >-
+    Le tourisme arménien cite Parz, Gosh et la « forêt ivre » parmi les lieux prisés. Il n’existe pas de
+    comptage, et leur popularité ne dit rien des autres sentiers.
+  de: >-
+    Der armenische Tourismus nennt Parz, Gosh und den sogenannten Betrunkenen Wald als beliebte Ziele.
+    Besucherzahlen gibt es nicht, und ihre Beliebtheit sagt nichts über die übrigen Wege.
+  it: >-
+    Il turismo armeno indica come mete popolari Parz, Gosh e la cosiddetta Foresta Ubriaca. Non ci sono
+    conteggi, e la loro popolarità non dice nulla sugli altri sentieri.
+  pt: >-
+    O turismo arménio aponta Parz, Gosh e a chamada Floresta Bêbada como locais populares. Não há contagens, e
+    a popularidade desses pontos nada diz sobre os outros trilhos.
 valoracion: 2
+dias_visita:
+  min: 0.5
+  max: 1
+dificultad_acceso: 2
+enlaces_oficiales:
+  - titulo: Dilijan National Park
+    url: https://environment.gov.am/en/dilijan-national-park-snco
+  - titulo: Armenia Travel · Dilijan
+    url: https://armenia.travel/articles/spending-a-day-in-dilijan-armenia/
 enlaces_referencia:
+  - titulo: ARLIS · Dilijan
+    url: https://www.arlis.am/hy/acts/192062
+  - titulo: ARLIS · ՀՕ-299-Ն
+    url: https://www.arlis.am/hy/acts/227930
+  - titulo: FCDO · Armenia
+    url: https://www.gov.uk/foreign-travel-advice/armenia
   - titulo: Ministerio de Medio Ambiente
     url: https://environment.gov.am/en/national-parks
   - titulo: caucasus-naturefund.org
@@ -57,6 +115,15 @@ unico:
   de: Hier treffen frischer Buchen- und Eichenwald und ein Eibenbestand zusammen.
   it: Unisce un fresco bosco di faggi e querce a un popolamento di tassi.
   pt: Junta uma fresca floresta de faias e carvalhos a um núcleo de teixos.
+observaciones:
+  es: >-
+    Las zonas recreativa y de uso económico son de acceso libre, lo que no significa que todos los servicios y
+    actividades sean gratuitos. No des por hecho que un sendero discurre solo por ellas: las zonas de reserva
+    estricta y de santuario exigen pase y solo admiten turismo de naturaleza en los itinerarios previstos.
+
+
+    Con vehículo, no salgas de los caminos de uso público y aparca solo en los espacios previstos. Confirma
+    con el parque las condiciones de visita y los posibles cobros.
 texto:
   es:
     intro: >-
@@ -88,6 +155,13 @@ texto:
       y el hipérico armenio. En conjunto se han contado unas 1.150 especies de plantas vasculares y 286 de
       vertebrados, una diversidad que se entiende mejor al pensar en los muchos ambientes que se suceden entre
       el fondo del valle y la ladera alta.
+    visit: >-
+      El parque nacional tiene senderos por bosques y prados de montaña, con desniveles y dificultades
+      diferentes.
+
+
+      Antes de elegir, pregunta en el centro de información del parque municipal de Dilijan o a la dirección
+      del parque nacional qué recorridos están abiertos y por qué zona pasa cada uno.
     history: >-
       La protección empezó en 1958, cuando las antiguas explotaciones forestales de Dilijan y Kúibyshev dieron
       paso a una reserva natural estatal. El objetivo era conservar y enriquecer la flora y la fauna. En 2002
@@ -97,6 +171,18 @@ texto:
       comunicación. Por eso el parque protege hayedos, robledales y tejedas, pero también monumentos
       naturales, históricos y arquitectónicos. Alrededor de su territorio se extiende una zona de
       amortiguación de 8.167 hectáreas, pensada como transición entre el espacio protegido y lo que lo rodea.
+    before: >-
+      Las zonas recreativa y de uso económico son de acceso libre, lo que no significa que todos los servicios
+      y actividades sean gratuitos. No des por hecho que un sendero discurre solo por ellas: las zonas de
+      reserva estricta y de santuario exigen pase y solo admiten turismo de naturaleza en los itinerarios
+      previstos.
+
+
+      Con vehículo, no salgas de los caminos de uso público y aparca solo en los espacios previstos. Confirma
+      con el parque las condiciones de visita y los posibles cobros.
+    around: >-
+      El lago Parz, un pequeño espejo de agua entre el bosque de Dilijan, es un buen ejemplo de cómo el agua
+      completa este paisaje de hayas y robles.
   en:
     intro: >-
       In Dilijan the forest sets the tone: a broadleaved Caucasus of crowded crowns and moisture. Beneath them
@@ -126,6 +212,13 @@ texto:
       St John's wort thrive. In all, some 1,150 species of vascular plants and 286 of vertebrates have been
       counted, a diversity that makes more sense when you think of the many settings that follow one another
       between the valley floor and the high slopes.
+    visit: >-
+      The national park has trails through forests and mountain meadows, with varying gradients and
+      difficulty.
+
+
+      Before choosing one, ask at the information centre in Dilijan’s city park or ask the national park
+      management which trails are open and which zone each of them crosses.
     history: >-
       Protection began in 1958, when the former Dilijan and Kuibyshev forestry enterprises gave way to a state
       nature reserve. The aim was to preserve and enrich its flora and fauna. In 2002 the reserve became a
@@ -135,6 +228,17 @@ texto:
       protects beech, oak and yew woods, but also natural, historical and architectural monuments. Around its
       territory lies a buffer zone of 8,167 hectares, conceived as a transition between the protected area and
       its surroundings.
+    before: >-
+      Access to the recreational and economic-use zones is free, which does not mean that all services and
+      activities are free of charge. Do not assume that a trail stays within them: the strict reserve and
+      sanctuary zones require a pass and allow nature tourism only on the established itineraries.
+
+
+      If you come by vehicle, stay on public roads and park only in the designated places. Confirm the
+      visiting conditions and any charges with the park.
+    around: >-
+      Lake Parz, a small mirror of water within the Dilijan forest, is a good example of how water completes
+      this landscape of beeches and oaks.
   fr:
     intro: >-
       À Dilijan, la forêt donne le ton : un Caucase de feuillus, de cimes serrées et d'humidité. Sous leur
@@ -166,6 +270,13 @@ texto:
       saxifrages et le millepertuis d'Arménie. Au total, on a recensé environ 1 150 espèces de plantes
       vasculaires et 286 de vertébrés, une diversité qui se comprend mieux quand on pense aux nombreux milieux
       qui se succèdent du fond de la vallée au haut des versants.
+    visit: >-
+      Le parc national possède des sentiers à travers les forêts et les prairies de montagne, aux dénivelés et
+      aux difficultés variés.
+
+
+      Avant de choisir, demandez au centre d’information du parc municipal de Dilijan ou à la direction du
+      parc national quels parcours sont ouverts et quelle zone chacun traverse.
     history: >-
       La protection a débuté en 1958, lorsque les anciennes exploitations forestières de Dilijan et de
       Kouïbychev ont cédé la place à une réserve naturelle d'État. Il s'agissait de conserver et d'enrichir la
@@ -176,6 +287,18 @@ texto:
       et peuplements d'ifs, mais aussi des monuments naturels, historiques et architecturaux. Autour de son
       territoire s'étend une zone tampon de 8 167 hectares, conçue comme une transition entre l'espace protégé
       et ses abords.
+    before: >-
+      L’accès aux zones récréative et d’usage économique est libre, ce qui ne signifie pas que tous les
+      services et activités soient gratuits. Ne supposez pas qu’un sentier reste à l’intérieur de ces zones :
+      les zones de réserve intégrale et de sanctuaire exigent un laissez-passer et n’admettent le tourisme de
+      nature que sur les itinéraires prévus.
+
+
+      En véhicule, restez sur les voies ouvertes au public et garez-vous uniquement aux emplacements prévus.
+      Confirmez auprès du parc les conditions de visite et les éventuels frais.
+    around: >-
+      Le lac Parz, petit miroir d’eau au milieu de la forêt de Dilijan, montre bien comment l’eau complète ce
+      paysage de hêtres et de chênes.
   de:
     intro: >-
       In Dilijan gibt der Wald den Ton an: ein Kaukasus aus Laubbäumen, dichten Kronen und Feuchtigkeit.
@@ -206,6 +329,13 @@ texto:
       Steinbrechgewächse und das Armenische Johanniskraut gedeihen. Insgesamt wurden rund 1.150 Arten von
       Gefäßpflanzen und 286 Wirbeltierarten gezählt, eine Vielfalt, die verständlicher wird, wenn man an die
       vielen Lebensräume denkt, die vom Talgrund bis zum oberen Hang aufeinanderfolgen.
+    visit: >-
+      Im Nationalpark führen Wege durch Wälder und Bergwiesen, mit unterschiedlichen Steigungen und
+      Schwierigkeitsgraden.
+
+
+      Frag vor der Wahl im Informationszentrum im Stadtpark von Dilijan oder bei der Verwaltung des
+      Nationalparks, welche Wege geöffnet sind und durch welche Zone sie jeweils führen.
     history: >-
       Der Schutz begann 1958, als aus den früheren Forstbetrieben Dilijan und Kuibyschew ein staatliches
       Naturreservat wurde. Ziel war es, Flora und Fauna zu erhalten und zu bereichern. 2002 wurde das Reservat
@@ -215,6 +345,18 @@ texto:
       Verkehrswegen. So schützt der Park Buchen-, Eichen- und Eibenwälder, aber auch Natur-, Geschichts- und
       Baudenkmäler. Um sein Gebiet liegt eine 8.167 Hektar große Pufferzone als Übergang zwischen dem
       Schutzgebiet und seiner Umgebung.
+    before: >-
+      Der Zugang zur Erholungszone und zur Wirtschaftszone ist frei. Das heißt nicht, dass alle Angebote und
+      Aktivitäten kostenlos sind. Setz nicht voraus, dass ein Weg nur durch diese Zonen führt: Für die
+      strengen Reservatszonen und die Teilschutzzonen ist ein Passierschein nötig, und Naturtourismus ist dort
+      nur auf den vorgesehenen Routen erlaubt.
+
+
+      Bleib mit dem Fahrzeug auf den öffentlichen Straßen und parke nur auf den dafür vorgesehenen Flächen.
+      Kläre die Besuchsbedingungen und mögliche Gebühren mit dem Park.
+    around: >-
+      Der Parz-See, ein kleiner Wasserspiegel im Wald von Dilijan, zeigt schön, wie das Wasser diese
+      Landschaft aus Buchen und Eichen ergänzt.
   it:
     intro: >-
       A Dilijan comanda la foresta: un Caucaso di latifoglie, chiome fitte e umidità. Sotto di esse custodisce
@@ -244,6 +386,12 @@ texto:
       prugnoli. Le rocce offrono un altro mondo, più aspro, dove prosperano le sassifraghe e l'iperico armeno.
       In tutto sono state contate circa 1.150 specie di piante vascolari e 286 di vertebrati, una diversità
       che si capisce meglio pensando ai molti ambienti che si succedono dal fondovalle all'alto versante.
+    visit: >-
+      Il parco nazionale ha sentieri tra boschi e prati di montagna, con dislivelli e difficoltà diverse.
+
+
+      Prima di scegliere, chiedi al centro informazioni del parco cittadino di Dilijan o alla direzione del
+      parco nazionale quali percorsi sono aperti e quale zona attraversa ciascuno.
     history: >-
       La protezione iniziò nel 1958, quando le antiche aziende forestali di Dilijan e Kujbyšev lasciarono il
       posto a una riserva naturale statale. Lo scopo era conservare e arricchire la flora e la fauna. Nel 2002
@@ -253,6 +401,18 @@ texto:
       comunicazione. Per questo il parco protegge faggete, querceti e popolamenti di tasso, ma anche monumenti
       naturali, storici e architettonici. Intorno al suo territorio si estende una zona cuscinetto di 8.167
       ettari, pensata come transizione tra l'area protetta e ciò che la circonda.
+    before: >-
+      L’accesso alle zone ricreativa e di uso economico è libero, il che non significa che tutti i servizi e
+      le attività siano gratuiti. Non dare per scontato che un sentiero resti al loro interno: le zone di
+      riserva integrale e di santuario richiedono un pass e ammettono il turismo naturalistico solo sugli
+      itinerari previsti.
+
+
+      Con un veicolo, resta sulle strade di uso pubblico e parcheggia solo negli spazi previsti. Verifica con
+      il parco le condizioni di visita e gli eventuali costi.
+    around: >-
+      Il lago Parz, un piccolo specchio d’acqua dentro il bosco di Dilijan, mostra bene come l’acqua completi
+      questo paesaggio di faggi e querce.
   pt:
     intro: >-
       Em Dilijan manda a floresta: um Cáucaso de folhosas, copas cerradas e humidade. Sob elas guarda ainda
@@ -282,6 +442,13 @@ texto:
       prosperam as saxífragas e o hipericão-da-arménia. No conjunto contaram-se cerca de 1.150 espécies de
       plantas vasculares e 286 de vertebrados, uma diversidade que se compreende melhor ao pensar nos muitos
       ambientes que se sucedem entre o fundo do vale e o alto das encostas.
+    visit: >-
+      O parque nacional tem trilhos por florestas e prados de montanha, com desníveis e dificuldades
+      diferentes.
+
+
+      Antes de escolheres, pergunta no centro de informação do parque urbano de Dilijan ou à direção do parque
+      nacional que percursos estão abertos e que zona atravessa cada um.
     history: >-
       A proteção começou em 1958, quando as antigas explorações florestais de Dilijan e Kuibyshev deram lugar
       a uma reserva natural do Estado. O objetivo era conservar e enriquecer a flora e a fauna. Em 2002 a
@@ -291,6 +458,17 @@ texto:
       comunicação. Por isso o parque protege faiais, carvalhais e teixedos, mas também monumentos naturais,
       históricos e arquitetónicos. Em redor do seu território estende-se uma zona-tampão de 8.167 hectares,
       pensada como transição entre o espaço protegido e o que o rodeia.
+    before: >-
+      O acesso às zonas recreativa e de uso económico é livre, o que não significa que todos os serviços e
+      atividades sejam gratuitos. Não partas do princípio de que um trilho se mantém dentro delas: as zonas de
+      reserva estrita e de santuário exigem passe e só admitem turismo de natureza nos itinerários previstos.
+
+
+      De veículo, não saias das vias de uso público e estaciona apenas nos locais previstos. Confirma com o
+      parque as condições de visita e eventuais custos.
+    around: >-
+      O lago Parz, um pequeno espelho de água no meio da floresta de Dilijan, mostra bem como a água completa
+      esta paisagem de faias e carvalhos.
 fuentes:
   - url: https://environment.gov.am/en/national-parks
     titulo: Ministerio de Medio Ambiente de Armenia

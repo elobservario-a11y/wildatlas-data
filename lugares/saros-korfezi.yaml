@@ -37,10 +37,67 @@ habitats:
   - marine
 especies:
   - posidonia_oceanica
+temporada_ideal:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+temporada_nota:
+  es: >-
+    De mayo a septiembre es la temporada costera habitual. El buceo exige operadores autorizados y depende del
+    estado del mar; en verano las playas pueden llenarse.
+  en: >-
+    May to September is the usual coastal season. Diving requires authorised operators and depends on sea
+    conditions; beaches can get busy in summer.
+  fr: >-
+    De mai à septembre s'étend la saison balnéaire habituelle. La plongée exige des opérateurs autorisés et
+    dépend de l'état de la mer ; en été, les plages peuvent être fréquentées.
+  de: >-
+    Mai bis September ist die übliche Küstensaison. Tauchen ist nur mit zugelassenen Anbietern möglich und
+    hängt vom Seegang ab; im Sommer können die Strände voll werden.
+  it: >-
+    Da maggio a settembre è la consueta stagione costiera. Le immersioni richiedono operatori autorizzati e
+    dipendono dalle condizioni del mare; in estate le spiagge possono affollarsi.
+  pt: >-
+    De maio a setembro decorre a época balnear habitual. O mergulho exige operadores autorizados e depende do
+    estado do mar; no verão as praias podem encher.
+masificacion_nota:
+  es: >-
+    La actividad turística de la región se concentra en verano, con temporada de mayo a septiembre. En la
+    fiesta del Sacrificio de mayo de 2026 hubo concurrencia en las playas de Erikli, Mecidiye, Yayla,
+    Danişment y Gökçetepe. No debe extenderse ese pico a todos los sectores protegidos.
+  en: >-
+    Tourism in the region is concentrated in summer, with a season from May to September. During the Feast of
+    Sacrifice in May 2026 the beaches of Erikli, Mecidiye, Yayla, Danişment and Gökçetepe were busy. That peak
+    should not be applied to every protected sector.
+  fr: >-
+    Le tourisme de la région se concentre en été, avec une saison de mai à septembre. Lors de la fête du
+    Sacrifice de mai 2026, les plages d’Erikli, Mecidiye, Yayla, Danişment et Gökçetepe ont connu l’affluence.
+    Ce pic ne doit pas être étendu à tous les secteurs protégés.
+  de: >-
+    Der Tourismus der Region konzentriert sich auf den Sommer, die Saison reicht von Mai bis September. Zum
+    Opferfest im Mai 2026 waren die Strände von Erikli, Mecidiye, Yayla, Danişment und Gökçetepe gut besucht.
+    Diese Spitze lässt sich nicht auf alle geschützten Abschnitte übertragen.
+  it: >-
+    Il turismo della regione si concentra in estate, con una stagione da maggio a settembre. Durante la festa
+    del Sacrificio di maggio 2026 le spiagge di Erikli, Mecidiye, Yayla, Danişment e Gökçetepe sono state
+    affollate. Questo picco non va esteso a tutti i settori protetti.
+  pt: >-
+    O turismo da região concentra-se no verão, com uma época de maio a setembro. Na Festa do Sacrifício de
+    maio de 2026 houve muita gente nas praias de Erikli, Mecidiye, Yayla, Danişment e Gökçetepe. Este pico não
+    deve ser estendido a todos os setores protegidos.
+dias_visita:
+  min: 0.5
+  max: 1
 enlaces_oficiales:
   - titulo: 'Gobierno del distrito de Keşan: normas de buceo'
     url: https://kesan.gov.tr/edirne-ili-kesan-ilcesi-sportif-turizm-kurulu-sualti-sportif-faaliyetleri-kurul-kararlari
 enlaces_referencia:
+  - titulo: Universidad de Çanakkale · tesis sobre turismo regional
+    url: https://acikerisim.comu.edu.tr/server/api/core/bitstreams/06cb26e4-c021-4640-9c98-3efb0dbb9c6b/content#page=121
+  - titulo: Aydınlık, mayo 2026
+    url: https://www.aydinlik.com.tr/haber/saros-korfezine-yerli-ve-yabanci-turist-ilgisi-578450
   - titulo: Ministerio de Medio Ambiente
     url: https://webdosya.csb.gov.tr/db/ced/editordosya/canakkale_icdr2014.pdf#page=121
   - titulo: Ministerio de Medio Ambiente · Saros
@@ -135,6 +192,9 @@ texto:
 
       Algunas zonas están cerradas al buceo o requieren autorización, entre ellas las militares, las
       arqueológicas, los puertos y las áreas de baño señaladas.
+    around: >-
+      Al norte del golfo, los relieves boscosos de Koru Dağı ofrecen el contrapunto terrestre a las praderas y
+      los fondos marinos de Saros.
   en:
     intro: >-
       At Saros, much of the natural history happens beneath the surface of the Aegean. The gulf opens at the
@@ -198,6 +258,9 @@ texto:
 
       Some areas are closed to diving or require authorisation, including military and archaeological zones,
       harbours and designated swimming areas.
+    around: >-
+      North of the gulf, the wooded hills of Koru Dağı offer a landward counterpoint to the seagrass meadows
+      and seabeds of Saros.
   fr:
     intro: >-
       À Saros, une bonne part de l'histoire naturelle se déroule sous la surface de l'Égée. Le golfe s'ouvre à
@@ -265,6 +328,9 @@ texto:
 
       Certains secteurs sont fermés à la plongée ou soumis à autorisation, notamment les zones militaires et
       archéologiques, les ports et les zones de baignade signalées.
+    around: >-
+      Au nord du golfe, les reliefs boisés du Koru Dağı offrent un contrepoint terrestre aux herbiers et aux
+      fonds marins de Saros.
   de:
     intro: >-
       In Saros spielt sich ein großer Teil der Naturgeschichte unter der Oberfläche der Ägäis ab. Der Golf
@@ -330,6 +396,9 @@ texto:
 
       Manche Bereiche sind für das Tauchen gesperrt oder genehmigungspflichtig, darunter militärische und
       archäologische Zonen, Häfen und ausgewiesene Badebereiche.
+    around: >-
+      Nördlich des Golfs bildet das bewaldete Bergland des Koru Dağı das Gegenstück an Land zu den
+      Seegraswiesen und Meeresböden von Saros.
   it:
     intro: >-
       A Saros buona parte della storia naturale si svolge sotto la superficie dell'Egeo. Il golfo si apre
@@ -395,6 +464,9 @@ texto:
 
       Alcune zone sono chiuse alle immersioni o richiedono un’autorizzazione, tra cui quelle militari e
       archeologiche, i porti e le aree di balneazione segnalate.
+    around: >-
+      A nord del golfo, i rilievi boscosi del Koru Dağı offrono un contrappunto terrestre alle praterie marine
+      e ai fondali di Saros.
   pt:
     intro: >-
       Em Saros, boa parte da história natural acontece sob a superfície do Egeu. O golfo abre-se no extremo
@@ -458,6 +530,9 @@ texto:
 
       Algumas zonas estão fechadas ao mergulho ou exigem autorização, entre elas as militares e arqueológicas,
       os portos e as áreas balneares assinaladas.
+    around: >-
+      A norte do golfo, os relevos arborizados do Koru Dağı oferecem o contraponto terrestre às pradarias e
+      aos fundos marinhos de Saros.
 fuentes:
   - url: https://webdosya.csb.gov.tr/db/destek/icerikler/saros_b-yoces_sonuc_raporu_25.12.14-20191127153530.pdf
     titulo: Ministerio de Medio Ambiente · Inventario de Saros

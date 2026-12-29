@@ -73,7 +73,62 @@ especies:
   - martes_martes
   - sciurus_vulgaris
   - sus_scrofa
+temporada_ideal:
+  - 6
+  - 7
+  - 8
+  - 9
+temporada_nota:
+  es: >-
+    Entre el final de la primavera y el comienzo del otoño destacan los pastos, humedales y mariposas, con
+    diferencias claras entre el fondo del valle y las zonas altas.
+  en: >-
+    From late spring to early autumn the pastures, wetlands and butterflies stand out, with marked differences
+    between the valley floor and the high ground.
+  fr: >-
+    De la fin du printemps au début de l’automne, pâturages, zones humides et papillons se distinguent, avec
+    de nets contrastes entre le fond de vallée et les hauteurs.
+  de: >-
+    Vom späten Frühling bis zum Frühherbst prägen Weiden, Feuchtgebiete und Schmetterlinge das Tal, wobei sich
+    Talgrund und Hochlagen deutlich unterscheiden.
+  it: >-
+    Tra la fine della primavera e l’inizio dell’autunno spiccano pascoli, zone umide e farfalle, con
+    differenze nette tra il fondovalle e le quote alte.
+  pt: >-
+    Entre o fim da primavera e o início do outono destacam-se os pastos, as zonas húmidas e as borboletas, com
+    diferenças claras entre o fundo do vale e as alturas.
+masificacion: 2
+masificacion_nota:
+  es: >-
+    Los momentos de más gente son julio, agosto y los sábados. De julio a septiembre de 2016 se registraron
+    12084 visitantes en Pont Sassanat y Camí dels Matxos, con medias aproximadas de 50 y 90 al día,
+    respectivamente. Son datos antiguos de dos entradas; la visita se reparte además por todo el año.
+  en: >-
+    The busiest times are July, August and Saturdays. From July to September 2016, counts recorded 12084
+    visitors at Pont Sassanat and Camí dels Matxos, averaging about 50 and 90 a day respectively. These are
+    old data from two entrances; people also visit all year round.
+  fr: >-
+    Les périodes les plus fréquentées sont juillet, août et les samedis. De juillet à septembre 2016, on a
+    enregistré 12084 visiteurs à Pont Sassanat et au Camí dels Matxos, avec des moyennes d’environ 50 et 90
+    par jour respectivement. Ces données anciennes portent sur deux entrées ; la vallée est aussi visitée
+    toute l’année.
+  de: >-
+    Am meisten Betrieb herrscht im Juli, im August und samstags. Von Juli bis September 2016 wurden an Pont
+    Sassanat und Camí dels Matxos 12084 Besucher erfasst, im Schnitt etwa 50 beziehungsweise 90 pro Tag. Es
+    sind ältere Daten von zwei Zugängen; besucht wird das Tal zudem das ganze Jahr.
+  it: >-
+    I momenti di maggiore affluenza sono luglio, agosto e i sabati. Da luglio a settembre 2016 sono stati
+    registrati 12084 visitatori a Pont Sassanat e Camí dels Matxos, con medie di circa 50 e 90 al giorno
+    rispettivamente. Sono dati non recenti di due ingressi; le visite avvengono inoltre tutto l’anno.
+  pt: >-
+    Os momentos de maior afluência são julho, agosto e os sábados. De julho a setembro de 2016 registaram-se
+    12084 visitantes em Pont Sassanat e no Camí dels Matxos, com médias aproximadas de 50 e 90 por dia,
+    respetivamente. São dados antigos de duas entradas; há ainda visitas durante todo o ano.
 valoracion: 3
+dias_visita:
+  min: 1
+  max: 2
+dificultad_acceso: 2
 enlaces_oficiales:
   - titulo: 'Vall del Madriu-Perafita-Claror: normas básicas'
     url: https://www.madriu-perafita-claror.ad/en/normes-basiques-i-consells/
@@ -84,6 +139,8 @@ enlaces_oficiales:
   - titulo: Portal de la Vall
     url: https://www.madriu-perafita-claror.ad/en/visitor_wellcome_center/
 enlaces_referencia:
+  - titulo: Madriu, plan de uso público 2018
+    url: https://www.madriu-perafita-claror.ad/wp-content/uploads/2020/01/180903-Pla%CC%80-du%CC%81s-pu%CC%81blic.pdf#page=31
   - titulo: Gestió de la Vall
     url: https://www.madriu-perafita-claror.ad/gestio-de-la-vall/
   - titulo: Ramsar
@@ -194,6 +251,9 @@ texto:
 
       Las condiciones de acampada cambian según la parroquia y pueden exigir autorización del comú. En Sant
       Julià de Lòria no se puede acampar.
+    around: >-
+      El río Valira, que recibe las aguas del Madriu, muestra cómo lo que nace en estas alturas sigue su
+      camino por el principal valle andorrano.
   en:
     intro: >-
       In the Madriu-Perafita-Claror, the high mountain is told through water and through the stones people
@@ -263,6 +323,9 @@ texto:
 
       Camping conditions vary from parish to parish and may require authorisation from the local council. In
       Sant Julià de Lòria camping is not allowed.
+    around: >-
+      The Valira river, which receives the waters of the Madriu, shows how what begins in these heights
+      carries on through Andorra’s main valley.
   fr:
     intro: >-
       Au Madriu-Perafita-Claror, la haute montagne se raconte par l'eau et par les pierres que l'on a posées
@@ -335,6 +398,9 @@ texto:
 
       Les conditions de camping changent selon la paroisse et peuvent exiger une autorisation de la commune. À
       Sant Julià de Lòria, le camping est interdit.
+    around: >-
+      La rivière Valira, qui reçoit les eaux du Madriu, montre comment ce qui naît sur ces hauteurs poursuit
+      sa route dans la principale vallée andorrane.
   de:
     intro: >-
       Im Madriu-Perafita-Claror erzählt sich das Hochgebirge durch das Wasser und durch die Steine, die
@@ -404,6 +470,9 @@ texto:
 
       Die Regeln zum Zelten unterscheiden sich je nach Gemeinde und können eine Genehmigung verlangen. In Sant
       Julià de Lòria ist Zelten verboten.
+    around: >-
+      Der Fluss Valira, der das Wasser des Madriu aufnimmt, zeigt, wie das, was hier oben entspringt, durch
+      Andorras Haupttal weiterzieht.
   it:
     intro: >-
       Nel Madriu-Perafita-Claror l'alta montagna si racconta attraverso l'acqua e le pietre che la gente ha
@@ -473,6 +542,9 @@ texto:
 
       Le condizioni di campeggio cambiano secondo la parrocchia e possono richiedere l’autorizzazione del
       comune. A Sant Julià de Lòria non si può campeggiare.
+    around: >-
+      Il fiume Valira, che riceve le acque del Madriu, mostra come ciò che nasce su queste alture prosegua
+      lungo la principale valle di Andorra.
   pt:
     intro: >-
       No Madriu-Perafita-Claror, a alta montanha conta-se através da água e das pedras que as pessoas foram
@@ -542,6 +614,9 @@ texto:
 
       As condições de campismo mudam consoante a paróquia e podem exigir autorização da autarquia. Em Sant
       Julià de Lòria não se pode acampar.
+    around: >-
+      O rio Valira, que recebe as águas do Madriu, mostra como o que nasce nestas alturas segue caminho pelo
+      principal vale de Andorra.
 fuentes:
   - url: https://www.govern.ad/ca/l/4668276
     titulo: Vall del Madriu-Perafita-Claror

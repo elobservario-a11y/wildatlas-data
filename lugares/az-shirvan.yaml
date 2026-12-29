@@ -52,12 +52,46 @@ especies:
   - falco_cherrug
   - tetrax_tetrax
   - testudo_graeca
+temporada_ideal:
+  - 1
+  - 2
+  - 4
+  - 9
+  - 10
+  - 11
+  - 12
+temporada_nota:
+  es: >-
+    Del otoño a comienzos de la primavera, lagos y orilla marina reúnen aves de paso e invernantes, fuera del
+    calor seco del verano. La concentración cambia cada temporada y no asegura avistamientos.
+  en: >-
+    From autumn to early spring, the lakes and seashore gather passing and wintering birds, away from the dry
+    heat of summer. Numbers vary each season and sightings are not guaranteed.
+  fr: >-
+    De l'automne au début du printemps, les lacs et le rivage rassemblent oiseaux de passage et hivernants,
+    loin de la chaleur sèche de l'été. Les effectifs varient d'une saison à l'autre, sans garantie
+    d'observation.
+  de: >-
+    Vom Herbst bis ins frühe Frühjahr versammeln Seen und Küste durchziehende und überwinternde Vögel, fern
+    der trockenen Sommerhitze. Die Ansammlungen schwanken von Saison zu Saison, Beobachtungen sind nicht
+    garantiert.
+  it: >-
+    Dall'autunno all'inizio della primavera, laghi e costa radunano uccelli di passo e svernanti, lontano dal
+    caldo secco estivo. Le presenze cambiano di stagione in stagione, senza garanzia di avvistamento.
+  pt: >-
+    Do outono ao início da primavera, os lagos e a orla marítima reúnem aves de passagem e invernantes, longe
+    do calor seco do verão. As concentrações variam de época para época, sem garantia de observação.
+dias_visita:
+  min: 1
+  max: 1
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Şirvan
     url: https://nationalparks.az/parklar/sirvan-milli-parki
   - titulo: Ministerio de Ecología · billetes
     url: https://eco.gov.az/az/melumat-merkezi/faq
 enlaces_referencia:
+  - titulo: Turismo de Azerbaiyán · aves en Şirvan
+    url: https://azerbaijan.travel/birdwatching-in-shirvan-national-park
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=82
   - titulo: Portal nacional de Azerbaiyán
@@ -132,6 +166,12 @@ texto:
       El parque admite visitas de ecoturismo con entrada, que se compra por internet en la web del Ministerio
       de Ecología o en el punto de acceso. Cuesta 2 manats por persona y día. El Ministerio publica
       itinerarios del parque.
+
+
+      La visita sirve sobre todo para observar fauna: la gacela persa es el animal emblemático del parque, y
+      los lagos y la estepa reúnen aves. De noviembre a febrero destacan los bandos de sisones. Lleva
+      prismáticos, mira desde las zonas permitidas y no te acerques a los animales; ningún avistamiento está
+      asegurado.
     history: >-
       La protección de este rincón comenzó con la reserva estatal de Şirvan, creada en 1969 para proteger y
       favorecer la reproducción de la gacela persa, las aves acuáticas y la vegetación propia de la llanura.
@@ -144,6 +184,10 @@ texto:
       Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
       ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
       público.
+    around: >-
+      El volcán de lodo de Bandovan es el gran accidente de esta llanura: sus laderas abarrancadas y sus
+      pequeños conos de barro activos añaden una mirada geológica a la visita centrada en la gacela persa y
+      las aves.
   en:
     intro: >-
       Şirvan swaps mountain forests for low horizons, where semi-desert meets water. The plain that gazelles
@@ -192,6 +236,11 @@ texto:
     visit: >-
       The park admits ecotourism visits with a ticket, bought online on the Ministry of Ecology website or at
       the entry point. It costs 2 manats per person per day. The Ministry publishes routes for the park.
+
+
+      A visit is above all for watching wildlife: the goitered gazelle is the park’s emblematic animal, and
+      the lakes and steppe draw birds. From November to February, flocks of little bustards stand out. Bring
+      binoculars, watch from permitted areas and do not approach the animals; no sighting is guaranteed.
     history: >-
       Protection of this corner began with the Şirvan State Reserve, founded in 1969 to protect the Persian
       gazelle and help it breed, along with waterbirds and the typical vegetation of the plain.
@@ -203,6 +252,9 @@ texto:
     before: >-
       Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
       may not drive or park outside those places and public routes.
+    around: >-
+      The Bandovan mud volcano is the great landform of this plain: its gullied slopes and small active mud
+      cones add a geological angle to a visit focused on the goitered gazelle and birds.
   fr:
     intro: >-
       Şirvan troque les forêts de montagne contre des horizons bas, où le semi-désert rencontre l'eau. La
@@ -255,6 +307,12 @@ texto:
       Le parc accueille les visites d'écotourisme avec un billet, acheté en ligne sur le site du ministère de
       l'Écologie ou au point d'accès. Il coûte 2 manats par personne et par jour. Le ministère publie des
       itinéraires du parc.
+
+
+      La visite permet surtout d’observer la faune : la gazelle à goitre est l’animal emblématique du parc, et
+      les lacs comme la steppe attirent les oiseaux. De novembre à février, les bandes d’outardes canepetières
+      sont remarquables. Prenez des jumelles, observez depuis les zones autorisées et n’approchez pas les
+      animaux ; aucune observation n’est garantie.
     history: >-
       La protection de ce coin a commencé avec la réserve d'État de Şirvan, créée en 1969 pour protéger la
       gazelle à goitre et favoriser sa reproduction, ainsi que les oiseaux d'eau et la végétation propre à la
@@ -267,6 +325,10 @@ texto:
     before: >-
       Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
       à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+    around: >-
+      Le volcan de boue de Bandovan est le grand relief de cette plaine : ses pentes ravinées et ses petits
+      cônes de boue actifs ajoutent un regard géologique à la visite centrée sur la gazelle à goitre et les
+      oiseaux.
   de:
     intro: >-
       In Şirvan treten an die Stelle der Bergwälder tiefe Horizonte, wo Halbwüste und Wasser
@@ -318,6 +380,12 @@ texto:
       Der Park empfängt Ökotourismus-Besuche mit Eintrittskarte, die online auf der Website des
       Ökologieministeriums oder an der Zugangsstelle erhältlich ist. Sie kostet 2 Manat pro Person und Tag.
       Das Ministerium veröffentlicht Routen für den Park.
+
+
+      Ein Besuch lohnt vor allem zur Tierbeobachtung: Die Kropfgazelle ist das Wahrzeichen des Parks, und Seen
+      und Steppe ziehen Vögel an. Von November bis Februar fallen die Trupps der Zwergtrappe auf. Nehmen Sie
+      ein Fernglas mit, beobachten Sie von erlaubten Bereichen aus und nähern Sie sich den Tieren nicht;
+      Sichtungen sind nicht garantiert.
     history: >-
       Der Schutz dieses Landstrichs begann mit dem staatlichen Reservat Şirvan, gegründet 1969, um die
       Kropfgazelle zu schützen und ihre Vermehrung zu fördern, ebenso die Wasservögel und die typische
@@ -331,6 +399,10 @@ texto:
       Zelten, das Einrichten von Rastplätzen und Feuermachen sind nur an den dafür vorgesehenen Stellen
       erlaubt. Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch
       parken.
+    around: >-
+      Der Schlammvulkan Bandovan ist die markanteste Erhebung dieser Ebene: Seine zerfurchten Hänge und
+      kleinen aktiven Schlammkegel ergänzen den Besuch rund um Kropfgazelle und Vögel um einen geologischen
+      Blick.
   it:
     intro: >-
       Şirvan lascia le foreste di montagna per orizzonti bassi, dove il semideserto incontra l'acqua. La
@@ -380,6 +452,12 @@ texto:
       Il parco accoglie visite di ecoturismo con biglietto, acquistabile online sul sito del Ministero
       dell'Ecologia o al punto di accesso. Costa 2 manat a persona al giorno. Il ministero pubblica itinerari
       del parco.
+
+
+      La visita serve soprattutto a osservare la fauna: la gazzella subgutturosa è l’animale simbolo del
+      parco, e laghi e steppa richiamano gli uccelli. Da novembre a febbraio spiccano gli stormi di galline
+      prataiole. Porta un binocolo, osserva dalle zone consentite e non avvicinarti agli animali; nessun
+      avvistamento è garantito.
     history: >-
       La protezione di questo angolo cominciò con la riserva statale di Şirvan, istituita nel 1969 per
       proteggere la gazzella persiana e favorirne la riproduzione, insieme agli uccelli acquatici e alla
@@ -392,6 +470,10 @@ texto:
     before: >-
       Campeggio, soste attrezzate e fuochi sono consentiti solo nei luoghi previsti. I veicoli a motore non
       possono circolare né sostare al di fuori di questi luoghi e delle vie di uso pubblico.
+    around: >-
+      Il vulcano di fango Bandovan è il grande rilievo di questa pianura: i versanti incisi e i piccoli coni
+      di fango attivi aggiungono uno sguardo geologico alla visita incentrata sulla gazzella gozzuta e sugli
+      uccelli.
   pt:
     intro: >-
       Şirvan troca as florestas de montanha por horizontes baixos, onde o semideserto se encontra com a água.
@@ -440,6 +522,11 @@ texto:
     visit: >-
       O parque recebe visitas de ecoturismo com bilhete, comprado online no site do Ministério da Ecologia ou
       no ponto de acesso. Custa 2 manats por pessoa e por dia. O ministério publica itinerários do parque.
+
+
+      A visita serve sobretudo para observar fauna: a gazela-persa é o animal emblemático do parque, e os
+      lagos e a estepe atraem aves. De novembro a fevereiro destacam-se os bandos de sisão. Leve binóculos,
+      observe a partir das zonas permitidas e não se aproxime dos animais; nenhum avistamento é garantido.
     history: >-
       A proteção deste recanto começou com a reserva estatal de Şirvan, criada em 1969 para proteger a
       gazela-persa e favorecer a sua reprodução, bem como as aves aquáticas e a vegetação própria da planície.
@@ -451,6 +538,9 @@ texto:
     before: >-
       Acampar, montar locais de paragem e fazer fogo só é permitido nos sítios designados. Os veículos
       motorizados não podem circular nem estacionar fora desses sítios e das vias de uso público.
+    around: >-
+      O vulcão de lama de Bandovan é o grande relevo desta planície: as encostas sulcadas e os pequenos cones
+      de lama ativos acrescentam um olhar geológico a uma visita centrada na gazela-persa e nas aves.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=82
     titulo: Şirvan Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

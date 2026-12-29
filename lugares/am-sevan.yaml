@@ -44,8 +44,70 @@ especies:
   - pelecanus_crispus
   - phoenicopterus_roseus
   - cygnus_cygnus
+temporada_ideal:
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera y el otoño suelen ser los periodos de paso de aves acuáticas en el lago; desde la península
+    no hay observación asegurada y a esta altitud el viento puede ser frío.
+  en: >-
+    Spring and autumn are usually when waterbirds pass through the lake; sightings from the peninsula are not
+    guaranteed, and at this altitude the wind can be cold.
+  fr: >-
+    Le printemps et l’automne sont généralement les périodes de passage des oiseaux d’eau sur le lac ; depuis
+    la péninsule, aucune observation n’est garantie et, à cette altitude, le vent peut être froid.
+  de: >-
+    Frühling und Herbst sind meist die Zeiten, in denen Wasservögel am See durchziehen; von der Halbinsel aus
+    sind Beobachtungen nicht garantiert, und in dieser Höhe kann der Wind kalt sein.
+  it: >-
+    Primavera e autunno sono di solito i periodi di passaggio degli uccelli acquatici sul lago; dalla penisola
+    non c’è nulla di garantito e a questa altitudine il vento può essere freddo.
+  pt: >-
+    A primavera e o outono costumam ser as épocas de passagem das aves aquáticas no lago; da península não há
+    observações garantidas e, a esta altitude, o vento pode ser frio.
+masificacion_nota:
+  es: >-
+    El lago es un destino popular en verano. La referencia se centra en el lago y sus playas: no mide la
+    ocupación de cada orilla ni de todo el parque.
+  en: >-
+    The lake is a popular summer destination. This refers to the lake and its beaches: it does not measure how
+    busy each shore or the whole park is.
+  fr: >-
+    Le lac est une destination prisée en été. Cette indication concerne le lac et ses plages : elle ne mesure
+    la fréquentation ni de chaque rive ni de l’ensemble du parc.
+  de: >-
+    Der See ist im Sommer ein beliebtes Ziel. Die Angabe bezieht sich auf den See und seine Strände und misst
+    nicht die Auslastung jedes Ufers oder des ganzen Parks.
+  it: >-
+    Il lago è una meta popolare in estate. L’indicazione riguarda il lago e le sue spiagge: non misura
+    l’affollamento di ogni riva né di tutto il parco.
+  pt: >-
+    O lago é um destino popular no verão. A referência diz respeito ao lago e às suas praias: não mede a
+    ocupação de cada margem nem de todo o parque.
 valoracion: 2
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
+enlaces_oficiales:
+  - titulo: Sevan National Park
+    url: https://environment.gov.am/en/sevan-national-park-snco
+  - titulo: Armenia Travel · Sevan
+    url: https://armenia.travel/articles/what-to-do-in-lake-sevan/
 enlaces_referencia:
+  - titulo: Turismo de Armenia
+    url: https://armenia.travel/articles/what-to-do-during-summer-in-armenia/
+  - titulo: ARLIS · Sevan
+    url: https://www.arlis.am/hy/acts/192048
+  - titulo: ARLIS · ՀՕ-299-Ն
+    url: https://www.arlis.am/hy/acts/227930
+  - titulo: FCDO · Armenia
+    url: https://www.gov.uk/foreign-travel-advice/armenia
+  - titulo: Sevan · Zona recreativa
+    url: https://sevan-park.am/rekreacion-goti/
   - titulo: Ministerio de Medio Ambiente
     url: https://environment.gov.am/en/national-parks
   - titulo: Ramsar
@@ -64,6 +126,16 @@ unico:
   de: Eine große Wasserfläche zwischen Bergen, die Vögeln auf ihren Reisen Schutz bietet.
   it: Una grande distesa d'acqua tra le montagne che offre riparo agli uccelli nei loro viaggi.
   pt: Um grande espelho de água entre montanhas que abriga as aves nas suas viagens.
+observaciones:
+  es: >-
+    La península está en la zona recreativa del parque nacional, de acceso libre, lo que no significa que
+    todos los servicios y actividades sean gratuitos. En lo alto hay también una residencia presidencial y
+    casas de descanso: quédate en los accesos y espacios abiertos al público.
+
+
+    Las zonas de reserva estricta y de santuario del parque exigen pase y limitan la visita a los itinerarios
+    establecidos. Con vehículo, no salgas de los caminos de uso público y aparca solo en los lugares
+    habilitados. Consulta con el parque las limitaciones temporales y los posibles cobros.
 texto:
   es:
     intro: >-
@@ -100,6 +172,9 @@ texto:
       introducidos le añadió competencia. Hoy algunas formas se mantienen sobre todo gracias a la cría en
       piscifactoría. En las orillas y laderas hay además lagartijas de roca, culebras de agua, ranas y sapos
       verdes.
+    visit: >-
+      La península de Sevan, en la parte noroccidental del lago, es un lugar para pasear. Desde lo alto, junto
+      al monasterio de Sevanavank, se contempla el agua.
     history: >-
       La historia reciente de Sevan es la de un lago que se vació en parte. En 1933 comenzaron las obras para
       aprovechar sus aguas en el regadío de la llanura del Ararat y en una cadena de centrales hidroeléctricas
@@ -114,6 +189,18 @@ texto:
       agua dulce en una cuenca que aún arrastra problemas, entre ellos proliferaciones de algas. También
       guarda memoria humana: los monasterios medievales de Sevanavank, Hayravank y Vanevank y las cruces
       talladas en piedra, los jachkares, de Noratus.
+    before: >-
+      La península está en la zona recreativa del parque nacional, de acceso libre, lo que no significa que
+      todos los servicios y actividades sean gratuitos. En lo alto hay también una residencia presidencial y
+      casas de descanso: quédate en los accesos y espacios abiertos al público.
+
+
+      Las zonas de reserva estricta y de santuario del parque exigen pase y limitan la visita a los
+      itinerarios establecidos. Con vehículo, no salgas de los caminos de uso público y aparca solo en los
+      lugares habilitados. Consulta con el parque las limitaciones temporales y los posibles cobros.
+    around: >-
+      Las cordilleras que rodean el lago Sevan, como la de Areguni, completan la vista y explican su carácter
+      de gran cuenco de agua de montaña.
   en:
     intro: >-
       Sevan opens a blue space among the mountains, with water at the centre of life. It is so large that in
@@ -149,6 +236,9 @@ texto:
       disappeared from the lake. The fall in water harmed its reproduction, and introduced fish and crayfish
       added competition. Today some forms are kept going mainly by hatchery breeding. On the shores and slopes
       there are also rock lizards, water snakes, frogs and green toads.
+    visit: >-
+      The Sevan Peninsula, in the north-western part of the lake, is a place for a stroll. From the top,
+      beside Sevanavank Monastery, you can look out over the water.
     history: >-
       Sevan's recent history is that of a lake that was partly drained. In 1933 works began to use its waters
       to irrigate the Ararat plain and to drive a chain of hydroelectric stations on the Hrazdan. At that time
@@ -163,6 +253,18 @@ texto:
       ecosystems and fresh water in a basin that still carries problems, among them algal blooms. It also
       holds human memory: the medieval monasteries of Sevanavank, Hayravank and Vanevank and the carved stone
       crosses, or khachkars, of Noratus.
+    before: >-
+      The peninsula lies in the national park’s recreational zone, where access is free, which does not mean
+      that all services and activities are free of charge. There are also a presidential residence and holiday
+      houses up on the height: keep to the approaches and areas open to the public.
+
+
+      The park’s strict reserve and sanctuary zones require a pass and restrict visits to the established
+      itineraries. If you come by vehicle, stay on public roads and park only in the designated places. Check
+      any temporary restrictions and charges with the park.
+    around: >-
+      The mountain ranges around Lake Sevan, such as the Areguni range, complete the view and explain its
+      character as a great basin of mountain water.
   fr:
     intro: >-
       Sevan ouvre un espace bleu entre les montagnes, avec l'eau au cœur de la vie. Il est si vaste qu'au
@@ -198,6 +300,9 @@ texto:
       l'arrivée de poissons et d'écrevisses introduits a ajouté de la concurrence. Aujourd'hui, certaines
       formes se maintiennent surtout grâce à l'élevage en pisciculture. Sur les rives et les pentes, on trouve
       aussi des lézards des rochers, des couleuvres aquatiques, des grenouilles et des crapauds verts.
+    visit: >-
+      La péninsule de Sevan, dans la partie nord-ouest du lac, est un lieu de promenade. Depuis les hauteurs,
+      près du monastère de Sevanavank, on contemple l’eau.
     history: >-
       L'histoire récente de Sevan est celle d'un lac en partie vidé. En 1933 commencèrent les travaux destinés
       à utiliser ses eaux pour irriguer la plaine de l'Ararat et alimenter une série de centrales
@@ -213,6 +318,20 @@ texto:
       et l'eau douce dans un bassin qui connaît encore des problèmes, dont des proliférations d'algues. Il
       garde aussi une mémoire humaine : les monastères médiévaux de Sevanavank, Hayravank et Vanevank et les
       croix sculptées dans la pierre, les khatchkars, de Noratus.
+    before: >-
+      La péninsule fait partie de la zone récréative du parc national, dont l’accès est libre, ce qui ne
+      signifie pas que tous les services et activités soient gratuits. Sur les hauteurs se trouvent aussi une
+      résidence présidentielle et des maisons de villégiature : restez sur les accès et les espaces ouverts au
+      public.
+
+
+      Les zones de réserve intégrale et de sanctuaire du parc exigent un laissez-passer et limitent la visite
+      aux itinéraires établis. En véhicule, restez sur les voies ouvertes au public et garez-vous uniquement
+      aux emplacements prévus. Renseignez-vous auprès du parc sur les restrictions temporaires et les
+      éventuels frais.
+    around: >-
+      Les chaînes de montagnes qui entourent le lac Sevan, comme celle d’Areguni, complètent la vue et
+      expliquent son caractère de grande cuvette d’eau d’altitude.
   de:
     intro: >-
       Sewan öffnet eine blaue Weite zwischen den Bergen, und das Wasser steht im Mittelpunkt des Lebens. Der
@@ -248,6 +367,9 @@ texto:
       schadete ihrer Fortpflanzung, und eingeschleppte Fische und Krebse brachten zusätzliche Konkurrenz.
       Heute werden einige Formen vor allem durch Zucht in Brutanstalten erhalten. An Ufern und Hängen leben
       außerdem Felseneidechsen, Wassernattern, Frösche und Wechselkröten.
+    visit: >-
+      Die Sewan-Halbinsel im Nordwesten des Sees lädt zu einem Spaziergang ein. Von der Höhe beim Kloster
+      Sewanawank blickt man auf das Wasser.
     history: >-
       Die jüngere Geschichte des Sewan ist die eines teilweise geleerten Sees. 1933 begannen die Arbeiten, um
       sein Wasser zur Bewässerung der Ararat-Ebene und für eine Kette von Wasserkraftwerken am Hrasdan zu
@@ -263,6 +385,19 @@ texto:
       Probleme hat, darunter Algenblüten. Auch menschliche Erinnerung ist hier bewahrt: die mittelalterlichen
       Klöster Sewanawank, Hayrawank und Wanewank und die in Stein gehauenen Kreuzsteine, die Chatschkare, von
       Noratus.
+    before: >-
+      Die Halbinsel gehört zur Erholungszone des Nationalparks, der Zugang ist frei. Das heißt nicht, dass
+      alle Angebote und Aktivitäten kostenlos sind. Auf der Anhöhe liegen auch eine Präsidentenresidenz und
+      Erholungsheime: Bleib auf den Zugängen und Flächen, die der Öffentlichkeit offenstehen.
+
+
+      Für die strengen Reservatszonen und die Teilschutzzonen des Parks ist ein Passierschein nötig, und der
+      Besuch ist auf die festgelegten Routen beschränkt. Bleib mit dem Fahrzeug auf den öffentlichen Straßen
+      und parke nur auf den dafür vorgesehenen Flächen. Erkundige dich beim Park nach vorübergehenden
+      Einschränkungen und möglichen Gebühren.
+    around: >-
+      Die Bergketten rund um den Sewansee, etwa das Areguni-Gebirge, vervollständigen den Blick und erklären
+      seinen Charakter als großes Wasserbecken in den Bergen.
   it:
     intro: >-
       Sevan apre uno spazio azzurro tra le montagne, con l'acqua al centro della vita. È così grande che nel
@@ -298,6 +433,9 @@ texto:
       gamberi introdotti ha aggiunto concorrenza. Oggi alcune forme si mantengono soprattutto grazie
       all'allevamento in incubatoio. Sulle rive e sui pendii ci sono inoltre lucertole di roccia, bisce
       d'acqua, rane e rospi smeraldini.
+    visit: >-
+      La penisola di Sevan, nella parte nord-occidentale del lago, è un luogo per passeggiare. Dall’alto,
+      accanto al monastero di Sevanavank, si contempla l’acqua.
     history: >-
       La storia recente di Sevan è quella di un lago in parte svuotato. Nel 1933 iniziarono i lavori per usare
       le sue acque nell'irrigazione della piana dell'Ararat e in una catena di centrali idroelettriche sullo
@@ -312,6 +450,18 @@ texto:
       e l'acqua dolce in un bacino che ha ancora problemi, tra cui le fioriture di alghe. Custodisce anche una
       memoria umana: i monasteri medievali di Sevanavank, Hayravank e Vanevank e le croci scolpite nella
       pietra, i khachkar, di Noratus.
+    before: >-
+      La penisola fa parte della zona ricreativa del parco nazionale, ad accesso libero, il che non significa
+      che tutti i servizi e le attività siano gratuiti. Sull’altura ci sono anche una residenza presidenziale
+      e case di soggiorno: resta sugli accessi e negli spazi aperti al pubblico.
+
+
+      Le zone di riserva integrale e di santuario del parco richiedono un pass e limitano la visita agli
+      itinerari stabiliti. Con un veicolo, resta sulle strade di uso pubblico e parcheggia solo negli spazi
+      previsti. Informati presso il parco sulle limitazioni temporanee e sugli eventuali costi.
+    around: >-
+      Le catene montuose che circondano il lago Sevan, come quella di Areguni, completano la vista e spiegano
+      il suo carattere di grande conca d’acqua di montagna.
   pt:
     intro: >-
       Sevan abre uma clareira azul entre montanhas, com a água no centro da vida. É tão grande que na Idade
@@ -346,6 +496,9 @@ texto:
       lago. A descida da água prejudicou a sua reprodução, e a chegada de peixes e lagostins introduzidos
       acrescentou concorrência. Hoje algumas formas mantêm-se sobretudo graças à criação em viveiro. Nas
       margens e encostas há ainda lagartos das rochas, cobras-de-água, rãs e sapos-verdes.
+    visit: >-
+      A península de Sevan, na parte noroeste do lago, é um lugar para passear. Lá do alto, junto ao mosteiro
+      de Sevanavank, contempla-se a água.
     history: >-
       A história recente de Sevan é a de um lago em parte esvaziado. Em 1933 começaram as obras para
       aproveitar as suas águas no regadio da planície do Ararat e numa cadeia de centrais hidroelétricas no
@@ -360,6 +513,18 @@ texto:
       numa bacia que ainda tem problemas, entre eles proliferações de algas. Guarda também memória humana: os
       mosteiros medievais de Sevanavank, Hayravank e Vanevank e as cruzes talhadas em pedra, os khachkars, de
       Noratus.
+    before: >-
+      A península faz parte da zona recreativa do parque nacional, de acesso livre, o que não significa que
+      todos os serviços e atividades sejam gratuitos. No alto há também uma residência presidencial e casas de
+      férias: mantém-te nos acessos e espaços abertos ao público.
+
+
+      As zonas de reserva estrita e de santuário do parque exigem passe e limitam a visita aos itinerários
+      estabelecidos. De veículo, não saias das vias de uso público e estaciona apenas nos locais previstos.
+      Consulta junto do parque as limitações temporárias e eventuais custos.
+    around: >-
+      As cadeias montanhosas que rodeiam o lago Sevan, como a de Areguni, completam a vista e explicam o seu
+      carácter de grande bacia de água de montanha.
 fuentes:
   - url: https://environment.gov.am/en/national-parks
     titulo: Ministerio de Medio Ambiente de Armenia

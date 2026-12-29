@@ -47,12 +47,44 @@ especies:
   - lynx_lynx
   - aquila_chrysaetos
   - aquila_heliaca
+temporada_ideal:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    El verano y el comienzo del otoño son buenos momentos para la montaña, con el bosque otoñal como atractivo
+    al final. Ver fauna no está asegurado y el tiempo o la nieve pueden limitar las zonas altas.
+  en: >-
+    Summer and early autumn are good times for the mountains, with autumn forest colours towards the end.
+    Wildlife sightings are not guaranteed, and weather or snow can limit the high ground.
+  fr: >-
+    L'été et le début de l'automne sont de bons moments pour la montagne, avec en fin de saison les couleurs
+    de la forêt. L'observation de la faune n'est pas garantie, et le temps ou la neige peuvent limiter l'accès
+    aux hauteurs.
+  de: >-
+    Sommer und Frühherbst sind gute Zeiten für das Gebirge, gegen Ende mit den Herbstfarben des Waldes.
+    Tierbeobachtungen sind nicht garantiert, und Wetter oder Schnee können die Höhenlagen einschränken.
+  it: >-
+    L'estate e l'inizio dell'autunno sono buoni momenti per la montagna, con i colori del bosco sul finire.
+    L'avvistamento della fauna non è garantito, e meteo o neve possono limitare l'alta quota.
+  pt: >-
+    O verão e o início do outono são boas alturas para a montanha, com as cores outonais da floresta no final.
+    A observação de fauna não está garantida, e o tempo ou a neve podem limitar as zonas altas.
+dias_visita:
+  min: 1
+  max: 2
+dificultad_acceso: 2
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Şahdağ
     url: https://nationalparks.az/parklar/sahdag-milli-parki
   - titulo: Ministerio de Ecología · billetes
     url: https://eco.gov.az/az/melumat-merkezi/faq
 enlaces_referencia:
+  - titulo: Turismo de Azerbaiyán · ruta a Garanohur
+    url: https://azerbaijan.travel/storage/pages/2936/608a4d97-c09e-4e14-9a44-f811bff27b0d.pdf#page=8
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=86
   - titulo: Portal nacional de Azerbaiyán
@@ -124,6 +156,12 @@ texto:
     visit: >-
       El parque admite visitas con billete, que se compra por internet en la web del Ministerio de Ecología o
       en el punto de acceso. Cuesta 2 manats por persona y día, y 4 en las partes de alta montaña.
+
+
+      Una actividad concreta es la caminata al lago Garanohur, en el sector de İsmayıllı, desde el pueblo de
+      Talistan. El camino sube, a ratos con fuerte pendiente, por un hayedo que en otoño se llena de color. La
+      dificultad moderada corresponde solo a esta ruta, de 5–6 h entre ida y vuelta, sin contar las paradas.
+      Confirma antes las condiciones.
     history: >-
       El parque nacional nació por decreto el 8 de diciembre de 2006, con unas 115.900 hectáreas. No partió de
       cero: incorporó las antiguas reservas naturales de İsmayıllı y Pirqulu, que sumaban unas 21.000
@@ -137,6 +175,9 @@ texto:
       Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
       ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
       público.
+    around: >-
+      El Gran Cáucaso da sentido a la visita: su sucesión de bosque, pradera alpina y roca explica cómo la
+      altitud reparte la vida y por qué el tur se desplaza por la ladera a lo largo del año.
   en:
     intro: >-
       In Şahdağ, the Greater Caucasus can be read in layers: first the trees, then the grass and finally the
@@ -179,6 +220,12 @@ texto:
     visit: >-
       The park admits visits with a ticket, bought online on the Ministry of Ecology website or at the entry
       point. It costs 2 manats per person per day, and 4 in the high-mountain areas.
+
+
+      One specific activity is the hike to Lake Garanohur, in the İsmayıllı sector, from the village of
+      Talistan. The path climbs, steeply at times, through beech forest that fills with colour in autumn. The
+      moderate difficulty applies only to this route, which takes 5–6 h there and back, not counting stops.
+      Check conditions beforehand.
     history: >-
       The national park was created by decree on 8 December 2006, with some 115,900 hectares. It did not start
       from nothing: it took in the former İsmayıllı and Pirqulu nature reserves, about 21,000 hectares in all,
@@ -191,6 +238,9 @@ texto:
     before: >-
       Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
       may not drive or park outside those places and public routes.
+    around: >-
+      The Greater Caucasus gives the visit its meaning: its sequence of forest, alpine meadow and bare rock
+      shows how altitude shapes life and why the tur moves up and down the slopes through the year.
   fr:
     intro: >-
       Au Şahdağ, le Grand Caucase se lit par étages : d’abord les arbres, puis l’herbe et enfin la pierre. Le
@@ -235,6 +285,12 @@ texto:
     visit: >-
       Le parc se visite avec un billet, acheté en ligne sur le site du ministère de l'Écologie ou au point
       d'accès. Il coûte 2 manats par personne et par jour, et 4 dans les secteurs de haute montagne.
+
+
+      Une activité concrète est la randonnée jusqu’au lac Garanohur, dans le secteur d’İsmayıllı, depuis le
+      village de Talistan. Le chemin monte, parfois raide, à travers une hêtraie qui se pare de couleurs en
+      automne. La difficulté modérée ne concerne que cet itinéraire, de 5–6 h aller-retour, hors pauses.
+      Vérifiez au préalable les conditions.
     history: >-
       Le parc national est né par décret le 8 décembre 2006, avec environ 115 900 hectares. Il n’est pas parti
       de rien : il a intégré les anciennes réserves naturelles d’İsmayıllı et de Pirqulu, soit quelque 21 000
@@ -248,6 +304,10 @@ texto:
     before: >-
       Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
       à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+    around: >-
+      Le Grand Caucase donne tout son sens à la visite : la succession de forêt, de prairie alpine et de roche
+      montre comment l'altitude répartit le vivant et pourquoi le tur se déplace sur les pentes au fil de
+      l'année.
   de:
     intro: >-
       Im Şahdağ lässt sich der Große Kaukasus in Stufen lesen: erst die Bäume, dann das Gras und schließlich
@@ -290,6 +350,12 @@ texto:
     visit: >-
       Der Park kann mit einem Ticket besucht werden, das online auf der Website des Ökologieministeriums oder
       am Zugangspunkt erhältlich ist. Es kostet 2 Manat pro Person und Tag, in den Hochgebirgsbereichen 4.
+
+
+      Eine konkrete Möglichkeit ist die Wanderung zum Garanohur-See im Gebiet von İsmayıllı, ausgehend vom
+      Dorf Talistan. Der Weg steigt, stellenweise steil, durch einen Buchenwald an, der sich im Herbst bunt
+      färbt. Die mittlere Schwierigkeit gilt nur für diese Route, die hin und zurück 5–6 h ohne Pausen dauert.
+      Erkundigen Sie sich vorher nach den Bedingungen.
     history: >-
       Der Nationalpark entstand per Erlass am 8. Dezember 2006 mit rund 115.900 Hektar. Er begann nicht bei
       null: Er nahm die früheren Naturreservate İsmayıllı und Pirqulu mit zusammen etwa 21.000 Hektar auf,
@@ -302,6 +368,9 @@ texto:
     before: >-
       Zelten, Rastplätze einrichten und Feuer machen ist nur an den dafür ausgewiesenen Stellen erlaubt.
       Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch parken.
+    around: >-
+      Der Große Kaukasus gibt dem Besuch seinen Sinn: Die Abfolge von Wald, Bergwiese und Fels zeigt, wie die
+      Höhe das Leben verteilt und warum der Steinbock im Jahreslauf am Hang auf und ab zieht.
   it:
     intro: >-
       Nel Şahdağ il Grande Caucaso si legge a fasce: prima gli alberi, poi l’erba e infine la pietra. Il parco
@@ -345,6 +414,12 @@ texto:
     visit: >-
       Il parco si visita con un biglietto, acquistabile online sul sito del Ministero dell'Ecologia o al punto
       di accesso. Costa 2 manat a persona al giorno, e 4 nelle zone di alta montagna.
+
+
+      Un’attività concreta è l’escursione al lago Garanohur, nel settore di İsmayıllı, dal villaggio di
+      Talistan. Il sentiero sale, a tratti ripido, in una faggeta che in autunno si riempie di colori. La
+      difficoltà media riguarda solo questo percorso, di 5–6 h tra andata e ritorno, soste escluse. Verifica
+      prima le condizioni.
     history: >-
       Il parco nazionale è nato per decreto l’8 dicembre 2006, con circa 115.900 ettari. Non è partito da
       zero: ha assorbito le antiche riserve naturali di İsmayıllı e Pirqulu, circa 21.000 ettari in tutto,
@@ -357,6 +432,9 @@ texto:
     before: >-
       Campeggiare, allestire soste e accendere fuochi è consentito solo nei luoghi indicati. I veicoli a
       motore non possono circolare né parcheggiare fuori da quei luoghi e dalle vie pubbliche.
+    around: >-
+      Il Grande Caucaso dà senso alla visita: la successione di bosco, prateria alpina e roccia mostra come la
+      quota distribuisce la vita e perché il tur si sposta lungo i versanti nel corso dell'anno.
   pt:
     intro: >-
       No Şahdağ, o Grande Cáucaso lê-se por andares: primeiro as árvores, depois a erva e por fim a pedra. O
@@ -400,6 +478,12 @@ texto:
     visit: >-
       O parque admite visitas com bilhete, comprado pela internet no site do Ministério da Ecologia ou no
       ponto de acesso. Custa 2 manats por pessoa e por dia, e 4 nas zonas de alta montanha.
+
+
+      Uma atividade concreta é a caminhada até ao lago Garanohur, no setor de İsmayıllı, desde a aldeia de
+      Talistan. O caminho sobe, por vezes com forte inclinação, através de um faial que se enche de cor no
+      outono. A dificuldade moderada refere-se apenas a este percurso, de 5–6 h ida e volta, sem contar as
+      paragens. Confirme antes as condições.
     history: >-
       O parque nacional nasceu por decreto a 8 de dezembro de 2006, com cerca de 115.900 hectares. Não partiu
       do zero: integrou as antigas reservas naturais de İsmayıllı e Pirqulu, cerca de 21.000 hectares no
@@ -412,6 +496,9 @@ texto:
     before: >-
       Acampar, fazer paragens organizadas e acender fogo só é permitido nos locais assinalados para o efeito.
       Os veículos a motor não podem circular nem estacionar fora desses locais e das vias de uso público.
+    around: >-
+      O Grande Cáucaso dá sentido à visita: a sucessão de floresta, prado alpino e rocha mostra como a
+      altitude distribui a vida e porque o tur se desloca pela encosta ao longo do ano.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=86
     titulo: Şahdağ Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

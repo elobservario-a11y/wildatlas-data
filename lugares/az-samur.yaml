@@ -1,5 +1,5 @@
 id: az-samur
-estado_editorial: pendiente-de-revision
+estado_editorial: valoracion-revisada
 nombre:
   es: Parque Nacional Samur-Yalama
   en: Samur-Yalama National Park
@@ -43,7 +43,49 @@ especies:
   - rupicapra_rupicapra
   - aquila_heliaca
   - falco_naumanni
+temporada_ideal:
+  - 4
+  - 5
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    En primavera brota el bosque de hoja caduca y en otoño cambia de color: dos buenos momentos para fijarse
+    en los árboles.
+  en: >-
+    In spring the deciduous forest comes into leaf and in autumn it changes colour: two good times to look at
+    the trees.
+  fr: >-
+    Au printemps la forêt caducifoliée se couvre de feuilles et en automne elle change de couleur : deux bons
+    moments pour observer les arbres.
+  de: >-
+    Im Frühling treibt der Laubwald aus und im Herbst verfärbt er sich: zwei gute Zeiten, um die Bäume zu
+    betrachten.
+  it: >-
+    In primavera il bosco caducifoglio mette le foglie e in autunno cambia colore: due buoni momenti per
+    osservare gli alberi.
+  pt: >-
+    Na primavera a floresta caducifólia ganha folhas e no outono muda de cor: dois bons momentos para observar
+    as árvores.
+valoracion: 2
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
+enlaces_oficiales:
+  - titulo: Milli Parklar · Samur-Yalama
+    url: https://nationalparks.az/parklar/samur-yalama-milli-parki/marsrutlar
+  - titulo: Milli Parklar · paseo circular
+    url: https://nationalparks.az/marsrutlar/inzibati-binanin-etrafinda-dairevi-marsrut
 enlaces_referencia:
+  - titulo: Ministerio · contacto Samur
+    url: https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/samur-yalama-milli-parki/elaqe
+  - titulo: Ministerio · ecoturismo Samur
+    url: https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/samur-yalama-milli-parki/ekoturizm
+  - titulo: FCDO · Azerbaijan
+    url: https://www.gov.uk/foreign-travel-advice/azerbaijan
+  - titulo: Canada.ca · Azerbaijan
+    url: https://travel.gc.ca/destinations/azerbaijan
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=89
 resumen:
@@ -60,6 +102,12 @@ unico:
   de: Ein Flachlandwald nahe der Küste vereint Ahorne, Orientbuchen und Eschen.
   it: Un bosco di pianura vicino alla costa riunisce aceri, faggi orientali e frassini.
   pt: Uma floresta de planície junto à costa reúne áceres, faias-orientais e freixos.
+observaciones:
+  es: >-
+    Consulta a la administración de Xaçmaz si la visita está habilitada, queda fuera de la franja fronteriza y
+    admite a tu grupo según la edad. La ficha ministerial indica horario diurno, documento de identidad y
+    justificante de pago; cita una orden antigua, así que confirma todo antes de pagar. El billete no autoriza
+    el acceso a zonas fronterizas.
 texto:
   es:
     intro: >-
@@ -101,6 +149,10 @@ texto:
       Las aguas costeras son ricas en peces. Entre ellos están el kutum del Caspio, la brema, el aspio y la
       lucioperca marina, y el parque se creó también pensando en peces migradores como la anguila, el salmón
       del Kura y los esturiones.
+    visit: >-
+      El parque anuncia un paseo circular, corto y sencillo, a pie alrededor del edificio administrativo. Si
+      la administración confirma que está habilitado, fuera de la franja fronteriza y apto para tu grupo,
+      puedes recorrerlo y observar de cerca el bosque de llanura.
     history: >-
       El parque nacional se creó por decreto el 5 de noviembre de 2012 sobre montes públicos del distrito de
       Xaçmaz, y su reglamento se aprobó en junio de 2013. Se le encomendó conservar la diversidad biológica,
@@ -113,6 +165,14 @@ texto:
       de bosque, y en parte dentro de ellas, hay cultivos y pastoreo, que trocean el arbolado. También el mar
       ha movido la orilla: desde mediados de los años ochenta la subida del Caspio cubrió buena parte de las
       playas de arena del delta.
+    before: >-
+      Consulta a la administración de Xaçmaz si la visita está habilitada, queda fuera de la franja fronteriza
+      y admite a tu grupo según la edad. La ficha ministerial indica horario diurno, documento de identidad y
+      justificante de pago; cita una orden antigua, así que confirma todo antes de pagar. El billete no
+      autoriza el acceso a zonas fronterizas.
+    around: >-
+      El bosque llano de Samur-Yalama forma parte de la llanura de Samur-Şabran, junto al Caspio, donde hayas
+      orientales, robles y fresnos comparten espacio con matorrales y prados.
   en:
     intro: >-
       Samur-Yalama is a reminder that the Caucasus also has lowland forests, where your eye travels between
@@ -149,6 +209,10 @@ texto:
 
       The coastal waters are rich in fish. They include Caspian kutum, bream, asp and sea pikeperch, and the
       park was also created with migratory fish in mind, such as eel, Kura salmon and sturgeons.
+    visit: >-
+      The park advertises a short, easy circular walk around its administration building. If the
+      administration confirms that it is open, outside the border strip and suitable for your group, you can
+      walk it and look closely at the lowland forest.
     history: >-
       The national park was created by decree on 5 November 2012 on state forest land in the Khachmaz
       district, and its statute was approved in June 2013. It was asked to conserve biological diversity,
@@ -160,6 +224,14 @@ texto:
       gradually given way to a more open cover of scattered trees and scrub. Around the forest patches, and
       partly inside them, there are crops and grazing, which break up the woodland. The sea has moved the
       shore too: since the mid-eighties the rising Caspian has covered much of the delta's sandy beaches.
+    before: >-
+      Ask the Xaçmaz administration whether visits are currently allowed, whether the site lies outside the
+      border strip and whether age conditions apply to your group. The ministry page lists daytime hours,
+      identity document and proof of payment; it cites an old order, so confirm everything before paying. A
+      ticket does not authorise entry to border areas.
+    around: >-
+      The lowland forest of Samur-Yalama belongs to the Samur-Şabran plain beside the Caspian, where oriental
+      beeches, oaks and ashes share the ground with scrub and meadows.
   fr:
     intro: >-
       Samur-Yalama rappelle que le Caucase possède aussi des forêts de plaine, où le regard avance entre les
@@ -200,6 +272,10 @@ texto:
       Les eaux côtières sont riches en poissons. On y trouve le kutum de la Caspienne, la brème, l’aspe et le
       sandre de mer, et le parc a aussi été créé en pensant aux poissons migrateurs comme l’anguille, le
       saumon de la Koura et les esturgeons.
+    visit: >-
+      Le parc annonce une courte promenade circulaire et facile autour du bâtiment administratif. Si
+      l’administration confirme qu’elle est ouverte, hors de la bande frontalière et adaptée à votre groupe,
+      vous pouvez la parcourir et observer de près la forêt de plaine.
     history: >-
       Le parc national a été créé par décret le 5 novembre 2012 sur des forêts publiques du district de
       Khachmaz, et son règlement a été approuvé en juin 2013. Il a pour mission de conserver la diversité
@@ -212,6 +288,14 @@ texto:
       forestiers, et en partie à l’intérieur, les cultures et le pâturage morcellent les bois. La mer aussi a
       déplacé le rivage : depuis le milieu des années quatre-vingt, la montée de la Caspienne a recouvert une
       bonne partie des plages de sable du delta.
+    before: >-
+      Demandez à l’administration de Xaçmaz si la visite est autorisée, si elle se situe hors de la bande
+      frontalière et si des conditions d’âge concernent votre groupe. La page du ministère mentionne des
+      horaires de jour, une pièce d’identité et un justificatif de paiement ; elle cite un ancien arrêté,
+      confirmez donc avant de payer. Le billet n’autorise pas l’accès aux zones frontalières.
+    around: >-
+      La forêt de plaine de Samur-Yalama appartient à la plaine de Samur-Şabran, au bord de la Caspienne, où
+      hêtres d’Orient, chênes et frênes côtoient fourrés et prairies.
   de:
     intro: >-
       Samur-Yalama erinnert daran, dass der Kaukasus auch Tieflandwälder hat, in denen der Blick zwischen
@@ -248,6 +332,10 @@ texto:
 
       Die Küstengewässer sind reich an Fischen. Dazu gehören Kaspischer Kutum, Brachse, Rapfen und Meerzander,
       und der Park wurde auch mit Blick auf Wanderfische wie Aal, Kura-Lachs und Störe gegründet.
+    visit: >-
+      Der Park nennt einen kurzen, leichten Rundgang zu Fuß um das Verwaltungsgebäude. Bestätigt die
+      Verwaltung, dass er geöffnet ist, außerhalb des Grenzstreifens liegt und für deine Gruppe passt, kannst
+      du ihn gehen und den Tieflandwald aus der Nähe betrachten.
     history: >-
       Der Nationalpark entstand per Erlass am 5. November 2012 auf staatlichen Waldflächen im Bezirk Xaçmaz,
       seine Satzung wurde im Juni 2013 bestätigt. Er soll die biologische Vielfalt bewahren, vor allem seltene
@@ -260,6 +348,14 @@ texto:
       um die Waldinseln und teils in ihnen gibt es Ackerbau und Beweidung, die den Baumbestand zerstückeln.
       Auch das Meer hat das Ufer verschoben: Seit Mitte der achtziger Jahre hat das steigende Kaspische Meer
       einen großen Teil der Sandstrände des Deltas überflutet.
+    before: >-
+      Frag bei der Verwaltung in Xaçmaz, ob Besuche derzeit erlaubt sind, ob das Gebiet außerhalb des
+      Grenzstreifens liegt und ob Altersvorgaben für deine Gruppe gelten. Die Ministeriumsseite nennt
+      Öffnungszeiten am Tag, Ausweis und Zahlungsbeleg; sie stützt sich auf eine alte Anordnung, also kläre
+      alles vor dem Bezahlen. Ein Ticket erlaubt keinen Zutritt zum Grenzgebiet.
+    around: >-
+      Der Tieflandwald von Samur-Yalama gehört zur Ebene von Samur-Şabran am Kaspischen Meer, wo Orientbuchen,
+      Eichen und Eschen neben Gebüsch und Wiesen wachsen.
   it:
     intro: >-
       Samur-Yalama ricorda che il Caucaso ha anche boschi di pianura, dove lo sguardo avanza tra i tronchi
@@ -299,6 +395,10 @@ texto:
       Le acque costiere sono ricche di pesci. Tra questi il kutum del Caspio, l’abramide, l’aspio e la sandra
       di mare, e il parco è nato pensando anche a pesci migratori come l’anguilla, il salmone del Kura e gli
       storioni.
+    visit: >-
+      Il parco segnala una breve e facile passeggiata circolare a piedi intorno all’edificio amministrativo.
+      Se l’amministrazione conferma che è aperta, fuori dalla fascia di confine e adatta al tuo gruppo, puoi
+      percorrerla e osservare da vicino il bosco di pianura.
     history: >-
       Il parco nazionale è stato istituito per decreto il 5 novembre 2012 su foreste demaniali del distretto
       di Khachmaz, e il suo regolamento è stato approvato nel giugno 2013. Gli è stato affidato il compito di
@@ -311,6 +411,14 @@ texto:
       di foresta, e in parte al loro interno, coltivazioni e pascolo frammentano il bosco. Anche il mare ha
       spostato la riva: dalla metà degli anni Ottanta l’innalzamento del Caspio ha sommerso buona parte delle
       spiagge sabbiose del delta.
+    before: >-
+      Chiedi all’amministrazione di Xaçmaz se la visita è consentita, se l’area si trova fuori dalla fascia di
+      confine e se valgono limiti di età per il tuo gruppo. La pagina del ministero indica orario diurno,
+      documento d’identità e ricevuta di pagamento; cita un’ordinanza datata, quindi verifica tutto prima di
+      pagare. Il biglietto non autorizza l’accesso alle zone di confine.
+    around: >-
+      Il bosco di pianura di Samur-Yalama fa parte della piana di Samur-Şabran, accanto al Caspio, dove faggi
+      orientali, querce e frassini convivono con arbusteti e prati.
   pt:
     intro: >-
       Samur-Yalama lembra que o Cáucaso também tem florestas de planície, onde o olhar avança entre os troncos
@@ -349,6 +457,10 @@ texto:
       As águas costeiras são ricas em peixe. Entre eles estão o kutum-do-cáspio, a brema, o áspio e a
       lucioperca-marinha, e o parque foi criado também a pensar em peixes migradores como a enguia, o salmão
       do Kura e os esturjões.
+    visit: >-
+      O parque anuncia um passeio circular, curto e fácil, a pé em redor do edifício administrativo. Se a
+      administração confirmar que está aberto, fora da faixa fronteiriça e adequado ao seu grupo, pode
+      percorrê-lo e observar de perto a floresta de planície.
     history: >-
       O parque nacional foi criado por decreto a 5 de novembro de 2012 em florestas do Estado do distrito de
       Khachmaz, e o seu regulamento foi aprovado em junho de 2013. Foi-lhe confiado conservar a diversidade
@@ -360,6 +472,14 @@ texto:
       dando lugar a um coberto mais aberto de árvores dispersas e mato. À volta das manchas de floresta, e em
       parte dentro delas, há culturas e pastoreio, que fragmentam o arvoredo. Também o mar mexeu na margem:
       desde meados dos anos oitenta a subida do Cáspio cobriu boa parte das praias de areia do delta.
+    before: >-
+      Pergunte à administração de Xaçmaz se a visita está autorizada, se fica fora da faixa fronteiriça e se
+      há condições de idade para o seu grupo. A página do ministério indica horário diurno, documento de
+      identidade e comprovativo de pagamento; cita uma ordem antiga, por isso confirme tudo antes de pagar. O
+      bilhete não autoriza o acesso a zonas fronteiriças.
+    around: >-
+      A floresta de planície de Samur-Yalama pertence à planície de Samur-Şabran, junto ao Cáspio, onde
+      faias-orientais, carvalhos e freixos convivem com matos e prados.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=89
     titulo: Samur-Yalama Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

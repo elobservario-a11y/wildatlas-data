@@ -51,13 +51,71 @@ especies:
   - neophron_percnopterus
   - bubo_bubo
   - dryocopus_martius
+temporada_ideal:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    De la primavera avanzada al otoño se disfrutan el lago y el bosque, verde primero y con color después. El
+    clima es frío y cambiante.
+  en: >-
+    From late spring to autumn you can enjoy the lake and the forest, green at first and colourful later. The
+    climate is cool and changeable.
+  fr: >-
+    De la fin du printemps à l'automne, on profite du lac et de la forêt, d'abord verte puis colorée. Le
+    climat est frais et changeant.
+  de: >-
+    Vom späten Frühling bis in den Herbst lassen sich See und Wald genießen, erst grün, später bunt. Das Klima
+    ist kühl und wechselhaft.
+  it: >-
+    Dalla tarda primavera all'autunno si godono il lago e il bosco, prima verde e poi colorato. Il clima è
+    fresco e variabile.
+  pt: >-
+    Do fim da primavera ao outono desfruta-se do lago e da floresta, primeiro verde e depois colorida. O clima
+    é fresco e variável.
+masificacion_nota:
+  es: >-
+    En los festivos de junio de 2024 fue uno de los tres parques nacionales más visitados de Azerbaiyán; los
+    tres fueron Göygöl, Abşeron y Altıağac. Los 12348 visitantes comunicados corresponden a todos los parques
+    nacionales juntos, y el dato no describe el resto del año.
+  en: >-
+    During the June 2024 holidays it was one of Azerbaijan’s three most visited national parks, the three
+    being Göygöl, Absheron and Altiaghaj. The 12348 visitors reported are the total for all national parks
+    together, and the figure does not describe the rest of the year.
+  fr: >-
+    Pendant les fêtes de juin 2024, il a été l’un des trois parcs nationaux les plus visités d’Azerbaïdjan,
+    avec Göygöl, Abşeron et Altıağac pour trio. Les 12348 visiteurs annoncés concernent l’ensemble des parcs
+    nationaux, et ce chiffre ne décrit pas le reste de l’année.
+  de: >-
+    An den Feiertagen im Juni 2024 zählte er zu den drei meistbesuchten Nationalparks Aserbaidschans: Göygöl,
+    Abşeron und Altıağac. Die gemeldeten 12348 Besucher gelten für alle Nationalparks zusammen und sagen
+    nichts über den Rest des Jahres.
+  it: >-
+    Nelle festività di giugno 2024 è stato uno dei tre parchi nazionali più visitati dell’Azerbaigian, che
+    erano Göygöl, Abşeron e Altıağac. I 12348 visitatori comunicati riguardano tutti i parchi nazionali
+    insieme, e il dato non descrive il resto dell’anno.
+  pt: >-
+    Nos feriados de junho de 2024 foi um dos três parques nacionais mais visitados do Azerbaijão, sendo os
+    três Göygöl, Abşeron e Altıağac. Os 12348 visitantes comunicados correspondem a todos os parques nacionais
+    em conjunto, e o dado não descreve o resto do ano.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 1
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Göygöl
     url: https://nationalparks.az/parklar/goygol-milli-parki
   - titulo: Ministerio de Ecología · billetes
     url: https://eco.gov.az/az/melumat-merkezi/faq
 enlaces_referencia:
+  - titulo: Turismo de Azerbaiyán · lago Göygöl
+    url: https://azerbaijan.travel/be-inspired-lake-goygol
+  - titulo: Ministerio de Ecología de Azerbaiyán
+    url: https://www.eco.gov.az/az/nazirlik/xeber?newsID=23257
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=87
 resumen:
@@ -131,6 +189,11 @@ texto:
       El parque admite visitas con billete, que se compra por internet en la web del Ministerio de Ecología o
       en el punto de acceso. Cuesta 2 manats por persona y día, y 4 en las partes de alta montaña. El portal
       oficial de parques nacionales publica sus rutas.
+
+
+      El centro de la visita es el lago Göygöl, rodeado de bosque, con el monte Kapaz al fondo. Entre los
+      itinerarios de ecoturismo, uno muy conocido lleva al Maralgöl, un lago más pequeño y recogido. Pregunta
+      en el punto de acceso si está abierto, cuánto se tarda y qué exige antes de salir.
     history: >-
       La belleza del lago llevó a plantear una reserva ya entre 1910 y 1912. En 1925 se creó la reserva
       estatal de Göygöl, la primera de Azerbaiyán. Más tarde fue suprimida y, por petición ciudadana,
@@ -144,6 +207,9 @@ texto:
       Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
       ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
       público.
+    around: >-
+      El monte Kapaz explica el origen del paisaje: el derrumbe provocado por un antiguo terremoto taponó el
+      río y creó Göygöl, rodeado hoy de otras pequeñas láminas de agua como Maralgöl.
   en:
     intro: >-
       At Göygöl the lake is only the beginning: around it, the mountain brings together very different ways of
@@ -196,6 +262,11 @@ texto:
       The park admits visits with a ticket, bought online on the Ministry of Ecology website or at the entry
       point. It costs 2 manats per person per day, and 4 in the high-mountain areas. The official national
       parks portal publishes its routes.
+
+
+      The heart of a visit is Lake Göygöl, surrounded by forest, with Mount Kapaz beyond. Among the ecotourism
+      trails, a well-known one leads to Maralgöl, a smaller and more secluded lake. Ask at the access point
+      whether it is open, how long it takes and how demanding it is before setting out.
     history: >-
       The beauty of the lake led to proposals for a reserve as early as 1910 to 1912. In 1925 the Göygöl State
       Reserve was created, the first in Azerbaijan. It was later abolished and, at the public's request,
@@ -208,6 +279,9 @@ texto:
     before: >-
       Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
       may not drive or park outside those places and public routes.
+    around: >-
+      Mount Kapaz explains how this landscape was born: a collapse caused by an ancient earthquake dammed the
+      river and created Lake Goygol, now surrounded by other small waters such as Maralgol.
   fr:
     intro: >-
       À Göygöl, le lac n'est qu'un début : autour de lui, la montagne réunit des manières de pousser très
@@ -260,6 +334,12 @@ texto:
       Le parc se visite avec un billet, acheté en ligne sur le site du ministère de l'Écologie ou au point
       d'accès. Il coûte 2 manats par personne et par jour, et 4 dans les secteurs de haute montagne. Le
       portail officiel des parcs nationaux publie ses itinéraires.
+
+
+      La visite s’articule autour du lac Göygöl, entouré de forêt, avec le mont Kapaz à l’arrière-plan. Parmi
+      les itinéraires d’écotourisme, un parcours connu mène au Maralgöl, un lac plus petit et plus retiré.
+      Avant de partir, demandez au point d’accès s’il est ouvert, combien de temps il faut et quel effort il
+      demande.
     history: >-
       La beauté du lac fit envisager une réserve dès les années 1910 à 1912. En 1925 fut créée la réserve
       d'État de Göygöl, la première d'Azerbaïdjan. Supprimée par la suite, elle fut rétablie en 1965 à la
@@ -272,6 +352,10 @@ texto:
     before: >-
       Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
       à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+    around: >-
+      Le mont Kapaz explique la naissance de ce paysage : l'effondrement provoqué par un ancien séisme a barré
+      la rivière et formé le lac Göygöl, entouré aujourd'hui d'autres petites étendues d'eau comme le
+      Maralgöl.
   de:
     intro: >-
       In Göygöl ist der See nur der Anfang: Rings um ihn vereint der Berg ganz verschiedene Arten des
@@ -323,6 +407,11 @@ texto:
       Der Park kann mit einem Ticket besucht werden, das online auf der Website des Ökologieministeriums oder
       am Zugangspunkt erhältlich ist. Es kostet 2 Manat pro Person und Tag, in den Hochgebirgsbereichen 4. Das
       offizielle Nationalparkportal veröffentlicht seine Routen.
+
+
+      Im Mittelpunkt steht der von Wald umgebene Göygöl-See mit dem Berg Kapaz im Hintergrund. Unter den
+      Ökotourismuswegen führt ein bekannter zum Maralgöl, einem kleineren und abgeschiedeneren See. Fragen Sie
+      am Zugangspunkt vor dem Aufbruch, ob er geöffnet ist, wie lange er dauert und wie anspruchsvoll er ist.
     history: >-
       Die Schönheit des Sees führte schon 1910 bis 1912 zu dem Vorschlag, ein Reservat einzurichten. 1925
       entstand das staatliche Reservat Göygöl, das erste Aserbaidschans. Später wurde es aufgehoben und 1965
@@ -335,6 +424,10 @@ texto:
     before: >-
       Zelten, Rastplätze einrichten und Feuer machen ist nur an den dafür ausgewiesenen Stellen erlaubt.
       Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch parken.
+    around: >-
+      Der Berg Kapaz erklärt die Entstehung dieser Landschaft: Ein durch ein altes Erdbeben ausgelöster
+      Bergsturz staute den Fluss und schuf den Göygöl, heute umgeben von weiteren kleinen Gewässern wie dem
+      Maralgöl.
   it:
     intro: >-
       A Göygöl il lago è solo l'inizio: intorno, la montagna riunisce modi di crescere molto diversi. Göygöl
@@ -384,6 +477,11 @@ texto:
       Il parco si visita con un biglietto, acquistabile online sul sito del Ministero dell'Ecologia o al punto
       di accesso. Costa 2 manat a persona al giorno, e 4 nelle zone di alta montagna. Il portale ufficiale dei
       parchi nazionali ne pubblica gli itinerari.
+
+
+      Il cuore della visita è il lago Göygöl, circondato dal bosco, con il monte Kapaz sullo sfondo. Tra gli
+      itinerari di ecoturismo, uno molto noto porta al Maralgöl, un lago più piccolo e appartato. Prima di
+      partire, chiedi al punto di accesso se è aperto, quanto tempo richiede e quanto è impegnativo.
     history: >-
       La bellezza del lago portò a proporre una riserva già fra il 1910 e il 1912. Nel 1925 fu istituita la
       riserva statale di Göygöl, la prima dell'Azerbaigian. Più tardi fu soppressa e, su richiesta dei
@@ -396,6 +494,9 @@ texto:
     before: >-
       Campeggiare, allestire soste e accendere fuochi è consentito solo nei luoghi indicati. I veicoli a
       motore non possono circolare né parcheggiare fuori da quei luoghi e dalle vie pubbliche.
+    around: >-
+      Il monte Kapaz spiega la nascita di questo paesaggio: il crollo provocato da un antico terremoto sbarrò
+      il fiume e creò il lago Göygöl, oggi circondato da altri piccoli specchi d'acqua come il Maralgöl.
   pt:
     intro: >-
       Em Göygöl, o lago é só o começo: à sua volta, a montanha reúne maneiras muito diferentes de crescer.
@@ -446,6 +547,11 @@ texto:
       O parque admite visitas com bilhete, comprado pela internet no site do Ministério da Ecologia ou no
       ponto de acesso. Custa 2 manats por pessoa e por dia, e 4 nas zonas de alta montanha. O portal oficial
       dos parques nacionais publica os seus percursos.
+
+
+      O centro da visita é o lago Göygöl, rodeado de floresta, com o monte Kapaz ao fundo. Entre os percursos
+      de ecoturismo, um muito conhecido leva ao Maralgöl, um lago mais pequeno e recatado. Antes de partir,
+      pergunte no ponto de acesso se está aberto, quanto tempo demora e o que exige.
     history: >-
       A beleza do lago levou a propor uma reserva já entre 1910 e 1912. Em 1925 criou-se a reserva estatal de
       Göygöl, a primeira do Azerbaijão. Mais tarde foi extinta e, a pedido da população, restabelecida em
@@ -458,6 +564,9 @@ texto:
     before: >-
       Acampar, fazer paragens organizadas e acender fogo só é permitido nos locais assinalados para o efeito.
       Os veículos a motor não podem circular nem estacionar fora desses locais e das vias de uso público.
+    around: >-
+      O monte Kapaz explica a origem desta paisagem: o desabamento provocado por um antigo sismo barrou o rio
+      e criou o lago Göygöl, hoje rodeado por outras pequenas massas de água como o Maralgöl.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=87
     titulo: Göygöl Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

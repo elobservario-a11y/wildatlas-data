@@ -34,7 +34,61 @@ especies:
   - sciurus_vulgaris
   - buteo_buteo
   - dryocopus_martius
+temporada_ideal:
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera y el otoño permiten apreciar los cambios del bosque de hoja ancha. Es una estimación de
+    interés natural y no indica apertura ni permiso, que hay que confirmar con la reserva.
+  en: >-
+    Spring and autumn let you appreciate the changes in the broadleaved forest. This is an estimate of natural
+    interest, not an opening period or permit, which must be confirmed with the reserve.
+  fr: >-
+    Le printemps et l'automne permettent d'apprécier les changements de la forêt de feuillus. Il s'agit d'une
+    estimation d'intérêt naturel, ni ouverture ni autorisation, à confirmer auprès de la réserve.
+  de: >-
+    Frühling und Herbst zeigen die Veränderungen des Laubwalds besonders gut. Das ist eine Einschätzung des
+    Naturinteresses, weder Öffnungszeit noch Genehmigung, die bei der Reservatsleitung zu klären ist.
+  it: >-
+    La primavera e l'autunno permettono di apprezzare i cambiamenti del bosco di latifoglie. È una stima di
+    interesse naturalistico, non un periodo di apertura né un permesso, da confermare con la riserva.
+  pt: >-
+    A primavera e o outono permitem apreciar as mudanças da floresta de folha larga. É uma estimativa de
+    interesse natural, não um período de abertura nem uma autorização, a confirmar com a reserva.
+masificacion_nota:
+  es: >-
+    En 2017, unas 10000 personas visitaron en conjunto Codrii, Plaiul Fagului, Pădurea Domnească y Prutul de
+    Jos, sobre todo grupos de niños y jóvenes. No hay cifra para cada reserva ni el dato refleja la situación
+    actual.
+  en: >-
+    In 2017, about 10000 people visited Codrii, Plaiul Fagului, Pădurea Domnească and Prutul de Jos combined,
+    mostly groups of children and young people. There is no figure for each reserve, and this does not reflect
+    the current situation.
+  fr: >-
+    En 2017, environ 10000 personnes ont visité au total Codrii, Plaiul Fagului, Pădurea Domnească et Prutul
+    de Jos, surtout des groupes d’enfants et de jeunes. Il n’existe pas de chiffre par réserve, et cette
+    donnée ne reflète pas la situation actuelle.
+  de: >-
+    2017 besuchten rund 10000 Menschen Codrii, Plaiul Fagului, Pădurea Domnească und Prutul de Jos zusammen,
+    vor allem Kinder- und Jugendgruppen. Für die einzelnen Reservate gibt es keine Zahl, und der Wert zeigt
+    nicht den heutigen Stand.
+  it: >-
+    Nel 2017 circa 10000 persone hanno visitato complessivamente Codrii, Plaiul Fagului, Pădurea Domnească e
+    Prutul de Jos, soprattutto gruppi di bambini e ragazzi. Non esiste un dato per singola riserva, né
+    rispecchia la situazione attuale.
+  pt: >-
+    Em 2017, cerca de 10000 pessoas visitaram no conjunto Codrii, Plaiul Fagului, Pădurea Domnească e Prutul
+    de Jos, sobretudo grupos de crianças e jovens. Não há um número para cada reserva, e o dado não reflete a
+    situação atual.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 1
+dificultad_acceso: 1
 enlaces_oficiales:
   - titulo: 'Reserva de Codrii: museo'
     url: https://codrii.silvicultura.md/pageview.php?l=ro&idc=135
@@ -43,6 +97,10 @@ enlaces_oficiales:
   - titulo: Ley 1538 de áreas protegidas de Moldavia
     url: https://faolex.fao.org/docs/pdf/mol75126.pdf
 enlaces_referencia:
+  - titulo: Moldsilva, 2018
+    url: https://moldsilva.gov.md/libview.php?id=1201&idc=143&l=ro&t=%2FComunicare%2FComunicate-de-presa%2FPromovarea-turismului-in-rezervatiile-naturale-din-fondul-forestier%2F
+  - titulo: Codrii · Ordenación forestal de 2019, pp. 31–32
+    url: https://codrii.silvicultura.md/public/files/Materiale_Simpozium_50_Ani_prewiu_5_1.pdf#page=31
   - titulo: Ley 1538/1998 · arts. 26–27 (Legix)
     url: https://legix.md/lege/1998/1538
   - titulo: HG 785/2000 · anexo 4, apartados 12–13 (Legix)
@@ -161,6 +219,10 @@ texto:
       con animales domésticos, la caza y la pesca. Tampoco se pueden recoger plantas, flores, frutos ni setas,
       encender fuego, circular con vehículos fuera de las vías de uso común ni aparcar fuera de los lugares
       habilitados. La zona de protección integral se destina solo a la investigación.
+    around: >-
+      La región de Codrii da nombre a la reserva: el antiguo bosque de Lozova y Căpriana, reconocido como
+      monumento natural antes de crearse la reserva, recuerda la larga historia de protección de estas
+      frondosas.
   en:
     intro: >-
       In Codrii, much of the life of the forest goes by unseen. A fox crosses in the night, a badger sets out
@@ -235,6 +297,9 @@ texto:
       hunting and fishing are prohibited. You also may not pick plants, flowers, fruit or mushrooms, light
       fires, drive vehicles off public routes or park outside designated places. The strictly protected zone
       is for research only.
+    around: >-
+      The Codri region gives the reserve its name: the old forest of Lozova and Capriana, recognised as a
+      natural monument before the reserve existed, recalls the long history of protecting these woods.
   fr:
     intro: >-
       À Codrii, une bonne partie de la vie de la forêt se déroule sans que personne la voie. Un renard passe
@@ -313,6 +378,10 @@ texto:
       plantes, des fleurs, des fruits ou des champignons, d’allumer du feu, de circuler en véhicule hors des
       voies ouvertes à tous et de se garer hors des emplacements prévus. La zone de protection intégrale est
       réservée à la recherche.
+    around: >-
+      La région des Codri donne son nom à la réserve : l'ancienne forêt de Lozova et Căpriana, reconnue
+      monument naturel avant la création de la réserve, rappelle la longue histoire de protection de ces
+      feuillus.
   de:
     intro: >-
       In Codrii spielt sich ein großer Teil des Waldlebens ab, ohne dass jemand zusieht. Ein Fuchs quert in
@@ -390,6 +459,10 @@ texto:
       Blumen, Früchte und Pilze dürfen nicht gesammelt werden. Feuer machen ist nicht erlaubt. Fahrzeuge
       dürfen die öffentlichen Wege nicht verlassen. Parken ist nur an den dafür vorgesehenen Stellen erlaubt.
       Die Zone mit vollständigem Schutz ist allein der Forschung vorbehalten.
+    around: >-
+      Die Region Codri gibt dem Reservat seinen Namen: Der alte Wald von Lozova und Căpriana, schon vor
+      Gründung des Reservats als Naturdenkmal anerkannt, erinnert an die lange Schutzgeschichte dieser
+      Laubwälder.
   it:
     intro: >-
       A Codrii buona parte della vita del bosco scorre senza che nessuno la veda. Una volpe passa nella notte,
@@ -464,6 +537,10 @@ texto:
       l’introduzione di animali domestici, la caccia e la pesca. È inoltre vietato raccogliere piante, fiori,
       frutti o funghi, accendere fuochi, circolare con veicoli fuori dalle vie di uso comune e parcheggiare
       fuori dagli spazi previsti. La zona di protezione integrale è riservata alla ricerca.
+    around: >-
+      La regione dei Codri dà il nome alla riserva: l'antica foresta di Lozova e Căpriana, riconosciuta
+      monumento naturale prima che nascesse la riserva, ricorda la lunga storia di tutela di queste
+      latifoglie.
   pt:
     intro: >-
       Em Codrii, boa parte da vida da floresta passa sem que ninguém a veja. Uma raposa atravessa de noite, um
@@ -538,6 +615,9 @@ texto:
       com animais domésticos, a caça e a pesca. Também não é permitido colher plantas, flores, frutos ou
       cogumelos, fazer fogo, circular com veículos fora das vias de uso comum nem estacionar fora dos locais
       previstos. A zona de proteção integral destina-se apenas à investigação.
+    around: >-
+      A região dos Codri dá nome à reserva: a antiga floresta de Lozova e Căpriana, reconhecida como monumento
+      natural antes de existir a reserva, lembra a longa história de proteção destas árvores de folha larga.
 fuentes:
   - url: https://moldsilva.gov.md/pageview.php?idc=323&l=ro
     titulo: 'Moldsilva: reserva Codrii'

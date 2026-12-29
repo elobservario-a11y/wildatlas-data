@@ -40,13 +40,41 @@ especies:
   - saxicola_rubetra
   - triturus_alpestris
   - capreolus_capreolus
+temporada_ideal:
+  - 5
+  - 6
+temporada_nota:
+  es: >-
+    El final de la primavera tiene un atractivo especial por la floración del lirio de Siberia, que depende
+    del año, mientras algunos caminos se cierran para proteger a las aves.
+  en: >-
+    Late spring is especially appealing for the flowering of the Siberian iris, which varies from year to
+    year, while some tracks close to protect birds.
+  fr: >-
+    La fin du printemps offre l’attrait particulier de la floraison de l’iris de Sibérie, variable selon les
+    années, tandis que certains chemins ferment pour protéger les oiseaux.
+  de: >-
+    Der späte Frühling ist wegen der Blüte der Sibirischen Schwertlilie besonders reizvoll, die je nach Jahr
+    variiert, während einige Wege zum Vogelschutz gesperrt sind.
+  it: >-
+    La tarda primavera è particolarmente attraente per la fioritura dell’iris siberiano, variabile di anno in
+    anno, mentre alcuni sentieri chiudono per proteggere gli uccelli.
+  pt: >-
+    O fim da primavera tem um encanto especial pela floração do lírio-da-sibéria, que varia de ano para ano,
+    enquanto alguns caminhos fecham para proteger as aves.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
 enlaces_oficiales:
   - titulo: 'Liechtenstein: ordenanza del Ruggeller Riet'
     url: https://www.gesetze.li/konso/1978032000
   - titulo: 'Amt für Umwelt: plan de gestión'
     url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/publikationen/natur-und-landschaft/bericht-managementplan_ruggellerriet_apr25.pdf
 enlaces_referencia:
+  - titulo: Turismo de Liechtenstein · Ruggeller Riet
+    url: https://tourismus.li/map/poi/ruggeller-riet-19ea1afc-e7df-4515-a342-74ba9ce1637e.html
   - titulo: Amt für Umwelt
     url: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/wald-natur-landschaft/schutzgebiete/naturschutzgebiete_in_liechtenstein.pdf
   - titulo: 'Amt für Umwelt: plan de gestión'
@@ -139,6 +167,9 @@ texto:
 
       No se pueden arrancar plantas, molestar a los animales, bañarse ni entrar en el agua. Tampoco acampar,
       hacer ruido, encender fuego o tirar basura.
+    around: >-
+      Muy cerca, el Rin alpino marca el gran corredor natural de este valle y ayuda a entender el origen llano
+      y húmedo del paisaje.
   en:
     intro: >-
       In Ruggeller Riet, a meadow says a lot about the water beneath it. And about who mows it. This wetland
@@ -201,6 +232,9 @@ texto:
 
       Do not pick or uproot plants, disturb animals, bathe or enter the water. Camping, making noise, lighting
       fires and dropping litter are also forbidden.
+    around: >-
+      Close by, the Alpine Rhine forms the great natural corridor of this valley and helps explain the flat,
+      damp origins of the landscape.
   fr:
     intro: >-
       Au Ruggeller Riet, une prairie en dit long sur l'eau qu'elle cache. Et sur ceux qui la fauchent. Cette
@@ -267,6 +301,9 @@ texto:
 
       Il est interdit d’arracher des plantes, de déranger les animaux, de se baigner ou d’entrer dans l’eau.
       Il est aussi interdit de camper, de faire du bruit, d’allumer un feu ou de jeter des déchets.
+    around: >-
+      Tout près, le Rhin alpin forme le grand corridor naturel de la vallée et aide à comprendre l’origine
+      plate et humide du paysage.
   de:
     intro: >-
       Im Ruggeller Riet verrät eine Wiese viel über das Wasser unter ihr. Und darüber, wer sie mäht. Dieses
@@ -333,6 +370,9 @@ texto:
 
       Pflanzen ausreißen, Tiere beunruhigen, baden oder ins Wasser gehen ist verboten. Ebenso Zelten, Lärmen,
       Feuer machen und Abfälle wegwerfen.
+    around: >-
+      Ganz in der Nähe bildet der Alpenrhein die große natürliche Achse des Tals und hilft, den flachen und
+      feuchten Ursprung der Landschaft zu verstehen.
   it:
     intro: >-
       Al Ruggeller Riet un prato racconta molto dell'acqua che ha sotto. E anche di chi lo falcia. Questa zona
@@ -397,6 +437,9 @@ texto:
 
       È vietato strappare piante, disturbare gli animali, fare il bagno o entrare in acqua. Vietati anche il
       campeggio, il rumore, i fuochi e l’abbandono di rifiuti.
+    around: >-
+      Poco lontano, il Reno alpino è il grande corridoio naturale di questa valle e aiuta a capire l’origine
+      piatta e umida del paesaggio.
   pt:
     intro: >-
       No Ruggeller Riet, um prado diz muito sobre a água que tem por baixo. E sobre quem o ceifa. Esta zona
@@ -461,6 +504,9 @@ texto:
 
       Não é permitido arrancar plantas, incomodar os animais, tomar banho ou entrar na água. Também é proibido
       acampar, fazer barulho, acender fogo ou deitar lixo.
+    around: >-
+      Ali perto, o Reno alpino forma o grande corredor natural do vale e ajuda a compreender a origem plana e
+      húmida da paisagem.
 fuentes:
   - url: https://www.llv.li/de/medienmitteilungen/schwabbruennen-ascher-und-ruggeller-riet-offiziell-als-smaragdgebiete-anerkannt
     titulo: Smaragdgebiete Liechtensteins

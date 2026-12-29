@@ -50,8 +50,67 @@ especies:
   - aquila_chrysaetos
   - circus_aeruginosus
   - gyps_fulvus
+temporada_ideal:
+  - 4
+  - 5
+  - 9
+  - 10
+  - 11
+temporada_nota:
+  es: >-
+    En primavera la estepa reverdece y el otoño suele ser más suave para mirar rapaces; el verano puede ser
+    muy caluroso y seco, y ningún avistamiento está asegurado.
+  en: >-
+    In spring the steppe turns green and autumn is usually gentler for watching birds of prey; summer can be
+    very hot and dry, and no sighting is guaranteed.
+  fr: >-
+    Au printemps la steppe reverdit et l’automne est souvent plus doux pour observer les rapaces ; l’été peut
+    être très chaud et sec, et aucune observation n’est garantie.
+  de: >-
+    Im Frühling wird die Steppe grün, und der Herbst ist meist milder, um Greifvögel zu beobachten; der Sommer
+    kann sehr heiß und trocken sein, und keine Sichtung ist garantiert.
+  it: >-
+    In primavera la steppa rinverdisce e l’autunno è di solito più mite per osservare i rapaci; l’estate può
+    essere molto calda e secca, e nessun avvistamento è garantito.
+  pt: >-
+    Na primavera a estepe fica verde e o outono costuma ser mais ameno para observar aves de rapina; o verão
+    pode ser muito quente e seco, e nenhum avistamento é garantido.
+masificacion_nota:
+  es: >-
+    Las áreas protegidas de Vashlovani registraron 5004 visitantes en 2024 y 5924 en 2023. Son totales
+    anuales: no indican cuánta gente hay en cada sector ni en cada mes.
+  en: >-
+    The Vashlovani protected areas recorded 5004 visitors in 2024 and 5924 in 2023. These are annual totals:
+    they do not show how many people there are in each sector or month.
+  fr: >-
+    Les aires protégées de Vashlovani ont enregistré 5004 visiteurs en 2024 et 5924 en 2023. Ce sont des
+    totaux annuels : ils n’indiquent pas la fréquentation de chaque secteur ni de chaque mois.
+  de: >-
+    Die Schutzgebiete von Vashlovani verzeichneten 5004 Besucher im Jahr 2024 und 5924 im Jahr 2023. Es sind
+    Jahreswerte: Sie zeigen nicht, wie viele Menschen in einem Abschnitt oder Monat unterwegs sind.
+  it: >-
+    Le aree protette di Vashlovani hanno registrato 5004 visitatori nel 2024 e 5924 nel 2023. Sono totali
+    annui: non indicano quante persone ci siano in ogni settore o mese.
+  pt: >-
+    As áreas protegidas de Vashlovani registaram 5004 visitantes em 2024 e 5924 em 2023. São totais anuais:
+    não indicam quantas pessoas há em cada setor nem em cada mês.
 valoracion: 2
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
+enlaces_oficiales:
+  - titulo: APA · Artsivi
+    url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=83
+  - titulo: Vashlovani · National Parks of Georgia
+    url: https://www.nationalparks.ge/en/site/vashlovaninp/guide
 enlaces_referencia:
+  - titulo: APA Georgia, informe
+    url: https://apa.gov.ge/Ge/Home/DownloadFile?fileId=85#page=135
+  - titulo: Georgia Travel · Artsivi
+    url: https://georgia.travel/artsivi-gorge
+  - titulo: FCDO · Georgia
+    url: https://www.gov.uk/foreign-travel-advice/georgia
   - titulo: APA · Vashlovani
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=124
   - titulo: aves.iliauni.edu.ge
@@ -72,6 +131,13 @@ unico:
   de: Die trockene Landschaft zeigt eine andere Seite der Natur des Kaukasus.
   it: Il paesaggio asciutto mostra un altro volto della natura caucasica.
   pt: A paisagem seca mostra outra face da natureza caucasiana.
+observaciones:
+  es: >-
+    Contacta con la administración de Vashlovani antes de ir. Confirma que la garganta esté abierta, si hay
+    cierres y qué trámites se aplican a este monumento natural. Lleva un documento de identidad en vigor.
+
+
+    El marcador del mapa representa el conjunto de áreas protegidas: no señala la entrada a Artsivi.
 texto:
   es:
     intro: >-
@@ -121,6 +187,13 @@ texto:
       Los reptiles se sienten a gusto en este calor: viven aquí la [tortuga mora](/especie/testudo_graeca/),
       el [galápago europeo](/especie/emys_orbicularis/), eslizones, culebras y víboras. El Alazani aloja
       siluros, carpas y barbos, y se han citado más de un centenar de mariposas.
+    visit: >-
+      En el monumento natural de Artsivi, la garganta del Águila, puedes caminar y asomarte a los miradores
+      sobre la roca caliza, desde donde es posible ver rapaces en vuelo.
+
+
+      Pregunta en el centro de visitantes de Dedoplistskaro qué tramo está habilitado. Sigue los senderos
+      señalizados, observa la fauna a distancia y no te acerques a los nidos ni pises las plantas sensibles.
     history: >-
       Las tierras secas de Vashlovani tienen un uso muy antiguo como pasto de invierno. Sus inviernos, con muy
       poca precipitación y rara vez nieve, permitían a los pastores bajar aquí los rebaños cuando las montañas
@@ -131,6 +204,15 @@ texto:
 
       En 2015 el Consejo de Europa concedió a las áreas protegidas su Diploma Europeo, renovado en 2020, en
       reconocimiento de sus valores, entre ellos una geología excepcional.
+    before: >-
+      Contacta con la administración de Vashlovani antes de ir. Confirma que la garganta esté abierta, si hay
+      cierres y qué trámites se aplican a este monumento natural. Lleva un documento de identidad en vigor.
+
+
+      El marcador del mapa representa el conjunto de áreas protegidas: no señala la entrada a Artsivi.
+    around: >-
+      En el bosque aluvial del Alazani, parte de las áreas protegidas de Vashlovani, robles, chopos y granados
+      silvestres muestran cuánto cambia el paisaje cuando hay agua.
   en:
     intro: >-
       Vashlovani surprises with its open country, so unlike the humid forests of the Caucasus. At the eastern
@@ -176,6 +258,13 @@ texto:
       Reptiles are at ease in this heat: the [spur-thighed tortoise](/especie/testudo_graeca/), the [European
       pond turtle](/especie/emys_orbicularis/), skinks, snakes and vipers live here. The Alazani holds
       catfish, carp and barbel, and more than a hundred butterflies have been recorded.
+    visit: >-
+      At the Artsivi natural monument, the Eagle Gorge, you can walk to viewpoints over the limestone, where
+      you may see birds of prey in flight.
+
+
+      Ask at the visitor centre in Dedoplistskaro which section is open to visitors. Keep to the marked
+      trails, watch wildlife from a distance, stay away from nests and avoid stepping on sensitive plants.
     history: >-
       The dry lands of Vashlovani have a very old use as winter pasture. Winters with very little
       precipitation and rarely any snow let herders bring their flocks down here when the mountains were
@@ -186,6 +275,15 @@ texto:
 
       In 2015 the Council of Europe awarded the protected areas its European Diploma, renewed in 2020, in
       recognition of their values, among them an exceptional geology.
+    before: >-
+      Contact the Vashlovani administration before you go. Check that the gorge is open, whether there are any
+      closures and which formalities apply to this natural monument. Carry a valid identity document.
+
+
+      The map marker stands for the protected areas as a whole: it does not show the entrance to Artsivi.
+    around: >-
+      In the Alazani floodplain forest, part of the Vashlovani protected areas, oaks, poplars and wild
+      pomegranates show how much the landscape changes where there is water.
   fr:
     intro: >-
       Vachlovani surprend par ses terres ouvertes, si différentes des forêts humides du Caucase. À l'extrémité
@@ -234,6 +332,14 @@ texto:
       Les reptiles sont à l'aise dans cette chaleur : la [tortue mauresque](/especie/testudo_graeca/), la
       [cistude d'Europe](/especie/emys_orbicularis/), des scinques, des couleuvres et des vipères vivent ici.
       L'Alazani héberge silures, carpes et barbeaux, et plus d'une centaine de papillons ont été signalés.
+    visit: >-
+      Au monument naturel d’Artsivi, la gorge de l’Aigle, tu peux marcher jusqu’aux points de vue sur la roche
+      calcaire, d’où l’on peut apercevoir des rapaces en vol.
+
+
+      Demande au centre des visiteurs de Dedoplistskaro quel tronçon est ouvert au public. Reste sur les
+      sentiers balisés, observe la faune à distance, n’approche pas des nids et ne piétine pas les plantes
+      sensibles.
     history: >-
       Les terres sèches de Vachlovani servent depuis très longtemps de pâturage d'hiver. Des hivers très peu
       arrosés et rarement enneigés permettaient aux bergers d'y descendre leurs troupeaux quand les montagnes
@@ -245,6 +351,16 @@ texto:
 
       En 2015, le Conseil de l'Europe a décerné aux aires protégées son Diplôme européen, renouvelé en 2020,
       en reconnaissance de leurs valeurs, parmi lesquelles une géologie exceptionnelle.
+    before: >-
+      Contacte l’administration de Vashlovani avant de partir. Vérifie que la gorge est ouverte, s’il y a des
+      fermetures et quelles formalités s’appliquent à ce monument naturel. Emporte une pièce d’identité en
+      cours de validité.
+
+
+      Le repère sur la carte représente l’ensemble des aires protégées : il n’indique pas l’entrée d’Artsivi.
+    around: >-
+      Dans la forêt alluviale de l’Alazani, qui fait partie des aires protégées de Vashlovani, chênes,
+      peupliers et grenadiers sauvages montrent à quel point le paysage change là où il y a de l’eau.
   de:
     intro: >-
       Waschlowani überrascht mit offenem Land, ganz anders als die feuchten Wälder des Kaukasus. Am östlichen
@@ -291,6 +407,14 @@ texto:
       Reptilien fühlen sich in dieser Wärme wohl: [Maurische Landschildkröte](/especie/testudo_graeca/),
       [Europäische Sumpfschildkröte](/especie/emys_orbicularis/), Skinke, Nattern und Vipern leben hier. Im
       Alasani schwimmen Welse, Karpfen und Barben, und mehr als hundert Tagfalter wurden gemeldet.
+    visit: >-
+      Beim Naturdenkmal Artsivi, der Adlerschlucht, kannst du zu Aussichtspunkten über dem Kalkfels wandern,
+      von denen aus sich mit etwas Glück Greifvögel im Flug beobachten lassen.
+
+
+      Frag im Besucherzentrum in Dedoplistskaro, welcher Abschnitt für Besuche freigegeben ist. Bleib auf den
+      markierten Wegen, beobachte Tiere aus der Distanz, halte Abstand zu Nestern und tritt nicht auf
+      empfindliche Pflanzen.
     history: >-
       Die trockenen Flächen von Waschlowani dienen seit sehr langer Zeit als Winterweide. Winter mit sehr
       wenig Niederschlag und selten Schnee erlaubten es den Hirten, ihre Herden hierher zu treiben, wenn die
@@ -301,6 +425,17 @@ texto:
 
       2015 verlieh der Europarat den Schutzgebieten sein Europadiplom, 2020 erneuert, in Anerkennung ihrer
       Werte, darunter eine außergewöhnliche Geologie.
+    before: >-
+      Nimm vor der Anreise Kontakt mit der Verwaltung von Vashlovani auf. Kläre, ob die Schlucht geöffnet ist,
+      ob es Sperrungen gibt und welche Formalitäten für dieses Naturdenkmal gelten. Nimm ein gültiges
+      Ausweisdokument mit.
+
+
+      Die Markierung auf der Karte steht für die Schutzgebiete insgesamt: Sie zeigt nicht den Eingang zu
+      Artsivi.
+    around: >-
+      Der Auwald am Alazani, Teil der Schutzgebiete von Vashlovani, zeigt mit Eichen, Pappeln und wilden
+      Granatapfelbäumen, wie sehr sich die Landschaft verändert, wo Wasser ist.
   it:
     intro: >-
       Vashlovani sorprende con le sue terre aperte, così diverse dalle foreste umide del Caucaso.
@@ -348,6 +483,13 @@ texto:
       I rettili sono a loro agio in questo caldo: vivono qui la [testuggine greca](/especie/testudo_graeca/),
       la [testuggine palustre europea](/especie/emys_orbicularis/), scinchi, bisce e vipere. L'Alazani ospita
       siluri, carpe e barbi, e sono state segnalate più di cento farfalle.
+    visit: >-
+      Nel monumento naturale di Artsivi, la gola dell’Aquila, puoi camminare fino ai punti panoramici sulla
+      roccia calcarea, da dove è possibile vedere rapaci in volo.
+
+
+      Chiedi al centro visitatori di Dedoplistskaro quale tratto è aperto al pubblico. Segui i sentieri
+      segnalati, osserva la fauna a distanza, non avvicinarti ai nidi e non calpestare le piante sensibili.
     history: >-
       Le terre asciutte di Vashlovani hanno un uso antichissimo come pascolo invernale. Inverni con pochissime
       precipitazioni e raramente neve permettevano ai pastori di portarvi le greggi quando le montagne erano
@@ -358,6 +500,16 @@ texto:
 
       Nel 2015 il Consiglio d'Europa ha conferito alle aree protette il suo Diploma europeo, rinnovato nel
       2020, in riconoscimento dei loro valori, tra cui una geologia eccezionale.
+    before: >-
+      Contatta l’amministrazione di Vashlovani prima di andare. Verifica che la gola sia aperta, se ci sono
+      chiusure e quali formalità si applicano a questo monumento naturale. Porta con te un documento
+      d’identità valido.
+
+
+      Il segnaposto sulla mappa rappresenta l’insieme delle aree protette: non indica l’ingresso di Artsivi.
+    around: >-
+      Nel bosco alluvionale dell’Alazani, parte delle aree protette di Vashlovani, querce, pioppi e melograni
+      selvatici mostrano quanto cambi il paesaggio dove c’è acqua.
   pt:
     intro: >-
       Vashlovani surpreende pelas suas terras abertas, tão diferentes das florestas húmidas do Cáucaso. No
@@ -404,6 +556,13 @@ texto:
       Os répteis sentem-se bem neste calor: vivem aqui a [tartaruga-grega](/especie/testudo_graeca/), o
       [cágado-de-carapaça-estriada](/especie/emys_orbicularis/), escincos, cobras e víboras. O Alazani alberga
       siluros, carpas e barbos, e foram citadas mais de uma centena de borboletas.
+    visit: >-
+      No monumento natural de Artsivi, a garganta da Águia, podes caminhar até aos miradouros sobre a rocha
+      calcária, de onde é possível ver aves de rapina em voo.
+
+
+      Pergunta no centro de visitantes de Dedoplistskaro que troço está aberto ao público. Segue os trilhos
+      sinalizados, observa a fauna à distância, não te aproximes dos ninhos e não pises as plantas sensíveis.
     history: >-
       As terras secas de Vashlovani têm um uso muito antigo como pastagem de inverno. Invernos com muito pouca
       precipitação e raramente neve permitiam aos pastores descer com os rebanhos quando as montanhas ficavam
@@ -414,6 +573,16 @@ texto:
 
       Em 2015 o Conselho da Europa concedeu às áreas protegidas o seu Diploma Europeu, renovado em 2020, em
       reconhecimento dos seus valores, entre eles uma geologia excecional.
+    before: >-
+      Contacta a administração de Vashlovani antes de ires. Confirma que a garganta está aberta, se há
+      encerramentos e que formalidades se aplicam a este monumento natural. Leva um documento de identificação
+      válido.
+
+
+      O marcador no mapa representa o conjunto das áreas protegidas: não indica a entrada de Artsivi.
+    around: >-
+      Na floresta aluvial do Alazani, parte das áreas protegidas de Vashlovani, carvalhos, choupos e
+      romãzeiras silvestres mostram como a paisagem muda onde há água.
 fuentes:
   - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=124
     titulo: Agencia de Áreas Protegidas de Georgia

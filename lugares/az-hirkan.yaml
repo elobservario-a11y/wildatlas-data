@@ -34,8 +34,49 @@ especies:
   - capreolus_capreolus
   - ursus_arctos
   - lynx_lynx
+temporada_ideal:
+  - 4
+  - 5
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    En primavera brota el bosque de hoja caduca y en otoño cambia de color; el sotobosque hircano añade
+    interés bajo las copas.
+  en: >-
+    In spring the deciduous forest comes into leaf and in autumn it changes colour; the Hyrcanian undergrowth
+    adds interest beneath the canopy.
+  fr: >-
+    Au printemps la forêt caducifoliée se couvre de feuilles et en automne elle change de couleur ; le
+    sous-bois hyrcanien ajoute son intérêt sous les cimes.
+  de: >-
+    Im Frühling treibt der Laubwald aus und im Herbst verfärbt er sich; der hyrkanische Unterwuchs lohnt
+    zusätzlich den Blick unter die Kronen.
+  it: >-
+    In primavera il bosco caducifoglio mette le foglie e in autunno cambia colore; il sottobosco ircano
+    aggiunge interesse sotto le chiome.
+  pt: >-
+    Na primavera a floresta caducifólia ganha folhas e no outono muda de cor; o sub-bosque hircano acrescenta
+    interesse sob as copas.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
+enlaces_oficiales:
+  - titulo: Ministerio · itinerarios Hirkan
+    url: https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/hirkan-milli-parki/ekoturizm/marsrutlar
+  - titulo: Ministerio · contacto Hirkan
+    url: https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/hirkan-milli-parki/elaqe
 enlaces_referencia:
+  - titulo: Milli Parklar · paseo Kiçik
+    url: https://nationalparks.az/marsrutlar/selale-marsrutu
+  - titulo: Ministerio · ecoturismo Hirkan
+    url: https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/hirkan-milli-parki/ekoturizm
+  - titulo: FCDO · Azerbaijan
+    url: https://www.gov.uk/foreign-travel-advice/azerbaijan
+  - titulo: Canada.ca · Azerbaijan
+    url: https://travel.gc.ca/destinations/azerbaijan
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=83
   - titulo: Portal nacional de Azerbaiyán
@@ -54,6 +95,12 @@ unico:
   de: Seine hyrkanischen Wälder beherbergen Pflanzen eines besonderen Unterwuchses, etwa Ruscus hyrcanus.
   it: Le sue foreste ircane conservano piante di un sottobosco particolare, come Ruscus hyrcanus.
   pt: As suas florestas hircanianas guardam plantas de um sub-bosque singular, como Ruscus hyrcanus.
+observaciones:
+  es: >-
+    Pregunta a la oficina del parque, cuyo centro de visitantes atiende información, registro y billetes, si
+    la visita está habilitada y fuera de áreas fronterizas o restringidas. La ficha ministerial indica horario
+    diurno, documento de identidad y justificante de pago; cita una orden antigua, así que confirma antes de
+    pagar. El billete no autoriza el acceso a la frontera.
 texto:
   es:
     intro: >-
@@ -93,6 +140,10 @@ texto:
       animales endémicos o raros, y varios insectos tienen nombres científicos o locales ligados a Talış, como
       el escarabajo longicornio Purpuricenus talyshensis o la mariposa Lasiommata adrastoides. También se
       protegen el acebo hircano, el álamo hircano y la malva de Lənkəran.
+    visit: >-
+      El catálogo de parques describe el paseo Kiçik, corto y sencillo, a pie. Si la oficina confirma que está
+      habilitado y fuera de áreas fronterizas o restringidas, puedes caminarlo y fijarte en el sotobosque
+      hircano sin salirte del recorrido autorizado.
     history: >-
       El parque nacional se creó el 9 de febrero de 2004 sobre la antigua reserva estatal de Hirkan, con algo
       menos de 30.000 hectáreas. En abril de 2008 se amplió hasta las 40.358 actuales. Nació para conservar
@@ -105,6 +156,14 @@ texto:
       incluir dos sectores situados dentro de este parque. Entre los objetos que se quieren preservar está una
       mancha especialmente bien conservada de bosque de tierras bajas, un tipo de bosque hircano que se ha
       vuelto escaso.
+    before: >-
+      Pregunta a la oficina del parque, cuyo centro de visitantes atiende información, registro y billetes, si
+      la visita está habilitada y fuera de áreas fronterizas o restringidas. La ficha ministerial indica
+      horario diurno, documento de identidad y justificante de pago; cita una orden antigua, así que confirma
+      antes de pagar. El billete no autoriza el acceso a la frontera.
+    around: >-
+      Los montes de Talış y la llanura de Lənkəran enmarcan un bosque subtropical húmedo donde el roble de
+      hoja de castaño y el árbol de hierro dan paso, más arriba, a las hayas orientales.
   en:
     intro: >-
       In Hirkan it is worth looking down as much as up: beneath the canopy, the natural history of Talysh is
@@ -142,6 +201,10 @@ texto:
       endemic or rare animals, and several insects have scientific or local names linked to Talysh, such as
       the longhorn beetle Purpuricenus talyshensis or the butterfly Lasiommata adrastoides. Hyrcanian holly,
       Hyrcanian poplar and the Lankaran hollyhock are protected as well.
+    visit: >-
+      The parks catalogue describes the Kiçik walk, short and easy, on foot. If the office confirms that it is
+      open and outside border or restricted areas, you can walk it and look for the Hyrcanian undergrowth
+      while staying on the authorised route.
     history: >-
       The national park was created on 9 February 2004 on the basis of the former Hirkan State Reserve, with
       just under 30,000 hectares. In April 2008 it was enlarged to today's 40,358. It was set up to conserve
@@ -153,6 +216,14 @@ texto:
       between Azerbaijan and Iran, and in 2023 the UNESCO World Heritage site that recognised them in Iran was
       extended to include two sectors inside this park. Among the features to be preserved is an especially
       well-kept patch of lowland forest, a type of Hyrcanian forest that has become scarce.
+    before: >-
+      Ask the park office, whose visitor centre handles information, registration and tickets, whether visits
+      are currently allowed and outside border or restricted areas. The ministry page lists daytime hours,
+      identity document and proof of payment; it cites an old order, so confirm before paying. A ticket does
+      not authorise access to the border.
+    around: >-
+      The Talış Mountains and the Lənkəran lowland frame a humid subtropical forest where chestnut-leaved oak
+      and Persian ironwood give way higher up to oriental beech.
   fr:
     intro: >-
       À Hirkan, il faut regarder en bas autant qu’en haut : sous les cimes se raconte aussi l’histoire
@@ -191,6 +262,10 @@ texto:
       nombreux parmi les animaux endémiques ou rares, et plusieurs insectes ont un nom scientifique ou local
       lié au Talych, comme le longicorne Purpuricenus talyshensis ou le papillon Lasiommata adrastoides. Le
       houx hyrcanien, le peuplier hyrcanien et la rose trémière de Lankaran sont également protégés.
+    visit: >-
+      Le catalogue des parcs décrit la promenade Kiçik, courte et facile, à pied. Si le bureau confirme
+      qu’elle est ouverte et hors des zones frontalières ou réglementées, vous pouvez la parcourir et observer
+      le sous-bois hyrcanien sans quitter l’itinéraire autorisé.
     history: >-
       Le parc national a été créé le 9 février 2004 à partir de l’ancienne réserve d’État de Hirkan, avec un
       peu moins de 30 000 hectares. En avril 2008, il a été agrandi jusqu’aux 40 358 actuels. Il est né pour
@@ -203,6 +278,14 @@ texto:
       reconnaissait en Iran a été étendu à deux secteurs situés dans ce parc. Parmi les éléments à préserver
       figure un îlot particulièrement bien conservé de forêt de plaine, un type de forêt hyrcanienne devenu
       rare.
+    before: >-
+      Demandez au bureau du parc, dont le centre des visiteurs gère information, inscription et billets, si la
+      visite est autorisée et située hors des zones frontalières ou réglementées. La page du ministère
+      mentionne des horaires de jour, une pièce d’identité et un justificatif de paiement ; elle cite un
+      ancien arrêté, confirmez avant de payer. Le billet n’autorise pas l’accès à la frontière.
+    around: >-
+      Les monts Talış et la plaine de Lənkəran encadrent une forêt subtropicale humide où le chêne à feuilles
+      de châtaignier et l’arbre de fer laissent place, plus haut, aux hêtres d’Orient.
   de:
     intro: >-
       In Hirkan lohnt sich der Blick nach unten ebenso wie nach oben: Auch unter den Kronen wird die
@@ -241,6 +324,10 @@ texto:
       seltenen Tieren zahlreich, und mehrere Insekten haben wissenschaftliche oder örtliche Namen mit Bezug zu
       Talysch, etwa der Bockkäfer Purpuricenus talyshensis oder der Schmetterling Lasiommata adrastoides. Auch
       die Hyrkanische Stechpalme, die Hyrkanische Pappel und die Stockrose von Lənkəran stehen unter Schutz.
+    visit: >-
+      Der Parkkatalog beschreibt den Spaziergang Kiçik, kurz und leicht, zu Fuß. Bestätigt das Büro, dass er
+      geöffnet ist und außerhalb von Grenz- oder Sperrgebieten liegt, kannst du ihn gehen und den hyrkanischen
+      Unterwuchs betrachten, ohne die erlaubte Route zu verlassen.
     history: >-
       Der Nationalpark wurde am 9. Februar 2004 auf der Grundlage des früheren staatlichen Reservats Hirkan
       mit knapp 30.000 Hektar gegründet. Im April 2008 wurde er auf die heutigen 40.358 erweitert. Er sollte
@@ -252,6 +339,14 @@ texto:
       Meeres entlang, zwischen Aserbaidschan und Iran, und 2023 wurde die UNESCO-Welterbestätte, die sie in
       Iran würdigte, um zwei Gebiete innerhalb dieses Parks erweitert. Zu den Schutzgütern gehört ein
       besonders gut erhaltenes Stück Tieflandwald, eine Form des Hyrkanischen Waldes, die selten geworden ist.
+    before: >-
+      Frag im Parkbüro, dessen Besucherzentrum Auskunft, Registrierung und Tickets übernimmt, ob Besuche
+      derzeit erlaubt sind und außerhalb von Grenz- oder Sperrgebieten liegen. Die Ministeriumsseite nennt
+      Öffnungszeiten am Tag, Ausweis und Zahlungsbeleg; sie stützt sich auf eine alte Anordnung, also kläre
+      alles vor dem Bezahlen. Ein Ticket erlaubt keinen Zugang zur Grenze.
+    around: >-
+      Das Talış-Gebirge und die Ebene von Lənkəran rahmen einen feuchten subtropischen Wald, in dem
+      Kastanienblättrige Eiche und Eisenholzbaum weiter oben der Orientbuche weichen.
   it:
     intro: >-
       A Hirkan conviene guardare in basso quanto in alto: anche sotto le chiome si racconta la storia naturale
@@ -290,6 +385,10 @@ texto:
       tra gli animali endemici o rari, e diversi insetti hanno nomi scientifici o locali legati al Talysh,
       come il cerambice Purpuricenus talyshensis o la farfalla Lasiommata adrastoides. Sono protetti anche
       l’agrifoglio ircano, il pioppo ircano e la malvarosa di Lankaran.
+    visit: >-
+      Il catalogo dei parchi descrive la passeggiata Kiçik, breve e facile, a piedi. Se l’ufficio conferma che
+      è aperta e fuori dalle aree di confine o soggette a restrizioni, puoi percorrerla e osservare il
+      sottobosco ircano senza lasciare il percorso autorizzato.
     history: >-
       Il parco nazionale è stato istituito il 9 febbraio 2004 sulla base della precedente riserva statale di
       Hirkan, con poco meno di 30.000 ettari. Nell’aprile 2008 è stato ampliato fino ai 40.358 attuali. È nato
@@ -301,6 +400,14 @@ texto:
       tra Azerbaigian e Iran, e nel 2023 il sito del Patrimonio mondiale dell’UNESCO che le riconosceva in
       Iran è stato ampliato a due settori interni a questo parco. Tra gli elementi da preservare c’è un lembo
       particolarmente ben conservato di foresta di pianura, un tipo di foresta ircana ormai raro.
+    before: >-
+      Chiedi all’ufficio del parco, il cui centro visitatori gestisce informazioni, registrazione e biglietti,
+      se la visita è consentita e fuori dalle aree di confine o soggette a restrizioni. La pagina del
+      ministero indica orario diurno, documento d’identità e ricevuta di pagamento; cita un’ordinanza datata,
+      quindi verifica prima di pagare. Il biglietto non autorizza l’accesso al confine.
+    around: >-
+      I monti Talış e la pianura di Lənkəran incorniciano un bosco subtropicale umido dove la quercia a foglie
+      di castagno e l’albero del ferro lasciano il posto, più in alto, ai faggi orientali.
   pt:
     intro: >-
       Em Hirkan vale a pena olhar tanto para baixo como para cima: sob as copas também se conta a história
@@ -339,6 +446,10 @@ texto:
       os animais endémicos ou raros, e vários insetos têm nomes científicos ou locais ligados a Talysh, como o
       escaravelho Purpuricenus talyshensis ou a borboleta Lasiommata adrastoides. Também são protegidos o
       azevinho-hircano, o choupo-hircano e a malva-rosa de Lankaran.
+    visit: >-
+      O catálogo dos parques descreve o passeio Kiçik, curto e fácil, a pé. Se o escritório confirmar que está
+      aberto e fora de áreas fronteiriças ou restritas, pode percorrê-lo e observar o sub-bosque hircano sem
+      sair do percurso autorizado.
     history: >-
       O parque nacional foi criado a 9 de fevereiro de 2004 com base na antiga reserva estatal de Hirkan, com
       pouco menos de 30.000 hectares. Em abril de 2008 foi alargado até aos 40.358 atuais. Nasceu para
@@ -351,6 +462,14 @@ texto:
       ampliado para incluir dois setores dentro deste parque. Entre os elementos a preservar está uma mancha
       especialmente bem conservada de floresta de terras baixas, um tipo de floresta hircana que se tornou
       escasso.
+    before: >-
+      Pergunte ao escritório do parque, cujo centro de visitantes trata de informações, registo e bilhetes, se
+      a visita está autorizada e fora de áreas fronteiriças ou restritas. A página do ministério indica
+      horário diurno, documento de identidade e comprovativo de pagamento; cita uma ordem antiga, por isso
+      confirme antes de pagar. O bilhete não autoriza o acesso à fronteira.
+    around: >-
+      Os montes Talış e a planície de Lənkəran enquadram uma floresta subtropical húmida onde o carvalho de
+      folha de castanheiro e a árvore-de-ferro dão lugar, mais acima, às faias-orientais.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=83
     titulo: Hirkan Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

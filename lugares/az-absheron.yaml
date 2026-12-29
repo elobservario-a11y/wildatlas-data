@@ -49,12 +49,69 @@ especies:
   - felis_silvestris
   - testudo_graeca
   - egretta_alba
+temporada_ideal:
+  - 1
+  - 2
+  - 4
+  - 5
+  - 11
+temporada_nota:
+  es: >-
+    Para las aves interesan de mediados de abril a mediados de mayo, los días tranquilos de noviembre y de
+    mediados de enero a finales de febrero. El tiempo influye y no hay avistamientos asegurados.
+  en: >-
+    For birds, the times of interest are mid-April to mid-May, calm days in November, and mid-January to late
+    February. Weather matters and sightings are not guaranteed.
+  fr: >-
+    Pour les oiseaux, les périodes intéressantes vont de la mi-avril à la mi-mai, puis les journées calmes de
+    novembre et de la mi-janvier à la fin février. La météo compte et aucune observation n'est garantie.
+  de: >-
+    Für Vögel lohnen sich Mitte April bis Mitte Mai, ruhige Novembertage und Mitte Januar bis Ende Februar.
+    Das Wetter spielt eine Rolle, Beobachtungen sind nicht garantiert.
+  it: >-
+    Per gli uccelli sono interessanti il periodo da metà aprile a metà maggio, le giornate calme di novembre e
+    quello da metà gennaio a fine febbraio. Il meteo conta e l'avvistamento non è garantito.
+  pt: >-
+    Para as aves interessam o período de meados de abril a meados de maio, os dias calmos de novembro e de
+    meados de janeiro ao fim de fevereiro. O tempo influencia e não há observações garantidas.
+masificacion_nota:
+  es: >-
+    En los festivos de junio de 2024 fue uno de los tres parques nacionales más visitados de Azerbaiyán; los
+    tres fueron Göygöl, Abşeron y Altıağac. Los 12348 visitantes comunicados corresponden a todos los parques
+    nacionales juntos, y el dato no describe el resto del año.
+  en: >-
+    During the June 2024 holidays it was one of Azerbaijan’s three most visited national parks, the three
+    being Göygöl, Absheron and Altiaghaj. The 12348 visitors reported are the total for all national parks
+    together, and the figure does not describe the rest of the year.
+  fr: >-
+    Pendant les fêtes de juin 2024, il a été l’un des trois parcs nationaux les plus visités d’Azerbaïdjan,
+    avec Göygöl, Abşeron et Altıağac pour trio. Les 12348 visiteurs annoncés concernent l’ensemble des parcs
+    nationaux, et ce chiffre ne décrit pas le reste de l’année.
+  de: >-
+    An den Feiertagen im Juni 2024 zählte er zu den drei meistbesuchten Nationalparks Aserbaidschans: Göygöl,
+    Abşeron und Altıağac. Die gemeldeten 12348 Besucher gelten für alle Nationalparks zusammen und sagen
+    nichts über den Rest des Jahres.
+  it: >-
+    Nelle festività di giugno 2024 è stato uno dei tre parchi nazionali più visitati dell’Azerbaigian, che
+    erano Göygöl, Abşeron e Altıağac. I 12348 visitatori comunicati riguardano tutti i parchi nazionali
+    insieme, e il dato non descrive il resto dell’anno.
+  pt: >-
+    Nos feriados de junho de 2024 foi um dos três parques nacionais mais visitados do Azerbaijão, sendo os
+    três Göygöl, Abşeron e Altıağac. Os 12348 visitantes comunicados correspondem a todos os parques nacionais
+    em conjunto, e o dado não descreve o resto do ano.
+dias_visita:
+  min: 0.5
+  max: 0.5
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Abşeron
     url: https://nationalparks.az/parklar/abseron-milli-parki
   - titulo: Ministerio de Ecología · ecoturismo
     url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/abseron-milli-parki/ekoturizm
 enlaces_referencia:
+  - titulo: Turismo de Azerbaiyán · aves en Abşeron
+    url: https://azerbaijan.travel/birdwatching-in-absheron-national-park
+  - titulo: Ministerio de Ecología de Azerbaiyán
+    url: https://www.eco.gov.az/az/nazirlik/xeber?newsID=23257
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=85
   - titulo: Portal nacional de Azerbaiyán
@@ -124,6 +181,11 @@ texto:
       El parque recibe visitas de ecoturismo, con entrada de 9:00 a 18:00. La entrada cuesta 2 manats por
       persona. El justificante del pago y un documento de identidad se presentan en los puntos de acceso del
       parque. El Ministerio publica itinerarios de ecoturismo del parque.
+
+
+      La actividad que mejor encaja es observar aves donde el humedal costero se junta con el semidesierto:
+      gaviotas, charranes, patos, limícolas y alguna rapaz de paso. Lleva prismáticos y algo contra el viento,
+      elige con el personal un itinerario abierto y no te acerques a las aves posadas.
     history: >-
       Antes de ser parque, este rincón de la península estaba protegido como santuario estatal de Abşeron.
       Sobre esa base se creó el parque nacional en febrero de 2005.
@@ -136,6 +198,9 @@ texto:
       Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
       ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
       público.
+    around: >-
+      El mar Caspio completa el paisaje de la península: es el hogar de la foca del Caspio, que no vive en
+      ningún otro mar, aunque verla desde la costa no puede darse por hecho.
   en:
     intro: >-
       At Abşeron, water and aridity do not live apart. Its birds help you read where the two meet. The park
@@ -181,6 +246,11 @@ texto:
       The park is open to ecotourism visits, with entry from 9:00 to 18:00. Admission costs 2 manats per
       person. Proof of payment and an identity document are shown at the park's entry points. The Ministry
       publishes ecotourism routes for the park.
+
+
+      The activity that suits this place best is birdwatching where coastal wetland meets semi-desert: gulls,
+      terns, ducks, waders and the odd passing raptor. Bring binoculars and a windproof layer, choose an open
+      trail with the staff and do not approach resting birds.
     history: >-
       Before it was a park, this corner of the peninsula was protected as the Abşeron State Sanctuary. On that
       basis the national park was created in February 2005.
@@ -192,6 +262,9 @@ texto:
     before: >-
       Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
       may not drive or park outside those places and public routes.
+    around: >-
+      The Caspian Sea completes the landscape of the peninsula: it is home to the Caspian seal, which lives in
+      no other sea, although seeing one from the shore cannot be expected.
   fr:
     intro: >-
       À Abşeron, l'eau et l'aridité ne vivent pas séparées. Ses oiseaux aident à lire leur rencontre. Le parc
@@ -237,6 +310,12 @@ texto:
       Le parc accueille les visites d'écotourisme, avec une entrée de 9:00 à 18:00. L'entrée coûte 2 manats
       par personne. Le justificatif de paiement et une pièce d'identité se présentent aux points d'accès du
       parc. Le ministère publie des itinéraires d'écotourisme pour le parc.
+
+
+      L’activité la mieux adaptée est l’observation des oiseaux là où la zone humide côtière rencontre le
+      semi-désert : goélands, sternes, canards, limicoles et parfois un rapace de passage. Prenez des jumelles
+      et un coupe-vent, choisissez avec le personnel un itinéraire ouvert et n’approchez pas les oiseaux au
+      repos.
     history: >-
       Avant d'être un parc, ce coin de la péninsule était protégé comme sanctuaire d'État d'Abşeron. C'est sur
       cette base que le parc national a été créé en février 2005.
@@ -248,6 +327,9 @@ texto:
     before: >-
       Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
       à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+    around: >-
+      La mer Caspienne complète le paysage de la péninsule : elle abrite le phoque de la Caspienne, qui ne vit
+      dans aucune autre mer, même si on ne peut compter l'apercevoir depuis la côte.
   de:
     intro: >-
       In Abşeron leben Wasser und Trockenheit nicht getrennt. Seine Vögel helfen, ihre Begegnung zu lesen. Der
@@ -292,6 +374,12 @@ texto:
       Der Park ist für Ökotourismus zugänglich, Einlass ist von 9:00 bis 18:00 Uhr. Der Eintritt kostet 2
       Manat pro Person. Zahlungsbeleg und Ausweisdokument werden an den Zugangsstellen des Parks vorgelegt.
       Das Ministerium veröffentlicht Ökotourismus-Routen für den Park.
+
+
+      Am besten passt die Vogelbeobachtung dort, wo das Küstenfeuchtgebiet auf die Halbwüste trifft: Möwen,
+      Seeschwalben, Enten, Watvögel und gelegentlich ein durchziehender Greifvogel. Nehmen Sie ein Fernglas
+      und winddichte Kleidung mit, wählen Sie mit dem Personal einen geöffneten Weg und nähern Sie sich
+      rastenden Vögeln nicht.
     history: >-
       Bevor er Park wurde, stand dieser Winkel der Halbinsel als staatliches Schutzgebiet Abşeron unter
       Schutz. Auf dieser Grundlage entstand im Februar 2005 der Nationalpark.
@@ -304,6 +392,9 @@ texto:
       Zelten, das Einrichten von Rastplätzen und Feuermachen sind nur an den dafür vorgesehenen Stellen
       erlaubt. Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch
       parken.
+    around: >-
+      Das Kaspische Meer vervollständigt die Landschaft der Halbinsel: Es ist die Heimat der Kaspischen Robbe,
+      die in keinem anderen Meer lebt, auch wenn man sie von der Küste aus nicht erwarten darf.
   it:
     intro: >-
       Ad Abşeron acqua e aridità non vivono separate. I suoi uccelli aiutano a leggere il loro incontro. Il
@@ -349,6 +440,11 @@ texto:
       Il parco accoglie visite di ecoturismo, con ingresso dalle 9:00 alle 18:00. L'ingresso costa 2 manat a
       persona. La ricevuta del pagamento e un documento d'identità si presentano ai punti di accesso del
       parco. Il ministero pubblica itinerari di ecoturismo del parco.
+
+
+      L’attività più adatta è osservare gli uccelli dove la zona umida costiera incontra il semideserto:
+      gabbiani, sterne, anatre, limicoli e talvolta un rapace di passo. Porta un binocolo e una giacca
+      antivento, scegli con il personale un itinerario aperto e non avvicinarti agli uccelli in sosta.
     history: >-
       Prima di essere parco, questo angolo della penisola era protetto come santuario statale di Abşeron. Su
       questa base fu istituito il parco nazionale nel febbraio 2005.
@@ -360,6 +456,9 @@ texto:
     before: >-
       Campeggio, soste attrezzate e fuochi sono consentiti solo nei luoghi previsti. I veicoli a motore non
       possono circolare né sostare al di fuori di questi luoghi e delle vie di uso pubblico.
+    around: >-
+      Il mar Caspio completa il paesaggio della penisola: è la casa della foca del Caspio, che non vive in
+      nessun altro mare, anche se vederla dalla costa non si può dare per scontato.
   pt:
     intro: >-
       Em Abşeron, a água e a aridez não vivem separadas. As suas aves ajudam a ler o encontro entre ambas. O
@@ -403,6 +502,11 @@ texto:
       O parque recebe visitas de ecoturismo, com entrada das 9:00 às 18:00. A entrada custa 2 manats por
       pessoa. O comprovativo de pagamento e um documento de identificação apresentam-se nos pontos de acesso
       do parque. O ministério publica itinerários de ecoturismo do parque.
+
+
+      A atividade que melhor se adequa é observar aves onde a zona húmida costeira encontra o semideserto:
+      gaivotas, gaivinas, patos, limícolas e, por vezes, uma ave de rapina de passagem. Leve binóculos e um
+      corta-vento, escolha com o pessoal um percurso aberto e não se aproxime das aves em repouso.
     history: >-
       Antes de ser parque, este recanto da península estava protegido como santuário estatal de Abşeron. Sobre
       essa base criou-se o parque nacional em fevereiro de 2005.
@@ -414,6 +518,9 @@ texto:
     before: >-
       Acampar, montar locais de paragem e fazer fogo só é permitido nos sítios designados. Os veículos
       motorizados não podem circular nem estacionar fora desses sítios e das vias de uso público.
+    around: >-
+      O mar Cáspio completa a paisagem da península: é o lar da foca-do-cáspio, que não vive em nenhum outro
+      mar, embora não se possa contar avistá-la a partir da costa.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=85
     titulo: Abşeron Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

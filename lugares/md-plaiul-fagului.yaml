@@ -43,13 +43,71 @@ especies:
   - buteo_buteo
   - dryocopus_martius
   - emys_orbicularis
+temporada_ideal:
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera y el otoño combinan los cambios del bosque con el paso de aves. No garantiza observaciones ni
+    indica apertura o permiso.
+  en: >-
+    Spring and autumn combine changes in the forest with passing birds. Sightings are not guaranteed, and this
+    is not an opening period or permit.
+  fr: >-
+    Le printemps et l'automne associent les changements de la forêt au passage des oiseaux. Sans garantie
+    d'observation, ni indication d'ouverture ou d'autorisation.
+  de: >-
+    Frühling und Herbst verbinden den Wandel des Waldes mit dem Vogelzug. Beobachtungen sind nicht garantiert;
+    dies ist weder Öffnungszeit noch Genehmigung.
+  it: >-
+    Primavera e autunno uniscono i cambiamenti del bosco al passo degli uccelli. Nessuna garanzia di
+    avvistamento, né indicazione di apertura o permesso.
+  pt: >-
+    A primavera e o outono juntam as mudanças da floresta à passagem de aves. Sem garantia de observação, nem
+    indicação de abertura ou autorização.
+masificacion_nota:
+  es: >-
+    En 2017, unas 10000 personas visitaron en conjunto Codrii, Plaiul Fagului, Pădurea Domnească y Prutul de
+    Jos, sobre todo grupos de niños y jóvenes. No hay cifra para cada reserva ni el dato refleja la situación
+    actual.
+  en: >-
+    In 2017, about 10000 people visited Codrii, Plaiul Fagului, Pădurea Domnească and Prutul de Jos combined,
+    mostly groups of children and young people. There is no figure for each reserve, and this does not reflect
+    the current situation.
+  fr: >-
+    En 2017, environ 10000 personnes ont visité au total Codrii, Plaiul Fagului, Pădurea Domnească et Prutul
+    de Jos, surtout des groupes d’enfants et de jeunes. Il n’existe pas de chiffre par réserve, et cette
+    donnée ne reflète pas la situation actuelle.
+  de: >-
+    2017 besuchten rund 10000 Menschen Codrii, Plaiul Fagului, Pădurea Domnească und Prutul de Jos zusammen,
+    vor allem Kinder- und Jugendgruppen. Für die einzelnen Reservate gibt es keine Zahl, und der Wert zeigt
+    nicht den heutigen Stand.
+  it: >-
+    Nel 2017 circa 10000 persone hanno visitato complessivamente Codrii, Plaiul Fagului, Pădurea Domnească e
+    Prutul de Jos, soprattutto gruppi di bambini e ragazzi. Non esiste un dato per singola riserva, né
+    rispecchia la situazione attuale.
+  pt: >-
+    Em 2017, cerca de 10000 pessoas visitaram no conjunto Codrii, Plaiul Fagului, Pădurea Domnească e Prutul
+    de Jos, sobretudo grupos de crianças e jovens. Não há um número para cada reserva, e o dado não reflete a
+    situação atual.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 0.5
+dificultad_acceso: 1
 enlaces_oficiales:
   - titulo: 'Reserva de Plaiul Fagului: recorrido'
     url: https://plaiulfagului.silvicultura.md/pageview.php?l=ro&idc=137
   - titulo: Ley 1538 de áreas protegidas de Moldavia
     url: https://faolex.fao.org/docs/pdf/mol75126.pdf
 enlaces_referencia:
+  - titulo: Universidad Estatal de Moldavia · panel del sendero
+    url: https://oldfse.usm.md/wp-content/uploads/2024/01/PR-MMHT-ro.pdf#page=46
+  - titulo: Moldsilva, 2018
+    url: https://moldsilva.gov.md/libview.php?id=1201&idc=143&l=ro&t=%2FComunicare%2FComunicate-de-presa%2FPromovarea-turismului-in-rezervatiile-naturale-din-fondul-forestier%2F
   - titulo: Ley 1538/1998 · arts. 26–27 (Legix)
     url: https://legix.md/lege/1998/1538
   - titulo: HG 785/2000 · anexo 4, apartados 12–13 (Legix)
@@ -168,6 +226,9 @@ texto:
       con animales domésticos, la caza y la pesca. Tampoco se pueden recoger plantas, flores, frutos ni setas,
       encender fuego, circular con vehículos fuera de las vías de uso común ni aparcar fuera de los lugares
       habilitados. La zona de protección integral se destina solo a la investigación.
+    around: >-
+      El río Bîc nace en estas laderas de manantiales fríos: conocer su origen ayuda a mirar el bosque como
+      protector del agua además de refugio de hayas viejas.
   en:
     intro: >-
       Plaiul Fagului carries the beech in its name and keeps among its trees waters that flow to the river
@@ -239,6 +300,9 @@ texto:
       hunting and fishing are prohibited. You also may not pick plants, flowers, fruit or mushrooms, light
       fires, drive vehicles off public routes or park outside designated places. The strictly protected zone
       is for research only.
+    around: >-
+      The Bic river rises on these slopes fed by cold springs: knowing its source helps to see the forest as a
+      guardian of water as well as a refuge for old beeches.
   fr:
     intro: >-
       Plaiul Fagului porte le hêtre dans son nom et garde entre ses arbres des eaux qui vont à la rivière Bîc.
@@ -317,6 +381,9 @@ texto:
       plantes, des fleurs, des fruits ou des champignons, d’allumer du feu, de circuler en véhicule hors des
       voies ouvertes à tous et de se garer hors des emplacements prévus. La zone de protection intégrale est
       réservée à la recherche.
+    around: >-
+      La rivière Bîc naît sur ces pentes aux sources fraîches : connaître son origine aide à voir la forêt
+      comme une protectrice de l'eau autant qu'un refuge de vieux hêtres.
   de:
     intro: >-
       Plaiul Fagului trägt die Buche im Namen und hütet zwischen seinen Bäumen Wasser, das zum Fluss Bîc
@@ -393,6 +460,9 @@ texto:
       Blumen, Früchte und Pilze dürfen nicht gesammelt werden. Feuer machen ist nicht erlaubt. Fahrzeuge
       dürfen die öffentlichen Wege nicht verlassen. Parken ist nur an den dafür vorgesehenen Stellen erlaubt.
       Die Zone mit vollständigem Schutz ist allein der Forschung vorbehalten.
+    around: >-
+      Der Fluss Bîc entspringt an diesen Hängen mit kühlen Quellen: Wer seinen Ursprung kennt, sieht den Wald
+      auch als Hüter des Wassers, nicht nur als Zuflucht alter Buchen.
   it:
     intro: >-
       Plaiul Fagului porta il faggio nel nome e custodisce tra i suoi alberi acque che vanno al fiume Bîc.
@@ -467,6 +537,9 @@ texto:
       l’introduzione di animali domestici, la caccia e la pesca. È inoltre vietato raccogliere piante, fiori,
       frutti o funghi, accendere fuochi, circolare con veicoli fuori dalle vie di uso comune e parcheggiare
       fuori dagli spazi previsti. La zona di protezione integrale è riservata alla ricerca.
+    around: >-
+      Il fiume Bîc nasce su questi versanti ricchi di sorgenti fresche: conoscerne l'origine aiuta a vedere il
+      bosco come custode dell'acqua oltre che rifugio di vecchi faggi.
   pt:
     intro: >-
       Plaiul Fagului traz a faia no nome e guarda entre as suas árvores águas que vão para o rio Bîc. É aqui
@@ -538,6 +611,9 @@ texto:
       com animais domésticos, a caça e a pesca. Também não é permitido colher plantas, flores, frutos ou
       cogumelos, fazer fogo, circular com veículos fora das vias de uso comum nem estacionar fora dos locais
       previstos. A zona de proteção integral destina-se apenas à investigação.
+    around: >-
+      O rio Bîc nasce nestas encostas de nascentes frescas: conhecer a sua origem ajuda a ver a floresta como
+      guardiã da água, além de refúgio de faias antigas.
 fuentes:
   - url: https://moldsilva.gov.md/pageview.php?idc=327&l=ro
     titulo: 'Moldsilva: Plaiul Fagului'

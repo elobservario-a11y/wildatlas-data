@@ -26,7 +26,31 @@ habitats:
   - river_corridor
 especies:
   - picoides_tridactylus
+temporada_ideal:
+  - 7
+  - 8
+  - 9
+temporada_nota:
+  es: De julio a septiembre como orientación. No garantiza que el sendero esté abierto ni en buen estado.
+  en: July to September as a rough guide. It does not guarantee that the path is open or in good condition.
+  fr: De juillet à septembre, à titre indicatif. Cela ne garantit ni l’ouverture ni le bon état du sentier.
+  de: >-
+    Juli bis September als Richtwert. Das garantiert weder, dass der Steig offen ist, noch dass er in gutem
+    Zustand ist.
+  it: >-
+    Da luglio a settembre, a titolo orientativo. Non garantisce che il sentiero sia aperto o in buone
+    condizioni.
+  pt: De julho a setembro, como orientação. Não garante que o trilho esteja aberto ou em bom estado.
 valoracion: 3
+dias_visita:
+  min: 1
+  max: 1
+dificultad_acceso: 3
+enlaces_oficiales:
+  - titulo: Liechtensteiner Alpenverein · Wanderwege
+    url: https://www.alpenverein.li/wandern-klettern/wanderwege
+  - titulo: SAC Titlis · Wanderung in das wilde Saminatal
+    url: https://touren.sac-titlis.ch/tours/view/aed29796-b1db-496a-9d2a-cd825d153f2a
 enlaces_referencia:
   - titulo: Historisches Lexikon
     url: https://historisches-lexikon.li/Saminatal
@@ -46,6 +70,10 @@ unico:
   de: Gebirgsfluss, Waldreservate und Weiden treffen in einem grenzüberschreitenden Tal zusammen.
   it: Unisce fiume di montagna, riserve forestali e pascoli in una valle transfrontaliera.
   pt: Junta rio de montanha, reservas florestais e pastagens num vale transfronteiriço.
+observaciones:
+  es: >-
+    Es un sendero alpino. Antes de salir, comprueba los cortes, la meteorología y el estado de la
+    señalización. Puede haber tramos cubiertos por derrubios: hace falta pisar con seguridad.
 texto:
   es:
     intro: >-
@@ -79,6 +107,9 @@ texto:
       La madera vieja da vida a las aves. En un espacio reducido del lado liechtensteiniano conviven seis
       especies de pájaros carpinteros, entre ellas el [pico tridáctilo](/especie/picoides_tridactylus/). En el
       pinar de la ladera soleada faltan árboles jóvenes, probablemente por la abundancia de ungulados.
+    visit: >-
+      La travesía de Steg a Amerlügen, en Austria, recorre el Saminatal: unos 14 km y alrededor de cinco horas
+      y media, más si el camino está dañado. Reserva un día entero y lleva agua y comida.
     history: >-
       El nombre Samina es anterior a los romanos y su significado sigue sin aclararse. Los bosques sirvieron
       de pasto a ovejas y cabras hasta el siglo XIX. La madera bajaba flotando por el río hasta Frastanz,
@@ -96,6 +127,12 @@ texto:
       protección de plantas y en 2000 la reserva forestal Garselli-Zegerberg, de 920 hectáreas en laderas
       enfrentadas, donde el bosque queda a su propio desarrollo. En 2014 se sumó una zona de reposo invernal
       para la fauna.
+    before: >-
+      Es un sendero alpino. Antes de salir, comprueba los cortes, la meteorología y el estado de la
+      señalización. Puede haber tramos cubiertos por derrubios: hace falta pisar con seguridad.
+    around: >-
+      El valle del Samina continúa hacia Austria entre hayedos, abetales, pinares de montaña, pedreras y
+      pastos, con afluentes que siguen moviendo gravas y rehaciendo las orillas.
   en:
     intro: >-
       The Samina river does not stop at the border: its valley carries on towards Frastanz, in Austria. On the
@@ -127,6 +164,9 @@ texto:
       Old wood brings life for birds. In a small area on the Liechtenstein side, six species of woodpecker
       live together, among them the [three-toed woodpecker](/especie/picoides_tridactylus/). The pine wood on
       the sunny slope lacks young trees, probably because hoofed animals are so numerous.
+    visit: >-
+      The crossing from Steg to Amerlügen, in Austria, follows the Saminatal: about 14 km and around five and
+      a half hours, longer if the path is damaged. Allow a full day and carry food and water.
     history: >-
       The name Samina is older than the Romans and its meaning remains unclear. The forests served as grazing
       for sheep and goats until the nineteenth century. Timber floated down the river to Frastanz, a practice
@@ -143,6 +183,12 @@ texto:
       Since 1970, wide protection of the lower Saminatal has been discussed. In 1989 a plant protection area
       was created, and in 2000 the Garselli-Zegerberg forest reserve, 920 hectares on facing slopes, where the
       forest is left to develop on its own. In 2014 a winter refuge zone for wildlife was added.
+    before: >-
+      This is an alpine path. Before setting out, check for closures, the weather forecast and the state of
+      the waymarking. Some sections may be buried under rockfall debris: you need to be sure-footed.
+    around: >-
+      The Samina valley runs on into Austria among beech and fir woods, mountain pine stands, scree and
+      pastures, with tributaries still shifting gravel and reshaping the banks.
   fr:
     intro: >-
       La Samina ne s'arrête pas à la frontière : sa vallée se poursuit vers Frastanz, en Autriche. Côté
@@ -176,6 +222,9 @@ texto:
       Le vieux bois fait vivre les oiseaux. Sur un espace réduit du côté liechtensteinois cohabitent six
       espèces de pics, dont le [pic tridactyle](/especie/picoides_tridactylus/). La pinède du versant
       ensoleillé manque de jeunes arbres, sans doute à cause de l'abondance des ongulés.
+    visit: >-
+      La traversée de Steg à Amerlügen, en Autriche, parcourt le Saminatal : environ 14 km et près de cinq
+      heures et demie, davantage si le sentier est abîmé. Prévois une journée entière, avec eau et nourriture.
     history: >-
       Le nom Samina est antérieur aux Romains et son sens reste obscur. Les forêts ont servi de pâture aux
       moutons et aux chèvres jusqu'au XIXe siècle. Le bois descendait par flottage jusqu'à Frastanz, une
@@ -193,6 +242,12 @@ texto:
       protection des plantes et en 2000 la réserve forestière Garselli-Zegerberg, 920 hectares sur des
       versants opposés, où la forêt évolue d'elle-même. En 2014 s'est ajoutée une zone de tranquillité
       hivernale pour la faune.
+    before: >-
+      C’est un sentier alpin. Avant de partir, vérifie les fermetures, la météo et l’état du balisage.
+      Certains passages peuvent être recouverts d’éboulis : il faut avoir le pied sûr.
+    around: >-
+      La vallée de la Samina se prolonge vers l’Autriche entre hêtraies, sapinières, pins de montagne, éboulis
+      et pâturages, avec des affluents qui déplacent encore les graviers et remodèlent les berges.
   de:
     intro: >-
       Die Samina macht an der Grenze nicht halt: Ihr Tal setzt sich nach Frastanz in Österreich fort. Auf
@@ -225,6 +280,10 @@ texto:
       Altes Holz bringt Leben für die Vögel. Auf kleinem Raum der Liechtensteiner Seite leben sechs
       Spechtarten zusammen, darunter der [Dreizehenspecht](/especie/picoides_tridactylus/). Im Föhrenwald am
       sonnigen Hang fehlen junge Bäume, vermutlich wegen des starken Vorkommens von Huftieren.
+    visit: >-
+      Die Durchquerung von Steg nach Amerlügen in Österreich führt durch das Saminatal: rund 14 km und etwa
+      fünfeinhalb Stunden, bei beschädigtem Weg länger. Plane einen ganzen Tag ein und nimm Essen und Wasser
+      mit.
     history: >-
       Der Name Samina ist vorrömisch, seine Bedeutung bis heute ungeklärt. Die Wälder dienten bis ins
       neunzehnte Jahrhundert als Weide für Schafe und Ziegen. Das Holz wurde auf dem Bach nach Frastanz
@@ -241,6 +300,12 @@ texto:
       Seit 1970 wird über einen großflächigen Schutz des Unteren Saminatals gesprochen. 1989 entstand ein
       Pflanzenschutzgebiet und 2000 das Waldreservat Garselli-Zegerberg, 920 Hektar auf gegenüberliegenden
       Hängen, in dem sich der Wald selbst überlassen bleibt. 2014 kam eine Winterruhezone für Wildtiere hinzu.
+    before: >-
+      Es handelt sich um einen alpinen Steig. Prüfe vor dem Start Sperrungen, Wetter und den Zustand der
+      Markierungen. Einzelne Abschnitte können verschüttet sein: Trittsicherheit ist nötig.
+    around: >-
+      Das Saminatal setzt sich nach Österreich fort, zwischen Buchen- und Tannenwäldern, Bergföhren,
+      Schutthalden und Weiden; die Zuflüsse verlagern noch immer Geschiebe und formen die Ufer neu.
   it:
     intro: >-
       Il torrente Samina non si ferma al confine: la sua valle prosegue verso Frastanz, in Austria. Sul
@@ -273,6 +338,9 @@ texto:
       Il legno vecchio dà vita agli uccelli. In uno spazio ridotto del lato liechtensteinese convivono sei
       specie di picchi, tra cui il [picchio tridattilo](/especie/picoides_tridactylus/). Nella pineta del
       versante soleggiato mancano gli alberi giovani, probabilmente per l'abbondanza di ungulati.
+    visit: >-
+      La traversata da Steg ad Amerlügen, in Austria, percorre la Saminatal: circa 14 km e intorno alle cinque
+      ore e mezza, di più se il sentiero è danneggiato. Calcola un’intera giornata e porta acqua e cibo.
     history: >-
       Il nome Samina è anteriore ai Romani e il suo significato resta oscuro. I boschi servirono da pascolo a
       pecore e capre fino all'Ottocento. Il legname scendeva fluitando sul torrente fino a Frastanz, pratica
@@ -290,6 +358,12 @@ texto:
       delle piante e nel 2000 la riserva forestale Garselli-Zegerberg, 920 ettari su versanti contrapposti,
       dove il bosco è lasciato alla propria evoluzione. Nel 2014 si è aggiunta una zona di quiete invernale
       per la fauna.
+    before: >-
+      È un sentiero alpino. Prima di partire, controlla le chiusure, il meteo e lo stato della segnaletica.
+      Alcuni tratti possono essere coperti da detriti: serve passo sicuro.
+    around: >-
+      La valle della Samina prosegue verso l’Austria tra faggete, abetine, pini montani, ghiaioni e pascoli,
+      con affluenti che spostano ancora le ghiaie e rimodellano le rive.
   pt:
     intro: >-
       O rio Samina não para na fronteira: o seu vale continua em direção a Frastanz, na Áustria. No lado do
@@ -321,6 +395,9 @@ texto:
       A madeira velha dá vida às aves. Num espaço reduzido do lado do Listenstaine convivem seis espécies de
       pica-paus, entre elas o [pica-pau-tridáctilo](/especie/picoides_tridactylus/). No pinhal da encosta
       soalheira faltam árvores jovens, provavelmente devido à abundância de ungulados.
+    visit: >-
+      A travessia de Steg a Amerlügen, na Áustria, percorre o Saminatal: cerca de 14 km e à volta de cinco
+      horas e meia, mais se o caminho estiver danificado. Reserva um dia inteiro e leva água e comida.
     history: >-
       O nome Samina é anterior aos romanos e o seu significado continua por esclarecer. As florestas serviram
       de pasto a ovelhas e cabras até ao século XIX. A madeira descia a flutuar pelo rio até Frastanz, prática
@@ -338,6 +415,12 @@ texto:
       plantas e em 2000 a reserva florestal Garselli-Zegerberg, 920 hectares em encostas opostas, onde a
       floresta segue o seu próprio desenvolvimento. Em 2014 juntou-se uma zona de repouso invernal para a
       fauna.
+    before: >-
+      É um trilho alpino. Antes de partir, verifica os cortes, a meteorologia e o estado da sinalização.
+      Alguns troços podem estar cobertos por detritos: é preciso ter passo seguro.
+    around: >-
+      O vale do Samina prolonga-se para a Áustria entre faiais, abetais, pinheiros-de-montanha, cascalheiras e
+      pastagens, com afluentes que continuam a mover o cascalho e a refazer as margens.
 fuentes:
   - url: https://historisches-lexikon.li/Saminatal
     titulo: Saminatal, Historisches Lexikon

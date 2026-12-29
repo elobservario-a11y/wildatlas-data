@@ -43,13 +43,73 @@ especies:
   - canis_lupus
   - lynx_lynx
   - falco_cherrug
+temporada_ideal:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+temporada_nota:
+  es: >-
+    De la primavera al comienzo del otoño es el periodo recomendado para caminar. Es un bosque muy lluvioso en
+    el que la niebla puede cerrar las vistas.
+  en: >-
+    Spring to early autumn is the recommended period for walking. This is a very rainy forest where mist can
+    hide the views.
+  fr: >-
+    La période conseillée pour la randonnée va du printemps au début de l'automne. La forêt est très pluvieuse
+    et la brume peut masquer les vues.
+  de: >-
+    Zum Wandern wird die Zeit vom Frühling bis zum Frühherbst empfohlen. Der Wald ist sehr regenreich, und
+    Nebel kann die Sicht nehmen.
+  it: >-
+    Il periodo consigliato per camminare va dalla primavera all'inizio dell'autunno. È un bosco molto piovoso,
+    dove la nebbia può chiudere le vedute.
+  pt: >-
+    O período recomendado para caminhar vai da primavera ao início do outono. É uma floresta muito chuvosa,
+    onde o nevoeiro pode tapar as vistas.
+masificacion: 3
+masificacion_nota:
+  es: >-
+    Está entre las áreas protegidas más visitadas de Georgia: 131271 visitantes en 2025 y 129237 de enero a
+    noviembre de 2026. También recibe público en invierno, con 20137 visitantes de diciembre de 2025 a febrero
+    de 2026. Las cifras no distinguen rutas ni días punta.
+  en: >-
+    It is among Georgia’s most visited protected areas: 131271 visitors in 2025 and 129237 from January to
+    November 2026. People also come in winter, with 20137 visitors from December 2025 to February 2026. The
+    figures do not distinguish routes or peak days.
+  fr: >-
+    Il figure parmi les aires protégées les plus visitées de Géorgie : 131271 visiteurs en 2025 et 129237 de
+    janvier à novembre 2026. Il attire aussi du monde en hiver, avec 20137 visiteurs de décembre 2025 à
+    février 2026. Les chiffres ne distinguent ni les itinéraires ni les jours de pointe.
+  de: >-
+    Es gehört zu den meistbesuchten Schutzgebieten Georgiens: 131271 Besucher im Jahr 2025 und 129237 von
+    Januar bis November 2026. Auch im Winter kommen Gäste, 20137 von Dezember 2025 bis Februar 2026. Die
+    Zahlen unterscheiden weder Routen noch Spitzentage.
+  it: >-
+    È tra le aree protette più visitate della Georgia: 131271 visitatori nel 2025 e 129237 da gennaio a
+    novembre 2026. Riceve pubblico anche in inverno, con 20137 visitatori da dicembre 2025 a febbraio 2026. I
+    dati non distinguono percorsi né giorni di punta.
+  pt: >-
+    Está entre as áreas protegidas mais visitadas da Geórgia: 131271 visitantes em 2025 e 129237 de janeiro a
+    novembro de 2026. Também recebe público no inverno, com 20137 visitantes de dezembro de 2025 a fevereiro
+    de 2026. Os números não distinguem percursos nem dias de ponta.
 valoracion: 4
+dias_visita:
+  min: 1
+  max: 2
 enlaces_oficiales:
   - titulo: APA · Mtirala National Park
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=12
   - titulo: APA · Mtirala services
     url: https://apa.gov.ge/En/Tourism/ServiceList?areaId=12&areaTypeId=1&tourismTypeId=1
 enlaces_referencia:
+  - titulo: APA Georgia, cifras 2025
+    url: https://www.apa.gov.ge/En/Media/InnerNews?newsId=22
+  - titulo: APA Georgia, cifras 2026
+    url: https://apa.gov.ge/En/Media/InnerNews?newsId=98
+  - titulo: APA Georgia, invierno
+    url: https://apa.gov.ge/En/Media/InnerNews?newsId=35
   - titulo: APA · Mtirala
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=132
   - titulo: UNESCO · bosques y humedales de la Cólquide
@@ -113,6 +173,12 @@ texto:
     visit: >-
       Mtirala se visita como parque nacional. Entre los servicios del parque hay pernocta y alquiler de
       material.
+
+
+      Para caminar un día, el sendero Tsablnari, o del castañar, sale del centro de visitantes de Chakvistavi
+      y sigue la garganta del Chakvistskali entre laurel cerezo, boj y hiedras. A 2 km hay una cascada, con
+      zona de acampada señalada cerca. El recorrido tiene 7 km y el gestor lo clasifica como fácil. Confirma
+      antes que esté abierto.
     history: >-
       Los nombres locales asoman en la naturaleza de Mtirala: en su suelo vive una lombriz endémica bautizada
       en honor de Kintrishi. Las mariposas y los hongos completan una comunidad todavía menos visible que la
@@ -125,6 +191,9 @@ texto:
       Cólquide y de Adjaria. Entre las mariposas sobresalen la esfinge de la adelfa, la arctia escarlata y la
       apolo, y entre los hongos aparecen boletos y falos de olor penetrante.
     before: Lleva un documento de identidad y regístrate en el centro de visitantes del Parque Nacional de Mtirala.
+    around: >-
+      Los ríos de montaña de Mtirala, con sus orillas cubiertas de hiedra y helechos, muestran de cerca la
+      humedad que sostiene este bosque de la Cólquide.
   en:
     intro: >-
       Mtirala holds the humid thickness of Colchis, green on many levels. In this national park in Adjara,
@@ -166,6 +235,12 @@ texto:
     visit: >-
       Mtirala is open to visits as a national park. The park's services include overnight stays and equipment
       hire.
+
+
+      For a day on foot, the Tsablnari, or chestnut forest, trail leaves from the visitor centre in
+      Chakvistavi and follows the Chakvistskali gorge among cherry laurel, box and ivy. After 2 km there is a
+      waterfall, with a designated camping area nearby. The trail is 7 km long and the park authority rates it
+      as easy. Check beforehand that it is open.
     history: >-
       Local names surface in the nature of Mtirala: its soil is home to an endemic earthworm named after
       Kintrishi. Butterflies and fungi complete a community less visible than that of the large animals, in a
@@ -177,6 +252,9 @@ texto:
       insects are the oleander hawk-moth, the scarlet tiger moth and the Apollo butterfly, and the fungi
       include boletes and foul-smelling stinkhorns.
     before: Bring an identity document and register at the Mtirala National Park visitor centre.
+    around: >-
+      The mountain streams of Mtirala, their banks draped in ivy and ferns, show up close the moisture that
+      sustains this Colchic forest.
   fr:
     intro: >-
       Mtirala garde l’épaisseur humide de la Colchide, verte à plusieurs niveaux. Dans ce parc national
@@ -220,6 +298,12 @@ texto:
     visit: >-
       Mtirala se visite en tant que parc national. Les services du parc comprennent l'hébergement pour la nuit
       et la location de matériel.
+
+
+      Pour une journée de marche, le sentier Tsablnari, ou de la châtaigneraie, part du centre d’accueil de
+      Chakvistavi et suit la gorge de la Chakvistskali parmi les lauriers-cerises, les buis et les lierres. À
+      2 km se trouve une cascade, avec une aire de camping désignée à proximité. Le parcours fait 7 km et le
+      gestionnaire le classe facile. Vérifiez au préalable qu’il est ouvert.
     history: >-
       Les noms locaux affleurent dans la nature de Mtirala : son sol abrite un ver de terre endémique nommé
       d’après le Kintrishi. Papillons et champignons complètent une communauté moins visible que celle des
@@ -231,6 +315,9 @@ texto:
       et d’Adjarie. Parmi les papillons se distinguent le sphinx du laurier-rose, l’écaille marbrée rouge et
       l’apollon, et parmi les champignons figurent des bolets et des phallus à l’odeur pénétrante.
     before: Munissez-vous d'une pièce d'identité et inscrivez-vous au centre d'accueil du parc national de Mtirala.
+    around: >-
+      Les torrents de montagne de Mtirala, aux rives couvertes de lierre et de fougères, montrent de près
+      l’humidité qui fait vivre cette forêt de Colchide.
   de:
     intro: >-
       Mtirala bewahrt das feuchte Dickicht der Kolchis, grün auf vielen Ebenen. In diesem Nationalpark in
@@ -272,6 +359,13 @@ texto:
     visit: >-
       Mtirala kannst du als Nationalpark besuchen. Zu den Angeboten des Parks gehören Übernachtung und
       Ausrüstungsverleih.
+
+
+      Für eine Tageswanderung bietet sich der Tsablnari- oder Kastanienwaldweg an: Er beginnt am
+      Besucherzentrum in Chakvistavi und folgt der Schlucht des Chakvistskali zwischen Kirschlorbeer, Buchs
+      und Efeu. Nach 2 km erreicht man einen Wasserfall, in dessen Nähe ein ausgewiesener Zeltplatz liegt. Der
+      Weg ist 7 km lang und wird von der Verwaltung als leicht eingestuft. Fragen Sie vorher, ob er geöffnet
+      ist.
     history: >-
       Ortsnamen tauchen auch in der Natur von Mtirala auf: Im Boden lebt ein endemischer Regenwurm, der nach
       dem Kintrishi benannt ist. Schmetterlinge und Pilze ergänzen eine Gemeinschaft, die weniger auffällt als
@@ -283,6 +377,9 @@ texto:
       und Adschariens. Unter den Schmetterlingen fallen Oleanderschwärmer, Schönbär und Apollofalter auf, und
       zu den Pilzen gehören Röhrlinge und streng riechende Stinkmorcheln.
     before: Nimm einen Ausweis mit und registriere dich im Besucherzentrum des Nationalparks Mtirala.
+    around: >-
+      Die Bergbäche von Mtirala mit ihren von Efeu und Farnen bewachsenen Ufern zeigen aus der Nähe die
+      Feuchtigkeit, die diesen kolchischen Wald am Leben hält.
   it:
     intro: >-
       Mtirala custodisce il folto umido della Colchide, verde su molti livelli. In questo parco nazionale
@@ -325,6 +422,12 @@ texto:
     visit: >-
       Mtirala si visita come parco nazionale. Tra i servizi del parco ci sono il pernottamento e il noleggio
       di attrezzatura.
+
+
+      Per una giornata a piedi, il sentiero Tsablnari, o del castagneto, parte dal centro visitatori di
+      Chakvistavi e segue la gola del Chakvistskali tra lauroceraso, bosso ed edere. A 2 km c’è una cascata,
+      con un’area campeggio indicata nelle vicinanze. Il percorso è lungo 7 km e il gestore lo classifica come
+      facile. Verifica prima che sia aperto.
     history: >-
       I nomi locali affiorano nella natura di Mtirala: il suo suolo ospita un lombrico endemico che prende il
       nome dal Kintrishi. Farfalle e funghi completano una comunità meno visibile di quella dei grandi
@@ -336,6 +439,9 @@ texto:
       Colchide e dell’Agiaria. Tra le farfalle spiccano la sfinge dell’oleandro, l’arzia rossa e l’apollo, e
       tra i funghi compaiono boleti e falli dall’odore penetrante.
     before: Porta un documento d'identità e registrati al centro visitatori del Parco nazionale di Mtirala.
+    around: >-
+      I torrenti di montagna di Mtirala, con le rive coperte di edera e felci, mostrano da vicino l’umidità
+      che sostiene questo bosco della Colchide.
   pt:
     intro: >-
       Mtirala guarda a espessura húmida da Cólquida, verde em muitos níveis. Neste parque nacional da Adjária,
@@ -375,7 +481,14 @@ texto:
       rã-de-salsa-do-cáucaso e o sapo-do-cáucaso. Os rios de montanha têm trutas. No céu registaram-se
       águias-gritadeiras e calçadas, [falcões-sacres](/especie/falco_cherrug/), milhafres e açores, e entre as
       árvores poupas, galinholas, pica-paus, cucos e gaios.
-    visit: Mtirala visita-se como parque nacional. Entre os serviços do parque há pernoita e aluguer de material.
+    visit: >-
+      Mtirala visita-se como parque nacional. Entre os serviços do parque há pernoita e aluguer de material.
+
+
+      Para um dia a pé, o trilho Tsablnari, ou do souto, sai do centro de visitantes de Chakvistavi e
+      acompanha a garganta do Chakvistskali entre louro-cerejo, buxo e heras. A 2 km há uma cascata, com uma
+      zona de campismo assinalada nas proximidades. O percurso tem 7 km e é classificado pelo gestor como
+      fácil. Confirme antes se está aberto.
     history: >-
       Os nomes locais afloram na natureza de Mtirala: no seu solo vive uma minhoca endémica batizada a partir
       do Kintrishi. Borboletas e fungos completam uma comunidade menos visível do que a dos grandes animais,
@@ -387,6 +500,9 @@ texto:
       Adjária. Entre as borboletas destacam-se a esfinge-do-loendro, a arctia escarlate e a apolo, e entre os
       fungos surgem boletos e falos de cheiro intenso.
     before: Leva um documento de identificação e regista-te no centro de visitantes do Parque Nacional de Mtirala.
+    around: >-
+      Os ribeiros de montanha de Mtirala, com as margens cobertas de hera e fetos, mostram de perto a humidade
+      que sustenta esta floresta da Cólquida.
 fuentes:
   - url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=132
     titulo: APA · Mtirala · ProtectedAreaDetails

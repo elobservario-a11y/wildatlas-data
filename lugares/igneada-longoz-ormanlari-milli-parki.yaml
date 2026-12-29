@@ -51,13 +51,41 @@ especies:
   - lutra_lutra
   - ciconia_ciconia
   - falco_naumanni
+temporada_ideal:
+  - 3
+  - 4
+  - 5
+temporada_nota:
+  es: >-
+    La primavera permite apreciar el bosque con agua y la actividad de las aves, aunque la extensión inundada
+    cambia cada año y puede condicionar los recorridos.
+  en: >-
+    Spring shows the forest with water and birds active, although the extent of flooding changes each year and
+    may affect the walking routes.
+  fr: >-
+    Le printemps révèle la forêt en eau et l’activité des oiseaux, mais l’étendue inondée change d’une année à
+    l’autre et peut affecter les parcours.
+  de: >-
+    Im Frühling zeigt sich der Wald mit Wasser und regem Vogelleben, doch die überschwemmte Fläche ändert sich
+    jährlich und kann die Wege beeinträchtigen.
+  it: >-
+    La primavera mostra il bosco con l’acqua e gli uccelli in attività, ma l’area allagata cambia ogni anno e
+    può condizionare i percorsi.
+  pt: >-
+    A primavera mostra a floresta com água e aves em atividade, embora a área inundada mude todos os anos e
+    possa condicionar os percursos.
 valoracion: 3
+dias_visita:
+  min: 0.5
+  max: 1
 enlaces_oficiales:
   - titulo: 'Dirección regional de Parques Nacionales: İğneada'
     url: https://bolge1.tarimorman.gov.tr/Menu/44/Milli-Parklar
   - titulo: Ley turca 2873 de parques nacionales
     url: https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2873.pdf
 enlaces_referencia:
+  - titulo: DKMP · İğneada
+    url: https://ekotaban.tarimorman.gov.tr/alan/1823
   - titulo: DKMP
     url: https://bolge1.tarimorman.gov.tr/BelgelerArsiv/menu-dosyalar/%C4%B0%C4%9ENEADA%20LONGOZ/men%C3%BC%20%C3%BC%C3%A7erikleri/Tan%C4%B1t%C4%B1m.pdf
   - titulo: iForest
@@ -148,6 +176,9 @@ texto:
     before: >-
       En los espacios que protege la ley turca de parques nacionales no se puede alterar el equilibrio
       ecológico, dañar la fauna ni contaminar el suelo, el agua o el aire.
+    around: >-
+      Los montes Strandzha, de donde bajan los arroyos del parque, completan la visita con su gran paisaje de
+      bosques caducifolios compartido entre Turquía y Bulgaria.
   en:
     intro: >-
       At İğneada the forest has a water season: it floods in winter and spring. Streams flowing from the
@@ -210,6 +241,9 @@ texto:
     before: >-
       In the areas protected under Turkey's national parks law you may not disturb the ecological balance,
       harm wildlife or pollute soil, water or air.
+    around: >-
+      The Strandzha mountains, source of the park’s streams, round out the visit with a great deciduous forest
+      landscape shared by Turkey and Bulgaria.
   fr:
     intro: >-
       À İğneada, la forêt a sa saison d'eau : elle est inondée en hiver et au printemps. Les ruisseaux
@@ -273,6 +307,9 @@ texto:
     before: >-
       Dans les espaces protégés par la loi turque sur les parcs nationaux, il est interdit de perturber
       l’équilibre écologique, de nuire à la faune ou de polluer le sol, l’eau ou l’air.
+    around: >-
+      Le massif de la Strandja, d’où descendent les ruisseaux du parc, complète la visite avec un vaste
+      paysage de forêts caduques partagé entre la Turquie et la Bulgarie.
   de:
     intro: >-
       In İğneada hat der Wald eine Wasserzeit: Im Winter und Frühling wird er überflutet. Bäche aus dem
@@ -338,6 +375,9 @@ texto:
     before: >-
       In den Gebieten, die das türkische Nationalparkgesetz schützt, darf man weder das ökologische
       Gleichgewicht stören noch Wildtiere schädigen oder Boden, Wasser oder Luft verschmutzen.
+    around: >-
+      Das Strandscha-Gebirge, aus dem die Bäche des Parks kommen, ergänzt den Besuch mit einer weiten
+      Laubwaldlandschaft, die sich die Türkei und Bulgarien teilen.
   it:
     intro: >-
       A İğneada la foresta ha una stagione dell'acqua: in inverno e primavera si allaga. I torrenti che
@@ -402,6 +442,9 @@ texto:
     before: >-
       Nelle aree protette dalla legge turca sui parchi nazionali è vietato alterare l’equilibrio ecologico,
       danneggiare la fauna e inquinare il suolo, l’acqua o l’aria.
+    around: >-
+      I monti Strandža, da cui scendono i torrenti del parco, completano la visita con un grande paesaggio di
+      boschi decidui condiviso tra Turchia e Bulgaria.
   pt:
     intro: >-
       Em İğneada, a floresta tem uma estação de água: inunda-se no inverno e na primavera. Os ribeiros que
@@ -465,6 +508,9 @@ texto:
     before: >-
       Nas áreas protegidas pela lei turca dos parques nacionais não é permitido alterar o equilíbrio
       ecológico, prejudicar a fauna nem poluir o solo, a água ou o ar.
+    around: >-
+      Os montes Strandzha, de onde descem os ribeiros do parque, completam a visita com uma grande paisagem de
+      florestas caducifólias partilhada entre a Turquia e a Bulgária.
 fuentes:
   - url: https://iforest.sisef.org/contents/?id=ifor4527-017
     titulo: 'iForest: carbono en İğneada'

@@ -43,12 +43,71 @@ especies:
   - ursus_arctos
   - lynx_lynx
   - canis_lupus
+temporada_ideal:
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera y el comienzo del otoño son buenos momentos para apreciar el contraste entre bosque y
+    terrenos secos. Es una estimación por el tipo de vegetación, sin calendario local de floración ni de
+    fauna.
+  en: >-
+    Spring and early autumn are good times to appreciate the contrast between woodland and dry ground. This is
+    an estimate based on the vegetation type, with no local flowering or wildlife calendar.
+  fr: >-
+    Le printemps et le début de l'automne sont de bons moments pour apprécier le contraste entre forêt et
+    terrains secs. Il s'agit d'une estimation fondée sur la végétation, sans calendrier local de floraison ou
+    de faune.
+  de: >-
+    Frühling und Frühherbst eignen sich gut, um den Kontrast zwischen Wald und trockenem Gelände zu erleben.
+    Das ist eine Schätzung nach dem Vegetationstyp, ohne örtlichen Blüh- oder Tierkalender.
+  it: >-
+    La primavera e l'inizio dell'autunno sono buoni momenti per cogliere il contrasto tra bosco e terreni
+    aridi. È una stima basata sul tipo di vegetazione, senza un calendario locale di fioriture o di fauna.
+  pt: >-
+    A primavera e o início do outono são boas alturas para apreciar o contraste entre floresta e terrenos
+    secos. É uma estimativa baseada no tipo de vegetação, sem calendário local de floração ou de fauna.
+masificacion_nota:
+  es: >-
+    En los festivos de junio de 2024 fue uno de los tres parques nacionales más visitados de Azerbaiyán; los
+    tres fueron Göygöl, Abşeron y Altıağac. Los 12348 visitantes comunicados corresponden a todos los parques
+    nacionales juntos, y el dato no describe el resto del año.
+  en: >-
+    During the June 2024 holidays it was one of Azerbaijan’s three most visited national parks, the three
+    being Göygöl, Absheron and Altiaghaj. The 12348 visitors reported are the total for all national parks
+    together, and the figure does not describe the rest of the year.
+  fr: >-
+    Pendant les fêtes de juin 2024, il a été l’un des trois parcs nationaux les plus visités d’Azerbaïdjan,
+    avec Göygöl, Abşeron et Altıağac pour trio. Les 12348 visiteurs annoncés concernent l’ensemble des parcs
+    nationaux, et ce chiffre ne décrit pas le reste de l’année.
+  de: >-
+    An den Feiertagen im Juni 2024 zählte er zu den drei meistbesuchten Nationalparks Aserbaidschans: Göygöl,
+    Abşeron und Altıağac. Die gemeldeten 12348 Besucher gelten für alle Nationalparks zusammen und sagen
+    nichts über den Rest des Jahres.
+  it: >-
+    Nelle festività di giugno 2024 è stato uno dei tre parchi nazionali più visitati dell’Azerbaigian, che
+    erano Göygöl, Abşeron e Altıağac. I 12348 visitatori comunicati riguardano tutti i parchi nazionali
+    insieme, e il dato non descrive il resto dell’anno.
+  pt: >-
+    Nos feriados de junho de 2024 foi um dos três parques nacionais mais visitados do Azerbaijão, sendo os
+    três Göygöl, Abşeron e Altıağac. Os 12348 visitantes comunicados correspondem a todos os parques nacionais
+    em conjunto, e o dado não descreve o resto do ano.
+dias_visita:
+  min: 0.5
+  max: 1
 enlaces_oficiales:
   - titulo: Parques Nacionales de Azerbaiyán · Altıağac
     url: https://nationalparks.az/parklar/altiagac-milli-parki
   - titulo: Ministerio de Ecología · ecoturismo
     url: https://eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/altiagac-milli-parki/ekoturizm
 enlaces_referencia:
+  - titulo: Ministerio de Ecología de Azerbaiyán
+    url: https://www.eco.gov.az/az/nazirlik/xeber?newsID=23257
+  - titulo: Turismo de Azerbaiyán · aves en Altiaghaj
+    url: https://azerbaijan.travel/birdwatching-in-altiagaj-national-park
   - titulo: Ministerio de Ecología
     url: https://eco.gov.az/index.php?ln=az&pg=84
 resumen:
@@ -114,6 +173,11 @@ texto:
       El parque recibe visitas de ecoturismo, con entrada de 9:00 a 18:00. La entrada cuesta 2 manats por
       persona. El justificante del pago y un documento de identidad se presentan en los puntos de acceso del
       parque. El Ministerio publica itinerarios de ecoturismo del parque.
+
+
+      Una buena actividad es observar aves en el bosque de frondosas, donde se ven rapaces y muchos pájaros
+      pequeños; las montañas de Xızı, de colores llamativos, acompañan el viaje hasta el parque. Elige con el
+      gestor un itinerario abierto, lleva prismáticos, no salgas del sendero y no busques nidos.
     history: >-
       El parque nacional se creó en agosto de 2004. Tomó como base la antigua reserva estatal de Altıağac y le
       sumó tierras forestales públicas colindantes.
@@ -126,6 +190,9 @@ texto:
       Acampar, hacer paradas organizadas y encender fuego solo está permitido en los lugares señalados para
       ello. Los vehículos a motor no pueden circular ni aparcar fuera de esos lugares y de las vías de uso
       público.
+    around: >-
+      El río Atachay nace en el monte Dubrar y baja hacia el Caspio: su curso ayuda a entender la unión entre
+      las laderas boscosas del Gran Cáucaso y las tierras secas del piedemonte.
   en:
     intro: >-
       Altıağac is best understood as a mosaic: trees, grass and dry ground follow one another at the foot of
@@ -168,6 +235,11 @@ texto:
       The park is open to ecotourism visits, with entry from 9:00 to 18:00. Admission costs 2 manats per
       person. Proof of payment and an identity document are shown at the park's entry points. The Ministry
       publishes ecotourism routes for the park.
+
+
+      A good activity is birdwatching in the broadleaved forest, home to raptors and many small birds; the
+      strikingly coloured Khizi mountains accompany the journey to the park. Choose an open trail with park
+      staff, bring binoculars, stay on the path and do not look for nests.
     history: >-
       The national park was created in August 2004. It took as its basis the former Altıağac State Reserve and
       added neighbouring public forest land.
@@ -179,6 +251,9 @@ texto:
     before: >-
       Camping, setting up rest stops and lighting fires are allowed only in designated places. Motor vehicles
       may not drive or park outside those places and public routes.
+    around: >-
+      The Atachay river rises on Mount Dubrar and runs down to the Caspian: its course helps to link the
+      wooded slopes of the Greater Caucasus with the dry foothill country.
   fr:
     intro: >-
       Altıağac se comprend comme une mosaïque : arbres, herbe et terrains secs se succèdent au pied du Grand
@@ -223,6 +298,12 @@ texto:
       Le parc accueille les visites d'écotourisme, avec une entrée de 9:00 à 18:00. L'entrée coûte 2 manats
       par personne. Le justificatif de paiement et une pièce d'identité se présentent aux points d'accès du
       parc. Le ministère publie des itinéraires d'écotourisme pour le parc.
+
+
+      Une belle activité est l’observation des oiseaux dans la forêt de feuillus, qui abrite des rapaces et de
+      nombreux passereaux ; les montagnes de Xızı, aux couleurs saisissantes, accompagnent le trajet jusqu’au
+      parc. Choisissez avec le gestionnaire un itinéraire ouvert, prenez des jumelles, restez sur le sentier
+      et ne cherchez pas les nids.
     history: >-
       Le parc national a été créé en août 2004. Il a pris pour base l'ancienne réserve d'État d'Altıağac et y
       a ajouté des terres forestières publiques voisines.
@@ -234,6 +315,9 @@ texto:
     before: >-
       Le camping, les haltes aménagées et les feux ne sont autorisés qu'aux emplacements prévus. Les véhicules
       à moteur ne peuvent ni circuler ni stationner en dehors de ces emplacements et des voies publiques.
+    around: >-
+      La rivière Atatchaï naît sur le mont Dubrar et descend vers la Caspienne : son cours relie les pentes
+      boisées du Grand Caucase aux terres sèches du piémont.
   de:
     intro: >-
       Altıağac versteht man als Mosaik: Bäume, Gras und trockenes Gelände folgen am Fuß des Großen Kaukasus
@@ -277,6 +361,11 @@ texto:
       Der Park ist für Ökotourismus zugänglich, Einlass ist von 9:00 bis 18:00 Uhr. Der Eintritt kostet 2
       Manat pro Person. Zahlungsbeleg und Ausweisdokument werden an den Zugangsstellen des Parks vorgelegt.
       Das Ministerium veröffentlicht Ökotourismus-Routen für den Park.
+
+
+      Lohnend ist die Vogelbeobachtung im Laubwald mit Greifvögeln und vielen Singvögeln; die auffallend
+      farbigen Berge von Xızı begleiten die Anfahrt zum Park. Wählen Sie mit der Parkverwaltung einen
+      geöffneten Weg, nehmen Sie ein Fernglas mit, bleiben Sie auf dem Pfad und suchen Sie nicht nach Nestern.
     history: >-
       Der Nationalpark wurde im August 2004 gegründet. Grundlage war das frühere staatliche Reservat Altıağac,
       ergänzt um angrenzende öffentliche Waldflächen.
@@ -289,6 +378,9 @@ texto:
       Zelten, das Einrichten von Rastplätzen und Feuermachen sind nur an den dafür vorgesehenen Stellen
       erlaubt. Kraftfahrzeuge dürfen außerhalb dieser Stellen und der öffentlichen Wege weder fahren noch
       parken.
+    around: >-
+      Der Fluss Atatschai entspringt am Berg Dubrar und fließt zum Kaspischen Meer hinab: Sein Lauf verbindet
+      die bewaldeten Hänge des Großen Kaukasus mit dem trockenen Vorland.
   it:
     intro: >-
       Altıağac si capisce come un mosaico: alberi, erba e terreni asciutti si susseguono ai piedi del Grande
@@ -332,6 +424,11 @@ texto:
       Il parco accoglie visite di ecoturismo, con ingresso dalle 9:00 alle 18:00. L'ingresso costa 2 manat a
       persona. La ricevuta del pagamento e un documento d'identità si presentano ai punti di accesso del
       parco. Il ministero pubblica itinerari di ecoturismo del parco.
+
+
+      Una buona attività è osservare gli uccelli nel bosco di latifoglie, dove vivono rapaci e molti
+      passeriformi; le montagne di Xızı, dai colori sorprendenti, accompagnano il viaggio fino al parco.
+      Scegli con il gestore un itinerario aperto, porta un binocolo, resta sul sentiero e non cercare nidi.
     history: >-
       Il parco nazionale fu istituito nell'agosto 2004. Prese come base l'antica riserva statale di Altıağac e
       vi aggiunse terreni forestali pubblici confinanti.
@@ -343,6 +440,9 @@ texto:
     before: >-
       Campeggio, soste attrezzate e fuochi sono consentiti solo nei luoghi previsti. I veicoli a motore non
       possono circolare né sostare al di fuori di questi luoghi e delle vie di uso pubblico.
+    around: >-
+      Il fiume Atachay nasce sul monte Dubrar e scende verso il Caspio: il suo corso collega i versanti
+      boscosi del Grande Caucaso con le terre aride del pedemonte.
   pt:
     intro: >-
       Altıağac entende-se como um mosaico: árvores, erva e terrenos secos sucedem-se no sopé do Grande
@@ -385,6 +485,11 @@ texto:
       O parque recebe visitas de ecoturismo, com entrada das 9:00 às 18:00. A entrada custa 2 manats por
       pessoa. O comprovativo de pagamento e um documento de identificação apresentam-se nos pontos de acesso
       do parque. O ministério publica itinerários de ecoturismo do parque.
+
+
+      Uma boa atividade é observar aves na floresta de folhosas, onde há aves de rapina e muitos
+      passeriformes; as montanhas de Xızı, de cores marcantes, acompanham a viagem até ao parque. Escolha com
+      o gestor um percurso aberto, leve binóculos, não saia do trilho e não procure ninhos.
     history: >-
       O parque nacional foi criado em agosto de 2004. Tomou como base a antiga reserva estatal de Altıağac e
       juntou-lhe terrenos florestais públicos vizinhos.
@@ -396,6 +501,9 @@ texto:
     before: >-
       Acampar, montar locais de paragem e fazer fogo só é permitido nos sítios designados. Os veículos
       motorizados não podem circular nem estacionar fora desses sítios e das vias de uso público.
+    around: >-
+      O rio Atachay nasce no monte Dubrar e desce até ao Cáspio: o seu curso ajuda a ligar as encostas
+      arborizadas do Grande Cáucaso às terras secas do sopé.
 fuentes:
   - url: https://eco.gov.az/index.php?ln=az&pg=84
     titulo: Altıağac Milli Parkı | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyi

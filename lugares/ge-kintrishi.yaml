@@ -47,11 +47,59 @@ especies:
   - bubo_bubo
   - tetraogallus_caspius
   - aquila_heliaca
+temporada_ideal:
+  - 5
+  - 6
+  - 9
+  - 10
+temporada_nota:
+  es: >-
+    La primavera tardía y el comienzo del otoño son buenos momentos para recorrer el bosque húmedo. Las
+    lluvias pueden hacer crecer el río y embarrar el terreno.
+  en: >-
+    Late spring and early autumn are good times to explore the humid forest. Rain can swell the river and
+    leave the ground muddy.
+  fr: >-
+    La fin du printemps et le début de l'automne sont de bons moments pour parcourir la forêt humide. La pluie
+    peut gonfler la rivière et rendre le sol boueux.
+  de: >-
+    Spätfrühling und Frühherbst eignen sich gut für den feuchten Wald. Regen kann den Fluss anschwellen lassen
+    und den Boden schlammig machen.
+  it: >-
+    La tarda primavera e l'inizio dell'autunno sono buoni momenti per percorrere il bosco umido. Le piogge
+    possono ingrossare il fiume e rendere fangoso il terreno.
+  pt: >-
+    O fim da primavera e o início do outono são boas alturas para percorrer a floresta húmida. A chuva pode
+    fazer subir o rio e deixar o terreno enlameado.
+masificacion_nota:
+  es: >-
+    La agencia de áreas protegidas describe la ruta al lago Tbikeli como una de las populares. No publica
+    cifras ni reparto por meses para ella, y la referencia no vale para todo el espacio.
+  en: >-
+    The Agency of Protected Areas describes the route to Lake Tbikeli as one of the popular ones. It gives no
+    figures or monthly breakdown for it, and the remark does not apply to the whole area.
+  fr: >-
+    L’Agence des aires protégées présente l’itinéraire du lac Tbikeli comme l’un des plus prisés. Elle ne
+    publie ni chiffres ni répartition mensuelle, et cette indication ne vaut pas pour tout le site.
+  de: >-
+    Die Agentur für Schutzgebiete zählt die Route zum Tbikeli-See zu den beliebten. Sie nennt dafür weder
+    Zahlen noch Monatswerte, und die Angabe gilt nicht für das ganze Gebiet.
+  it: >-
+    L’agenzia delle aree protette descrive il percorso al lago Tbikeli come uno di quelli popolari. Non
+    fornisce cifre né dati mensili, e l’indicazione non vale per tutta l’area.
+  pt: >-
+    A agência de áreas protegidas descreve o percurso até ao lago Tbikeli como um dos populares. Não publica
+    números nem repartição mensal, e a indicação não se aplica a toda a área.
 valoracion: 4
+dias_visita:
+  min: 0.5
+  max: 2
 enlaces_oficiales:
   - titulo: APA · Kintrishi National Park
     url: https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=9
 enlaces_referencia:
+  - titulo: APA · folleto de Kintrishi
+    url: https://www.apa.gov.ge/En/Home/OpenPDF?fileId=103#page=9
   - titulo: APA · Kintrishi
     url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
   - titulo: UNESCO · bosques y humedales de la Cólquide
@@ -126,7 +174,13 @@ texto:
       Cáucaso y la carpa. Entre los insectos destacan varios escarabajos carábidos endémicos del Cáucaso y de
       Georgia. Muchos grupos de invertebrados siguen todavía muy poco estudiados, de modo que la lista de
       habitantes del valle está lejos de cerrarse.
-    visit: El parque nacional admite visitas, que pasan por su centro de visitantes.
+    visit: >-
+      El parque nacional admite visitas, que pasan por su centro de visitantes.
+
+
+      Una opción corta es el sendero del puente de Tamar y el boj: empieza en el puente de piedra en arco
+      sobre el río Kintrishi, en Tskhemvani, y sigue entre bosque mixto hasta bojes muy viejos y una cascada.
+      Son 1,2 km en total, con un tiempo orientativo de 1 h 30 min. Confirma antes el estado del camino.
     history: >-
       La naturaleza de Kintrishi es, ante todo, una herencia antigua: plantas y animales endémicos y relictos
       del Cáucaso, de Georgia y de Adjaria. Incluso entre los insectos hay ejemplos locales, con un escarabajo
@@ -135,6 +189,9 @@ texto:
     before: >-
       Lleva un documento de identidad válido y regístrate en el centro de visitantes del Parque Nacional de
       Kintrishi.
+    around: >-
+      El río Kintrishi, con sus bojes muy viejos entre piedras tapizadas de musgo, es el hilo que une el
+      bosque húmedo de todo el valle.
   en:
     intro: >-
       In the Kintrishi valley, water and moss accompany a forest that changes as it climbs. This protected
@@ -183,12 +240,21 @@ texto:
       carp. Among insects, several ground beetles endemic to the Caucasus and Georgia stand out. Many groups
       of invertebrates are still very little studied, so the list of the valley’s inhabitants is far from
       complete.
-    visit: The national park receives visitors, who check in through its visitor centre.
+    visit: >-
+      The national park receives visitors, who check in through its visitor centre.
+
+
+      A short option is the Tamar bridge and box tree trail: it starts at the arched stone bridge over the
+      River Kintrishi in Tskhemvani and continues through mixed forest to very old box trees and a waterfall.
+      It is 1.2 km in total, with an indicative time of 1 h 30 min. Check the state of the path beforehand.
     history: >-
       The nature of Kintrishi is above all an ancient inheritance: endemic and relict plants and animals of
       the Caucasus, Georgia and Adjara. Even among the insects there are local examples, with a beetle whose
       subspecies bears the name of the valley itself. Knowledge of this small world is still incomplete.
     before: Bring a valid identity document and register at the Kintrishi National Park visitor centre.
+    around: >-
+      The Kintrishi River, with its very old box trees among moss-covered stones, is the thread that ties
+      together the humid forest of the whole valley.
   fr:
     intro: >-
       Dans la vallée du Kintrishi, l’eau et la mousse accompagnent une forêt qui change avec l’altitude. Cette
@@ -240,7 +306,14 @@ texto:
       Caucase et la carpe. Parmi les insectes se distinguent plusieurs carabes endémiques du Caucase et de
       Géorgie. De nombreux groupes d’invertébrés restent très peu étudiés, si bien que la liste des habitants
       de la vallée est loin d’être close.
-    visit: Le parc national accueille les visiteurs, qui passent par son centre d'accueil.
+    visit: >-
+      Le parc national accueille les visiteurs, qui passent par son centre d'accueil.
+
+
+      Une option courte est le sentier du pont de Tamar et des buis : il part du pont de pierre en arc sur la
+      rivière Kintrishi, à Tskhemvani, et traverse une forêt mélangée jusqu’à de très vieux buis et une
+      cascade. Il fait 1,2 km au total, pour une durée indicative de 1 h 30 min. Vérifiez au préalable l’état
+      du chemin.
     history: >-
       La nature du Kintrishi est avant tout un héritage ancien : plantes et animaux endémiques et reliques du
       Caucase, de Géorgie et d’Adjarie. Même chez les insectes existent des exemples locaux, avec un carabe
@@ -248,6 +321,9 @@ texto:
     before: >-
       Munissez-vous d'une pièce d'identité valide et inscrivez-vous au centre d'accueil du parc national de
       Kintrishi.
+    around: >-
+      La rivière Kintrishi, avec ses très vieux buis parmi les pierres tapissées de mousse, est le fil qui
+      relie la forêt humide de toute la vallée.
   de:
     intro: >-
       Im Kintrishi-Tal begleiten Wasser und Moos einen Wald, der sich mit der Höhe wandelt. Das Schutzgebiet
@@ -295,13 +371,23 @@ texto:
       Flusses leben neben den Gebirgsarten Fische wie die Kaukasische Schemaja und der Karpfen. Unter den
       Insekten fallen mehrere im Kaukasus und in Georgien endemische Laufkäfer auf. Viele Gruppen wirbelloser
       Tiere sind noch sehr wenig erforscht, sodass die Liste der Talbewohner längst nicht abgeschlossen ist.
-    visit: Der Nationalpark kann besucht werden; der Besuch läuft über sein Besucherzentrum.
+    visit: >-
+      Der Nationalpark kann besucht werden; der Besuch läuft über sein Besucherzentrum.
+
+
+      Eine kurze Möglichkeit ist der Weg „Tamar-Brücke und Buchsbaumwald“: Er beginnt an der steinernen
+      Bogenbrücke über den Fluss Kintrishi in Tskhemvani und führt durch Mischwald zu sehr alten Buchsbäumen
+      und einem Wasserfall. Insgesamt sind es 1,2 km, Richtzeit 1 h 30 min. Erkundigen Sie sich vorher nach
+      dem Zustand des Wegs.
     history: >-
       Die Natur von Kintrishi ist vor allem ein altes Erbe: endemische und reliktäre Pflanzen und Tiere des
       Kaukasus, Georgiens und Adschariens. Selbst unter den Insekten gibt es örtliche Beispiele, etwa einen
       Laufkäfer, dessen Unterart den Namen des Tals trägt. Das Wissen über diese kleine Welt ist noch
       lückenhaft.
     before: Nimm einen gültigen Ausweis mit und registriere dich im Besucherzentrum des Nationalparks Kintrishi.
+    around: >-
+      Der Fluss Kintrishi mit seinen sehr alten Buchsbäumen zwischen moosbedeckten Steinen ist der Faden, der
+      den feuchten Wald des ganzen Tals verbindet.
   it:
     intro: >-
       Nella valle del Kintrishi l’acqua e il muschio accompagnano un bosco che cambia salendo. Quest’area
@@ -350,12 +436,21 @@ texto:
       Caucaso e la carpa. Tra gli insetti spiccano diversi carabi endemici del Caucaso e della Georgia. Molti
       gruppi di invertebrati sono ancora pochissimo studiati, perciò l’elenco degli abitanti della valle è
       lontano dall’essere completo.
-    visit: Il parco nazionale accoglie visitatori, che passano dal suo centro visitatori.
+    visit: >-
+      Il parco nazionale accoglie visitatori, che passano dal suo centro visitatori.
+
+
+      Un’opzione breve è il sentiero del ponte di Tamar e dei bossi: parte dal ponte di pietra ad arco sul
+      fiume Kintrishi, a Tskhemvani, e prosegue nel bosco misto fino a bossi molto vecchi e a una cascata.
+      Sono 1,2 km in totale, con un tempo indicativo di 1 h 30 min. Verifica prima lo stato del percorso.
     history: >-
       La natura del Kintrishi è soprattutto un’eredità antica: piante e animali endemici e relitti del
       Caucaso, della Georgia e dell’Agiaria. Persino tra gli insetti ci sono esempi locali, con un carabo la
       cui sottospecie porta il nome della valle. La conoscenza di questo piccolo mondo è ancora incompleta.
     before: Porta un documento d'identità valido e registrati al centro visitatori del Parco nazionale di Kintrishi.
+    around: >-
+      Il fiume Kintrishi, con i suoi bossi molto antichi tra pietre tappezzate di muschio, è il filo che
+      unisce il bosco umido di tutta la valle.
   pt:
     intro: >-
       No vale do Kintrishi, a água e o musgo acompanham uma floresta que muda à medida que se sobe. Esta área
@@ -404,7 +499,13 @@ texto:
       os insetos destacam-se vários carabídeos endémicos do Cáucaso e da Geórgia. Muitos grupos de
       invertebrados continuam muito pouco estudados, pelo que a lista dos habitantes do vale está longe de
       estar completa.
-    visit: O parque nacional admite visitas, que passam pelo seu centro de visitantes.
+    visit: >-
+      O parque nacional admite visitas, que passam pelo seu centro de visitantes.
+
+
+      Uma opção curta é o trilho da ponte de Tamar e dos buxos: começa na ponte de pedra em arco sobre o rio
+      Kintrishi, em Tskhemvani, e segue por floresta mista até buxos muito antigos e uma cascata. São 1,2 km
+      no total, com um tempo indicativo de 1 h 30 min. Confirme antes o estado do caminho.
     history: >-
       A natureza de Kintrishi é, acima de tudo, uma herança antiga: plantas e animais endémicos e relíquias do
       Cáucaso, da Geórgia e da Adjária. Até entre os insetos há exemplos locais, com um escaravelho cuja
@@ -412,6 +513,9 @@ texto:
     before: >-
       Leva um documento de identificação válido e regista-te no centro de visitantes do Parque Nacional de
       Kintrishi.
+    around: >-
+      O rio Kintrishi, com os seus buxos muito antigos entre pedras cobertas de musgo, é o fio que une a
+      floresta húmida de todo o vale.
 fuentes:
   - url: https://www.apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=128
     titulo: APA · Kintrishi · ProtectedAreaDetails
